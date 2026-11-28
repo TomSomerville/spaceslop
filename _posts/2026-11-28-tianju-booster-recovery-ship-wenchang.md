@@ -8,6 +8,12 @@ sources:
   - name: China in Space
     title: "Multi-User Rocket Recovery Ship Launched For Wenchang Missions"
     url: https://www.china-in-space.com/p/multi-user-rocket-recovery-ship-launched
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Wenchang_Space_Launch_Site_02.jpg/1280px-Wenchang_Space_Launch_Site_02.jpg
+  alt: "Archive view of Wenchang Space Launch Site from a nearby beach"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Wenchang_Space_Launch_Site_02.jpg
 ---
 
 China has put another vessel in the water for reusable-rocket operations. *Tianju* (天举, roughly "Heavenly Ascension"), a booster recovery ship owned by Hainan International Commercial Aerospace Launch Co, was launched at a completion ceremony on Nov. 26, according to China in Space.
