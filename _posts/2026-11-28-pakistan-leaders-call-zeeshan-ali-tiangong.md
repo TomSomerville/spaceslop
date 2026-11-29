@@ -11,6 +11,12 @@ sources:
   - name: Aaj News
     title: "PM Shehbaz, CDF Munir speak to Pakistani astronaut in space"
     url: https://english.aaj.tv/news/330482518/pm-shehbaz-cdf-munir-speak-to-pakistani-astronaut-in-space
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/90/Rear_view_of_Tiangong_Space_Station.jpg
+  alt: "Archive view of the Tiangong space station with the Mengtian, Tianhe and Wentian modules and a docked Shenzhou spacecraft"
+  credit: "China Manned Space Engineering Office / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Rear_view_of_Tiangong_Space_Station.jpg
 ---
 
 Pakistan's prime minister and army chief held a live video call on Saturday with Muhammad Zeeshan Ali, the first Pakistani in orbit and the first foreign astronaut to fly to China's Tiangong space station.
