@@ -8,6 +8,12 @@ sources:
   - name: NASA Space Station Blog
     title: "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival"
     url: https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/
+image:
+  path: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Cygnus_XL_cargo_spacecraft_is_in_the_grasp_of_the_Canadarm2_robotic_arm_%28iss074e0378294%29.jpg/1280px-The_Cygnus_XL_cargo_spacecraft_is_in_the_grasp_of_the_Canadarm2_robotic_arm_%28iss074e0378294%29.jpg"
+  alt: "A Cygnus XL cargo spacecraft held by the Canadarm2 robotic arm at the ISS in March 2026 (archive photo)"
+  credit: "NASA Johnson Space Center / Wikimedia Commons"
+  license: "Public domain"
+  source_url: "https://commons.wikimedia.org/wiki/File:The_Cygnus_XL_cargo_spacecraft_is_in_the_grasp_of_the_Canadarm2_robotic_arm_(iss074e0378294).jpg"
 ---
 
 Northrop Grumman's Cygnus XL cargo spacecraft and its SpaceX Falcon 9 arrived at Space Launch Complex 40 at Cape Canaveral Space Force Station on Saturday, Nov. 28, NASA said, setting up the Commercial Resupply Services 25 (CRS-25) mission to the International Space Station.
