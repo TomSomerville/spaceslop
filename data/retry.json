@@ -1,8 +1,8 @@
 {
  "d75453202252bad4": {
   "first_kept": "2026-11-29T15:14:20+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-29T15:14:20+00:00",
+  "attempts": 2,
+  "last_tried": "2026-11-29T16:18:35+00:00",
   "item": {
    "title": "Smoke alarm goes off in Russian segment of International Space Station",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTkQ1cHE4TVNkTmdJMzJqbEc5ZThqRGNBM1lfTzFJRFZCUDBIdFRsdFJ1VUY2eDdwY3duTHBzdGVqT3ctc2ZTdXhWNWRnc0FWRTRIX2NjN2pZYXRaaEFjV2NkU0VqbXptcFhUTmVqbVlucGZubDlFSlg2bmFIRUk4eENaRmJCbnloMlFkSV9vN1VraXZNVGFWZTRZbG5GYktyS1d6TmxydEI2X2M3UVE?oc=5",
@@ -11,6 +11,20 @@
    "source": "Yeni Safak English (via Google News)",
    "needs_original_url": true,
    "id": "d75453202252bad4"
+  }
+ },
+ "6f3ebe46d3f7ea3a": {
+  "first_kept": "2026-11-29T16:18:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-11-29T16:18:35+00:00",
+  "item": {
+   "title": "Japan drafts rocket-licensing rules ahead of its space law's April 2027 retitling",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmdGeW5fUGtfaFNLT3NSd0oxazNRQk9KN2JmU1JHYkNzUmJ6WnFWczRBN2M2eG9NS1pnUFRxQ19WVUhiTTY5Um95dVg0YTFmdlQ0NnFqdXd3aVpKdXFXUHpOVVBjbjIyMVlsSElHNmZoQ3JDa2xjMjNZTlc5RUdZb0hkakg3VzZzX2p2OWNB?oc=5",
+   "summary": "",
+   "published": "2026-11-29T15:27+00:00",
+   "source": "Tokyo Brief (via Google News)",
+   "needs_original_url": true,
+   "id": "6f3ebe46d3f7ea3a"
   }
  }
 }
