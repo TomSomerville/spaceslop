@@ -26,4 +26,4 @@ The departure follows the in-orbit handover between the Shenzhou-23 and Shenzhou
 
 Chinese crewed landings normally touch down on the Dongfeng landing zone in Inner Mongolia, and the agency staged a final rehearsal there ahead of this return, as we reported on Nov. 27. The agency's statement does not confirm that site for this flight, so treat it as the likely, not announced, destination.
 
-The flight is also notable as China's first with a foreign astronaut aboard Tiangong. Pakistan's participation was arranged as a short-duration mission, and this undocking closes it out. Landing will be the last milestone, and China usually publicises it within hours of touchdown.
+The flight is also notable as China's first with a foreign astronaut aboard Tiangong. Pakistan's participation was arranged as a short-duration mission, and this undocking closes it out. Landing will be the last milestone of the mission.
