@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:14:27+00:00",
+ "updated": "2026-11-29T22:15:12+00:00",
  "upcoming": [
   {
    "name": "Long March 6C | 4 satellites",
@@ -11,7 +11,7 @@
   {
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
    "net": "2026-11-29T15:47:23Z",
-   "status": "Payload Deployed",
+   "status": "Launch Successful",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA"
   },
