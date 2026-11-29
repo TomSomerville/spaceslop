@@ -4,6 +4,12 @@ date: 2026-11-29 16:45:00 +0000
 summary: "Northrop Grumman's Cygnus XL, named for Apollo 13 commander Jim Lovell, lifted off on a Falcon 9 from Cape Canaveral with about 11,000 pounds of cargo for the ISS."
 category: launch
 story_key: ng-25-cygnus-xl-launch
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Cygnus_NG-25_Patch.png/1280px-Cygnus_NG-25_Patch.png
+  alt: "Official NASA mission patch for Cygnus NG-25"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Cygnus_NG-25_Patch.png
 sources:
   - name: NASA Space Station Blog
     title: "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket"
