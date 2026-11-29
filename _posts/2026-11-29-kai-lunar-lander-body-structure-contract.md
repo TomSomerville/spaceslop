@@ -4,6 +4,12 @@ date: 2026-11-29 03:40:00 +0000
 summary: "Korea Aerospace Industries will build four lander body structures for KARI by December 2030, as phase two of Korea's lunar programme targets a 2032 soft landing."
 category: moon
 story_key: kai-lunar-lander-structure
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Korea_Pathfinder_Lunar_Orbiter_%28KPLO%29_Launches_from_Cape_Canaveral_Space_Force_Station_%287353885%29.jpeg/1280px-Korea_Pathfinder_Lunar_Orbiter_%28KPLO%29_Launches_from_Cape_Canaveral_Space_Force_Station_%287353885%29.jpeg
+  alt: "Archive photo: a Falcon 9 launches Korea's Danuri lunar orbiter in August 2022"
+  credit: "U.S. Space Force photo by Joshua Conti / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Korea_Pathfinder_Lunar_Orbiter_(KPLO)_Launches_from_Cape_Canaveral_Space_Force_Station_(7353885).jpeg
 sources:
   - name: Seoul Economic Daily
     title: "KAI, 달 착륙선 ‘뼈대’ 만든다"
