@@ -8,6 +8,12 @@ sources:
   - name: Asia Business Daily
     title: "INNOSPACE to Make Second Attempt to Launch Suborbital Rocket \"SEBIT\" on Nov. 29"
     url: https://view.asiae.co.kr/en/article/2026110909142973497
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg/1280px-Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg
+  alt: "False-colour satellite view of the launch pads at Brazil's Alcântara Launch Center"
+  credit: "Coordenação-Geral de Observação da Terra/INPE / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg
 ---
 
 Innospace, the South Korean launch startup, is lined up to fly its SEBIT suborbital rocket for a second time from the Alcantara Launch Center in Brazil. The company set a target date of November 29, Brazil local time, inside a launch window that opens November 16 and runs to December 11. Korean-language outlets have been describing the attempt as coming in the early hours of November 30 Korea time, which fits the same day once the time difference is applied. The exact moment depends on weather and launch preparations.
