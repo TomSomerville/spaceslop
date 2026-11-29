@@ -1895,11 +1895,6 @@
   "astroscale.com/hi-in/news/applications-are-open-for-astroscale-u-s-summer-internship-program"
  ],
  "Interstellar Technologies": [
-  "istellartech.com/news/partnerslist/gamma-technologies-llc",
-  "istellartech.com/news/interview/zero-development-update-fairing-separation-test",
-  "istellartech.com/news/interview/our-team-at-interstellar-technologies-update-2023",
-  "istellartech.com/news/interview/zero-development-update-engine-static-fire-test-2",
-  "istellartech.com/news/interview/interstellar-technologies-updates-2023-2024",
   "istellartech.com/news/releases/6011",
   "istellartech.com/news/releases/6958",
   "istellartech.com/news/releases/6961",
@@ -2076,7 +2071,12 @@
   "istellartech.com/news/releases/11490",
   "istellartech.com/news/event/11501",
   "istellartech.com/news/others/11512",
-  "istellartech.com/news/event/11520"
+  "istellartech.com/news/event/11520",
+  "istellartech.com/news/partnerslist/gamma-technologies-llc",
+  "istellartech.com/news/interview/zero-development-update-fairing-separation-test",
+  "istellartech.com/news/interview/our-team-at-interstellar-technologies-update-2023",
+  "istellartech.com/news/interview/zero-development-update-engine-static-fire-test-2",
+  "istellartech.com/news/interview/interstellar-technologies-updates-2023-2024"
  ],
  "Space One": [
   "space-one.co.jp/news/news_20261124.html",
@@ -5094,6 +5094,7 @@
   "lockheedmartin.com/en-us/capabilities/artificial-intelligence-machine-learning.html",
   "lockheedmartin.com/en-us/capabilities/21st-century-security-networked-solutions.html",
   "lockheedmartin.com/en-us-new/capabilities/21st-century-security-networked-solutions.html",
+  "news.lockheedmartin.com/2026-11-29-lockheed-martin-developed-joins-to-test-robotic-in-space-welding",
   "news.lockheedmartin.com/2026-11-24-lockheed-martin-ceo-and-cfo-to-speak-at-2026-ubs-global-industrials-transportation-conference",
   "news.lockheedmartin.com/2026-11-23-lockheed-martin-completes-third-successful-jr3-test-developing-affordable-army-training-and-readiness",
   "news.lockheedmartin.com/2026-11-20-lockheed-martin-provides-indago-4-uas-for-perus-el-nino-emergency-response",
