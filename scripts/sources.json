@@ -251,7 +251,7 @@
     },
     {
       "name": "Google News · Moon",
-      "url": "https://news.google.com/rss/search?q=Artemis+OR+%22lunar+lander%22+OR+%22moon+base%22+OR+%22lunar+surface%22+OR+%22Intuitive+Machines%22+OR+Astrobotic+OR+ispace+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen"
+      "url": "https://news.google.com/rss/search?q=%22Artemis+program%22+OR+%22Artemis+III%22+OR+%22lunar+lander%22+OR+%22moon+base%22+OR+%22lunar+surface%22+OR+%22Intuitive+Machines%22+OR+Astrobotic+OR+ispace+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
       "name": "Google News · In-space industry",
@@ -367,11 +367,7 @@
     },
     {
       "name": "Google News · China (zh)",
-      "url": "https://news.google.com/rss/search?q=%E7%81%AB%E7%AE%AD+OR+%E5%8F%91%E5%B0%84+OR+%E7%A9%BA%E9%97%B4%E7%AB%99+OR+%E5%8D%AB%E6%98%9F+OR+%E6%8E%A2%E6%9C%88+OR+%E5%95%86%E4%B8%9A%E8%88%AA%E5%A4%A9+OR+%E8%88%AA%E5%A4%A9+when%3A1d&hl=zh-HK&gl=HK&ceid=HK%3Azh-Hant"
-    },
-    {
-      "name": "Google News · India (hi)",
-      "url": "https://news.google.com/rss/search?q=%E0%A4%87%E0%A4%B8%E0%A4%B0%E0%A5%8B+OR+%E0%A4%97%E0%A4%97%E0%A4%A8%E0%A4%AF%E0%A4%BE%E0%A4%A8+OR+%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%B6%E0%A4%A8%22+OR+%22%E0%A4%87%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%B8%22+when%3A1d&hl=hi&gl=IN&ceid=IN%3Ahi"
+      "url": "https://news.google.com/rss/search?q=%E7%81%AB%E7%AE%AD%E5%8F%91%E5%B0%84+OR+%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD+OR+%E7%A9%BA%E9%97%B4%E7%AB%99+OR+%E5%8D%AB%E6%98%9F+OR+%E6%8E%A2%E6%9C%88+OR+%E5%95%86%E4%B8%9A%E8%88%AA%E5%A4%A9+OR+%E8%88%AA%E5%A4%A9+when%3A1d&hl=zh-HK&gl=HK&ceid=HK%3Azh-Hant"
     },
     {
       "name": "Google News · Space startups · funding",
