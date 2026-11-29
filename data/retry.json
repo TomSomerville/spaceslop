@@ -1,8 +1,8 @@
 {
  "1116595deb1ad029": {
   "first_kept": "2026-11-28T23:13:35+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-28T23:13:35+00:00",
+  "attempts": 2,
+  "last_tried": "2026-11-29T00:13:43+00:00",
   "item": {
    "title": "Musk Says Caught Starship Could Fly Again After “a Few Weeks of Refurbishment”",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdzhLejdxQzl3bVlSVW1yZHhGWEZwS0tXTjd5R3RPSkp5VkM5aUdNckdHd2NsbFBadW1JWXRreFN5MW8zQThFZEd2N0JWZ21ZVkNZRVRfMkNLbkVWZWxTWG9HQWd2VzBFTk1Mb2VkRE9EOWNNNVkwV0dKeWhjckNKUEpzeEkwQlJIc3VvelJZa0lia29kUWR4Q1Z3V2VxWlhkd0VzdDBNMVBrUQ?oc=5",
@@ -15,8 +15,8 @@
  },
  "b105294933b165af": {
   "first_kept": "2026-11-28T23:13:35+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-28T23:13:35+00:00",
+  "attempts": 2,
+  "last_tried": "2026-11-29T00:13:43+00:00",
   "item": {
    "title": "Senegal and Nigeria sign strategic MoU to deepen cooperation in space technology development",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVzVvN2lDQW5WMFRXUnlNSER2cDVpZkhyeGVaUFc0Y1B2NUNoajV1R1QxOHBGTXNsQXJTd3lxOERKUlF3R0tidnEwd0QzUG1ucjhVUURockRjT2RtejhDWm00OUZGRGxSa1FlZ2Rwa1gxT2xRZTFXaExZUXpHbW8wU2xndV9qNjNhWXQxVk5wQ0ZfVU0yMXpFMWl3UTlaRkkwbW1DREZUdGdiRmN6SDNGUkRwaUFRcjFBODZNYTZ0Xy1QdTBGbF9ULUJhMA?oc=5",
@@ -25,6 +25,20 @@
    "source": "Tech Review Africa (via Google News)",
    "needs_original_url": true,
    "id": "b105294933b165af"
+  }
+ },
+ "feb295578ef28416": {
+  "first_kept": "2026-11-29T00:13:43+00:00",
+  "attempts": 1,
+  "last_tried": "2026-11-29T00:13:43+00:00",
+  "item": {
+   "title": "Loft Orbital and Aerospacelab study platforms with AI in orbit",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzdhU3hXT2kwMHczUkg2YXVMNm51c0Y4cWxOX1p5Vk5ZWXBYSV9MZlpWNVhtM2JJRlJzT0V5WjhITEhoWk8wWWxBSS1wQlpfYXN0R3pEMDVlSzdiZVJiR3lqYlJoUnEtamZQMzlMdnNDTUZzYWF4cV84V0w2STZsMFpqQzdYNWVGRnZLMHJTcm9Vby1uVnBPRnZiNk1KSW5xYU5ZSEM0UExpdnc?oc=5",
+   "summary": "",
+   "published": "2026-11-28T22:50+00:00",
+   "source": "Foro3D (via Google News)",
+   "needs_original_url": true,
+   "id": "feb295578ef28416"
   }
  }
 }

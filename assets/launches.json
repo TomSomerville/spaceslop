@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:13:00+00:00",
+ "updated": "2026-11-29T00:13:11+00:00",
  "upcoming": [
   {
    "name": "Long March 6C | Unknown Payload",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | USSF-380",
-   "net": "2026-11-29T06:26:45Z",
+   "net": "2026-11-29T08:26:35Z",
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
