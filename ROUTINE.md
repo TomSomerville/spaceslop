@@ -111,12 +111,14 @@ that carry Starlink satellites.
    `python3 scripts/collect.py --mark-seen --retry <id> <id> ...`
    - **Seen** (everything not listed after `--retry`): candidates you published, rejected
      as out of scope, or skipped as already on the site with no new information.
-   - **`--retry`**: the `id` of every in-scope candidate you skipped only because no
-     source could be read (blocked, 403, paywall, page down, Google link you couldn't
-     resolve). Leave `--retry` off if there are none. These are offered again on later
-     runs and given up after several tries.
-   Never put a candidate on the retry list because you ran out of time or chose not to
-   write it; only for unreadable sources.
+   - **`--retry`**: the `id` of every in-scope candidate you did not publish this run:
+     because no source could be read (blocked, 403, paywall, page down, Google link you
+     couldn't resolve) **or because the run ran out of time before you reached it**.
+     Leave `--retry` off if there are none. These are offered again on later runs and
+     given up after several tries.
+   Never mark an in-scope, not-yet-covered candidate as seen without publishing it. How
+   often the routine runs must not change how many stories get published: an hourly run
+   writes every story from its hour, just as four 15-minute runs would.
 9. Push the seen list, newsroom tracking and launch board:
    `git add data/seen.json data/retry.json data/newsroom_seen.json assets/launches.json`, `git commit -m "Newsroom: mark seen"`,
    then pull with rebase and push as in step 7. If `data/seen.json` or `data/retry.json`

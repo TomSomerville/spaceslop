@@ -138,6 +138,19 @@ def get_rss(src):
         return src["name"], [], f"{type(e).__name__}: {e}"
 
 
+GNEWS_PAUSE = 2.0      # seconds between Google News requests
+COMPANY_SLICES = 4     # company searches are spread over this many consecutive runs
+
+
+def get_gnews(src):
+    """Google News search with backoff: it answers bursts with HTTP 429."""
+    for wait in (20, 45, None):
+        name, got, err = get_rss(src)
+        if not err or "429" not in err or wait is None:
+            return name, got, err
+        time.sleep(wait)
+
+
 def get_snapi(url, cutoff, max_pages=10):
     """Page through the Spaceflight News API back to the lookback cutoff."""
     sep = "&" if "?" in url else "?"
@@ -263,36 +276,42 @@ def collect(hours, dry_run=False):
         time.sleep(3)
     # Google News search feeds: one at a time so Google doesn't throttle us.
     for f in cfg.get("google_news", []):
-        name, got, err = get_rss(f)
+        name, got, err = get_gnews(f)
         got.sort(key=lambda i: i["published"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
         for i in got:
             i["summary"] = ""  # Google's summary is just a list of links
         results.append((name, got[:60], err))
-        time.sleep(1.5)
+        time.sleep(GNEWS_PAUSE)
     for name, got, err in results:
         items += got
         report[name] = err or len(got)
 
-    # Every company/agency on the watch list: one Google News search per small group of
-    # names, plus a direct check of each official news page for new posts.
+    # Every company/agency on the watch list gets its own Google News search. Combining
+    # several companies into one OR query makes Google News drop most results, so each is
+    # searched alone. To stay under Google's rate limit, each run searches one of
+    # COMPANY_SLICES slices in rotation. The slice comes from the hour plus the quarter
+    # hour, so it rotates whether runs are hourly or every 15 minutes, and the 2-day window
+    # means every company is still covered several times before its stories age out.
     companies = json.loads((ROOT / "scripts" / "companies.json").read_text(encoding="utf-8"))
-    queries = [c["query"] for c in companies]
-    for n in range(0, len(queries), 5):
-        q = " OR ".join(f"({x})" for x in queries[n:n + 5]) + " when:2d"
-        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
-        label = "Google News · companies: " + ", ".join(c["name"] for c in companies[n:n + 5])
-        name, got, err = get_rss({"name": label, "url": url})
+    now_utc = datetime.now(timezone.utc)
+    slot = (now_utc.hour + now_utc.minute // 15) % COMPANY_SLICES
+    picked = companies[slot::COMPANY_SLICES]
+    for c in picked:
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": c["query"] + " when:2d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+        label = f"Google News · company: {c['name']}"
+        name, got, err = get_gnews({"name": label, "url": url})
         for i in got:
             i["summary"] = ""
         got.sort(key=lambda i: i["published"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
-        items += got[:60]
+        items += got[:30]
         report[label] = err or len(got)
-        time.sleep(1.5)
+        time.sleep(GNEWS_PAUSE)
+    report["Google News · company slice"] = f"{len(picked)} (slice {slot + 1} of {COMPANY_SLICES})"
     # Priority companies (see "priority" in companies.json): a dedicated Google News search
     # and a Spaceflight News API search every run, so they can never be crowded out.
     for c in [c for c in companies if c.get("priority")]:
         url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": c["query"] + " when:1d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
-        name, got, err = get_rss({"name": f"Google News · PRIORITY {c['name']}", "url": url})
+        name, got, err = get_gnews({"name": f"Google News · PRIORITY {c['name']}", "url": url})
         for i in got:
             i["summary"] = ""
             i["priority"] = c["name"]
