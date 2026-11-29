@@ -11,6 +11,12 @@ sources:
   - name: France 3 Occitanie
     title: "Mission de surveillance des océans : un contrat à 240 millions d'euros décroché par Thales Alenia Space qui promet \"une rupture technologique\""
     url: https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/mission-de-surveillance-des-oceans-un-contrat-a-240-millions-d-euros-decroche-par-thales-alenia-space-qui-promet-une-rupture-technologique-3454874.html
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/EUMETSAT_%E2%80%93_Model_of_Sentinel-3.jpg/1280px-EUMETSAT_%E2%80%93_Model_of_Sentinel-3.jpg
+  alt: "Model of a Sentinel-3 satellite at EUMETSAT (current-generation spacecraft, not Sentinel-3NG)"
+  credit: "Neq00 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:EUMETSAT_%E2%80%93_Model_of_Sentinel-3.jpg
 ---
 
 Thales Alenia Space has signed a contract worth more than €240 million with German prime contractor OHB System AG to build the altimetry payload for the first satellite of Copernicus Sentinel-3 Next Generation (Sentinel-3NG) Topography. The deal was announced from Toulouse on 23 November.
