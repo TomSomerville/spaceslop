@@ -4875,7 +4875,7 @@
   "satellogic.com/news/events",
   "satellogic.com/news/newsletter",
   "satellogic.com/news/imagery-in-action",
-  "satellogic.com/events/sat-summit-2026",
+  "satellogic.com/events/gitex-expo-2026",
   "satellogic.com/news/press-room/satellogic-secures-3-year-agreement-with-heo-for-non-earth-imaging",
   "satellogic.com/news/press-room/heo-captured-images-of-satellogics-merlin-01-days-after-launch",
   "satellogic.com/news/press-room/what-to-know-about-europes-push-to-compete-in-space",
@@ -4883,6 +4883,7 @@
   "satellogic.com/2026/11/19/a-new-model-for-earth-observation-a-satellite-built-for-the-public-good",
   "satellogic.com/2026/08/18/the-time-for-persistent-global-intelligence-is-now-why-sovereign-sensing-is-critical",
   "satellogic.com/2026/03/18/introducing-merlin-a-new-standard-for-global-monitoring",
+  "satellogic.com/events/sat-summit-2026",
   "satellogic.com/2026/02/19/the-demand-for-persistent-monitoring-at-scale"
  ],
  "bluShift Aerospace": [
@@ -4963,14 +4964,15 @@
   "medium.com/inversion-space/inversion-selected-by-kratos-to-join-1-45-billion-mach-tb-2-0-hypersonic-test-program-team-f092cdd11e9b?source=rss-5a0fe4bf04c------2"
  ],
  "Planet Labs": [
+  "planet.com/pulse/how-satellites-give-funds-a-primary-data-advantage-on-data-centers",
   "planet.com/pulse/monitoring-the-coasts-with-near-daily-satellite-data",
   "planet.com/pulse/introducing-the-planet-ai-app-search-explore-act",
-  "planet.com/pulse/sharing-first-light-images-from-tanager-2-and-superdove-flock-4j",
   "planet.com/pulse/tracking-the-ocean-s-great-forest-how-hakai-institute-s-kelp-explorer-is-helping-british",
   "planet.com/pulse/building-resilient-communities-and-ecosystems-across-colombia",
   "planet.com/pulse/planet-appoints-chief-technologist-and-chief-engineer-to-drive-spacecraft-innovation",
   "planet.com/pulse/seeing-crop-activity-across-fields-every-season",
   "planet.com/pulse/why-dense-satellite-time-series-deliver-more-trustworthy-insight",
+  "planet.com/pulse/sharing-first-light-images-from-tanager-2-and-superdove-flock-4j",
   "planet.com/pulse/inside-slovenia-s-automated-space-resilience-infrastructure-reshaping-disaster-management-across",
   "planet.com/pulse/introducing-populace-mapping-humanity-in-unprecedented-detail",
   "planet.com/pulse/scaling-national-climate-resilience-how-uzcosmos-is-transforming-water-governance-with",
@@ -6234,6 +6236,7 @@
  ],
  "OHB": [
   "ohb.de/en/corporate/compliance/supplier-code-of-conduct",
+  "ohb.de/en/news/german-research-minister-dorothee-bar-commissions-qube-ii-and-kicks-off-qube-iii",
   "ohb.de/en/news/ohb-built-esa-spacecraft-hera-delivers-unprecedented-close-up-asteroid-images",
   "ohb.de/en/news/ohb-and-suas-aerospace-sign-agreement-to-advance-development-of-european-launch-infrastructure-in-ireland",
   "ohb.de/en/news/ohb-awarded-eur-102-million-contract-by-esa-for-europes-first-active-space-debris-removal-mission",
