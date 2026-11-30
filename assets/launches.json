@@ -1,13 +1,6 @@
 {
- "updated": "2026-11-30T15:16:46+00:00",
+ "updated": "2026-11-30T16:16:04+00:00",
  "upcoming": [
-  {
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-   "net": "2026-11-29T15:47:23Z",
-   "status": "Launch Successful",
-   "provider": "SpaceX",
-   "location": "Cape Canaveral SFS, FL, USA"
-  },
   {
    "name": "Falcon 9 Block 5 | USSF-380",
    "net": "2026-11-30T04:22:05Z",
@@ -105,6 +98,13 @@
    "status": "To Be Determined",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Avio S.p.A",
+   "location": "Guiana Space Centre, French Guiana"
   }
  ]
 }
