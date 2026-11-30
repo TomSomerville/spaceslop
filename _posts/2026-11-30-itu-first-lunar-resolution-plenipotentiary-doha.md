@@ -4,6 +4,12 @@ date: 2026-11-30 22:30:00 +0000
 summary: "The International Telecommunication Union's top body adopted its first resolution devoted to lunar exploration, directing work on spectrum for Moon surface and orbital communications."
 category: policy
 story_key: itu-lunar-resolution-pp26
+image:
+  path: https://images-assets.nasa.gov/image/art002e009282/art002e009282~large.jpg
+  alt: "Vavilov Crater on the Moon, photographed by the Artemis II crew (archive image, not related to the ITU meeting)"
+  credit: "NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/art002e009282
 sources:
   - name: Via Satellite
     title: "ITU Calls for Spectrum Work to Support Lunar Missions"
