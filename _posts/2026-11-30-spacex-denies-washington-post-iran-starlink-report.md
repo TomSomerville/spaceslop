@@ -4,6 +4,12 @@ date: 2026-11-30 03:10:00 +0000
 summary: "The Post says Iran's military used Starlink to run attack drones early in the war. SpaceX denies it, demands a retraction, and a House Democrat says the company has questions to answer."
 category: policy
 story_key: spacex-iran-starlink-wapo-denial
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg
+  alt: "Archive photo of a SpaceX Falcon 9 on a Starlink mission"
+  credit: "Official SpaceX Photos / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg
 sources:
   - name: TechCrunch
     title: "SpaceX denies that Starlink was used by Iranian military against U.S."
