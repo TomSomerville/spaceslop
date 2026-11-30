@@ -20,7 +20,7 @@ Stated performance is up to 8 metric tons to low Earth orbit when expended, or 3
 
 ## Where it stands
 
-Astrobase has tested individual components and major subassemblies but has not yet completed a full-scale integrated engine hot fire. Co-founder and CEO Neeraj Khandelwal, a CoinDCX co-founder, said "We are in the middle of the campaign" and that the milestone could come within months, while acknowledging that failures are common in rocket development. His co-founder Devakumar Thammisetty is a former ISRO propulsion scientist.
+Astrobase has tested individual components and major subassemblies but has not yet completed a full-scale integrated engine hot fire. Co-founder Neeraj Khandelwal, a CoinDCX co-founder, said "We are in the middle of the campaign" and that the milestone could come within months, while acknowledging that failures are common in rocket development. His co-founder Devakumar Thammisetty is a former ISRO propulsion scientist.
 
 The firm has about 150 employees and plans to reach 300 in the coming months. It has a 10-acre manufacturing site near Bengaluru's airport and is expanding engine testing on a 360-acre site in Andhra Pradesh. Engine output is about five to seven a year, with a target near 50 by 2029.
 
