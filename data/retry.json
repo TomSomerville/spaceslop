@@ -1,8 +1,8 @@
 {
  "71941cc459aa4cf1": {
   "first_kept": "2026-11-30T07:16:47+00:00",
-  "attempts": 4,
-  "last_tried": "2026-11-30T10:17:45+00:00",
+  "attempts": 5,
+  "last_tried": "2026-11-30T11:17:14+00:00",
   "item": {
    "title": "Blue Origin expands to Redmond with building lease",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmZuSTBGOXpVd1RybVB1U1RPVG1VVzdWZVY0VTl4WFBRR1dVMC1aa0Y1QUxObjI0VFkyVGRuZzFMTDBNZVFwbm4xYUJSd1lsVlNFMDFWSHRrUUpEZE0xb0VPV3JOQ0NiV1JaR1hja21mZmFBeVNTb1ppYVhWZk05LW5LRVBkX2tUd0hjMTM1TF9UVmlmMXc?oc=5",
@@ -15,8 +15,8 @@
  },
  "b4d0d451667224b7": {
   "first_kept": "2026-11-30T07:16:47+00:00",
-  "attempts": 4,
-  "last_tried": "2026-11-30T10:17:45+00:00",
+  "attempts": 5,
+  "last_tried": "2026-11-30T11:17:14+00:00",
   "item": {
    "title": "Eycore raises $18.3M for its radar satellites",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkg5eVRXSnlyQ0Z0MEZIdE5VRDloeHM0VnhnRTBmTGhmekNfSGVwYXRLYXhYcUxzcFJIRHhZRnRzVG8wZVhZbHh3am13UjZ6blFqWDRsRFhGZndwVkU3WlpjSXBEejF4WExLYTFhcUhzcjBocE1vUUVVeWxWaVBNX2w3WWo?oc=5",
@@ -27,45 +27,46 @@
    "id": "b4d0d451667224b7"
   }
  },
- "e2b91c5dd5a6f9e2": {
-  "first_kept": "2026-11-30T09:16:27+00:00",
-  "attempts": 2,
-  "last_tried": "2026-11-30T10:17:45+00:00",
-  "item": {
-   "title": "Sweden Expands ICEYE Partnership to Strengthen Sovereign Satellite Intelligence Capabilities",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2JpcURrQklkYXFMZ1NEOE9fdFFYMTgwa2pxZ09UTGd0OEhhZ3plLVc0ZTlSS0JFM3V5aDAtS3BFR0xUWFp3Y1p0ckllSi1RYTB1Tzk0RWRxS2hiQ2s1NUpFaEJDMWtWM29IVW9uM3BsaWJDZE01U3Via0dQRXB4ZThiYUtILWZ4cDREVVFNSlJiQnB4XzdNZUlhbmdpLUNITUJsLURlVlpaMlNwS1hnNFJGNmtTWEZUdlc3Q0M3R2RsaHFKVUE?oc=5",
-   "summary": "",
-   "published": "2026-11-30T08:52+00:00",
-   "source": "SpaceWatch.GLOBAL (via Google News)",
-   "needs_original_url": true,
-   "id": "e2b91c5dd5a6f9e2"
-  }
- },
- "ddecf61a8518574a": {
-  "first_kept": "2026-11-30T09:16:27+00:00",
-  "attempts": 2,
-  "last_tried": "2026-11-30T10:17:45+00:00",
-  "item": {
-   "title": "FMV signs new agreement with ICEYE",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNajMtN2JNUzZVWURTZ0h3Unl5UTBLV0tPTjI4bUthSHlBM0RDeDEwazZPQnJBUVBETWI2QnRFT3FIS1hkOHRoRDVtSU9SVkxQWXhqZDlVbHVIT1N2UGJTRnRtVDZrVFFKXzZWOElHU3JIdC1EZ3g5UlhHNUk3MThOYl9VYw?oc=5",
-   "summary": "",
-   "published": "2026-11-30T07:42+00:00",
-   "source": "Nordic Defence Sector (via Google News)",
-   "needs_original_url": true,
-   "id": "ddecf61a8518574a"
-  }
- },
- "6aacea9ab01d573f": {
-  "first_kept": "2026-11-30T10:17:45+00:00",
+ "417f7cc6cf220e0e": {
+  "first_kept": "2026-11-30T11:17:14+00:00",
   "attempts": 1,
-  "last_tried": "2026-11-30T10:17:45+00:00",
+  "last_tried": "2026-11-30T11:17:14+00:00",
   "item": {
-   "title": "US Sends Team to Challenge Proposed EU Space Act Over Extraterritorial Reach and Market Access",
-   "url": "https://spacewatch.global/2026/11/us-sends-team-to-challenge-proposed-eu-space-act-over-extraterritorial-reach-and-market-access/",
-   "summary": "A delegation of around 12 US officials met with European diplomats negotiating the proposed EU Space Act in Brussels on 19 November 2026 to challenge provisions that could affect foreign space operators.",
-   "published": "2026-11-30T07:00+00:00",
-   "source": "SpaceWatch.Global",
-   "id": "6aacea9ab01d573f"
+   "title": "Radarsatellit mit 441 Pfund stellt in Space-Force-Test Verbindung über 22.000 km her",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZFJPWjFXQmxaX0lvVzhaZGpmcFZTY0NSYVFiWFdsMFdTQmJDb3h2eHEzZk9INzJuTm05d2d6dE1pRm5RWU9tdnp0LUZmb21HRDJTcU0xbkswNV9RaTUzS1A3QXJEbzdDaDdSeFR6ZWhjV2pCdTJzQmYwZ044T01aeG9qUEUwZ3RBbGxFZjY3OWVtQzhSQlZuQVFEX1ZNQlJwY0lJcWdDUmpYbFZIeGIyVjVn?oc=5",
+   "summary": "",
+   "published": "2026-11-30T11:10+00:00",
+   "source": "Foro3D (via Google News)",
+   "needs_original_url": true,
+   "id": "417f7cc6cf220e0e"
+  }
+ },
+ "6139c7b840fbabbe": {
+  "first_kept": "2026-11-30T11:17:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-11-30T11:17:14+00:00",
+  "item": {
+   "title": "Iridium launches D2D satellite connectivity via NB-IoT chipsets",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFkxdVVYbUNyeHc1Q3FvVWlWQ1BCSXY1M2NWaHBjRUJfV0N2RzlkSnYtSjFkVEM1MHliVjc4N2lNaFVULVloZkFxQTVaa1ZOWUt4ZW9iNkZVMTV1QndkOWJ3dDQzSHNkeXBXb3JoelB3RU5UMFVDdUgxY2NNVzBlWmJLc2FCYnl1blNOa2FkOVc0Y0dsaE55cXlTcXM1a05JNkJNeE41U19ieklkdnBYZWFUNzJLay1jTktYUQ?oc=5",
+   "summary": "",
+   "published": "2026-11-30T10:24+00:00",
+   "source": "Electronics Weekly (via Google News)",
+   "needs_original_url": true,
+   "id": "6139c7b840fbabbe"
+  }
+ },
+ "8cd8b523fa83b7c0": {
+  "first_kept": "2026-11-30T11:17:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-11-30T11:17:14+00:00",
+  "item": {
+   "title": "Astrion Names Chris Leger as SVP, Chief Engineer",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVlqS2dSMHhzNnFIc2RLZWJjMlNiMHE1UnVDTUFnWUxTUmdSNlBkdEswTWNqOTFoTmtZWEhjbnNZcXdIRTRiYllKNExuYl96MmxUOUVEVXhJclQtS1RLQk5FcWdfTTEyNHpPd2ZYb29lTGlCMXd3Qk45LWJXVkppdUEtNGlqZ291M3hEeTZR?oc=5",
+   "summary": "",
+   "published": "2026-11-30T05:00+00:00",
+   "source": "WashingtonExec (via Google News)",
+   "needs_original_url": true,
+   "id": "8cd8b523fa83b7c0"
   }
  }
 }
