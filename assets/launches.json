@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:15:44+00:00",
+ "updated": "2026-11-30T05:15:49+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
@@ -11,7 +11,7 @@
   {
    "name": "Falcon 9 Block 5 | USSF-380",
    "net": "2026-11-30T04:22:05Z",
-   "status": "Go for Launch",
+   "status": "Launch in Flight",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },

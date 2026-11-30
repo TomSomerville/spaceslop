@@ -1,8 +1,8 @@
 {
  "bbe15c0f4a2d8a65": {
   "first_kept": "2026-11-30T04:16:40+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-30T04:16:40+00:00",
+  "attempts": 2,
+  "last_tried": "2026-11-30T05:16:16+00:00",
   "item": {
    "title": "Korea sets satellite test standards tailored to Nuri rocket",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbGpFblA1WFpXRlJta0xEUUpOUnZ4YmJDOUVVb3Npei1hTnh2eXZURUpPbG5Bam9lNjJhUDBXMkd5YklpTkFYbWQ4djlKOUNMVnhfaUNsVVE4LUV6a1lqMEVnTkVsVVcxWFBIdjNYTXZlX0QteGs1ZW9oRGxJdEluY9IBlAFBVV95cUxPNUR0djJIRVp0TjJQbHBBVllOeExuTE4zMTVOSnBYdGQycHZQRTlIN21PRVdDZXlTamZfUnQxcWUzemk2RWJ2M3VJUnVwa21DMjJwdlphTnVvWERvaTdrNnptbVhOMjVrekZNcnZjY2JURUd5d2lZTW1kcFFwNTctanpaXy1fS2ZQY1A3NWp2Y0JvdkJt?oc=5",
@@ -11,6 +11,34 @@
    "source": "Chosunbiz (via Google News)",
    "needs_original_url": true,
    "id": "bbe15c0f4a2d8a65"
+  }
+ },
+ "2817ccfbe8eae23d": {
+  "first_kept": "2026-11-30T05:16:16+00:00",
+  "attempts": 1,
+  "last_tried": "2026-11-30T05:16:16+00:00",
+  "item": {
+   "title": "우주항공청, 수자원 광역관측을 위한 차세대중형위성 5호 상세설계 점검",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pblc4Wjd6YnJlaDlUeGgzWXJwaFRJM2p6b0tqUzNhR3psdEdROUQzaDk2NTB0cTF6QzNFNDNfMEUyYW1TeklRRHdEdng4YkNuejRQLWxON0RVYjE4?oc=5",
+   "summary": "",
+   "published": "2026-11-30T04:50+00:00",
+   "source": "누리일보 (via Google News)",
+   "needs_original_url": true,
+   "id": "2817ccfbe8eae23d"
+  }
+ },
+ "39d63cd94e099e07": {
+  "first_kept": "2026-11-30T05:16:16+00:00",
+  "attempts": 1,
+  "last_tried": "2026-11-30T05:16:16+00:00",
+  "item": {
+   "title": "Pixxel Targets Profitability In 2027, IPO Plans On The Cards",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2g1dTlqLVF3LUtIXzVlaFU1SDl2SE1LTHZoelg4MDhMT2x4T0RISElWX0ppSnphMFl4LUNMemVJb3Z1eWhuOG0xN0FrdjRHVkk4NXVEV1p2VEU3TFFqMXhWR182aElnQWhhNDF1d2E4QXl4OGtqakFRYkFybklrTmxwZy1QaXNnYlBVdk4xWmtpa2RJWGRjMUl3anNOU3lta0E?oc=5",
+   "summary": "",
+   "published": "2026-11-30T04:44+00:00",
+   "source": "BW Disrupt (via Google News)",
+   "needs_original_url": true,
+   "id": "39d63cd94e099e07"
   }
  }
 }
