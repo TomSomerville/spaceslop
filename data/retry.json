@@ -1,8 +1,8 @@
 {
  "71941cc459aa4cf1": {
   "first_kept": "2026-11-30T07:16:47+00:00",
-  "attempts": 6,
-  "last_tried": "2026-11-30T12:17:55+00:00",
+  "attempts": 7,
+  "last_tried": "2026-11-30T13:19:21+00:00",
   "item": {
    "title": "Blue Origin expands to Redmond with building lease",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmZuSTBGOXpVd1RybVB1U1RPVG1VVzdWZVY0VTl4WFBRR1dVMC1aa0Y1QUxObjI0VFkyVGRuZzFMTDBNZVFwbm4xYUJSd1lsVlNFMDFWSHRrUUpEZE0xb0VPV3JOQ0NiV1JaR1hja21mZmFBeVNTb1ppYVhWZk05LW5LRVBkX2tUd0hjMTM1TF9UVmlmMXc?oc=5",
@@ -15,8 +15,8 @@
  },
  "b4d0d451667224b7": {
   "first_kept": "2026-11-30T07:16:47+00:00",
-  "attempts": 6,
-  "last_tried": "2026-11-30T12:17:55+00:00",
+  "attempts": 7,
+  "last_tried": "2026-11-30T13:19:21+00:00",
   "item": {
    "title": "Eycore raises $18.3M for its radar satellites",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkg5eVRXSnlyQ0Z0MEZIdE5VRDloeHM0VnhnRTBmTGhmekNfSGVwYXRLYXhYcUxzcFJIRHhZRnRzVG8wZVhZbHh3am13UjZ6blFqWDRsRFhGZndwVkU3WlpjSXBEejF4WExLYTFhcUhzcjBocE1vUUVVeWxWaVBNX2w3WWo?oc=5",
@@ -27,24 +27,10 @@
    "id": "b4d0d451667224b7"
   }
  },
- "8cd8b523fa83b7c0": {
-  "first_kept": "2026-11-30T11:17:14+00:00",
-  "attempts": 2,
-  "last_tried": "2026-11-30T12:17:55+00:00",
-  "item": {
-   "title": "Astrion Names Chris Leger as SVP, Chief Engineer",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVlqS2dSMHhzNnFIc2RLZWJjMlNiMHE1UnVDTUFnWUxTUmdSNlBkdEswTWNqOTFoTmtZWEhjbnNZcXdIRTRiYllKNExuYl96MmxUOUVEVXhJclQtS1RLQk5FcWdfTTEyNHpPd2ZYb29lTGlCMXd3Qk45LWJXVkppdUEtNGlqZ291M3hEeTZR?oc=5",
-   "summary": "",
-   "published": "2026-11-30T05:00+00:00",
-   "source": "WashingtonExec (via Google News)",
-   "needs_original_url": true,
-   "id": "8cd8b523fa83b7c0"
-  }
- },
  "247d3dd7b7cb95f6": {
   "first_kept": "2026-11-30T12:17:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-30T12:17:55+00:00",
+  "attempts": 2,
+  "last_tried": "2026-11-30T13:19:21+00:00",
   "item": {
    "title": "US Sends Team to Challenge Proposed EU Space Act Over Extraterritorial Reach and Market Access",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcnNTMGZVRHpoVE9lRWd2alJiVFBnZWx2a2hHaXFDV0c5aUVfLXdSSVpibVdxcHJ5NVByVDQ3bGMyeEE5QzJXbWJhVC1vNW16cmFncFM2Y3pGbUE3YlpkNTMzSTN3QjlMQWtkc0UtR0xuang0RFN2aTM0RGl6bmt5dDBDeEZqSmxGWUtITHl2RVNCT21COFJxZk5oU0lSRGFXUEdXcVRSV0pGM3Ruajc2NXBNWjBtM1N6U1ZhQ1FXLWxrT09paUlV?oc=5",
@@ -55,24 +41,10 @@
    "id": "247d3dd7b7cb95f6"
   }
  },
- "02cc84dbe1aa2f51": {
-  "first_kept": "2026-11-30T12:17:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-30T12:17:55+00:00",
-  "item": {
-   "title": "El pulso de Nigrán con Elon Musk: Kreios Space ultima el lanzamiento de su pionero satélite",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVERwRld6MTg3NmdJdHhOU3B4S0lKM0dVWUFiRkxmZjNOM1I0Q1dBY3BkVVJSeDJoamtaSVI0anpCX2JHc21sY253eXZmWldSaEQ4OE9TTmhsZ2s1V3U0TmQtTDBIaHU5clQ5ZXhtMzVkbHhyY09sSHR1SGRtWjBnU1BNdnVNel95OHJZUWFWb3pkWi0tVGN2eUxNVlhEczdWdW9MOUFZeUNhMFlXVlFsc2JRUmJ5WjhpdEFrTW5iNNIBxAFBVV95cUxOUThkUUFwY0tpSl9HQ3BmZTd5eEhfVlVIdFpIU2Rrb3F0X1hQTDFPbUpZeW9raXg5YXNTU0VQS0R4cmc5ajVpNkkxM3NKaGlTSjBYVEZDVk9pcFRaVVdnTmd4OGptZUVjd1c1cUJxVFliVS0xZ2pMeVAyQk5DNkhFZmJLWnNDVmstcURyYUpmS1pvUkRTaGdxQWl5WElLellCNW1ZcnRZVzlhd2FHMXZ5aF9PdzltRjRBck4xUWgzb2YtazA2?oc=5",
-   "summary": "",
-   "published": "2026-11-30T04:00+00:00",
-   "source": "Galiciae (via Google News)",
-   "needs_original_url": true,
-   "id": "02cc84dbe1aa2f51"
-  }
- },
  "3995e31e188c639b": {
   "first_kept": "2026-11-30T12:17:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-30T12:17:55+00:00",
+  "attempts": 2,
+  "last_tried": "2026-11-30T13:19:21+00:00",
   "item": {
    "title": "Gilmour Space Technologies indicates Hyperflight-1 test in January 2027",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM2NnNHpTNW90eTZsazBaMTNkdUhwQXB5eWMtdHVQWlAtM0hkYUEwRFRETXNUV2MzSGd5RE1HcnhESW9tejJVQU40S3kwbGtJaW1JY2NVZ0l2MEtsSkpldHhQSG9JVDdDUzBXeFRRaEc4VmhJUVZZZjdkQ3BOS0lvOTg4WXM1aVBiOEhYTVE2aTNhRk10THpWNHA1cTRucFYxWmFEUHV3TFcxMTZYdmdFbllzOGFadHBPWFBFWnRR?oc=5",
@@ -81,48 +53,6 @@
    "source": "Space Connect (via Google News)",
    "needs_original_url": true,
    "id": "3995e31e188c639b"
-  }
- },
- "6b7907bdde29868d": {
-  "first_kept": "2026-11-30T12:17:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-30T12:17:55+00:00",
-  "item": {
-   "title": "PLD Space begins system-level testing of MIURA 5 with three vehicles manufactured and expanded industrial capabilities",
-   "url": "https://www.pldspace.com/en/news/pld-space-begins-system-level-testing-of-miura5-with-three-vehicles-manufactured-and-expanded-industrial-capabilities.html",
-   "summary": "New post on PLD Space's official news page (Launch (Miura 5, Miura 9)).",
-   "published": null,
-   "source": "PLD Space newsroom",
-   "company": "PLD Space",
-   "id": "6b7907bdde29868d"
-  }
- },
- "5f8f926d0bd48862": {
-  "first_kept": "2026-11-30T12:17:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-30T12:17:55+00:00",
-  "item": {
-   "title": "PLD Space and CNES move forward together on Europe’s future launch capabilities from the Guiana Space Centre",
-   "url": "https://www.pldspace.com/en/news/pld-space-and-cnes-move-forward-together-on-europes-future-launch-capabilities-from-the-guiana-space-centre.html",
-   "summary": "New post on PLD Space's official news page (Launch (Miura 5, Miura 9)).",
-   "published": null,
-   "source": "PLD Space newsroom",
-   "company": "PLD Space",
-   "id": "5f8f926d0bd48862"
-  }
- },
- "c4e47b4835b0e70a": {
-  "first_kept": "2026-11-30T12:17:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-11-30T12:17:55+00:00",
-  "item": {
-   "title": "Prime Minister of Spain visits PLD Space to see how the company is building Europe’s access to space",
-   "url": "https://www.pldspace.com/en/news/prime-minister-of-spain-visits-pld-space-to-see-how-the-company-is-building-europe-s-access-to-space.html",
-   "summary": "New post on PLD Space's official news page (Launch (Miura 5, Miura 9)).",
-   "published": null,
-   "source": "PLD Space newsroom",
-   "company": "PLD Space",
-   "id": "c4e47b4835b0e70a"
   }
  }
 }
