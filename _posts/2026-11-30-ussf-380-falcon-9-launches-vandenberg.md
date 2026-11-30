@@ -8,6 +8,12 @@ sources:
   - name: Space.com
     title: "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)"
     url: https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vandenberg_Supports_77th_Launch_of_2026_%2810110312%29.jpg/1280px-Vandenberg_Supports_77th_Launch_of_2026_%2810110312%29.jpg
+  alt: "A Falcon 9 ignites at Vandenberg's SLC-4E for the USSF-317 mission, an earlier launch from the same pad"
+  credit: "U.S. Space Force photo by Staff Sgt. Joshua LeRoi / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Vandenberg_Supports_77th_Launch_of_2026_(10110312).jpg
 ---
 
 SpaceX launched the classified USSF-380 mission for the U.S. Space Force on a Falcon 9 from Vandenberg Space Force Base in California. Liftoff came at 11:22 p.m. EST on Sunday, Nov. 29 (8:22 p.m. local, 0422 GMT on Nov. 30), according to Space.com.
