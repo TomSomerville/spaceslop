@@ -30,8 +30,8 @@ This confirms what [we flagged as likely](/2026/11/29/shenzhou-23-undocks-tiango
 
 Lai launched on May 24 and spent about 190 days in orbit, which The Standard describes as a new single-flight endurance record for a Chinese female astronaut. Zeeshan Ali had a much shorter trip. He arrived on Shenzhou-24 on Nov. 25 as a payload specialist, stayed five days and, per the same outlet, carried out four joint experiments in life sciences and materials science. That makes him the first foreign astronaut to visit Tiangong.
 
-His return on the Shenzhou-23 ship rather than the one he launched on follows the usual Tiangong pattern: the outgoing crew's spacecraft is the one parked at the station, so the short-stay visitor swaps ride after the handover. The incoming Shenzhou-24 crew remains aboard, and The Standard says one member, Zhu Yangzhu, is on a one-year residency.
+The incoming Shenzhou-24 crew remains aboard Tiangong; The Standard says Zhu Yangzhu is on a one-year residency.
 
 ## Why it matters
 
-China has so far flown only its own nationals to Tiangong. A Pakistani payload specialist, with an agreement that predates the flight, is a concrete step toward the station serving as an international platform, an area where China is positioning against the ISS as that outpost ages. Further foreign flights would show whether this was a one-off or the start of a programme. Neither source gave details of any follow-on seats.
+Zeeshan Ali's flight is the first time a foreign national has visited China's space station, a milestone for a programme that until now flew only Chinese and Hong Kong astronauts. Whether more foreign seats follow is not addressed in the sources we read.
