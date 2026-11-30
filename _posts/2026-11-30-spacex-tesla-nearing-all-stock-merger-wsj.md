@@ -8,6 +8,12 @@ sources:
   - name: Cointelegraph (citing The Wall Street Journal)
     title: "SpaceX, Tesla Step Closer to Historic Merger: WSJ"
     url: https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409270001/NHQ202409270001~large.jpg
+  alt: "Archive photo: a SpaceX Falcon 9 and Dragon raised vertical at Space Launch Complex 40 ahead of Crew-9"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409270001
 ---
 
 SpaceX and Tesla are moving closer to a merger agreement, according to a Wall Street Journal report dated November 30 and relayed by Cointelegraph. The report cites people familiar with the matter. Neither company has announced a deal, and we have not seen a filing confirming one.
