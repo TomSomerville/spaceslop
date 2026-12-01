@@ -1,8 +1,8 @@
 {
  "2b1f9ad009f12c49": {
   "first_kept": "2026-12-01T02:16:48+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-01T07:16:14+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-01T08:14:37+00:00",
   "item": {
    "title": "大樹・IST、ロケット高頻度打ち上げ実証へ JAXA選定 最大120億円補助",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXQ0aFFwUzBFSzRyLUk2MFo5dVRDeXBuUXRUbFN2NWQ2QWdDLV84Q2tpVFZRaUs3Y010LVVybm1ucHlMZ2RDSVRrZzlDTHJUbXBkdUFXX2VFRWdVM2ZJOFo1Ui1UdC03X1Y3SHlzSnpRUGh1WFpndkc0YVRKSGlWcXZLRmlHdmJs?oc=5",
@@ -13,60 +13,46 @@
    "id": "2b1f9ad009f12c49"
   }
  },
- "61a7fa81aceb8562": {
-  "first_kept": "2026-12-01T06:17:04+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T07:16:14+00:00",
-  "item": {
-   "title": "노스럽그루먼, 스페이스X 발사 추가 계약…5t 우주화물 발사 성공",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUsyNEJLWkJuYnoxVzVRZDZ0ZzExRzVWTUxDVjZBUkZvWHBncVVYaHFyTk9oYUNObUpBWnJTWEdqMk5MSWh0NnNVaVVUV1JaMWdXSl8xQXp5ZG5GS1NybGRrTmZPV0Jjbl9wWkNYSmxCOGVRZ1BDb3E3eFhlVnhKaERyNW9PVDZs?oc=5",
-   "summary": "",
-   "published": "2026-11-30T19:00+00:00",
-   "source": "글로벌이코노믹 (via Google News)",
-   "needs_original_url": true,
-   "id": "61a7fa81aceb8562"
-  }
- },
- "b5e06d09d482a49e": {
-  "first_kept": "2026-12-01T06:17:04+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T07:16:14+00:00",
-  "item": {
-   "title": "NASA Visits SpaceX, Views Starship Hardware",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOXAyUEJKUFdoM21kRUVieHNIb0hnUi1BcHVrdzlGcEcyd1NhZkZVRzcyb2R3cWtGR2otNGM0RVowRGh6UWJSZzlIZG5adG1xTkpVRmJVa1ZHekpkdW5fdDRrX0pycGxwT09TcE56MGRIaHk3WVZQQzNVSFl6TmNuM091WmU?oc=5",
-   "summary": "",
-   "published": "2026-11-30T05:13+00:00",
-   "source": "NASA (.gov) (via Google News)",
-   "needs_original_url": true,
-   "id": "b5e06d09d482a49e"
-  }
- },
- "c9ebd7468e1b5320": {
-  "first_kept": "2026-12-01T07:16:14+00:00",
+ "ad41b8b550c5a875": {
+  "first_kept": "2026-12-01T08:14:37+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-01T07:16:14+00:00",
+  "last_tried": "2026-12-01T08:14:37+00:00",
   "item": {
-   "title": "록히드마틴, 우주 용접 실증 로봇 발사…ISS서 테스트 By The Guru",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3aUl1Vll5Tkl5MmZTRkxlNTNFT09hZkMyampVMDYyZGNYYmpiLV9lM0VQRlpyOFBYUHQ2aGdGUmVwYlVRT3IxamFfcmhkcmUyUmpfd0tQRjlPVFlqLWt5WkJHaGtYZDVsQWdOWllaYzU?oc=5",
+   "title": "ISRO to launch PSLV next month after two successive failures, says report",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb2l1R3k1R0hiUExTVHIxR3BBa3V5VURmaTNpVW1yeHozaG5vNGdudFdIVGZTMmpSTnMwWlZQWXRBNnZuVEtsZGNaWl9EZ2hlaU9OMXhPX0lBMlJqWFRRel9aRUs4ZjBveC00cWk4bVRIT3lDdWdCNXE3a3A5OXpLUjVBVWQxN2xvNjRoejJGRkx0Z29sRVdIQm9yQTRfUVRNUERseXZEY0FDcnEyT3ZOdjdaUlNJTk43QlFueDZBd3NRVUhUWm1PeVZHRGhkaHM4N3Z0elFsc3JlQk52dmx3WVFyOVk?oc=5",
    "summary": "",
-   "published": "2026-11-30T08:40+00:00",
-   "source": "Investing.com 한국어 (via Google News)",
+   "published": "2026-12-01T08:01+00:00",
+   "source": "Business Today (via Google News)",
    "needs_original_url": true,
-   "id": "c9ebd7468e1b5320"
+   "id": "ad41b8b550c5a875"
   }
  },
- "0e52843f06e2d45f": {
-  "first_kept": "2026-12-01T07:16:14+00:00",
+ "425ff66d1a96ef21": {
+  "first_kept": "2026-12-01T08:14:37+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-01T07:16:14+00:00",
+  "last_tried": "2026-12-01T08:14:37+00:00",
   "item": {
-   "title": "NASA Sets Coverage for Roman Space Telescope Launch from Florida",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnY4VjlDZTZPSERFaHNsZy1aQ041SHN4OXBNcFdKckx5bFYyaDRGTGZLTy1zamgxc0tzNG1QOUFBLUw5SGgwcmZGUTBZWV9zakpJN29WUGpQbzdEMW5vbHVKZlFkdXhsdWRoWVI5dHNfVi11WU1iMmtOV3ZOR2NrS19kSGJLRERzajRDZ2NvWjFmTVBhZ01uNGltWDRRNXB2?oc=5",
+   "title": "ISRO to launch its PSLV rocket in early 2027",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHc1VTk5WXVyaFJhd0YxX1ktTkRUd1Z4SmpGdTUwRjdMcmc0cVBEVy1pYlduOFV1dFVGZ1I0RGRaU3VaNTJNaVd4TkxEREkzMzJXWF9qSU0xUU82WDdDT1k1UUI2ZVpWR0VNdC1FZmttc2JhampSVndkNk4yZXNtMmYtOWJ2Tkp1Z2tlWDlaQ0xKcjhrNG9xUUR0ZWNBU3U4dm5MRw?oc=5",
    "summary": "",
-   "published": "2026-11-30T06:38+00:00",
-   "source": "NASA (.gov) (via Google News)",
+   "published": "2026-12-01T07:38+00:00",
+   "source": "NewsBytes (via Google News)",
    "needs_original_url": true,
-   "id": "0e52843f06e2d45f"
+   "id": "425ff66d1a96ef21"
+  }
+ },
+ "113b201f49323b17": {
+  "first_kept": "2026-12-01T08:14:37+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T08:14:37+00:00",
+  "item": {
+   "title": "Curtin University signs with SSC Space for three Binar satellite missions",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1hPOFAzd0txRWNTcjhQMzRNdno3M2FudEZZSHl2b2pOMWJfZ2lzbmxieEVXSlFSSC1hc1pCZFRTdHdvMmlOeXNkUm9ISWtvczMxMVNSWTU2U191cmx1ZmQxWTVzY1czTW85V19QYlAyUnRPRWRDZm9FdF9SczZYU3JRT1lJeFJ0eFp2ejB5bVVzazVUNjg5aFJDQmJEWE00c3I3ZjUtS196MmZ4U2FOSlQzRW84YWh5UHdVUzl1RnhRQ1U?oc=5",
+   "summary": "",
+   "published": "2026-12-01T05:05+00:00",
+   "source": "Space Connect (via Google News)",
+   "needs_original_url": true,
+   "id": "113b201f49323b17"
   }
  }
 }
