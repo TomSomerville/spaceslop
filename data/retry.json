@@ -1,50 +1,8 @@
 {
- "618ad9b4b968f701": {
-  "first_kept": "2026-11-30T23:15:48+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-01T02:16:48+00:00",
-  "item": {
-   "title": "Intuitive Machines announces leadership change in production flight systems",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkpPV2prTXBQNHc3c3FSajVSSC11WWlNQnFEN052T2xmeGJlQ0x2Q0YtNkNqbk9xXzdNUVZMMThmb2tCcWtFcDJXTUlXb29BdndZN3hmNFpORE5ScUIxTjZwUWJlQ2s2UEVtVVRxRGZFcHp4aXpnZTJ5VFZMeHAwazVoOTYtV1Y4Nmh3M3hITW16YTlPQlI5YWwxek56NDZEaThSMlVseF9uQkdTRHRuQWRoVkx6UEI4V05FSEY4b0JpV05iQnlTSHNPOA?oc=5",
-   "summary": "",
-   "published": "2026-11-30T22:06+00:00",
-   "source": "Investing.com (via Google News)",
-   "needs_original_url": true,
-   "id": "618ad9b4b968f701"
-  }
- },
- "ba70fdd9f8b63d7f": {
-  "first_kept": "2026-12-01T02:16:48+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T02:16:48+00:00",
-  "item": {
-   "title": "South Korea's Innospace Jumps 20% After Suborbital Rocket Sebit Succeeds on Second Try",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wNVR6V2IzTkJJWUxOOTNoOHpJVEpCMzd5Zk5veU9CbFlwUVB1NW1SUmcwbE4xeC1kSmc0Tzk4X0M5eWhjQTFGU1F5QnFWM0Nud0ZhNHdLNWhNVDlBaUNMdFFETFk4TXRNeHVSSmpDVV9ZdnBpaUE?oc=5",
-   "summary": "",
-   "published": "2026-12-01T01:45+00:00",
-   "source": "BigGo Finance (via Google News)",
-   "needs_original_url": true,
-   "id": "ba70fdd9f8b63d7f"
-  }
- },
- "73372735d7fba60e": {
-  "first_kept": "2026-12-01T02:16:48+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T02:16:48+00:00",
-  "item": {
-   "title": "INNOSPACE shares surge for second day after successful rocket test",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGZUcEMwcGRPWnMyb05BVlBZX0FTcGtudmpCRUJWb01SaUxDakxXTlNfbExJUVg5YkZ0NXJ0N2QwRmM3V2t6QlhSMEhTLUIxejZxZUZoaVZ0Y3J6eS1kd0laRTUzbVNnbG9aUWhFYlFSZktjNlJWenc0NjBoWWgzddIBlAFBVV95cUxQTXpCRG50VlliLTNHU210T25sZTJJdWk2RXBWak40dk9RZDIzRmRzWlJKcUpOUWZEN2VRY0plWElROHZvdmhDRFNIVGRlWkR1TFc5Q2NHQ3RISExzVzJqcGNUT0FqT0ZlTm02ci1uOUJFaUNmNmJMYWxIRlFtaHNhdUZaZ0VmS0xlYkZJemxsOUk5MHB5?oc=5",
-   "summary": "",
-   "published": "2026-12-01T00:31+00:00",
-   "source": "Chosunbiz (via Google News)",
-   "needs_original_url": true,
-   "id": "73372735d7fba60e"
-  }
- },
  "2b1f9ad009f12c49": {
   "first_kept": "2026-12-01T02:16:48+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T02:16:48+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-01T03:15:40+00:00",
   "item": {
    "title": "大樹・IST、ロケット高頻度打ち上げ実証へ JAXA選定 最大120億円補助",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXQ0aFFwUzBFSzRyLUk2MFo5dVRDeXBuUXRUbFN2NWQ2QWdDLV84Q2tpVFZRaUs3Y010LVVybm1ucHlMZ2RDSVRrZzlDTHJUbXBkdUFXX2VFRWdVM2ZJOFo1Ui1UdC03X1Y3SHlzSnpRUGh1WFpndkc0YVRKSGlWcXZLRmlHdmJs?oc=5",
@@ -55,18 +13,32 @@
    "id": "2b1f9ad009f12c49"
   }
  },
- "568411d2dacba29a": {
-  "first_kept": "2026-12-01T02:16:48+00:00",
+ "54b663889fcc5140": {
+  "first_kept": "2026-12-01T03:15:40+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-01T02:16:48+00:00",
+  "last_tried": "2026-12-01T03:15:40+00:00",
   "item": {
-   "title": "Maritime Launch Services Appoints Sarah McLean as Chief Operating Officer",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmxTdzNkTDdZYVNaeXJHeWdfZXFnZWpjelYzWDB2M2JkNy1ySVVoaks0akhqcGhpQ1dOdmR2X2k3dmxzWTJjVF9Td2RkUVpsNVk5aEkxVkZsZjBrcVktN0FrWDVNV1J5N3Zmck56Qk9nSDRMRlZDWFNfY1R6dlVDaUNvZ1lvWGhjbjZyOS1aYlFkcHhJZUJDeA?oc=5",
+   "title": "打ち上げのリハーサルで発射台に設置された小型固体燃料ロケット「イプシロンS」の実証機＝11月、鹿児島県の内之浦宇宙空間観測所（JAXA提供） - イプシロンS、2月に打ち上げへ 実証機で初、JAXA - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10Z2k3ZU5hZzdBUHRJbUNmaWZ5SktDN29FelpTYU1vRXhwQU5sYnVRTVVGQmRGdXFXbm5GYXk4eWxkVTUyX01QNTVpaFlLaHBDYUNZRWd2VQ?oc=5",
    "summary": "",
-   "published": "2026-11-30T14:23+00:00",
-   "source": "https://hrtoday.in/ (via Google News)",
+   "published": "2026-12-01T03:07+00:00",
+   "source": "西日本新聞me (via Google News)",
    "needs_original_url": true,
-   "id": "568411d2dacba29a"
+   "id": "54b663889fcc5140"
+  }
+ },
+ "4524fdeda869ffe0": {
+  "first_kept": "2026-12-01T03:15:40+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T03:15:40+00:00",
+  "item": {
+   "title": "小型ロケット「イプシロンS」、JAXAが2月1日打ち上げ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWloxU2JTUWVMbFM0QnFLU00zNFpUaUl1S1lGWmlkM2drQ1lqV0tLT2hBRzFSSTUxTWZmTUM1b0Q0MWJxbE5UN3IxNW1mMHVrdTYtakttcDVPS0dxYzR6SW15bV83UDVKR2FodQ?oc=5",
+   "summary": "",
+   "published": "2026-12-01T02:46+00:00",
+   "source": "日本経済新聞 (via Google News)",
+   "needs_original_url": true,
+   "id": "4524fdeda869ffe0"
   }
  }
 }
