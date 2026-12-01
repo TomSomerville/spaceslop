@@ -10,12 +10,6 @@ image:
   credit: "NASA Johnson Space Center / Wikimedia Commons"
   license: "Public domain"
   source_url: https://commons.wikimedia.org/wiki/File:The_Cygnus_XL_cargo_spacecraft_approaches_the_International_Space_Station_(iss074e0458292).jpg
-image:
-  path: https://images-assets.nasa.gov/image/iss075e0155789/iss075e0155789~large.jpg
-  alt: "Northrop Grumman's Cygnus XL berthed to the space station in September 2026 (earlier mission, not NG-25)"
-  credit: "JSC / NASA"
-  license: "Public domain (NASA)"
-  source_url: https://images.nasa.gov/details/iss075e0155789
 sources:
   - name: NASA Space Station Blog
     title: "Cygnus XL Cargo Craft Approaching Station for Robotic Capture"
