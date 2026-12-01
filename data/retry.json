@@ -1,8 +1,8 @@
 {
  "d1515e3272eef719": {
   "first_kept": "2026-12-01T13:16:08+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-01T15:16:31+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-01T16:15:54+00:00",
   "item": {
    "title": "Stoke Space Reports $1.13B Sold In Reg D 506(b) Notice After Series E",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZQVhZV0JMSjZMa05PLVFKWHZxOS03cWM5a2tENHJNaUlqeGVabEFoVUN2ejZtS0xjd1VhYjBVcTgzcEpQb0trWkJ3MGFkQzBNQm1QN0xwZTc5alpUQnpvOG1xU0xNN1Qzc0VON2dSb2prQ1J4VWlSNTdxb0k?oc=5",
@@ -15,8 +15,8 @@
  },
  "42423ab04a4667fa": {
   "first_kept": "2026-12-01T13:16:08+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-01T15:16:31+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-01T16:15:54+00:00",
   "item": {
    "title": "AstroForge Prepares a $10 Million Mission to Mine an Asteroid",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFM1WmtfOTdGcFJoWWdtVzFrd2lwdmV1eDcwdVFfSThySDJSaGZXMzdwT3AzOUZ6ZmVpaGpJRWxpRHF1Yi05RG1QcUNJNWp5X3RYdlhmSjNGcXlNY3gwazdqMVJUR0dWdlB0VHo5TFk1VXoxWFU0QUYtTkF4aldUd0pXLTljRXVzZzVORE1zN0F1am1WeUpIS2k4S2d2UDVOQjBNRmlRTzktWVdfcUpDUw?oc=5",
@@ -29,8 +29,8 @@
  },
  "85910a769385eabd": {
   "first_kept": "2026-12-01T14:16:51+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T15:16:31+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-01T16:15:54+00:00",
   "item": {
    "title": "Skyroot Aerospace Accelerates Preparations for Flight 2, Begins Integrated Electrical Testing",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JMjhWVkhXUV92VUhZZlF5R0VSNS1FUDlraWItTVZabHh6MS03dEUzTGZfb1p5Zm16V2NBOGd5R3RmZ29oVURuamdGSm5DUE5LMmk0LQ?oc=5",
@@ -41,60 +41,87 @@
    "id": "85910a769385eabd"
   }
  },
- "e24cf2fdb6210b27": {
-  "first_kept": "2026-12-01T15:16:31+00:00",
+ "78aec2dfce48346a": {
+  "first_kept": "2026-12-01T16:15:54+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-01T15:16:31+00:00",
+  "last_tried": "2026-12-01T16:15:54+00:00",
   "item": {
-   "title": "Momentus (MNTS) Reserves Launch Slot on 2028 Vigoride-10 SEOPS Rideshare Mission",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1RWZ1ZzUVMwYThTby15NjZnYzVuRTQzXzRfX0NyWEprWGx0VkFJXzJxTkc0b0lZdVMzM2Zqc0JIN1VpSUl2Zk5WVGtQcndDVlRTZk5PVUlyME1xamx0MFpuamJ1cDRreW8xVTg3SHlOTXpDcTIzUEJ3WjFGeG40YjlyTUFKZGZqc0Zlb21EVjZTWDRWVkFTV00xUEwyN1RhSTYxYnpZMF80Snp0TVFHUXgwYS1ZaGc?oc=5",
+   "title": "Lockheed Martin trials robots for on-orbit assembly of space infrastructure - RBC-Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1dPano0Zzk3VE0za0JkUVd4OXc0YTl6OVpscmk1WkdrdGg1c0VVcjVFeXdaTkJESFBnQ2lfTEJyYzlvRWRpamJscWZBQkFqR3hwdWVQMUhWaW9Ia2ptcVYxM1BQeTZsUXNydHBSVVBTcmpFLXE1anVUcF9LdUlXTXZmenFsQUszUXFBbG5fTjdidDBm?oc=5",
    "summary": "",
-   "published": "2026-12-01T13:37+00:00",
-   "source": "GuruFocus (via Google News)",
+   "published": "2026-12-01T15:50+00:00",
+   "source": "RBC-Ukraine (via Google News)",
    "needs_original_url": true,
-   "id": "e24cf2fdb6210b27"
+   "id": "78aec2dfce48346a"
   }
  },
- "bf61e61b11dacf5f": {
-  "first_kept": "2026-12-01T15:16:31+00:00",
+ "4dc745c09ddd0d1b": {
+  "first_kept": "2026-12-01T16:15:54+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-01T15:16:31+00:00",
+  "last_tried": "2026-12-01T16:15:54+00:00",
   "item": {
-   "title": "Momentus secures launch capacity for Vigoride-10 mission",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2NMQ1BfRE5GSzdQQW5KVVhWdmNjaEt3aUxDdWFNSE9ELXVCUUdZRFY4ekdQRVJnLXBKaTZSQkZ0NHlSYS1VVkV6SS10NWZUdTV4bHVfd3JheXBhb1BfYzNYbmJUZ0xHYW9kOEE5UEFTTUhrdTJ2TW5CNXBHZWdRYjF3a2FiTDdGcHFKbUhXdzhpdlA0ZGNGU3RUZ21YMVBXUlF3RDVGYVozdw?oc=5",
-   "summary": "",
-   "published": "2026-12-01T13:15+00:00",
-   "source": "TipRanks (via Google News)",
-   "needs_original_url": true,
-   "id": "bf61e61b11dacf5f"
+   "title": "Starship V3 build and test timelines point toward rapid cadence",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+   "published": "2026-12-01T15:44+00:00",
+   "source": "NASASpaceflight",
+   "id": "4dc745c09ddd0d1b"
   }
  },
- "312529b638e4a69c": {
-  "first_kept": "2026-12-01T15:16:31+00:00",
+ "d3d3ae7e48407ef2": {
+  "first_kept": "2026-12-01T16:15:54+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-01T15:16:31+00:00",
+  "last_tried": "2026-12-01T16:15:54+00:00",
   "item": {
-   "title": "Momentus Secures Launch Capacity on SEOPS Waymaker-1 Mission in 2028",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjNzUEFHd3laVktnNXBjRnh0MV9uWWZXMGZpeXFGbjdybEhjbXFGM1hwRkdHaDVNRkhkS1Izc184Q1FUeG5zaHFNU19fQnUzeGFXTGtwNEhHTkFBNzg0aUlBWkdlZDl2dWZLQk1VS2dZbEJwdGN2NzlFMF93YUsyV2hsMlpzajVvWldHUGh3SEI?oc=5",
+   "title": "NASA ends Terra satellite’s scientific mission after nearly 27 years in space",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUVVYUREUTMyUzR3UnQ0RUNzSWpuRVJCWnB0TE85S0pLbUVwWVltaGp1YVlWTjQ2ZXFZUmdIRk9jWWhKVEF2dGFnTV9NOWVMSVE2eWZjek1vLTZPNEVxWExjMmFPMjVXRjJ3VnlMY3BnR01GRkVEVXdsOEMwWWJCZ2tLOHlIM1prMm9XaUZLd2UyODZ6WTRxb0pfTnFVbWlqOWM4MDdGTzFHUTA?oc=5",
    "summary": "",
-   "published": "2026-12-01T13:00+00:00",
-   "source": "Yahoo! Finance Canada (via Google News)",
+   "published": "2026-12-01T14:47+00:00",
+   "source": "BGNES (via Google News)",
    "needs_original_url": true,
-   "id": "312529b638e4a69c"
+   "id": "d3d3ae7e48407ef2"
   }
  },
- "64c7f42c9eb2b925": {
-  "first_kept": "2026-12-01T15:16:31+00:00",
+ "a7a162520509a31d": {
+  "first_kept": "2026-12-01T16:15:54+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-01T15:16:31+00:00",
+  "last_tried": "2026-12-01T16:15:54+00:00",
   "item": {
-   "title": "Space Cargo Unlimited Unveils Full-Scale REV1™ Model as Orbital Factory Enters Production",
-   "url": "https://space-agency.public.lu/en/news-events/news/2026/space-cargo-unlimited-unveils-full-scale-rev1-model-as-orbital-factory-enters-production.html",
-   "summary": "New post on Luxembourg Space Agency's official news page (Luxembourg space agency, space resources).",
-   "published": null,
-   "source": "Luxembourg Space Agency newsroom",
-   "company": "Luxembourg Space Agency",
-   "id": "64c7f42c9eb2b925"
+   "title": "Defense company Leonardo DRS to acquire startup Raft for $450 million — Breaking Defense",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVBkQUJtU1hEemZQZ2N2ZDVUSXotdEFIajF0WGVad256cmpkaWcybG1qRl9RZHJfZ2RYNzJVTHMzTGQ4dkVrZE1QQUtCTHFzcnRCbmViRzFhcWl4YVNIVTRIaFUzTVNwLU1GTGt4azdxdnRYc0lNelUwWHBVR2NuUEtMclF2TUN3SkdDTWFlSUlqS2lQOTRtT1ZEVDRTWWhSNmk3bXQyMXg0RkI2Q2FTRVN3aXM?oc=5",
+   "summary": "",
+   "published": "2026-12-01T13:58+00:00",
+   "source": "UA.NEWS (via Google News)",
+   "needs_original_url": true,
+   "id": "a7a162520509a31d"
+  }
+ },
+ "e98583249f18203b": {
+  "first_kept": "2026-12-01T16:15:54+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T16:15:54+00:00",
+  "item": {
+   "title": "Momentus books 2028 launch slot for Vigoride-10 on SpaceX Falcon 9",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbFZfMEsyY2dBYTE3SVZDbThWWmVxRnhucmNkcF9yT0hqdENBZVk2NXlJLTh6X1NYeTRwVXpJNUxUaDliZ09jNFdReG9tUlR0eGtiUU9sMFlELWFwWWNSSVBBaGVMVEhMc2NrZlZMUU4yVXMyYzFoZzJlY3F2aG13Nlg5N25lV1Nhb0s0Y2p4OVhOLV92VVJWRVBUVjl6NzJRcXI5TlZLbjNyWDRwaXBaeDBwVDY5b1pNUjNONktpNkZPT2c?oc=5",
+   "summary": "",
+   "published": "2026-12-01T13:09+00:00",
+   "source": "StreetInsider (via Google News)",
+   "needs_original_url": true,
+   "id": "e98583249f18203b"
+  }
+ },
+ "3b80e490d402bb1a": {
+  "first_kept": "2026-12-01T16:15:54+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T16:15:54+00:00",
+  "item": {
+   "title": "Aerospacelab rebrands as Ectro, scales up satellite production for IRIS²",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2ZCb0JtV1JlWDhuUGhrTVpHaTlEeEQyQzBQSDZueWZSWmxCVlNnNXhzTmFqM2Z0d1BrTHUxOVJydkREb1dnOF9rVUVrZWxpdmE2RnNGay1zbkhIT0pDcEJHRmdIcUF2NWk0VlNPZGxCOWVmUmRmczYtRXd1YVowbm9lQ3NXRU9iamdqT2VrNThVVjBQb2VSSXJEdWF1aGVxU0ZUR0V3aGFMU2JiVUE?oc=5",
+   "summary": "",
+   "published": "2026-12-01T12:05+00:00",
+   "source": "SatellitePro ME (via Google News)",
+   "needs_original_url": true,
+   "id": "3b80e490d402bb1a"
   }
  }
 }
