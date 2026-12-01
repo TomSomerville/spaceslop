@@ -1,22 +1,8 @@
 {
- "d1515e3272eef719": {
-  "first_kept": "2026-12-01T13:16:08+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-01T18:15:58+00:00",
-  "item": {
-   "title": "Stoke Space Reports $1.13B Sold In Reg D 506(b) Notice After Series E",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZQVhZV0JMSjZMa05PLVFKWHZxOS03cWM5a2tENHJNaUlqeGVabEFoVUN2ejZtS0xjd1VhYjBVcTgzcEpQb0trWkJ3MGFkQzBNQm1QN0xwZTc5alpUQnpvOG1xU0xNN1Qzc0VON2dSb2prQ1J4VWlSNTdxb0k?oc=5",
-   "summary": "",
-   "published": "2026-12-01T12:00+00:00",
-   "source": "Crowdfund Insider (via Google News)",
-   "needs_original_url": true,
-   "id": "d1515e3272eef719"
-  }
- },
  "4dc745c09ddd0d1b": {
   "first_kept": "2026-12-01T16:15:54+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-01T18:15:58+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-01T19:15:23+00:00",
   "item": {
    "title": "Starship V3 build and test timelines point toward rapid cadence",
    "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
@@ -28,8 +14,8 @@
  },
  "e98583249f18203b": {
   "first_kept": "2026-12-01T16:15:54+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-01T18:15:58+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-01T19:15:23+00:00",
   "item": {
    "title": "Momentus books 2028 launch slot for Vigoride-10 on SpaceX Falcon 9",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbFZfMEsyY2dBYTE3SVZDbThWWmVxRnhucmNkcF9yT0hqdENBZVk2NXlJLTh6X1NYeTRwVXpJNUxUaDliZ09jNFdReG9tUlR0eGtiUU9sMFlELWFwWWNSSVBBaGVMVEhMc2NrZlZMUU4yVXMyYzFoZzJlY3F2aG13Nlg5N25lV1Nhb0s0Y2p4OVhOLV92VVJWRVBUVjl6NzJRcXI5TlZLbjNyWDRwaXBaeDBwVDY5b1pNUjNONktpNkZPT2c?oc=5",
@@ -42,8 +28,8 @@
  },
  "3b80e490d402bb1a": {
   "first_kept": "2026-12-01T16:15:54+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-01T18:15:58+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-01T19:15:23+00:00",
   "item": {
    "title": "Aerospacelab rebrands as Ectro, scales up satellite production for IRIS²",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2ZCb0JtV1JlWDhuUGhrTVpHaTlEeEQyQzBQSDZueWZSWmxCVlNnNXhzTmFqM2Z0d1BrTHUxOVJydkREb1dnOF9rVUVrZWxpdmE2RnNGay1zbkhIT0pDcEJHRmdIcUF2NWk0VlNPZGxCOWVmUmRmczYtRXd1YVowbm9lQ3NXRU9iamdqT2VrNThVVjBQb2VSSXJEdWF1aGVxU0ZUR0V3aGFMU2JiVUE?oc=5",
@@ -56,8 +42,8 @@
  },
  "8b23af95e16282dd": {
   "first_kept": "2026-12-01T17:15:21+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T18:15:58+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-01T19:15:23+00:00",
   "item": {
    "title": "ElevationSpace Partners With JAL On Space Return Capabilities",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbktMaEgxRllMNWE4am5va0hIeVFMNXpoUk9VajhfakR1Yk9WejZ1NlFZLW1XcEt3dlVlY1UzSDdydzdHZmIyVXZZdmd2dTg5R1RLVDd1NlUxZF9YWXE2dnVjZHFFUzBiclR0eHRyejZCdUJrRGdTSjhMN21rcVJ0SXlvejJfclVXUWU1MzZQdDNUMFl5Y3pKaVVPaw?oc=5",
@@ -68,23 +54,10 @@
    "id": "8b23af95e16282dd"
   }
  },
- "40519b1fecbf7c0f": {
-  "first_kept": "2026-12-01T18:15:58+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T18:15:58+00:00",
-  "item": {
-   "title": "Stoke Space’s latest funding round nears $1.13B, SEC filing shows",
-   "url": "https://www.geekwire.com/2026/stoke-spaces-latest-funding-round-nears-1-13b-sec-filing-shows/",
-   "summary": "Seattle-area rocket startup Stoke Space has raised about $1.13 billion of a roughly $1.3 billion round, according to a new SEC filing. The money is meant to get its fully reusable Nova rocket to its first launch, which is planned for early 2027. Read More",
-   "published": "2026-12-01T17:22+00:00",
-   "source": "GeekWire Space",
-   "id": "40519b1fecbf7c0f"
-  }
- },
  "4fb3133586210053": {
   "first_kept": "2026-12-01T18:15:58+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T18:15:58+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-01T19:15:23+00:00",
   "item": {
    "title": "Iceye open to Italian state role in Avio deal as Rome reviews bid, sources say",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2g0ZnQwYVlfS1FQTkpfUWp5X04tN3NJLXRjVFU5ZFlNY0hQQzdNNTRZQ0R3eUxoX0czVS0tZjMxdm1odk9RZmsySjRuN2x4T09ELUhBU2pWMFd3WTZSVDd0NHJINmFvdnZQTWJRYTRQc0tJT2RicEp6OTlyTnp1aDF0dW05YTFDRVd3ZUpRbEI5UkRaNlhuRzBVdElNTDh0czFkT0NzU3JwT2RhYUxwQ3Iyd2E1Ym80NzFXWklqWjYtb19rZFhUeHRYOA?oc=5",
@@ -93,6 +66,48 @@
    "source": "Reuters (via Google News)",
    "needs_original_url": true,
    "id": "4fb3133586210053"
+  }
+ },
+ "6e94e5220281fe83": {
+  "first_kept": "2026-12-01T19:15:23+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T19:15:23+00:00",
+  "item": {
+   "title": "UK startup Satelyx wants testing tech in space to feel more like building with a Raspberry Pi",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZkZqQm9lSjQ2RlBESFo3RFBYTG9NMll3OGpWV0Q0RE5sNktoN3FfelRXYkdWbU1xNmxCNnAzS0pGUVFJdkotWUZCVkEzTzVEa3lpbmp4QllDV0FlZnhMR2RSaG1JM0kzTnpjdlg2RlhqQVFpaFJNbzJFSHhpbWJ2YllfUzJtVkJC?oc=5",
+   "summary": "",
+   "published": "2026-12-01T18:55+00:00",
+   "source": "The Next Web (via Google News)",
+   "needs_original_url": true,
+   "id": "6e94e5220281fe83"
+  }
+ },
+ "089ebadee78a79a6": {
+  "first_kept": "2026-12-01T19:15:23+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T19:15:23+00:00",
+  "item": {
+   "title": "Alcaraz proyecta un centro de lanzamiento espacial con 220 millones de inversión y 80 empleos",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRzdFOG5sZVJyTVBndEJDVHZIZFZBUVZHY0wxZ3JBX2FVXzh0MDFrOURxSEZyemtvekx3LVBFZDJyS1FSckVkdGxpVU1vWDRtcks0em5heEVSUnlsR1FVTDJ6RGk1OHd0NEx5VTEyVHVxUTFlWU04S2ttNkxwRy1mSndLeHFCRm1hNm5CbWZhOGZQa1RTRWZwVmNjWWpzYk0xaGVJc25CcmtMSWFFeHVUY25VVG94MHRXLVUyekhTV2xOTVhyV1h1dGU3aXB1YWdtZUJDUzA3MlFVTFQxQkNySWpTajJ1cHl0ZFVz?oc=5",
+   "summary": "",
+   "published": "2026-12-01T18:49+00:00",
+   "source": "Cuadernos Manchegos (via Google News)",
+   "needs_original_url": true,
+   "id": "089ebadee78a79a6"
+  }
+ },
+ "ed952e29d9364459": {
+  "first_kept": "2026-12-01T19:15:23+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T19:15:23+00:00",
+  "item": {
+   "title": "China's Space Origin raises tens of millions of yuan in seed funding",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGdKX1U2MjktZnN4MmlhYjdUNlF0MHJoTVV6dnJoajI5SmF3MVVZVHE0cGdyZkpycFVYWC1zbnRWQWg1MzJ2ckRGdGRoRGI1LWozN2hnempqUjhZNWtxell6alRYZENKZlNmb3ZNbmFnWjRyZllWZE0zX3JqeTVmanRzY2ZLWXk1OXV0MnZsT1pjQ3B2SlpRbHRSeF9yT2pHOG5Jdg?oc=5",
+   "summary": "",
+   "published": "2026-12-01T18:48+00:00",
+   "source": "Dealroom (via Google News)",
+   "needs_original_url": true,
+   "id": "ed952e29d9364459"
   }
  }
 }
