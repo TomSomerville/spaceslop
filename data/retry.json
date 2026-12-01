@@ -1,8 +1,8 @@
 {
  "618ad9b4b968f701": {
   "first_kept": "2026-11-30T23:15:48+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-01T01:17:34+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-01T02:16:48+00:00",
   "item": {
    "title": "Intuitive Machines announces leadership change in production flight systems",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkpPV2prTXBQNHc3c3FSajVSSC11WWlNQnFEN052T2xmeGJlQ0x2Q0YtNkNqbk9xXzdNUVZMMThmb2tCcWtFcDJXTUlXb29BdndZN3hmNFpORE5ScUIxTjZwUWJlQ2s2UEVtVVRxRGZFcHp4aXpnZTJ5VFZMeHAwazVoOTYtV1Y4Nmh3M3hITW16YTlPQlI5YWwxek56NDZEaThSMlVseF9uQkdTRHRuQWRoVkx6UEI4V05FSEY4b0JpV05iQnlTSHNPOA?oc=5",
@@ -13,18 +13,60 @@
    "id": "618ad9b4b968f701"
   }
  },
- "75f8ef5d1225e7c9": {
-  "first_kept": "2026-12-01T00:16:06+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T01:17:34+00:00",
+ "ba70fdd9f8b63d7f": {
+  "first_kept": "2026-12-01T02:16:48+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T02:16:48+00:00",
   "item": {
-   "title": "China Sea Launch: Kinetica-1 Rocket Set for First Ship Liftoff Tonight With Three Unnamed Satellites",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUs3b3Y1dGRSY2Nqd1U4ZnFFSzFHWk9JZEs2OXdYLVM0V0tESEF4NmM2SHBWTHRZVVFvR09DVExUb2lxYXNCSDlJQXpidWRuVDhaWWpOT29uZ2RLTXZjcnljdVNrOUtBZ2VGcmRrYVlpLU9vbTlmelQ5WndlQTFlemZ1ZmFSaWpnNWpoWWpjdjVzNW5JRzhPam5fRmRORDF2Rm10Zk9zRkt6T19jWWJzWnNDVVNIQnpqektpY1RqZ3lPQkhpRDRhTjZ0aFlvT3JNLUxiZHA4bzBhZzNfZVE?oc=5",
+   "title": "South Korea's Innospace Jumps 20% After Suborbital Rocket Sebit Succeeds on Second Try",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wNVR6V2IzTkJJWUxOOTNoOHpJVEpCMzd5Zk5veU9CbFlwUVB1NW1SUmcwbE4xeC1kSmc0Tzk4X0M5eWhjQTFGU1F5QnFWM0Nud0ZhNHdLNWhNVDlBaUNMdFFETFk4TXRNeHVSSmpDVV9ZdnBpaUE?oc=5",
    "summary": "",
-   "published": "2026-11-30T23:38+00:00",
-   "source": "Tech Times (via Google News)",
+   "published": "2026-12-01T01:45+00:00",
+   "source": "BigGo Finance (via Google News)",
    "needs_original_url": true,
-   "id": "75f8ef5d1225e7c9"
+   "id": "ba70fdd9f8b63d7f"
+  }
+ },
+ "73372735d7fba60e": {
+  "first_kept": "2026-12-01T02:16:48+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T02:16:48+00:00",
+  "item": {
+   "title": "INNOSPACE shares surge for second day after successful rocket test",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGZUcEMwcGRPWnMyb05BVlBZX0FTcGtudmpCRUJWb01SaUxDakxXTlNfbExJUVg5YkZ0NXJ0N2QwRmM3V2t6QlhSMEhTLUIxejZxZUZoaVZ0Y3J6eS1kd0laRTUzbVNnbG9aUWhFYlFSZktjNlJWenc0NjBoWWgzddIBlAFBVV95cUxQTXpCRG50VlliLTNHU210T25sZTJJdWk2RXBWak40dk9RZDIzRmRzWlJKcUpOUWZEN2VRY0plWElROHZvdmhDRFNIVGRlWkR1TFc5Q2NHQ3RISExzVzJqcGNUT0FqT0ZlTm02ci1uOUJFaUNmNmJMYWxIRlFtaHNhdUZaZ0VmS0xlYkZJemxsOUk5MHB5?oc=5",
+   "summary": "",
+   "published": "2026-12-01T00:31+00:00",
+   "source": "Chosunbiz (via Google News)",
+   "needs_original_url": true,
+   "id": "73372735d7fba60e"
+  }
+ },
+ "2b1f9ad009f12c49": {
+  "first_kept": "2026-12-01T02:16:48+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T02:16:48+00:00",
+  "item": {
+   "title": "大樹・IST、ロケット高頻度打ち上げ実証へ JAXA選定 最大120億円補助",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXQ0aFFwUzBFSzRyLUk2MFo5dVRDeXBuUXRUbFN2NWQ2QWdDLV84Q2tpVFZRaUs3Y010LVVybm1ucHlMZ2RDSVRrZzlDTHJUbXBkdUFXX2VFRWdVM2ZJOFo1Ui1UdC03X1Y3SHlzSnpRUGh1WFpndkc0YVRKSGlWcXZLRmlHdmJs?oc=5",
+   "summary": "",
+   "published": "2026-11-30T22:28+00:00",
+   "source": "北海道新聞デジタル (via Google News)",
+   "needs_original_url": true,
+   "id": "2b1f9ad009f12c49"
+  }
+ },
+ "568411d2dacba29a": {
+  "first_kept": "2026-12-01T02:16:48+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T02:16:48+00:00",
+  "item": {
+   "title": "Maritime Launch Services Appoints Sarah McLean as Chief Operating Officer",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmxTdzNkTDdZYVNaeXJHeWdfZXFnZWpjelYzWDB2M2JkNy1ySVVoaks0akhqcGhpQ1dOdmR2X2k3dmxzWTJjVF9Td2RkUVpsNVk5aEkxVkZsZjBrcVktN0FrWDVNV1J5N3Zmck56Qk9nSDRMRlZDWFNfY1R6dlVDaUNvZ1lvWGhjbjZyOS1aYlFkcHhJZUJDeA?oc=5",
+   "summary": "",
+   "published": "2026-11-30T14:23+00:00",
+   "source": "https://hrtoday.in/ (via Google News)",
+   "needs_original_url": true,
+   "id": "568411d2dacba29a"
   }
  }
 }
