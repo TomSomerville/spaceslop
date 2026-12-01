@@ -1,8 +1,8 @@
 {
  "d1515e3272eef719": {
   "first_kept": "2026-12-01T13:16:08+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T14:16:51+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-01T15:16:31+00:00",
   "item": {
    "title": "Stoke Space Reports $1.13B Sold In Reg D 506(b) Notice After Series E",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZQVhZV0JMSjZMa05PLVFKWHZxOS03cWM5a2tENHJNaUlqeGVabEFoVUN2ejZtS0xjd1VhYjBVcTgzcEpQb0trWkJ3MGFkQzBNQm1QN0xwZTc5alpUQnpvOG1xU0xNN1Qzc0VON2dSb2prQ1J4VWlSNTdxb0k?oc=5",
@@ -15,8 +15,8 @@
  },
  "42423ab04a4667fa": {
   "first_kept": "2026-12-01T13:16:08+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T14:16:51+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-01T15:16:31+00:00",
   "item": {
    "title": "AstroForge Prepares a $10 Million Mission to Mine an Asteroid",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFM1WmtfOTdGcFJoWWdtVzFrd2lwdmV1eDcwdVFfSThySDJSaGZXMzdwT3AzOUZ6ZmVpaGpJRWxpRHF1Yi05RG1QcUNJNWp5X3RYdlhmSjNGcXlNY3gwazdqMVJUR0dWdlB0VHo5TFk1VXoxWFU0QUYtTkF4aldUd0pXLTljRXVzZzVORE1zN0F1am1WeUpIS2k4S2d2UDVOQjBNRmlRTzktWVdfcUpDUw?oc=5",
@@ -27,24 +27,10 @@
    "id": "42423ab04a4667fa"
   }
  },
- "0855c3e03ab98f5f": {
-  "first_kept": "2026-12-01T13:16:08+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T14:16:51+00:00",
-  "item": {
-   "title": "Dec 30th for AST SpaceMobile launch",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMXVZLVI1U3ZJX3YzODN4ejMtazJJcl84UGVvaE5CNFBjNjl1YlJxVmNrWEFLTUV0dlA5Q0JTWWxqOGVja0tsQnpVX1JtRlc5QUNsQWZBWjRhT1NZdVdZcW5hSnBGcjQxSEVMblNpd2FnUUVIamUtNHk2eGhoMjM1bFJ1ZFdIb2pkWmVV?oc=5",
-   "summary": "",
-   "published": "2026-12-01T10:33+00:00",
-   "source": "Advanced Television (via Google News)",
-   "needs_original_url": true,
-   "id": "0855c3e03ab98f5f"
-  }
- },
  "85910a769385eabd": {
   "first_kept": "2026-12-01T14:16:51+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T14:16:51+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-01T15:16:31+00:00",
   "item": {
    "title": "Skyroot Aerospace Accelerates Preparations for Flight 2, Begins Integrated Electrical Testing",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JMjhWVkhXUV92VUhZZlF5R0VSNS1FUDlraWItTVZabHh6MS03dEUzTGZfb1p5Zm16V2NBOGd5R3RmZ29oVURuamdGSm5DUE5LMmk0LQ?oc=5",
@@ -53,6 +39,62 @@
    "source": "thepublicworld.com (via Google News)",
    "needs_original_url": true,
    "id": "85910a769385eabd"
+  }
+ },
+ "e24cf2fdb6210b27": {
+  "first_kept": "2026-12-01T15:16:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T15:16:31+00:00",
+  "item": {
+   "title": "Momentus (MNTS) Reserves Launch Slot on 2028 Vigoride-10 SEOPS Rideshare Mission",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1RWZ1ZzUVMwYThTby15NjZnYzVuRTQzXzRfX0NyWEprWGx0VkFJXzJxTkc0b0lZdVMzM2Zqc0JIN1VpSUl2Zk5WVGtQcndDVlRTZk5PVUlyME1xamx0MFpuamJ1cDRreW8xVTg3SHlOTXpDcTIzUEJ3WjFGeG40YjlyTUFKZGZqc0Zlb21EVjZTWDRWVkFTV00xUEwyN1RhSTYxYnpZMF80Snp0TVFHUXgwYS1ZaGc?oc=5",
+   "summary": "",
+   "published": "2026-12-01T13:37+00:00",
+   "source": "GuruFocus (via Google News)",
+   "needs_original_url": true,
+   "id": "e24cf2fdb6210b27"
+  }
+ },
+ "bf61e61b11dacf5f": {
+  "first_kept": "2026-12-01T15:16:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T15:16:31+00:00",
+  "item": {
+   "title": "Momentus secures launch capacity for Vigoride-10 mission",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2NMQ1BfRE5GSzdQQW5KVVhWdmNjaEt3aUxDdWFNSE9ELXVCUUdZRFY4ekdQRVJnLXBKaTZSQkZ0NHlSYS1VVkV6SS10NWZUdTV4bHVfd3JheXBhb1BfYzNYbmJUZ0xHYW9kOEE5UEFTTUhrdTJ2TW5CNXBHZWdRYjF3a2FiTDdGcHFKbUhXdzhpdlA0ZGNGU3RUZ21YMVBXUlF3RDVGYVozdw?oc=5",
+   "summary": "",
+   "published": "2026-12-01T13:15+00:00",
+   "source": "TipRanks (via Google News)",
+   "needs_original_url": true,
+   "id": "bf61e61b11dacf5f"
+  }
+ },
+ "312529b638e4a69c": {
+  "first_kept": "2026-12-01T15:16:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T15:16:31+00:00",
+  "item": {
+   "title": "Momentus Secures Launch Capacity on SEOPS Waymaker-1 Mission in 2028",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjNzUEFHd3laVktnNXBjRnh0MV9uWWZXMGZpeXFGbjdybEhjbXFGM1hwRkdHaDVNRkhkS1Izc184Q1FUeG5zaHFNU19fQnUzeGFXTGtwNEhHTkFBNzg0aUlBWkdlZDl2dWZLQk1VS2dZbEJwdGN2NzlFMF93YUsyV2hsMlpzajVvWldHUGh3SEI?oc=5",
+   "summary": "",
+   "published": "2026-12-01T13:00+00:00",
+   "source": "Yahoo! Finance Canada (via Google News)",
+   "needs_original_url": true,
+   "id": "312529b638e4a69c"
+  }
+ },
+ "64c7f42c9eb2b925": {
+  "first_kept": "2026-12-01T15:16:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T15:16:31+00:00",
+  "item": {
+   "title": "Space Cargo Unlimited Unveils Full-Scale REV1™ Model as Orbital Factory Enters Production",
+   "url": "https://space-agency.public.lu/en/news-events/news/2026/space-cargo-unlimited-unveils-full-scale-rev1-model-as-orbital-factory-enters-production.html",
+   "summary": "New post on Luxembourg Space Agency's official news page (Luxembourg space agency, space resources).",
+   "published": null,
+   "source": "Luxembourg Space Agency newsroom",
+   "company": "Luxembourg Space Agency",
+   "id": "64c7f42c9eb2b925"
   }
  }
 }
