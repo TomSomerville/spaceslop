@@ -1,8 +1,8 @@
 {
  "2b1f9ad009f12c49": {
   "first_kept": "2026-12-01T02:16:48+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-01T03:15:40+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-01T04:14:56+00:00",
   "item": {
    "title": "大樹・IST、ロケット高頻度打ち上げ実証へ JAXA選定 最大120億円補助",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXQ0aFFwUzBFSzRyLUk2MFo5dVRDeXBuUXRUbFN2NWQ2QWdDLV84Q2tpVFZRaUs3Y010LVVybm1ucHlMZ2RDSVRrZzlDTHJUbXBkdUFXX2VFRWdVM2ZJOFo1Ui1UdC03X1Y3SHlzSnpRUGh1WFpndkc0YVRKSGlWcXZLRmlHdmJs?oc=5",
@@ -13,24 +13,10 @@
    "id": "2b1f9ad009f12c49"
   }
  },
- "54b663889fcc5140": {
-  "first_kept": "2026-12-01T03:15:40+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T03:15:40+00:00",
-  "item": {
-   "title": "打ち上げのリハーサルで発射台に設置された小型固体燃料ロケット「イプシロンS」の実証機＝11月、鹿児島県の内之浦宇宙空間観測所（JAXA提供） - イプシロンS、2月に打ち上げへ 実証機で初、JAXA - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10Z2k3ZU5hZzdBUHRJbUNmaWZ5SktDN29FelpTYU1vRXhwQU5sYnVRTVVGQmRGdXFXbm5GYXk4eWxkVTUyX01QNTVpaFlLaHBDYUNZRWd2VQ?oc=5",
-   "summary": "",
-   "published": "2026-12-01T03:07+00:00",
-   "source": "西日本新聞me (via Google News)",
-   "needs_original_url": true,
-   "id": "54b663889fcc5140"
-  }
- },
  "4524fdeda869ffe0": {
   "first_kept": "2026-12-01T03:15:40+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-01T03:15:40+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-01T04:14:56+00:00",
   "item": {
    "title": "小型ロケット「イプシロンS」、JAXAが2月1日打ち上げ",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MWloxU2JTUWVMbFM0QnFLU00zNFpUaUl1S1lGWmlkM2drQ1lqV0tLT2hBRzFSSTUxTWZmTUM1b0Q0MWJxbE5UN3IxNW1mMHVrdTYtakttcDVPS0dxYzR6SW15bV83UDVKR2FodQ?oc=5",
@@ -39,6 +25,48 @@
    "source": "日本経済新聞 (via Google News)",
    "needs_original_url": true,
    "id": "4524fdeda869ffe0"
+  }
+ },
+ "9e71b54bd958f161": {
+  "first_kept": "2026-12-01T04:14:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T04:14:56+00:00",
+  "item": {
+   "title": "改良型「イプシロンS」来年2月初打ち上げ 小型固体燃料ロケット JAXA（時事通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdDU4WE5DZXBYU0EtdE8zQ2dhMjU0YU1PNU1oX2NacGY5MFY3bDVUbFBabWx5eG9KM2NYXzRoTE55c3ZobWdDWXpFNW1KWnpWY2w2Wk5MV0pBcEY0NWpUYUo1X1FkT3lJWXJZNlExNWViQ3pHdlJJdlc2djFVMGM?oc=5",
+   "summary": "",
+   "published": "2026-12-01T03:13+00:00",
+   "source": "Yahoo!ニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "9e71b54bd958f161"
+  }
+ },
+ "884fcab7382716ac": {
+  "first_kept": "2026-12-01T04:14:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T04:14:56+00:00",
+  "item": {
+   "title": "イプシロンＳ、２月に打ち上げへ 実証機で初、ＪＡＸＡ",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOV9ZLWp3SDNFbUxQT0tIS1Q4Tmxwc3JPdmRXVFBfY05ZbVVPUzZ2NDE2LVpDTWVQdTNXdS05OVpvYnA5aXVpZklHX3Q2QkU3U0h5eXlRQTNoYmVXQ3I0aElMLVVBdWg3UEhvYjFYMk9pU3ZoMUxEN3hhVXRYR1dKcGg4WG1WYngtNmp1UGtOaUlRUldjSDJFcU1FU0VqbFhqdE9n?oc=5",
+   "summary": "",
+   "published": "2026-12-01T02:48+00:00",
+   "source": "山形新聞 (via Google News)",
+   "needs_original_url": true,
+   "id": "884fcab7382716ac"
+  }
+ },
+ "12db79594879191d": {
+  "first_kept": "2026-12-01T04:14:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-01T04:14:56+00:00",
+  "item": {
+   "title": "Belgium opens satellite factory as Europe advances IRIS² network",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUprWEhhZ083YnMySVlxei1SY29FSmZZV2xtTDJSRURYSDVBcGFFR1ZEYzdIMWRMMXJ2M19UQ2lPTC1QMlBjZ2ZXNzV0MFEtN1dsV2hodFd3RjJsa3V5ZXZ0T1pncVZ4d0I5T0N0TmNJYXNWRW9FclhYNDBpQUFuMGh0UnhEVkFDWWszSXFTX3hzd2J3TTZMUUFlekJUT0JpTkdOam9DNGlFYUNx?oc=5",
+   "summary": "",
+   "published": "2026-12-01T01:50+00:00",
+   "source": "JournalArta (via Google News)",
+   "needs_original_url": true,
+   "id": "12db79594879191d"
   }
  }
 }
