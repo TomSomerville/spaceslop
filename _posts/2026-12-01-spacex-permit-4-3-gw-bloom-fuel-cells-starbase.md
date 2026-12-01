@@ -8,6 +8,12 @@ sources:
   - name: Crypto Briefing
     title: "SpaceX picks Bloom Energy fuel cells to power a 4.3-gigawatt AI data center in Texas"
     url: https://cryptobriefing.com/spacex-bloom-energy-fuel-cells-texas-ai/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/SpaceX_Starbase_launch_facility_%2851438071556%29.jpg/1280px-SpaceX_Starbase_launch_facility_%2851438071556%29.jpg
+  alt: "Archive photo of SpaceX's Starbase launch facility in Texas"
+  credit: "Lars Plougmann / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starbase_launch_facility_(51438071556).jpg
 ---
 
 SpaceX has told Texas regulators it plans to power an AI data center at Starbase with roughly 4.3 gigawatts of Bloom Energy fuel cells, according to reports on a permit filing that sent Bloom's stock up about 18% on November 30.
