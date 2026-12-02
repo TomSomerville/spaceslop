@@ -11,6 +11,12 @@ sources:
   - name: The Elec
     title: "INNOSPACE Succeeds in Second SEBIT Test Flight, Applies for Another Launch"
     url: https://www.thelec.net/news/articleView.html?idxno=16024
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg/1280px-Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg
+  alt: "False-colour satellite view of the launch pads at Brazil's Alcântara Launch Center, where SEBIT flew (archive image, not the flight itself)"
+  credit: "Coordenação-Geral de Observação da Terra/INPE / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Brazilian_Air_Force_Alc%C3%A2ntara_Launch_Center.jpg
 ---
 
 South Korean launch startup Innospace flew its SEBIT suborbital rocket successfully from the Alcântara Launch Center in Brazil on November 29, according to reports published after the company announced the result on November 30. Liftoff came at 3 p.m. local time. The rocket reached a peak altitude of 28.6 km and came down inside the designated maritime safety zone, 90.7 km from the pad.
