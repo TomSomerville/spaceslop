@@ -1,8 +1,8 @@
 {
  "0f12978fb853eaae": {
   "first_kept": "2026-12-02T03:14:48+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-02T05:14:57+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-02T06:15:00+00:00",
   "item": {
    "title": "JAL Group's 3 Companies and ElevationSpace Reach Basic Agreement to Build \"Return Flight\" from Space, Eyeing Crewed Transport",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByVU9leElHaDZic3VaeDFjcXZRY1BUanNFRkw5anNPUDlvUlFkb3B1d2dnaHdtcWluZmxPM0RWRXZUVWxfS2RuTjVrZUtqRzFnam5SNTJ1c0U5LWJDVko1bjFFcXFGWS1UYTlEblRjSk00eFBZRWc?oc=5",
@@ -13,18 +13,60 @@
    "id": "0f12978fb853eaae"
   }
  },
- "e57f6e1e42f5b650": {
-  "first_kept": "2026-12-02T05:14:57+00:00",
+ "a580cb1182da6606": {
+  "first_kept": "2026-12-02T06:15:00+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-02T05:14:57+00:00",
+  "last_tried": "2026-12-02T06:15:00+00:00",
   "item": {
-   "title": "Planet Labs opens Berlin satellite factory to boost Europe's access to Earth observation data",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmd2WHJVYTdSV182SnMydU5ISEI5YnZtYzdYMlF6UXhxYllPU2xxaGhBY3Bpa0IzYWhNMGNiOVl0T1lULXFjUEtTVF9nTlV2aXNQUW1DVnlpeEtMMzJwNHBVVDNBTVl5cGdKVzQwbjN5WXVQVUx3T2s4ODdNMVEyUTJJLWp6d1lGdHhhYjV1bWlvZEE4bUF1NW1Ia0Q0U2NxcWZmN0V6VFdQUkhsNXR6VFI2dmdrUnNmamR0MHBZeHVERkVH?oc=5",
+   "title": "WayFinder Space develops AI software for autonomous satellite missions",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaTYySzkxTHM5dVlnVS1vMGIwN0t1S1NQMkw1cm1hZzkwU0VYVzVaNDVuN3JoaU5RUjdLeTBSVEY5OEtGZmVSQUFvSnJCZklsb0ptUEo4QmhNVUdEX1U4WERLaWFrZUF4S0ttZV92UEtySkNJRzM2RkRXRWVVYkgwZEpB0gGWAUFVX3lxTE5nRXBLTUdwV2tjVTZEU0xkaHdicE9YMjM1MXkxd01oWWZjT1hyMm9qTW9ubV9qbXN6WXZxNnd4YklxdEk0MFN3WFdCT1pIZTl6YkxZa2dsNThiTllhN1Q2aDVwSlNPTWtoallvV3BOZGNvcXhUcG5BcVdXd2NrWm14SU1DZFFwMHhzWUdJVDhlbVdsbmVSQQ?oc=5",
    "summary": "",
-   "published": "2026-12-02T05:00+00:00",
-   "source": "Euronews.com (via Google News)",
+   "published": "2026-12-02T05:53+00:00",
+   "source": "Chosunbiz (via Google News)",
    "needs_original_url": true,
-   "id": "e57f6e1e42f5b650"
+   "id": "a580cb1182da6606"
+  }
+ },
+ "5907c8ca783cf528": {
+  "first_kept": "2026-12-02T06:15:00+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T06:15:00+00:00",
+  "item": {
+   "title": "Digantara Targets Mid-2027 US Missile-Detection Deployment",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSkl3ZlBzY1ZOeW44S3VFQUN0R2VKdGdWN2c2UHN6cUU5VnFacndvelM5eEp4T09KcUpyZm9fMjNEbFlpcGRqVGYzeC1NRmIyY1RrcnVyVFQ4LUFFRlFCWTBjWjZXV2NMa3paOFNlcjRweUhRdEJuX0ZOVGpOcWlhbzhVdnJ1dVlDOFZianU0Q1IyWWk3OWJWYUZrWTg2X2NBRXgwMA?oc=5",
+   "summary": "",
+   "published": "2026-12-02T02:03+00:00",
+   "source": "BW Businessworld (via Google News)",
+   "needs_original_url": true,
+   "id": "5907c8ca783cf528"
+  }
+ },
+ "042d9ebe5bc8920f": {
+  "first_kept": "2026-12-02T06:15:00+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T06:15:00+00:00",
+  "item": {
+   "title": "SatPort to acquire Pivotel’s NSW teleport in satellite ground network expansion",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORkNnU0FRTURNUk8xNENQVTVRMUNaN3E4Si13YVhua3BPS2E5d01TU3htM0ZVY0E3VE9VZzFVY2V0eEMzMkdEWFQtQVBxNVIwb2c3aXVvTl9SNXVWQV9hTjA3X3FuWU80R05TU0tfUTNFTEw2NXJJNHhKU2VUMWFhbV9rVllUZHg4NlYxM095RHRZa1QtMDl6bXdTdw?oc=5",
+   "summary": "",
+   "published": "2026-12-01T23:20+00:00",
+   "source": "W.Media (via Google News)",
+   "needs_original_url": true,
+   "id": "042d9ebe5bc8920f"
+  }
+ },
+ "ddda85e81d7ff8cf": {
+  "first_kept": "2026-12-02T06:15:00+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T06:15:00+00:00",
+  "item": {
+   "title": "고흥이냐 제주냐…제2우주센터, 오는 9일 결정된다",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtbmJ6eXoxRWRkQW9xanlMY200a3A4U05HVWhLc21ySlJGdC0zRW5nQnlZdDhJUWlyTjg3dnFsT19rbkRHSG9aNUwxX0c0WWo5VE1QdTBhZkozM0NZN3VhcdIBYEFVX3lxTFAtbmJ6eXoxRWRkQW9xanlMY200a3A4U05HVWhLc21ySlJGdC0zRW5nQnlZdDhJUWlyTjg3dnFsT19rbkRHSG9aNUwxX0c0WWo5VE1QdTBhZkozM0NZN3VhcQ?oc=5",
+   "summary": "",
+   "published": "2026-12-01T21:01+00:00",
+   "source": "연합뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "ddda85e81d7ff8cf"
   }
  }
 }
