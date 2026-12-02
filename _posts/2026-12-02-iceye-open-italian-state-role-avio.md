@@ -4,6 +4,12 @@ date: 2026-12-02 05:25:00 +0000
 summary: "Reuters reports Iceye would let Leonardo or another state-backed Italian entity co-own Avio or invest in Iceye itself, to ease government concerns over its takeover offer."
 category: industry
 story_key: iceye-avio-bid
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vega-C-_launching_Smile_into_space_ESA518186.png/1280px-Vega-C-_launching_Smile_into_space_ESA518186.png
+  alt: "ESA illustration of a Vega-C rocket launching, the vehicle built by Avio"
+  credit: "European Space Agency / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Vega-C-_launching_Smile_into_space_ESA518186.png
 sources:
   - name: Reuters (via Global Banking & Finance)
     title: "Iceye Open to Italian State Role in €2B Avio Takeover Bid"
