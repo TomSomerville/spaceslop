@@ -4,6 +4,12 @@ date: 2026-12-02 03:00:00 +0000
 summary: "Christopher Johnson is leaving as president of Intuitive Machines' Production Flight Systems unit on December 11; Lanteris Space CFO Corey Leal will oversee it on an interim basis."
 category: industry
 story_key: intuitive-machines-pfs-leadership
+image:
+  path: https://images-assets.nasa.gov/image/IM_00309/IM_00309~large.jpg
+  alt: "Intuitive Machines' Nova-C lunar lander (archive photo)"
+  credit: "Intuitive Machines / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/IM_00309
 sources:
   - name: SEC EDGAR (Form 8-K)
     title: "Intuitive Machines, Inc. Form 8-K, November 30, 2026"
