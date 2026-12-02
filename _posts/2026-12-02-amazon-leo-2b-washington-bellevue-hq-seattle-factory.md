@@ -4,6 +4,12 @@ date: 2026-12-02 21:40:00 +0000
 summary: "Amazon will lease a former Boeing campus in Bellevue and a Port of Seattle warehouse, more than tripling Leo's satellite production capacity when both open in 2028."
 category: industry
 story_key: amazon-leo-washington-expansion
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/KA-03_cropped.png/1280px-KA-03_cropped.png
+  alt: "An Atlas V carrying the Kuiper 3 mission (archive photo from September 2025) lifts off from Cape Canaveral"
+  credit: "U.S. Space Force photo by Gwendolyn Kurzen / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KA-03_cropped.png
 sources:
   - name: GeekWire
     title: "Amazon plans nearly $2B expansion of its Leo satellite business with new HQ and factory in Seattle region"
