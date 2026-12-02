@@ -4,6 +4,12 @@ date: 2026-12-02 04:30:00 +0000
 summary: "Tyvak International says its ESA-funded 12U cubesat LIDE has finished its mission after showing two-way 5G links through a low Earth orbit satellite, and it will lead a follow-on called TIDE."
 category: industry
 story_key: tyvak-lide-5g-ntn-complete
+image:
+  path: https://images-assets.nasa.gov/image/PIA22457/PIA22457~large.jpg
+  alt: "Archive photo of NASA's RainCube 6U CubeSat with its antenna deployed, a similar class of spacecraft to LIDE"
+  credit: "NASA/JPL-Caltech"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/PIA22457
 sources:
   - name: SpaceNews
     title: "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
