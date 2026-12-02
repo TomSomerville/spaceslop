@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:14:06+00:00",
+ "updated": "2026-12-02T20:14:23+00:00",
  "upcoming": [
   {
    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
@@ -35,6 +35,20 @@
    "status": "To Be Confirmed",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "net": "2026-12-10T13:50:00Z",
+   "status": "To Be Confirmed",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+   "net": "2026-12-13T00:20:00Z",
+   "status": "To Be Confirmed",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Ariane 62 | Metop-SG B1",
@@ -91,20 +105,6 @@
    "status": "To Be Determined",
    "provider": "Rocket Lab",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
   }
  ]
 }
