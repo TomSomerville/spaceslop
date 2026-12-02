@@ -4,6 +4,12 @@ date: 2026-12-02 07:45:00 +0000
 summary: "Cisco and Thales Alenia Space announced a partnership to design Europe's first space computing infrastructure, with full capability targeted for the early 2030s."
 category: industry
 story_key: cisco-thales-alenia-orbital-computing
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Thales_Alenia_Space_sede_Roma.jpg/1280px-Thales_Alenia_Space_sede_Roma.jpg
+  alt: "Thales Alenia Space satellite integration centre in Rome (archive photo)"
+  credit: "Carlo Dani / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Thales_Alenia_Space_sede_Roma.jpg
 sources:
   - name: Thales Alenia Space
     title: "Cisco and Thales Alenia Space announce strategic cooperation to design Europe's first orbital computing infrastructure"
