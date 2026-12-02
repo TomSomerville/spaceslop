@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T15:14:55+00:00",
+ "updated": "2026-12-02T16:14:29+00:00",
  "upcoming": [
   {
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-02T11:55:00Z",
-   "status": "Go for Launch",
+   "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+   "net": "2026-12-02T11:56:00Z",
+   "status": "Launch Successful",
    "provider": "ExPace",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
   },
