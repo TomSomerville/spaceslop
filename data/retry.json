@@ -1,8 +1,8 @@
 {
  "f76d978500d6fea8": {
   "first_kept": "2026-12-02T16:15:25+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-02T16:15:25+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-02T17:15:51+00:00",
   "item": {
    "title": "Helio Advances Moon-Surface Sensors Planned for a Future Crewed Artemis Mission",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWTZoVHV2OFR1RGFlWW5nNXZIdGRyTEJjOHNIVm9EVTI5SVBEQU9XalhPUDRSckRTdGVzN2ozNzhjR3F3SktFMEY1SlZxcmQ2Vmd3bXUzREpEMU92bWRhVzE5R29EYkQydFRpYkdySUtyRmViY2dDZmI4THRuYXdtbDNhbHB2c2tJTTZua0VXYjBoMzByS05nMmxjZFRTbXNCeXZVZTlkR3FnUmtkaE1Fc3Ffa1lZbklPbTlENUFwUUFsZ2Z1ZjY3ZmRVNEdLQ3duSmZSRFdjZlY?oc=5",
@@ -15,8 +15,8 @@
  },
  "227f701ba50652e5": {
   "first_kept": "2026-12-02T16:15:25+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-02T16:15:25+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-02T17:15:51+00:00",
   "item": {
    "title": "Tamil Nadu Attracts 12 Space and Defence Companies with ₹3,620 Crore Investment; 3,275 Jobs Expected",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qNThyMkQ2dXk0bWxVcWpQUDJhTFhpMjh4NEhIaHpVZDNWZklRUTJHWW5DeHYtU05PWWlsN2tsdDNqaEVRX2pZblJjZWpYbWlFdjdkc1JPM3FrQlBseVZzQmZVdDdPU3liY3pvX2tjSE9SQQ?oc=5",
@@ -25,6 +25,76 @@
    "source": "LiveChennai (via Google News)",
    "needs_original_url": true,
    "id": "227f701ba50652e5"
+  }
+ },
+ "e1309abb6ec0395d": {
+  "first_kept": "2026-12-02T17:15:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T17:15:51+00:00",
+  "item": {
+   "title": "Israel invertirá decenas de miles de millones de NIS en satélites espía",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSDNSeXpuQVVPYzV1bVdWRHdYX3hUQjBHOWRtdGdlS1U4d3JzOWtHclRtSm1nT0ROVU42dGxHSGVCaElWNktnS0FjejVNcDhVS0xXY1FYMklEaTRtWGEwbGRPTDZ0T050R3JYb1Y0SExmbFRQUU1tUlFXVzRJV0RsMENrOXRHYTMzclBpOWRBYWJLV29xb0JTc2N2SDdrbE5WOFNvY0I3WGotdHM?oc=5",
+   "summary": "",
+   "published": "2026-12-02T16:57+00:00",
+   "source": "Noticias de Israel (via Google News)",
+   "needs_original_url": true,
+   "id": "e1309abb6ec0395d"
+  }
+ },
+ "47d7720b9682d945": {
+  "first_kept": "2026-12-02T17:15:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T17:15:51+00:00",
+  "item": {
+   "title": "SpaceX rocket launch will bring Friday morning sonic booms to Florida",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbHUtWlJxSERuTWlPcl90aUo2TUFHTThfX1VRN1E0SkgtTmVRVmZ3MTlwc21GamdBRml1YWxvSndSUGlfTzJzZEx6Sm9BbFhpQm92V1g2NHczYTBvM0loZzhkNmdlR1JvY0tlNHZ4b1NmVXg1ZVlVbVNVRUVycDZXN1llVDd6ajNVeHJVTEtnRGI4OF8yVWhfMUJMM2ROSG5jRUhqRmlIZENJR2ctcmd0OUI1UjZCV0w1eWVuTDZNd1NueVJiWUVicDNLWmVBaFZwcmxmVFVnWFY1RVdpOFdEQVJIYS1wMG5lRkJ0R01wQzRSeUxMcHhoUS1tY1BwbDQ?oc=5",
+   "summary": "",
+   "published": "2026-12-02T16:13+00:00",
+   "source": "Florida Today (via Google News)",
+   "needs_original_url": true,
+   "id": "47d7720b9682d945"
+  }
+ },
+ "69c898eb34c0f8d9": {
+  "first_kept": "2026-12-02T17:15:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T17:15:51+00:00",
+  "item": {
+   "title": "Israel plans to spend ‘tens of billions of shekels’ for spy satellites over next decade",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTVackVpb0lKMGFja1Zab1FhZEFuc2F0azZEWk1SSzRWV21HSUV2a0hhanM1TWxfcHp6Y29Qa0dPLS11eEM4WHNfSHJKdG5wYUNYZnRIQ0pCNko1b0xKTFJvVUlBcVNqTml3cWRYYWRRWnYtb3d5RWoyc2ppejV4Ri0xR1RtZU9UVFhQdUFSRG04VUp6QVlpVDdMVWxQWE93dnRBX2dNQWRmM0w4TjJwSnpkX1RyczY3bGYxONIBvAFBVV95cUxPcTVackVpb0lKMGFja1Zab1FhZEFuc2F0azZEWk1SSzRWV21HSUV2a0hhanM1TWxfcHp6Y29Qa0dPLS11eEM4WHNfSHJKdG5wYUNYZnRIQ0pCNko1b0xKTFJvVUlBcVNqTml3cWRYYWRRWnYtb3d5RWoyc2ppejV4Ri0xR1RtZU9UVFhQdUFSRG04VUp6QVlpVDdMVWxQWE93dnRBX2dNQWRmM0w4TjJwSnpkX1RyczY3bGYxOA?oc=5",
+   "summary": "",
+   "published": "2026-12-02T14:34+00:00",
+   "source": "The Times of Israel (via Google News)",
+   "needs_original_url": true,
+   "id": "69c898eb34c0f8d9"
+  }
+ },
+ "38ce21270b288c57": {
+  "first_kept": "2026-12-02T17:15:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T17:15:51+00:00",
+  "item": {
+   "title": "VSCH investira 300 millions d’euros jusqu’en 2030 dans une constellation de satellites pour le marché du carbone",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPU2RsLWNSTWRLN3BIWE5EbVJOUGVyUkl1dFNVNXNsbDl1MDVWckN3dUZXY0lUMV9qeGVYTXhtZFIwNk54dFVWVlJ5VDlrQ2t4alFSZG02eGhmdk5CXzY2Y24tN3c4aGl6VmxmRXdJdGpRQjNkRHJwUU1NRWlxSVlCdkFWQnFyTTFVZE8xR2RobmREbG84UVZFTnEzSzBZbzZfbHIyUG9Eb2lhNW94SHRRUWoxT0VVa2w5eWZWM2pORlc2VFJGREwtSWlzWkxSdXM0TU9PUG8tU0FTRTQxS0hQQWkyUTVDdDRpRHcxMk9GM2FsYmpSM3pWbVBLaGZuSHN00gGAAkFVX3lxTE9TZGwtY1JNZEs3cEhYTkRtUk5QZXJSSXV0U1U1c2xsOXUwNVZyQ3d1RldjSVQxX2p4ZVhNeG1kUjA2Tnh0VVZWUnlUOWtDa3hqUVJkbTZ4aGZ2TkJfNjZjbi03dzhoaXpWbGZFd0l0alFCM2REcnBRTU1FaXFJWUJ2QVZCcXJNMVVkTzFHZGhuZERsbzhRVkVOcTNLMFlvNl9scjJQb0RvaWE1b3hIdFFRajFPRVVrbDl5ZlYzak5GVzZUUkZETC1JaXNaTFJ1czRNT09Qby1TQVNFNDFLSFBBaTJRNUN0NGlEdzEyT0YzYWxialIzelZtUEtoZm5Ic3Q?oc=5",
+   "summary": "",
+   "published": "2026-12-02T14:10+00:00",
+   "source": "Demócrata (via Google News)",
+   "needs_original_url": true,
+   "id": "38ce21270b288c57"
+  }
+ },
+ "bff5264bf5759c07": {
+  "first_kept": "2026-12-02T17:15:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-02T17:15:51+00:00",
+  "item": {
+   "title": "SpaceX rocket launch will bring Friday morning sonic booms to Florida",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxQWsxQi1PNnByV0tpaTlEcW1NaUN0cUh2Rk9RbEhYSjU2UU91Mk1sZzdVTjVNSkEyNERtWVJWeVpWNFR3TTBHM09CcHhmcm5DMGl1ekxKaTlRWmxLdGdmVFNfLUpUaU9TcWtCVkpIM2dQaGhp?oc=5",
+   "summary": "",
+   "published": "2026-12-02T13:57+00:00",
+   "source": "Bradenton Herald (via Google News)",
+   "needs_original_url": true,
+   "id": "bff5264bf5759c07"
   }
  }
 }
