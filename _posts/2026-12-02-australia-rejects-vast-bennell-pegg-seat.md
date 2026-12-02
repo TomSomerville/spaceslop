@@ -8,6 +8,12 @@ sources:
   - name: ABC News (Australia)
     title: "Australian government rejects alternative Katherine Bennell-Pegg spaceflight offer"
     url: https://www.abc.net.au/news/2026-12-02/government-rejects-alternative-spaceflight-bennell-pegg-offer/107451678
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Vast_Haven-1_mockup_interior.jpg/1280px-Vast_Haven-1_mockup_interior.jpg
+  alt: "Mockup of the Haven-1 lab and payload facilities shown at the 2025 Space Symposium"
+  credit: "Blervis / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Vast_Haven-1_mockup_interior.jpg
 ---
 
 The Australian government has rejected a plan to fly astronaut Katherine Bennell-Pegg on a commercial Vast mission in 2027, ABC News reported on 2 December. Canberra is instead pinning its hopes on a seat on the European Space Agency's EPIC mission to the International Space Station, scheduled for 2028.
