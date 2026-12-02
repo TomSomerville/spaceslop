@@ -1,8 +1,8 @@
 {
  "0f12978fb853eaae": {
   "first_kept": "2026-12-02T03:14:48+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-02T04:14:59+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-02T05:14:57+00:00",
   "item": {
    "title": "JAL Group's 3 Companies and ElevationSpace Reach Basic Agreement to Build \"Return Flight\" from Space, Eyeing Crewed Transport",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByVU9leElHaDZic3VaeDFjcXZRY1BUanNFRkw5anNPUDlvUlFkb3B1d2dnaHdtcWluZmxPM0RWRXZUVWxfS2RuTjVrZUtqRzFnam5SNTJ1c0U5LWJDVko1bjFFcXFGWS1UYTlEblRjSk00eFBZRWc?oc=5",
@@ -13,46 +13,18 @@
    "id": "0f12978fb853eaae"
   }
  },
- "6208bcf9b9f301c8": {
-  "first_kept": "2026-12-02T04:14:59+00:00",
+ "e57f6e1e42f5b650": {
+  "first_kept": "2026-12-02T05:14:57+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-02T04:14:59+00:00",
+  "last_tried": "2026-12-02T05:14:57+00:00",
   "item": {
-   "title": "Wer darf im All mitverdienen? Russland will seine Raumfahrt für private Firmen öffnen",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmNoWFdNUFZ0aTVwcHMzZ19OVW1QbzR5d3BzNTdYRlVIMEd0azB6TFN1OXpFY1h0X2UzTUQtVTFVeHJ4M1RZZlhyQUNEQ3BRa1IwUnNkVnNYQ0pnX2FFRHZfTTAwTnBadWRhWUxOMnR4c2dYTW5qY0ZrMHFzYW9BZURFRy1zSkhMTlE4dHpjZ2s1aTVPOWtSOEFkTGpVSFRqT1IxZ2c2WEk5Q251YjV6d3VNaGMwdw?oc=5",
+   "title": "Planet Labs opens Berlin satellite factory to boost Europe's access to Earth observation data",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmd2WHJVYTdSV182SnMydU5ISEI5YnZtYzdYMlF6UXhxYllPU2xxaGhBY3Bpa0IzYWhNMGNiOVl0T1lULXFjUEtTVF9nTlV2aXNQUW1DVnlpeEtMMzJwNHBVVDNBTVl5cGdKVzQwbjN5WXVQVUx3T2s4ODdNMVEyUTJJLWp6d1lGdHhhYjV1bWlvZEE4bUF1NW1Ia0Q0U2NxcWZmN0V6VFdQUkhsNXR6VFI2dmdrUnNmamR0MHBZeHVERkVH?oc=5",
    "summary": "",
-   "published": "2026-12-02T03:21+00:00",
-   "source": "russland.CAPITAL (via Google News)",
+   "published": "2026-12-02T05:00+00:00",
+   "source": "Euronews.com (via Google News)",
    "needs_original_url": true,
-   "id": "6208bcf9b9f301c8"
-  }
- },
- "8583cb07334f1c84": {
-  "first_kept": "2026-12-02T04:14:59+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-02T04:14:59+00:00",
-  "item": {
-   "title": "After Vulcan loss, port weighs ULA dock work",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOS0wbFg4MlpaRVB4WWwzckF5emVoMV9rV1h3QXY5U3cwNS0xa1ZJSXV0RmZvd2VLUUdBcGZxX1hNUVdpZV9mTkR0NkNVMHZzUjM2OEZWWjFuM3RQWTdnN3FESWNxbWM4OHVVS09FalRnNllvMEluS1hHZ2pubGpPanRyMFBpaTFLUUQzZEhfR1l0Y0NhM3hVTURNVmFkZWhLVVIxTk5EakRXbGVSVVQ4cjd0SkxVWFBTZWNUeHp1XzVwaGF2eHQ3TTdVZFJ0ZXpjM3hLNmRsbTdQZFdLWV9faXhOUQ?oc=5",
-   "summary": "",
-   "published": "2026-12-02T02:38+00:00",
-   "source": "Decatur Daily (via Google News)",
-   "needs_original_url": true,
-   "id": "8583cb07334f1c84"
-  }
- },
- "7e98d7037005935d": {
-  "first_kept": "2026-12-02T04:14:59+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-02T04:14:59+00:00",
-  "item": {
-   "title": "Australian Government declines alternative astronaut mission as ESA option remains unresolved",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3Z4OVcwdmxBTzRadmhpQUxnWHRRcU5BVDdkT0E0WUx3UFZPcG5xODBsN2owVDljckk5N0pIN0xGNF81R0ZGeGJPYU5Pb2pVUXdLQ1FUamlEd3BxMWY4aU1ySHVxVTdiOHJVeVpQNER5VUhFeWxSN2VWY2h6TWI1eUx4YklHMGUtTUhyTFRpU1daR1JuLUxoRzJPM1BfSjdnemcxOGVvX29xMlBGdXg0clJ6LWgzSUdBS3NqRzRR?oc=5",
-   "summary": "",
-   "published": "2026-12-02T00:54+00:00",
-   "source": "space & defense (via Google News)",
-   "needs_original_url": true,
-   "id": "7e98d7037005935d"
+   "id": "e57f6e1e42f5b650"
   }
  }
 }
