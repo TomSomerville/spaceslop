@@ -4,6 +4,12 @@ date: 2026-12-02 08:40:00 +0000
 summary: "Bloomberg reports ISRO is targeting early January for the PSLV's first flight since its January 2026 failure, after a third-stage ground test this month."
 category: launch
 story_key: pslv-return-to-flight
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/ISRO_PSLV_%282020%29_10.jpg/1280px-ISRO_PSLV_%282020%29_10.jpg
+  alt: "A PSLV vehicle on display (archive photo)"
+  credit: "Ank Kumar / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:ISRO_PSLV_(2020)_10.jpg
 sources:
   - name: Business Today
     title: "ISRO to launch PSLV next month after two successive failures, says report"
