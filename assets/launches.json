@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:14:36+00:00",
+ "updated": "2026-12-03T10:13:58+00:00",
  "upcoming": [
   {
    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
@@ -10,8 +10,8 @@
   },
   {
    "name": "Soyuz 2.1b | 16 x Rassvet-3",
-   "net": "2026-12-02T21:00:00Z",
-   "status": "To Be Determined",
+   "net": "2026-12-03T04:00:00Z",
+   "status": "Launch Successful",
    "provider": "Russian Federal Space Agency (ROSCOSMOS)",
    "location": "Plesetsk Cosmodrome, Russian Federation"
   },
