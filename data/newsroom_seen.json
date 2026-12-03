@@ -2484,12 +2484,11 @@
   "nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space",
   "science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher",
   "science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar",
+  "nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project",
   "science.nasa.gov/researchers/solicitations/roses-2025/amendment-84-e-3-space-biology-research-studies-space-crop-biosensors",
   "science.nasa.gov/science-research/biological-foundation-model-open-source",
-  "science.nasa.gov/researchers/solicitations/roses-2025/a-17-hydrosphere-corrections",
   "nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland",
   "nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la",
-  "nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future",
   "nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon",
   "nasa.gov/technology/joining-demonstrations-in-space",
   "science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific",
@@ -2510,6 +2509,8 @@
   "nasa.gov/nasa-news-release-archive",
   "nasa.gov/news/nasa-media-contacts",
   "nasa.gov/nasa-web-privacy-policy-and-important-notices",
+  "science.nasa.gov/researchers/solicitations/roses-2025/a-17-hydrosphere-corrections",
+  "nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future",
   "science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
   "nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks",
   "science.nasa.gov/earth-science/earth-information-for-food",
@@ -4041,12 +4042,6 @@
   "isispace.nl/isispace-group-supplier-code-of-conduct"
  ],
  "Mynaric": [
-  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
-  "mynaric.com/blog/the-economics-of-constellations",
-  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
-  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
-  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
-  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond",
   "mynaric.com/news/mynarics-condor-optical-communications-terminal-achieves-bidirectional-space-to-ground-data-transfer-validating-the-companys-vision-for-scalable-optical-connectivity",
   "mynaric.com/news/mynaric-selected-for-esa-hydron-user-segment-demonstration-activities-under-element-3",
   "mynaric.com/news/mynaric-achieves-free-space-quantum-key-distribution-using-commercially-available-condor-mk3-terminals",
@@ -4175,7 +4170,13 @@
   "mynaric.com/news/mynaric-ag-announces-price-range-for-planned-ipo-and-publishes-securities-prospectus",
   "mynaric.com/news/mynaric-ag-specialist-in-laser-based-air-and-space-communication-networks-plans-ipo",
   "mynaric.com/news/mynaric-signs-design-and-manufacturing-services-agreement-with-airborne-wireless-network-inc",
-  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity"
+  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity",
+  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
+  "mynaric.com/blog/the-economics-of-constellations",
+  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
+  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
+  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
+  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond"
  ],
  "Andøya Space": [
   "andoyaspace.no/who-we-are/history/60-years-in-space",
@@ -6482,6 +6483,7 @@
   "eutelsat.com/satellite-services/tv-internet-home/digital-terrestrial-tv-home-fransat",
   "eutelsat.com/satellite-services/tv-internet-home-and-smes/satellite-internet-home-business",
   "eutelsat.com/satellite-network/geo-leo-multi-orbit-satellite-network",
+  "eutelsat.com/media-press/media-centre/news/media-advisory-eutelsat-launch-first-32-satellites-oneweb",
   "eutelsat.com/media-press/media-centre/news/eutelsat-announces-executive-committee-appointments",
   "eutelsat.com/media-press/media-centre/news/eutelsat-wins-satellite-solutions-provider-year-asbu-broadcastpro-me",
   "eutelsat.com/media-press/media-centre/news/eutelsats-oneweb-leo-connectivity-support-sess-multi-orbit-service",
@@ -6493,8 +6495,8 @@
   "eutelsat.com/media-press/media-centre/news/eutelsats-oneweb-renewal-moves-toward-launch-first-new-satellites",
   "eutelsat.com/media-press/media-centre/news/eutelsat-expands-resilient-leo-connectivity-across-portugal",
   "eutelsat.com/media-press/media-centre/news/eutelsat-advances-connected-rail-successful-oneweb-leo-trial-poland",
-  "eutelsat.com/media-press/media-centre/news/eutelsat-and-record-renew-long-standing-partnership-strengthen",
-  "eutelsat.com/site-use-terms-conditions"
+  "eutelsat.com/site-use-terms-conditions",
+  "eutelsat.com/media-press/media-centre/news/eutelsat-and-record-renew-long-standing-partnership-strengthen"
  ],
  "Amazon Leo": [
   "aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal?utm_source=rss",

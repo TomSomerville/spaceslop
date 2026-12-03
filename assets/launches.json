@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:14:10+00:00",
+ "updated": "2026-12-03T19:14:11+00:00",
  "upcoming": [
   {
    "name": "Soyuz 2.1b | 16 x Rassvet-3",
@@ -24,8 +24,8 @@
   },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-06T15:44:00Z",
-   "status": "To Be Confirmed",
+   "net": "2026-12-06T15:54:00Z",
+   "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },
