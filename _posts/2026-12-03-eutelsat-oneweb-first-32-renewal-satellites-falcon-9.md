@@ -4,6 +4,12 @@ date: 2026-12-03 21:45:00 +0000
 summary: "Eutelsat issued a media advisory for the launch of the first 32 Airbus-built replacement OneWeb satellites, which the launch schedule lists on a Falcon 9 from Vandenberg on December 6."
 category: launch
 story_key: eutelsat-oneweb-renewal-first-launch
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202111230010/NHQ202111230010~large.jpg
+  alt: "Archive photo: a Falcon 9 stands at Space Launch Complex 4E, Vandenberg, before the 2021 DART launch"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202111230010
 sources:
   - name: Eutelsat
     title: "Media Advisory: Eutelsat to launch first 32 satellites in OneWeb constellation renewal programme"
