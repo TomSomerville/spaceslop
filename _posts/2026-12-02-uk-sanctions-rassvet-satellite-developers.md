@@ -8,6 +8,12 @@ sources:
   - name: TRT World
     title: "UK sanctions satellite firms over Russia's 'growing military ambitions' in space"
     url: https://www.trtworld.com/article/9abe35c5b2f4
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/8/81/Kosmos-2576_launch_on_Soyuz_2.1b_at_Plesetsk.png
+  alt: "Archive image of a Soyuz-2.1b launch from Plesetsk, the vehicle type used for Rassvet-3 batches"
+  credit: "Russian Aerospace Forces / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Kosmos-2576_launch_on_Soyuz_2.1b_at_Plesetsk.png
 ---
 
 The United Kingdom has sanctioned five companies developing Russia's Rassvet satellite system, as part of a package of 17 designations announced on Wednesday, TRT World reported. The article does not name the companies and gives no calendar date beyond the weekday.
