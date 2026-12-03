@@ -8,6 +8,12 @@ sources:
   - name: Spaceport America
     title: "Spaceport America Hosts Walkthrough of Active Construction Projects"
     url: https://www.spaceportamerica.com/spaceport-america-hosts-walkthrough-of-active-construction-projects/
+image:
+  path: https://images-assets.nasa.gov/image/AFRC2018-0223-140/AFRC2018-0223-140~large.jpg
+  alt: "Archive photo of an UP Aerospace SpaceLoft rocket launching from Spaceport America, New Mexico, in 2018"
+  credit: "NASA/Lauren Hughes"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/AFRC2018-0223-140
 ---
 
 Spaceport America in New Mexico is adding a second hangar and its first public-facing building, according to a construction walkthrough the spaceport described in a December 2 post on its news page.
