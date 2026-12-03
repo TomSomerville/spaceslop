@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:14:11+00:00",
+ "updated": "2026-12-03T21:13:32+00:00",
  "upcoming": [
   {
    "name": "Soyuz 2.1b | 16 x Rassvet-3",
@@ -86,6 +86,13 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "SpaceX",
+   "location": "SpaceX Starbase, TX, USA"
+  },
+  {
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-31T00:00:00Z",
    "status": "To Be Determined",
@@ -94,13 +101,6 @@
   },
   {
    "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 7",
    "net": "2026-12-31T00:00:00Z",
    "status": "To Be Determined",
    "provider": "Rocket Lab",
