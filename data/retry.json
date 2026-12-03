@@ -1,1 +1,43 @@
-{}
+{
+ "959a747dffa3f643": {
+  "first_kept": "2026-12-03T01:16:42+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-03T01:16:42+00:00",
+  "item": {
+   "title": "Here's what we know about China's recent test of a space weapon",
+   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+   "summary": "The test unfolded several hundred miles above Earth in late October.",
+   "published": "2026-12-03T00:54+00:00",
+   "source": "Ars Technica Space",
+   "id": "959a747dffa3f643"
+  }
+ },
+ "efb9d0e33ad3c13b": {
+  "first_kept": "2026-12-03T01:16:42+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-03T01:16:42+00:00",
+  "item": {
+   "title": "페리지에어로스페이스, 국내 최초 터보펌프 액체 메탄엔진 ‘Blue 1S’ 시스템 연소시험 성공",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSVlRLYnVmSi0xMVZIQU9pSmRQRm16NW9wUkwyNW9aVmk4VXVJd2xyYXZwNC1zdTBDYVdrM1UyNUdSVW4yeXgxbHdGWFFuRHczTUx2cGlELWRMVzQ5MGd1cVA1TExITXRiMURoUlZFSQ?oc=5",
+   "summary": "",
+   "published": "2026-12-03T00:31+00:00",
+   "source": "마켓잉크 (via Google News)",
+   "needs_original_url": true,
+   "id": "efb9d0e33ad3c13b"
+  }
+ },
+ "4b4c5a839d392907": {
+  "first_kept": "2026-12-03T01:16:42+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-03T01:16:42+00:00",
+  "item": {
+   "title": "페리지, 국내 최초 터보펌프 액체 메탄엔진 시스템 연소시험 성공",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmUyenpGOXNKa2ZxdFZiRENWekl3bHB4V2tuYS0xYWZfUHZCMmhZdXo4M2FWTUtfeEJCUzhGT1Z3V1Q5RmxKMzhzQ1hGc1JKWGcyWGV5a3dwUXBib1gtZkFhZFFOZW90T1lkY3lLR190X1RGeGU0OHFqZnFYclFvY1F6cDY3cHIyVHBJTl9aVU9jd1BfSFNNcWJSZGRNemtR0gGgAUFVX3lxTE5WZTJ6ekY5c0prZnF0VmJEQ1Z6SXdscHhXa25hLTFhZl9QdkIyaFl1ejgzYVZNS194QkJTOEZPVndXVDlGbEozOHNDWEZzUkpYZzJYZXlrd3BRcGJvWC1mQWFkUU5lb3RPWWRjeUtHX3RfVEZ4ZTQ4cWpmcVhyUW9jUXpwNjdwcjJUcElOX1pVT2N3UF9IU01xYlJkZE16a1E?oc=5",
+   "summary": "",
+   "published": "2026-12-03T00:19+00:00",
+   "source": "Chosunbiz (via Google News)",
+   "needs_original_url": true,
+   "id": "4b4c5a839d392907"
+  }
+ }
+}
