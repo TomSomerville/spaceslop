@@ -4,6 +4,12 @@ date: 2026-12-03 15:55:00 +0000
 summary: "SpaceX targets a 29-minute window opening at 12:55 UTC on Dec. 4 for MDA's two-satellite SAR mission, a launch that has slipped from the original Q4 2025 target."
 category: launch
 story_key: mda-chorus-falcon-9
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409240009/NHQ202409240009~large.jpg
+  alt: "Archive photo of a Falcon 9 on the pad at Space Launch Complex 40, Cape Canaveral, ahead of the 2024 Crew-9 launch"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409240009
 sources:
   - name: Space & Sky
     title: "MDA CHORUS Falcon 9 launch: Time and how to watch"
