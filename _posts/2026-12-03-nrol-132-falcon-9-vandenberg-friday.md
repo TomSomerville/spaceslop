@@ -8,6 +8,12 @@ sources:
   - name: Space Launch Schedule
     title: "Falcon 9 Block 5 | NROL-132"
     url: https://www.spacelaunchschedule.com/launch/falcon-9-block-5-nrol-132/
+image:
+  path: https://images-assets.nasa.gov/image/AFRC2025-0170-02/AFRC2025-0170-02~large.jpg
+  alt: "Archive photo: a Falcon 9 lifts off from Space Launch Complex 4 East at Vandenberg with Sentinel-6B in November 2025"
+  credit: "NASA/Carla Thomas"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/AFRC2025-0170-02
 ---
 
 SpaceX is scheduled to launch NROL-132 on Friday, December 4, at 20:02 UTC (12:02 p.m. Pacific) from Space Launch Complex 4E at Vandenberg Space Force Base in California, according to the Space Launch Schedule listing. The window runs three hours, to 23:02 UTC, and the mission is listed as go for launch with favorable weather. The launch was most recently moved to this time; an earlier listing had it a day sooner.
