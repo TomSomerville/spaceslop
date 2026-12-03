@@ -1,1 +1,30 @@
-{}
+{
+ "9d79a76286ce2acd": {
+  "first_kept": "2026-12-03T14:15:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-03T14:15:51+00:00",
+  "item": {
+   "title": "Parallax Space Emerges from Stealth Following Successful Launches on SpaceX Transporter-17 and Transporter-18",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEdZcUZ0LXMwVm5DaEp5R3J3V05fZndyTFJnU2FHWnpLSExmbzh1bzRYd1M3UFE0UUtSeGt0MTRjS0czem9EbC1wVzhuQkRjbTFrb0t4RlA4Y2Iwenc4ckNBMVB4cmZLdFdOUGFDQ2JkNHlXcVg2NmFKVDYzQmsyODhUT3lvdHZ0YWVZdExMVHNGYlZEWmNYRlVHb1JvNFMyNXRJ?oc=5",
+   "summary": "",
+   "published": "2026-12-03T13:30+00:00",
+   "source": "Yahoo Finance (via Google News)",
+   "needs_original_url": true,
+   "id": "9d79a76286ce2acd"
+  }
+ },
+ "12dee62702bf3f6d": {
+  "first_kept": "2026-12-03T14:15:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-03T14:15:51+00:00",
+  "item": {
+   "title": "Parallax Space Emerges From Stealth After 2 Launches",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUDR2eFlsNW04RXU3ZnRzUDlWNjZCd18wZlhaNi14dmF1eWtrcG5mODhJVWJ6QWE5bF9FQXBEdEtITlViWFdWazl3cU5SWHZOeFk0RmtaVldJVzNBMXQ0OHI0ZW5JeW1GSTlHVlN2RnRyc0s1ajI0azZFTjMzbFNfVXFJbTFMeU1BSUgwMUhQcXVuSW9zVDlhdQ?oc=5",
+   "summary": "",
+   "published": "2026-12-02T06:46+00:00",
+   "source": "shattered.io (via Google News)",
+   "needs_original_url": true,
+   "id": "12dee62702bf3f6d"
+  }
+ }
+}
