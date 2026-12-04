@@ -1,22 +1,8 @@
 {
- "86be63d3c479e398": {
-  "first_kept": "2026-12-03T18:15:24+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-04T00:15:24+00:00",
-  "item": {
-   "title": "InspeCity Signs 17-Satellite Propulsion Deal With LETSCOM",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNEllLXlUckdMaWtOSjlsemoxVkw2THZHQzdfUWNxUmFMYmFjRFRHdUg0bnllajRaZWNKOEF6SlFnM3czZU1RMmEzRXAtcGdaUDh4QWYzdko3RXBIaDVZRDFWdC0xdFlpMDd2ZDlHTG9KelRGTGlHSEV1SnctNktTN0RucnFBb1I2S0E?oc=5",
-   "summary": "",
-   "published": "2026-12-03T11:10+00:00",
-   "source": "Wisevoter (via Google News)",
-   "needs_original_url": true,
-   "id": "86be63d3c479e398"
-  }
- },
  "725c0ac37b5ab07b": {
   "first_kept": "2026-12-03T22:15:30+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-04T00:15:24+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-04T01:15:25+00:00",
   "item": {
    "title": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
    "url": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
@@ -24,6 +10,62 @@
    "published": "2026-12-03T12:09+00:00",
    "source": "Payload",
    "id": "725c0ac37b5ab07b"
+  }
+ },
+ "4e024b71e8e83552": {
+  "first_kept": "2026-12-04T01:15:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-04T01:15:25+00:00",
+  "item": {
+   "title": "SpaceX distributes $20M to Vermilion Parish agencies",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzVjRmgzVXliZm4zeUE3YjNzUXFfbTdHdVNEaGJrTmZYV3ZzRWNYTGZ1andWS2lkWF9zanFQaERYSHAzb3B5eVVPaVJIcWxrNlQ1UnllaEs5S1ZDZDNXNF9HckdjMXNtUEh4OUoybmVtT0NWbXJjei0wdERMaE5uMjRGZUtobU3SAYwBQVVfeXFMT3pXZ3RBZTVJZmMxTWxmeHVTYl9ERF9QcW9Jd1NLZ3pzd2hPQmVaRUlyV1pKQ3R2WEJYb01VVTBBc0ctNG1mNGpZU1BGejVlMEpmT09mQURWLWdMb2RIRjdWdEZXQndxRzNVU3ZaY0Fpd1YzODRfcTBQYkNqT1RMbzY3OFh1cl8tZnkxbTk?oc=5",
+   "summary": "",
+   "published": "2026-12-04T00:20+00:00",
+   "source": "KLFY.com (via Google News)",
+   "needs_original_url": true,
+   "id": "4e024b71e8e83552"
+  }
+ },
+ "58caa0851fd884b2": {
+  "first_kept": "2026-12-04T01:15:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-04T01:15:25+00:00",
+  "item": {
+   "title": "SpaceX TeraFab breaks ground in Grimes County as construction permits advance for major project",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT0xXTnpqa3pwN2VyZmlicHY1ZHA4QllJbjVRZWtuSFpWQ0ZkV3lOMmJpV2dhaEhUYnZHT3lHM2FXdWd3RUYxdXpoaW1XVmxZYjJ3bTFDOXZxTmZ0Vi10Zjg2ck52UzI2anVfLWNMQy1zVm9Pb3IwRGM3aC1hYS05aGtsbjNrMWZiUXNfdlBOVzV0cWgyMnFIQVAxaVo1dmRvdHFPbndZVG1DUEtBX3BVZThPZjVkbURlVVJWUGFUT0J6Q0NxaFFHdElpbC1qNzhtNGZIT3hWSFh3TEhqYWpDSGFZcG5VakRRWkNwalpkZGJEbmN2UzlXZjFGZw?oc=5",
+   "summary": "",
+   "published": "2026-12-04T00:16+00:00",
+   "source": "KXXV (via Google News)",
+   "needs_original_url": true,
+   "id": "58caa0851fd884b2"
+  }
+ },
+ "3fe46b8fff3179b4": {
+  "first_kept": "2026-12-04T01:15:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-04T01:15:25+00:00",
+  "item": {
+   "title": "SpaceX distributes $20M to Vermilion Parish agencies",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUhxU0J6RjBkSkZaMXFsSGpSY041NUhGbjlIdFM2Q3ZjTWRONW1NYzBJc3FKTWRBYmNkZHZLUHh0RHJqYTBIS2JadWRzcnNwdW5zX1h4d2FCTmgxSnQya1d5T3JVTlZGejhwdjIyaDJJOGNjVWhYNjZ5U2xmWkhYeU1KcmxhV3dLME12WXA4UjY1UQ?oc=5",
+   "summary": "",
+   "published": "2026-12-04T00:13+00:00",
+   "source": "KLFY.com (via Google News)",
+   "needs_original_url": true,
+   "id": "3fe46b8fff3179b4"
+  }
+ },
+ "261958c48fe92f64": {
+  "first_kept": "2026-12-04T01:15:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-04T01:15:25+00:00",
+  "item": {
+   "title": "中國成功發射迪邇六號及十一號空間試驗器組合體",
+   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeUwtLWNzVHhaUHplLUFzbUhUNG53NVdTWjNvNF8zZ2xWSG9tY2h2bk5Ya0dtNFFqREliX0Q4WU1XUkNmc3R2X3ZMWktLVkMwQTlneDdBS1RlcWNkeXliVmJncjl2bnlCckJIYzdQa2NLZTNxRlRCdlFyX3NKS0xPNzl1V1JUTDZyT0trWllIbkdLX0ZxQ0l5R2NZVEg5cURIVE9Ud2hJbmZhblB2MG1vMDhpbGZ1bjcxV2hoVUlCQlJ5bTNfc05naDY5YW82N0lZVS1uSE1PZVVaSmdVVlp5dHhQdU1MNlhPVk1QZGFwaVIzVjBETzJsbGJ0N1lUaFpQdzE3Wl91dlhuZjAxdzlDVmFtTjlNSzJlOHZ5ZE9tT1AxMDM2SEhmSXZmU0RDQnBwZ08xZEpXa1R1SktLR2RKSktVRjdHVFVhWDB5OXp1bTZNd05kLV83VA?oc=5",
+   "summary": "",
+   "published": "2026-12-03T01:51+00:00",
+   "source": "堅料網 (via Google News)",
+   "needs_original_url": true,
+   "id": "261958c48fe92f64"
   }
  }
 }
