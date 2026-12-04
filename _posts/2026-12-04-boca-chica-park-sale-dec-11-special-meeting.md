@@ -4,6 +4,12 @@ date: 2026-12-04 00:40:00 +0000
 summary: "The Texas Parks and Wildlife Commission will brief in closed session on a possible sale of about 1,300 acres at Boca Chica State Park to SpaceX; the agency says no vote will be taken."
 category: policy
 story_key: boca-chica-state-park-spacex-sale
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive image: the plume of Starship's sixth flight test from Starbase, Boca Chica, Texas, seen from the ISS in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: The Texas Tribune
     title: "Parks commissioners to consider sale of Boca Chica Park to SpaceX"
