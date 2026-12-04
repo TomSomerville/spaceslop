@@ -1,8 +1,8 @@
 {
  "7b2942d4b4ce10d4": {
   "first_kept": "2026-12-04T19:14:19+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-04T21:14:10+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-04T22:21:20+00:00",
   "item": {
    "title": "MTG-I2 embarks on journey to Europe’s Spaceport",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUpLQV8tOW9OLXVFYUZ0WGtVV3ZqVDBwSlFqQUdBZV8taHpoVzJYengzc3hzdWZHMTRrZXU4TFNqUUk0NldncUM3WlRmUWpqcVF2QUdicHU5b19aLWxfcHJSNkQ2VUt0VlZDN3FiZzdaVjgzS0Nab1Bpd0FwVDNnX0RR?oc=5",
@@ -15,35 +15,21 @@
  },
  "da4913632a62adf1": {
   "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T21:14:10+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-04T22:21:20+00:00",
   "item": {
    "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
    "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-   "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com.",
+   "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
    "published": "2026-12-04T21:08+00:00",
-   "source": "NASASpaceflight (via SNAPI)",
+   "source": "NASASpaceflight",
    "id": "da4913632a62adf1"
-  }
- },
- "ea876bf7f0ca181a": {
-  "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T21:14:10+00:00",
-  "item": {
-   "title": "Voyager’s Griffin-1 set to mark largest commercial lunar payload, first U.S. lunar rover in decades",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjBibHd1ZHdOYTFUX1pkbGRkY2NWaUx6d2VMQTY4emppc3JqRjhaa0xHUnlEc24tWUIzYXZvZVBUMUZiQVFpc29HTHFkdTB4RTFWSnZ0ZUVTU2NyU3ZNcnRpSVhNWFNpclZOcmdMWGpPUUFzbHpYbkw2dTkxQl93Z1EwNldaV1JFZjBoVXBkRFIyVWM2V2Z1M2RGdFZaYW5vblgwSm1WbGVIbVJHMkJlX0ZQT1B2ZWJOWEtybGJJUTg3V0dpWmdsdGFWbw?oc=5",
-   "summary": "",
-   "published": "2026-12-04T20:47+00:00",
-   "source": "Aerospace America (via Google News)",
-   "needs_original_url": true,
-   "id": "ea876bf7f0ca181a"
   }
  },
  "65f64e2a5b9a7e74": {
   "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T21:14:10+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-04T22:21:20+00:00",
   "item": {
    "title": "深圳籌備兩大航天公共平台 為空天企業提供共享測試設施 羅湖規劃華南首個商業航天基建集群 兩年計劃投資逾7億元",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14eW1SOFBiWFBPaWROZ0NBQ3Y3SHY2OUstZFFDRnVyNGU0dkdYMlZKdUt4bjhmRDBvVzlOc2x1QV95Q1lqTE1xV2Izd0p1cnBZaHhGdU1waDJlVHEwVW9Ia21UbTlia0IzWXAzU3FNblp4bzBHa3Fr?oc=5",
@@ -52,62 +38,6 @@
    "source": "香港文匯報 (via Google News)",
    "needs_original_url": true,
    "id": "65f64e2a5b9a7e74"
-  }
- },
- "9e82b733455cf558": {
-  "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T21:14:10+00:00",
-  "item": {
-   "title": "Startup respaldada por Peter Thiel evalúa instalar una fábrica de centros de datos flotantes para IA en Magallanes",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDhMam9jNXZsNjlwVGZoSDAyV0o0Q3RaSmRCdUpWdDhTWDNkM0hjYmdtUGNvTmV1bjBrbUxrYXlnWXJuOFVMZkdKdzdPRUkxejIxbTJQNUdHZS0xVVJZMWNZYzJqRjllMU1nTVlRUmx3QmtPSTZYQ1RPZVVsZmtEZjMyVlZTRFd1UzI5Z09PekppQWlkUllPd0hrS1ZCOFVIZUc0TTV6Q19wUG5UNGcwS1FSUmFxRjhsZjBNbQ?oc=5",
-   "summary": "",
-   "published": "2026-12-04T19:36+00:00",
-   "source": "Diario Financiero (via Google News)",
-   "needs_original_url": true,
-   "id": "9e82b733455cf558"
-  }
- },
- "e8cd202f88ab1f19": {
-  "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T21:14:10+00:00",
-  "item": {
-   "title": "Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1Z5b3UzUWptSWJXNVlLSzVfR2JuYTBsSlg3MEY1WHM0ZHNCZnZpWk13SVc2X0F2MU1GQnRCYjFIOXNaU3owNEtYY3NiU0VEeTgxMjFEeWRkUEpQRXlZZU83cVhmSzJiM3NIRExxVk0tZ29kNGR2RzlQMzRuQUJVcmZXVW4tVkhpRFF6c1NtQmphb3ZlaHZV?oc=5",
-   "summary": "",
-   "published": "2026-12-04T19:00+00:00",
-   "source": "Yahoo Finance (via Google News)",
-   "needs_original_url": true,
-   "id": "e8cd202f88ab1f19"
-  }
- },
- "dad2390877936461": {
-  "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T21:14:10+00:00",
-  "item": {
-   "title": "Flex/Axiom Spin-Off: Form 10/A Reveals a Contingency Plan in Case the $2bn Preferred Is Late",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcW8yNGVmZVZBdFVTa1BNd01sYWFVd1JndWlZNVBkay1BYVNCdUJqMlNDdjhyWTNfYlB1QW85VjJwLWNTVlZ1Z3JiaVo2emhoM2NIMFUxbnp5akgybEVOVDJVNzNQSjA4VG9pTU9QT1l0UEhTMUNKMHhDMVN5NUtJT2QyUUlfQVBTazQ2VzZUVURaQ0tRTDVKcGQtZVVxbkswUEJzYlZpekNydHdPeHZucmNIMk10aERRU3puZnlnN1J2WGZP?oc=5",
-   "summary": "",
-   "published": "2026-12-04T05:14+00:00",
-   "source": "Smartkarma (via Google News)",
-   "needs_original_url": true,
-   "id": "dad2390877936461"
-  }
- },
- "35143d8ff3913ab1": {
-  "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T21:14:10+00:00",
-  "item": {
-   "title": "Boeing Expands Satellite Production with Millennium Space Systems",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRF9OaUE1VDMweHNoZXRfd2NJR3NOVk12RmpHclZ0Z0RZdjFGVlJGZzR4bk56aEV1TVYyNXBIMDdaZXg5SUtsS2g5c1BSWFVpenVrbk5ybC01SWtQVHQwcDhHa0g0OEdmeXlSeA?oc=5",
-   "summary": "",
-   "published": "2026-12-03T10:45+00:00",
-   "source": "https://safariindia.com/ (via Google News)",
-   "needs_original_url": true,
-   "id": "35143d8ff3913ab1"
   }
  }
 }
