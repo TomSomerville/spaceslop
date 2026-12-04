@@ -1,8 +1,8 @@
 {
  "f76d65bfa5c01234": {
   "first_kept": "2026-12-04T06:15:27+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-04T09:14:47+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-04T10:15:38+00:00",
   "item": {
    "title": "Development of \"80-Ton-Class Methane Engine\" for Lunar Lander Picks Up Pace... Preliminary Design Review on Dec. 7-8",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FYXdGcGJ0b2tqSW5uWmNDT29LckdqaWtfOHNNS2lUSlNsaUxZeGJnR3pRRkE4M3pBeEM1elRRaGlUNDEwb3ZZRm5kRWc2N2tSV1pvYXM3TUdyU0liMXFTckhRa1Y?oc=5",
@@ -11,20 +11,6 @@
    "source": "아시아경제 (via Google News)",
    "needs_original_url": true,
    "id": "f76d65bfa5c01234"
-  }
- },
- "270718cda05f57b0": {
-  "first_kept": "2026-12-04T09:14:47+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T09:14:47+00:00",
-  "item": {
-   "title": "“5300만원짜리 260만원에 팝니다” 달 탐사 바퀴가 중고장터에 나온 까닭",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YQi1JN0RNTFYtQU1HdkJxd0hsM2JzLVJGbnJnSjdFOWhVTFNRMmpwYTlFYWxpN2dYZ2hOVEdpSWRvZnVJU2gxX0lxenFNaGxa?oc=5",
-   "summary": "",
-   "published": "2026-12-04T09:06+00:00",
-   "source": "문화일보 (via Google News)",
-   "needs_original_url": true,
-   "id": "270718cda05f57b0"
   }
  }
 }
