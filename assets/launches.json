@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T12:14:59+00:00",
+ "updated": "2026-12-04T13:14:03+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | CHORUS",
    "net": "2026-12-04T12:55:00Z",
-   "status": "Go for Launch",
+   "status": "Launch in Flight",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA"
   },
   {
    "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-04T20:02:00Z",
+   "net": "2026-12-04T20:17:56Z",
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
