@@ -1,22 +1,8 @@
 {
- "7b2942d4b4ce10d4": {
-  "first_kept": "2026-12-04T19:14:19+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-04T22:21:20+00:00",
-  "item": {
-   "title": "MTG-I2 embarks on journey to Europe’s Spaceport",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUpLQV8tOW9OLXVFYUZ0WGtVV3ZqVDBwSlFqQUdBZV8taHpoVzJYengzc3hzdWZHMTRrZXU4TFNqUUk0NldncUM3WlRmUWpqcVF2QUdicHU5b19aLWxfcHJSNkQ2VUt0VlZDN3FiZzdaVjgzS0Nab1Bpd0FwVDNnX0RR?oc=5",
-   "summary": "",
-   "published": "2026-12-04T13:49+00:00",
-   "source": "ESA (via Google News)",
-   "needs_original_url": true,
-   "id": "7b2942d4b4ce10d4"
-  }
- },
  "da4913632a62adf1": {
   "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-04T22:21:20+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-04T23:44:40+00:00",
   "item": {
    "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
    "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
@@ -28,8 +14,8 @@
  },
  "65f64e2a5b9a7e74": {
   "first_kept": "2026-12-04T21:14:10+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-04T22:21:20+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-04T23:44:40+00:00",
   "item": {
    "title": "深圳籌備兩大航天公共平台 為空天企業提供共享測試設施 羅湖規劃華南首個商業航天基建集群 兩年計劃投資逾7億元",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14eW1SOFBiWFBPaWROZ0NBQ3Y3SHY2OUstZFFDRnVyNGU0dkdYMlZKdUt4bjhmRDBvVzlOc2x1QV95Q1lqTE1xV2Izd0p1cnBZaHhGdU1waDJlVHEwVW9Ia21UbTlia0IzWXAzU3FNblp4bzBHa3Fr?oc=5",
@@ -38,6 +24,34 @@
    "source": "香港文匯報 (via Google News)",
    "needs_original_url": true,
    "id": "65f64e2a5b9a7e74"
+  }
+ },
+ "e2b70bfdbb8f53b3": {
+  "first_kept": "2026-12-04T23:44:40+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-04T23:44:40+00:00",
+  "item": {
+   "title": "Florida Picks Lonestar for Orbital Data Storage",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWW5xMjZVT1Ayekk2VWo0RU52TWNWY3VEMEtmdHFKV05FRjFJbThySWhzUzQyMFQtRzE3RlZPYlVFSnVCMnJGdWFoZUZNbEhQR1JJMk1Vdl9HMVlfdmZKX2NyVFFCRHJsN2VXd2RMWTB3amxockgyR2YxOGJRTFJOVkw0NWZKTHF0WC16V1VzWkhoVjVR?oc=5",
+   "summary": "",
+   "published": "2026-12-04T22:54+00:00",
+   "source": "Wisevoter (via Google News)",
+   "needs_original_url": true,
+   "id": "e2b70bfdbb8f53b3"
+  }
+ },
+ "9dfae806c469419b": {
+  "first_kept": "2026-12-04T23:44:40+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-04T23:44:40+00:00",
+  "item": {
+   "title": "Earth's Ores Beat Most Asteroids, a New Space Mining Report Finds",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEdPc1o5a1oxU3FTbWZMTmhPWjFfNWNEVkg2UjN0Y1YwVVktYkZGMkU4Zl91WVU0dV9Dc2tvbk94eGg5SnBSYTMtZ0E3eDNwc2F2M1V4RmlNOTl2ZTRnejc0TlFydUJFVkFnWDRERHZ0dXV1Tk02ak5uM1hmQXQ5aVFaQlY3c2NkNzdRU1hLWkpQenV6M1BBY1ZLdEQyUDlpUUlFU3VScHE5RjR1dXdGb2NB0gGyAUFVX3lxTFBQR09zWjlrWjFTcVNtZkxOaE9aMV81Y0RWSDZSM3RjVjBVWS1iRkYyRThmX3VZVTR1X0Nza29uT3h4aDlKcFJhMy1nQTd4M3BzYXYzVXhGaU05OXZlNGd6NzROUXJ1QkVWQWdYNEREdnR1dXVOTTZqTm4zWGZBdDlpUVpCVjdzY2Q3N1FTWEtaSlB6dXozUEFjVkt0RDJQOWlRSUVTdVJwcTlGNHV1d0ZvY0E?oc=5",
+   "summary": "",
+   "published": "2026-12-04T21:00+00:00",
+   "source": "Crude Oil Prices Today | OilPrice.com (via Google News)",
+   "needs_original_url": true,
+   "id": "9dfae806c469419b"
   }
  }
 }
