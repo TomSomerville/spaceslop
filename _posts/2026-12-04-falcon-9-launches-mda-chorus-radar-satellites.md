@@ -4,6 +4,12 @@ date: 2026-12-04 14:40:00 +0000
 summary: "A Falcon 9 lifted off from Cape Canaveral on Dec. 4 with four radar satellites, two each for MDA and ICEYE, plus an unexplained rideshare spacecraft; the booster landed back at the Cape."
 category: launch
 story_key: mda-chorus-falcon-9
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409240009/NHQ202409240009~large.jpg
+  alt: "Archive photo of a Falcon 9 on the pad at Space Launch Complex 40, Cape Canaveral, ahead of the 2024 Crew-9 launch"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409240009
 sources:
   - name: Space.com
     title: "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)"
