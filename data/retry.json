@@ -1,36 +1,8 @@
 {
- "2d84fda25a220c75": {
-  "first_kept": "2026-12-04T02:21:11+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "ESA to propose redirecting exploration funds for human spaceflight and lunar missions",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUi03UEJJNUNnNndIT1FvUFR1U3FXN2tBaDBSMG1Od0NUeUtKOG1RR0J6cTVhVk94UUtldm1GWHIwVFV6RURiRzFvRy1YWXNIS0RHV3BnZmhwUDFYTnNveWJrUE1DQkJ0UzVmcUtwNlpqcWR0YUNoemFicl9va0o3MjJlWmNuSzA4TUZkYmRlcHV1anVhTzNBOURLRnhpQmRzZ3k5U044WEdBY050?oc=5",
-   "summary": "",
-   "published": "2026-12-04T01:48+00:00",
-   "source": "SpaceNews (via Google News)",
-   "needs_original_url": true,
-   "id": "2d84fda25a220c75"
-  }
- },
- "91e67cd508117049": {
-  "first_kept": "2026-12-04T02:21:11+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "Portal Space Tests Ammonia-Based Thrusters On Road To Refueling",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXZKdU9fLW1NWC16bF9WaXlNTlIybVRyN2VoR0hOYlhwWVdxRnZ3Ykp0bTV1R3FDU2ZNdkpBNlFFZ19iejktN3NBQ3ZLdE1lNzRSdFZ3YUVvSUdiRVlBNDNDSDkwTm94THJ5eWhBcVJ4dXV2aGhGMldvSFFVdjlINW5iSjRqb2hqa2RyNVNXNkxnOHVNMV9iQm1jRkxkbmRWcnZiLTBXWTBBTU93RlJRdlUtd3ltZw?oc=5",
-   "summary": "",
-   "published": "2026-12-03T18:15+00:00",
-   "source": "Aviation Week (via Google News)",
-   "needs_original_url": true,
-   "id": "91e67cd508117049"
-  }
- },
  "f76d65bfa5c01234": {
   "first_kept": "2026-12-04T06:15:27+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-04T08:15:00+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-04T09:14:47+00:00",
   "item": {
    "title": "Development of \"80-Ton-Class Methane Engine\" for Lunar Lander Picks Up Pace... Preliminary Design Review on Dec. 7-8",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FYXdGcGJ0b2tqSW5uWmNDT29LckdqaWtfOHNNS2lUSlNsaUxZeGJnR3pRRkE4M3pBeEM1elRRaGlUNDEwb3ZZRm5kRWc2N2tSV1pvYXM3TUdyU0liMXFTckhRa1Y?oc=5",
@@ -41,115 +13,18 @@
    "id": "f76d65bfa5c01234"
   }
  },
- "27a030a0243eb743": {
-  "first_kept": "2026-12-04T07:15:47+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "SpaceX Starship Flight 16: Mega rocket could launch again on December 16, just 33 days from Flight 15",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjhWWmlUX1lGSmljbkxpaktqQzlNUTlPM1V1ZnBEdnBGYnFMT2pUQlpDaUNlbTg3OGZ6b0g5YjROem9ZYjFpR3dST3BsRVNyQy1iajhoMmZVWFFzT1pEZTg2VkExYnJZajBTNThYcnR5bnBpdVo3MXpGNFZlMHM2ZnI3OGhwaDFjRVF0aVlhcnZxR3VRc3l5b1RZVE1EQUVzck94SXRQeGJCVy1BVlVVUHpib2E?oc=5",
-   "summary": "",
-   "published": "2026-12-04T06:27+00:00",
-   "source": "Starlust.org (via Google News)",
-   "needs_original_url": true,
-   "id": "27a030a0243eb743"
-  }
- },
- "40375979fb7d4778": {
-  "first_kept": "2026-12-04T08:15:00+00:00",
+ "270718cda05f57b0": {
+  "first_kept": "2026-12-04T09:14:47+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-04T08:15:00+00:00",
+  "last_tried": "2026-12-04T09:14:47+00:00",
   "item": {
-   "title": "Dr Jitendra Singh lauds ISRO operationalising NVS-03; NavIC regains position",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDhNTDhEVl9RQ2puUEtqbXRlU3NIc01xUlJ4NlptTnJjUndXNklMUTQ4djZINi0wRWJWQ1dqZ19zZGlLMExjXzByZXRnR05KajRQdHZLcTYzOHZpTm1VVF96Z2c3VTlQVmJMLU9DOUwxcFVSYk02dlprQUdTal9KbS0xVmdnQTVLNDRNMTlzRUUxTHdYSWEweTJqbnhPeWpYb1NtQ2lPTkt0Rmt1YW5qOA?oc=5",
+   "title": "“5300만원짜리 260만원에 팝니다” 달 탐사 바퀴가 중고장터에 나온 까닭",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YQi1JN0RNTFYtQU1HdkJxd0hsM2JzLVJGbnJnSjdFOWhVTFNRMmpwYTlFYWxpN2dYZ2hOVEdpSWRvZnVJU2gxX0lxenFNaGxa?oc=5",
    "summary": "",
-   "published": "2026-12-04T08:02+00:00",
-   "source": "IANS LIVE (via Google News)",
+   "published": "2026-12-04T09:06+00:00",
+   "source": "문화일보 (via Google News)",
    "needs_original_url": true,
-   "id": "40375979fb7d4778"
-  }
- },
- "1e7698d62e08c1d3": {
-  "first_kept": "2026-12-04T08:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "Synspective, Ubotica and Phantom Space Plan Orbital AI Demonstration for SAR Intelligence",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0ozWV9OVG1zUkx3TWhRZUpUZmpONFVKeHFqSTNBdGZHSElmOUpVQXV0YkFUWUh5ajE2OFdsUnozTkU0aDRSb0dKV3g3d2RMTTlHbUdtZVNwQnZVVWNEWGg0N2tkem9uU0FDT2hUR1BlZXpPaUNTU2hJeHROOHE2V2RUdTltbzdWSmsyYW50T2ZrMDk1ckx5bFhVNV9FWWpkajBJeDFsX0tqb3YzZ0lXc0VwTnFVSFJfT3FXZGNqdUM?oc=5",
-   "summary": "",
-   "published": "2026-12-04T07:33+00:00",
-   "source": "SpaceWatch.GLOBAL (via Google News)",
-   "needs_original_url": true,
-   "id": "1e7698d62e08c1d3"
-  }
- },
- "30d1b77e1e17fc08": {
-  "first_kept": "2026-12-04T08:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSW93MVpiamlmWS1qay00U0lnT09XS1N5UVQtUDVLakRRZEhxdUlfWTR2bHI1U2EtWEVQYUFwak5GTGd3VTBBN0NoOGNNQXJqZmNOU2ZOS0JOOGxScWNPandUUjJnNE9KSVc2S0RqdFRtalRNczVuWkJJcW0yVXlaZ0RZN2lmbDNid0ZNNDJxMGFaNDAwcVZIektwX01DLUg0QlRmREZWRHBkWlZIdy1ucnJ5U2ZUek5WSVdiWElSWFdYNDZZOU0zTDc0Z3hHeE9yZFRMS2taLUJsaXh1R3BtWHREMGVzZUnSAe4BQVVfeXFMTTFSQ1hIV0dVVGxFbEsyaWRtc2lFeWtkR1RHSTdwTFN2d2lDNVRpcGl1OXR4c1FZNnZZOGl3S0RvcGpLVEZJbklLbDN5NXFnbGl4cXJEYlZ6Ui1aX1lZMzY1YzhWVFFBbGxKVnBoMTNwRm5YODloSTNfcHJOV2JQWGwxMDZncGZDQVFYNzlOYTh4eTdueVNxMkwxSllNQ0VWcm1wME16QUZMMUZzLUVqc3phR3lwTEgtVHY1UE1hWU5NamxUbm1IaS1fX012ZzVaUVBDS3dyY3AxTjVqaURFTjQ5VXp5ZUVpN1U2Szd5Zw?oc=5",
-   "summary": "",
-   "published": "2026-12-04T07:13+00:00",
-   "source": "The Hindu (via Google News)",
-   "needs_original_url": true,
-   "id": "30d1b77e1e17fc08"
-  }
- },
- "7dc4f866c5bbe345": {
-  "first_kept": "2026-12-04T08:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "Synspective, Ubotica and Phantom Space Plan Orbital AI Demonstration for SAR Intelligence",
-   "url": "https://spacewatch.global/2026/12/synspective-ubotica-and-phantom-space-plan-orbital-ai-demonstration-for-sar-intelligence/",
-   "summary": "Synspective, Ubotica and Phantom Space have signed a letter of intent to demonstrate a distributed orbital computing system that uses AI to analyze synthetic aperture radar imagery in space.",
-   "published": "2026-12-04T07:00+00:00",
-   "source": "SpaceWatch.Global",
-   "id": "7dc4f866c5bbe345"
-  }
- },
- "6634f228a82ceeac": {
-  "first_kept": "2026-12-04T08:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "NavIC Is Back: India's Homegrown GPS Regains Standalone Positioning With NVS-03",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUhLbl95ZGtZUmU0TWg1T3duM2JvTXg5RnlXTENjR21DQW5KVlAtQWVxa2s3QkYwZjM4UzFMVTFmX0V1OXMwdnlMQ0thaXVqRkh5cGtDM1RuU2pGNTlIandUNEp4REJEZkZTVlFHc1VWMjNac2txeTJuS2FKa3psUkpfUnhWQ19jRkRyZEhtc3o5S2RQN1hhV0NJZ1hrd3hqYXZLZzF5Y0VXNnlFYWVYVHNqRVZpYlk?oc=5",
-   "summary": "",
-   "published": "2026-12-04T07:00+00:00",
-   "source": "Business Upturn (via Google News)",
-   "needs_original_url": true,
-   "id": "6634f228a82ceeac"
-  }
- },
- "9703480e1d10f460": {
-  "first_kept": "2026-12-04T08:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "ISRO Brings NVS-03 Navigation Satellite Into Service",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OcnpFcHVuUFo2MFJmTmQ0dmlPNmpnRm9SQ3d5Nk5tWGZ1SVlMSW9sSzVBd011WFhodWNXOU9URUZtcEZWT0gxZml5MkR4RnVscVBnakZQWUl1cnQ1ZGJJWWoxV3pEaXVYUVo3MHd6MmZOeGxKZ2p1UXFR?oc=5",
-   "summary": "",
-   "published": "2026-12-04T05:23+00:00",
-   "source": "Urban Acres (via Google News)",
-   "needs_original_url": true,
-   "id": "9703480e1d10f460"
-  }
- },
- "b0b1beabb72bd81f": {
-  "first_kept": "2026-12-04T08:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-04T08:15:00+00:00",
-  "item": {
-   "title": "NASA set to dock human landing system for Artemis III",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGZ0cy1tNVVLaXRGT2prSkpkdnBnTXozekhrQTdFZzRQZUphdmFyMmJLMnNRQXlKMlBwRUsxajNJZzV4RE9jeGwxZWNIRVBwdGViNVJYUlRuUnVHa3Z3czdkbUNvZlpZYjBUd1ZoNTctRS16RXFTOFdjUjV1Y0pGcFNVcjFpblZoZDlLTWJzdUdabzFNVms1MFM4N3Y?oc=5",
-   "summary": "",
-   "published": "2026-12-03T14:17+00:00",
-   "source": "alabamas42.com (via Google News)",
-   "needs_original_url": true,
-   "id": "b0b1beabb72bd81f"
+   "id": "270718cda05f57b0"
   }
  }
 }
