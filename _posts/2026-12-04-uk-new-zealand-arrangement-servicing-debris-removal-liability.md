@@ -4,6 +4,12 @@ date: 2026-12-04 11:40:00 +0000
 summary: "A non-binding UK–New Zealand arrangement sets out how the two states would share liability, authorisations and information on joint servicing and debris-removal missions."
 category: policy
 story_key: uk-nz-iosadr-arrangement-summary
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/a/a1/Debris-GEO1280.jpg
+  alt: "NASA computer-generated plot of tracked objects in Earth orbit, most of them debris"
+  credit: "NASA image / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Debris-GEO1280.jpg
 sources:
   - name: UK Space Agency (GOV.UK)
     title: "High-level summary of the Arrangement between New Zealand and the United Kingdom to enable in-orbit servicing and active debris removal operations"
