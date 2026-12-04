@@ -1,8 +1,8 @@
 {
  "f76d65bfa5c01234": {
   "first_kept": "2026-12-04T06:15:27+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-04T10:15:38+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-04T11:15:03+00:00",
   "item": {
    "title": "Development of \"80-Ton-Class Methane Engine\" for Lunar Lander Picks Up Pace... Preliminary Design Review on Dec. 7-8",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FYXdGcGJ0b2tqSW5uWmNDT29LckdqaWtfOHNNS2lUSlNsaUxZeGJnR3pRRkE4M3pBeEM1elRRaGlUNDEwb3ZZRm5kRWc2N2tSV1pvYXM3TUdyU0liMXFTckhRa1Y?oc=5",
@@ -11,6 +11,20 @@
    "source": "아시아경제 (via Google News)",
    "needs_original_url": true,
    "id": "f76d65bfa5c01234"
+  }
+ },
+ "8f43d7bc4c66d9d8": {
+  "first_kept": "2026-12-04T11:15:03+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-04T11:15:03+00:00",
+  "item": {
+   "title": "Mumbai-based spacetech startup InspeCity Space Laboratories has secured its first international commercial contract to supply 17 satellite propulsion systems to Taiwan's LETSCOM International Ltd. While GITA-s catered to smaller spacecraft, GITA-m feature",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CSy1UWjM0OGNqTFBMMU54UTNESndOdlVGNkdWdWh3MUFLdkFTaFVkT1BScE1nVDM1ODhuNFI4VDNBZmZlZUYyNHVFZGZKWHlHZnc?oc=5",
+   "summary": "",
+   "published": "2026-12-04T10:48+00:00",
+   "source": "Instagram (via Google News)",
+   "needs_original_url": true,
+   "id": "8f43d7bc4c66d9d8"
   }
  }
 }
