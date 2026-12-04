@@ -55,15 +55,39 @@ that carry Starlink satellites.
    `商业航天 融资`, `우주 스타트업 투자`, `start-up spatiale lève`, `Raumfahrt Startup Finanzierung`,
    `startup espacial ronda`). Every new space startup story found this way that isn't on the
    site is a candidate; write it, translating foreign-language sources into English.
-4. Group candidates that are about the same event into one story. Drop everything out of
-   scope. Order what's left by newsworthiness (this sets the writing order, not a limit):
+4. Group candidates that are about the **same event** into one story (several outlets
+   reporting the same launch, deal or test). Never merge different events into one article,
+   even if they involve the same company or arrive together: "Musk shares pledge" and
+   "SpaceX spectrum deal" are two articles, not one roundup. Drop everything out of
+   scope.
+   **Triage every candidate in writing.** Before writing anything, append one line per
+   candidate to `data/triage.jsonl`:
+   `{"run": "<UTC time>", "id": "<id>", "title": "<title>", "decision": "write|duplicate|covered|out-of-scope|retry", "reason": "<short reason>", "post": "<post filename or empty>"}`.
+   `covered` is only allowed when an existing post is about the **same specific event**
+   (name it in `post`); a post about the same company, programme or vehicle on a different
+   event does not count. **When in doubt, decide `write`.** In scope by default: station
+   construction and hardware installs (new arrays, modules, docking adapters), design
+   reviews and test milestones, budgets and appropriations, regulation and international
+   space policy (sanctions, UN reporting, EU Space Act), partnerships, contracts of any
+   size, funding, product launches, new companies, data/market reports from industry
+   bodies, executive changes, and launches. Out of scope stays as listed under Beat
+   (astronomy, skywatching, planetary science results, entertainment, stock-price
+   commentary, routine Starlink). Order what's left by newsworthiness (this sets the writing order, not a limit):
    - real events (a launch happened, a contract was signed, a test fired, a failure)
      beat previews, opinion and recaps
    - several outlets covering it is a strong signal
    - big players and firsts rank higher
    - a story already on the site only gets a new article if there is real new
      information (then say what changed and link the earlier article)
-5. **There is no story limit. If a story fits the beat above, publish it.** Do not hold
+5. **There is no story limit. If a story fits the beat above, publish it.** Every
+   candidate triaged `write` must be published this run or put on the retry list.
+   **Use parallel writers for big batches.** If more than 3 stories are `write`, hand
+   them to subagents (the Agent tool), about 2 stories per subagent, all started at
+   once. Give each subagent the candidate data, the article format and rules below, and
+   the instruction to write the file to `_posts/` and not to commit; then you commit,
+   pull, and push each finished file as in step 7. This keeps big runs from running out
+   of time.
+    Do not hold
    stories back or cap the number per run. The ranking in step 4 only sets the order you
    write them in (priority companies first); it is not a cut-off. Stations, Moon and Mars
    base building, and rovers are core beat. The only reasons to skip a candidate are: it
@@ -120,7 +144,7 @@ that carry Starlink satellites.
    often the routine runs must not change how many stories get published: an hourly run
    writes every story from its hour, just as four 15-minute runs would.
 9. Push the seen list, newsroom tracking and launch board:
-   `git add data/seen.json data/retry.json data/newsroom_seen.json assets/launches.json`, `git commit -m "Newsroom: mark seen"`,
+   `git add data/seen.json data/retry.json data/triage.jsonl data/newsroom_seen.json assets/launches.json`, `git commit -m "Newsroom: mark seen"`,
    then pull with rebase and push as in step 7. If `data/seen.json` or `data/retry.json`
    conflicts, keep the union of both versions' keys (for `retry.json`, drop any key that
    is also in `seen.json`).
@@ -130,7 +154,7 @@ that carry Starlink satellites.
     front matter. Commit and push after each one (`"Newsroom: add image to <slug>"`), as in
     step 7. If no suitable image exists for a post, leave it; it shows generated cover art.
 
-Only ever change files in `_posts/`, `assets/img/`, `assets/launches.json`, `data/seen.json`, `data/retry.json` and `data/newsroom_seen.json`. Never edit layouts, config,
+Only ever change files in `_posts/`, `assets/img/`, `assets/launches.json`, `data/seen.json`, `data/retry.json`, `data/triage.jsonl` and `data/newsroom_seen.json`. Never edit layouts, config,
 scripts or these instructions.
 
 ## Article format
