@@ -1009,3 +1009,10 @@
 {"run": "2026-12-05T22:40Z", "id": "05bbd436346736dd", "title": "Quantum Space Exec. Chair Kam Ghaffarian + CEO Jim Bridensteine Deliver Remarks", "decision": "out-of-scope", "reason": "stock commentary / not space / old", "post": ""}
 {"run": "2026-12-05T22:40Z", "id": "9c3bb22930ed822e", "title": "Rocket Lab Corp. Company & People | RKLB.USD", "decision": "out-of-scope", "reason": "stock commentary / not space / old", "post": ""}
 {"run": "2026-12-05T22:40Z", "id": "5199093382bf5f19", "title": "L3Harris, NSWC Indian Head expand deal to Tomahawk warhead", "decision": "out-of-scope", "reason": "stock commentary / not space / old", "post": ""}
+{"run": "2026-12-05T22:50Z", "id": "9bac476a90121346", "title": "Bitcoin", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-05T22:50Z", "id": "eee705987537032d", "title": "Arirang 6 schedule", "decision": "covered", "reason": "earlier Arirang-6 post; no readable new info", "post": "2026-12-05-arirang-6-platino-1-thermal-vacuum-test.md"}
+{"run": "2026-12-05T22:50Z", "id": "9f603901022f5e8c", "title": "Artemis II Orion antennas", "decision": "out-of-scope", "reason": "old recap", "post": ""}
+{"run": "2026-12-05T22:50Z", "id": "822fc7054b400ba8", "title": "MDA CHORUS", "decision": "covered", "reason": "already published", "post": "2026-12-04-falcon-9-launches-mda-chorus-radar-satellites.md"}
+{"run": "2026-12-05T22:50Z", "id": "4eaa2817ab5b8b3a", "title": "Korean lunar rover AI", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-05T22:50Z", "id": "ffe1718639c48b59", "title": "ASTS stock", "decision": "out-of-scope", "reason": "stock page", "post": ""}
+{"run": "2026-12-05T22:50Z", "id": "3a6d953249a4bd67", "title": "Core AI Sapir Space advisor", "decision": "retry", "reason": "source unreadable", "post": ""}
