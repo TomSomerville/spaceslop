@@ -81,3 +81,16 @@
 {"run": "2026-12-05T01:00Z", "id": "32d7961dfe0cecbe", "title": "India\u2019s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted", "decision": "write", "reason": "in scope", "post": "2026-12-05-nvs-03-operational-navic-pnt-restored.md"}
 {"run": "2026-12-05T01:00Z", "id": "1c79863191c3557d", "title": "MDA Seeks Commercial Satellite Payload Partners", "decision": "write", "reason": "in scope", "post": "2026-12-05-mda-rfi-commercial-satellites-host-missile-defense-payloads.md"}
 {"run": "2026-12-05T01:00Z", "id": "a1ce4b889d4a5692", "title": "Cimarron Selects AdaCore\u2019s SPARK Pro for AURORA Resilient Space Middleware", "decision": "write", "reason": "in scope", "post": "2026-12-05-cimarron-adacore-spark-aurora-space-middleware.md"}
+{"run": "2026-12-05T01:17Z", "id": "962dfc1a5484f9a9", "title": "New Glenn second stage hotfire", "decision": "retry", "reason": "blueorigin.com 429, no readable source", "post": ""}
+{"run": "2026-12-05T01:17Z", "id": "47034963d8c76b50", "title": "MTG-I2 ready for launch", "decision": "out-of-scope", "reason": "Aug 2026 clip, stale", "post": ""}
+{"run": "2026-12-05T01:17Z", "id": "a4ec7054ff081148", "title": "32 European satellites", "decision": "covered", "reason": "OneWeb renewal", "post": "2026-12-03-eutelsat-oneweb-first-32-renewal-satellites-falcon-9.md"}
+{"run": "2026-12-05T01:17Z", "id": "859a7bbd95a3aeab", "title": "Astrobase $75M", "decision": "covered", "reason": "already posted", "post": "2026-11-30-astrobase-75m-series-a-reusable-rocket-india.md"}
+{"run": "2026-12-05T01:17Z", "id": "b9ed5b06db9dbbc9", "title": "Italy conditions Iceye Avio", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-05T01:17Z", "id": "42af412595397a3d", "title": "Astranis advisory board", "decision": "write", "reason": "", "post": "2026-12-05-astranis-adds-isakowitz-mashiko-advisory-board.md"}
+{"run": "2026-12-05T01:17Z", "id": "7dc4f866c5bbe345", "title": "Synspective Ubotica Phantom", "decision": "write", "reason": "", "post": "2026-12-05-synspective-ubotica-phantom-orbital-ai-demo.md"}
+{"run": "2026-12-05T01:17Z", "id": "dd3bd4b5a0e7e4db", "title": "Space in Africa data hub", "decision": "write", "reason": "", "post": "2026-12-05-space-in-africa-data-hub-relaunch.md"}
+{"run": "2026-12-05T01:17Z", "id": "48a5c94111342243", "title": "Texas Space Academy", "decision": "write", "reason": "", "post": "2026-12-05-texas-houston-us-space-academy-proposal.md"}
+{"run": "2026-12-05T01:17Z", "id": "f19ce3e9813523f0", "title": "Australia-US framework", "decision": "write", "reason": "", "post": "2026-12-05-australia-us-space-framework-agreement-in-force.md"}
+{"run": "2026-12-05T01:17Z", "id": "526f0f732a90d667", "title": "Omspace Gujarat", "decision": "write", "reason": "", "post": "2026-12-05-omspace-gujarat-1634-crore-giga-factory-mou.md"}
+{"run": "2026-12-05T01:17Z", "id": "d0efa5388be79878", "title": "Menon marathon", "decision": "write", "reason": "", "post": "2026-12-05-menon-marathon-space-station-treadmill.md"}
+{"run": "2026-12-05T01:17Z", "id": "725c0ac37b5ab07b", "title": "Senate FY27 Space Force budget (Payload)", "decision": "retry", "reason": "paywalled", "post": ""}

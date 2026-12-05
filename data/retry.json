@@ -1,8 +1,8 @@
 {
  "962dfc1a5484f9a9": {
   "first_kept": "2026-12-05T00:17:04+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-05T00:17:04+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-05T01:17:34+00:00",
   "item": {
    "title": "New Glenn’s Second Stage Completes First Hotfire at Stennis",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSEFzaUlMd2dVd0VjZkJIWmxiWHNJVzJFdWN0UHZWczhkY1RBNzluSGpkWWNscmRsY2V0VERFeERhcy1OUEtPeklXWGJ1VERrLUZKY2xZQzB5V1RwQVNJN3JJMm5wUXA0WWZsM2NHc1ZHX1YtOWtMNTBfNExpSkp3TVI1TWZrM2d2UjJ2bGlCMEFxRHM?oc=5",
@@ -13,36 +13,10 @@
    "id": "962dfc1a5484f9a9"
   }
  },
- "dd3bd4b5a0e7e4db": {
-  "first_kept": "2026-12-05T00:17:04+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-05T00:17:04+00:00",
-  "item": {
-   "title": "Space in Africa Relaunches Data Hub to Centralize Intelligence on African Space Industry",
-   "url": "https://spacewatch.global/2026/12/space-in-africa-relaunches-data-hub-to-centralize-intelligence-on-african-space-industry/",
-   "summary": "Space in Africa has relaunched its Data Hub, a redesigned industry intelligence platform that brings together information on national space programs, satellite missions, commercial activities and investment across African markets.",
-   "published": "2026-12-04T07:00+00:00",
-   "source": "SpaceWatch.Global",
-   "id": "dd3bd4b5a0e7e4db"
-  }
- },
- "7dc4f866c5bbe345": {
-  "first_kept": "2026-12-05T00:17:04+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-05T00:17:04+00:00",
-  "item": {
-   "title": "Synspective, Ubotica and Phantom Space Plan Orbital AI Demonstration for SAR Intelligence",
-   "url": "https://spacewatch.global/2026/12/synspective-ubotica-and-phantom-space-plan-orbital-ai-demonstration-for-sar-intelligence/",
-   "summary": "Synspective, Ubotica and Phantom Space have signed a letter of intent to demonstrate a distributed orbital computing system that uses AI to analyze synthetic aperture radar imagery in space.",
-   "published": "2026-12-04T07:00+00:00",
-   "source": "SpaceWatch.Global",
-   "id": "7dc4f866c5bbe345"
-  }
- },
  "725c0ac37b5ab07b": {
   "first_kept": "2026-12-05T00:17:04+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-05T00:17:04+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-05T01:17:34+00:00",
   "item": {
    "title": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
    "url": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
@@ -50,6 +24,20 @@
    "published": "2026-12-03T12:09+00:00",
    "source": "Payload",
    "id": "725c0ac37b5ab07b"
+  }
+ },
+ "b9ed5b06db9dbbc9": {
+  "first_kept": "2026-12-05T01:17:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T01:17:34+00:00",
+  "item": {
+   "title": "Italy will set conditions on Iceye's €2B takeover bid for Avio",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQlRlcUFodmFXLTNiZzM2X0x6V1NENlpqNkNxTmliNk40cURHYXF6RzZHVDBUZHRMTWRpdGY2SkljcHJVTjFGbnpCZTBrelg4bE9oZHpqMm41MEpRSGlxTkZMQVI3MVF0M0lndHVDZHA5VEt6VFJYeWx2ZTl0cllVY281ZjRoM3BqU09fOGdOQUlSWm9Odk5vRA?oc=5",
+   "summary": "",
+   "published": "2026-12-04T17:11+00:00",
+   "source": "RuntimeWire (via Google News)",
+   "needs_original_url": true,
+   "id": "b9ed5b06db9dbbc9"
   }
  }
 }
