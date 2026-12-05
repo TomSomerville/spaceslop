@@ -1,6 +1,6 @@
 ---
 title: "Korea's space agency gathers startups in Jeju for networking and an AWS pitch day"
-date: 2026-12-05 21:30:00 +0000
+date: 2026-12-05 21:01:00 +0000
 summary: "KASA held a startup exchange day in Jeju on December 3, followed by the AWS Space Accelerator Korea investor pitch, and pointed to a 400 million won Tajikistan project as a result."
 category: industry
 story_key: kasa-jeju-startup-networking-day-2026

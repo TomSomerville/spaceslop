@@ -1,6 +1,6 @@
 ---
 title: "Air Force secretary confirms the US has begun testing weapons in space"
-date: 2026-12-05 21:15:00 +0000
+date: 2026-12-05 20:58:00 +0000
 summary: "Troy Meink told a California security forum the US has started testing weapons in space, declining to say what kind, days after reports of a Chinese orbital interceptor test."
 category: policy
 story_key: us-space-weapons-testing-meink

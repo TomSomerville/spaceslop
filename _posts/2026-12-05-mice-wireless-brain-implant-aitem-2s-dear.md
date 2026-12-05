@@ -1,6 +1,6 @@
 ---
 title: "Four mice ride AZSPACE's DEAR spacecraft, two with wireless brain implants"
-date: 2026-12-05 21:25:00 +0000
+date: 2026-12-05 21:00:00 +0000
 summary: "The Kuaizhou-11 launch on December 2 carried a mouse habitat with two animals fitted with a 32-channel wireless brain-computer interface built by Northwestern Polytechnical University."
 category: manufacturing
 story_key: kuaizhou-11-haidian-1-azspace

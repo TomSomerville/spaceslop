@@ -1,6 +1,6 @@
 ---
 title: "Indo-Pacific commander says China fired a missile-defense weapon from orbit"
-date: 2026-12-05 21:20:00 +0000
+date: 2026-12-05 20:59:00 +0000
 summary: "Adm. Samuel Paparo said China used a space-based payload for missile defense, the first on-record US military description of the October Shiyan-33 test, Ars Technica reports."
 category: policy
 story_key: china-orbital-weapon-test-october-2026
