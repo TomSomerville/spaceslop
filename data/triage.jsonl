@@ -211,3 +211,14 @@
 {"run": "2026-12-05 04:14", "id": "f320f2ff650b4b81", "title": "경남 핵심 철도 4개 노선 국가철도망 구축계획안 반영", "decision": "out-of-scope", "reason": "not space industry, stale (pre-existing news), or marginal/skywatching/stock commentary", "post": ""}
 {"run": "2026-12-05 04:14", "id": "72af5a2ce3c5e741", "title": "전남광주통합특별시의회 송형곤 의장, \"고흥 우주선 철도 국가계획안 반영 환영\"", "decision": "out-of-scope", "reason": "not space industry, stale (pre-existing news), or marginal/skywatching/stock commentary", "post": ""}
 {"run": "2026-12-05 04:14", "id": "88d73e80db56d1e4", "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist", "decision": "out-of-scope", "reason": "not space industry, stale (pre-existing news), or marginal/skywatching/stock commentary", "post": ""}
+{"run": "2026-12-05T05:30Z", "id": "d653f95f96bf3e9b", "title": "NASASpaceflight New Glenn GS2 B-2", "decision": "covered", "reason": "new-glenn-second-stage-first-hotfire-stennis", "post": "2026-12-05-new-glenn-second-stage-first-hotfire-stennis.md"}
+{"run": "2026-12-05T05:30Z", "id": "f81ac87b67f46609", "title": "Chongqing 40B yuan space", "decision": "retry", "reason": "no readable original source", "post": ""}
+{"run": "2026-12-05T05:30Z", "id": "0396ebbd5d5681b7", "title": "Lee Joo-hee space industry promotion bill", "decision": "retry", "reason": "original not resolved", "post": ""}
+{"run": "2026-12-05T05:30Z", "id": "dfefeed5aa4bd469", "title": "Lee Joo-hee space industry bill", "decision": "retry", "reason": "original not resolved", "post": ""}
+{"run": "2026-12-05T05:30Z", "id": "c67909802122d963", "title": "Epsilon S rehearsal", "decision": "covered", "reason": "rehearsal was Nov 10; Feb 1 date already covered", "post": "2026-12-04-epsilon-s-demo-launch-set-feb-1-2027.md"}
+{"run": "2026-12-05T05:30Z", "id": "cabc56ed8a5f5556", "title": "Kairos pre-launch event Kushimoto", "decision": "out-of-scope", "reason": "local event", "post": ""}
+{"run": "2026-12-05T05:30Z", "id": "0ec10a3bab86c4cb", "title": "Shenzhou 24 launch", "decision": "covered", "reason": "Nov 25 launch", "post": ""}
+{"run": "2026-12-05T05:30Z", "id": "e33f14a993e10c6a", "title": "Luohu", "decision": "covered", "reason": "shenzhen-luohu", "post": "2026-12-05-shenzhen-luohu-aerospace-test-platforms.md"}
+{"run": "2026-12-05T05:30Z", "id": "ef94d551346576d4", "title": "CSA CubeSat RFP", "decision": "covered", "reason": "csa-cubesat", "post": "2026-12-04-csa-cubesat-mission-1-bus-rfp.md"}
+{"run": "2026-12-05T05:30Z", "id": "fefadc1068f9cbc5", "title": "BepiColombo", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-05T05:30Z", "id": "4215842dd9bd1b93", "title": "China orbital interception", "decision": "covered", "reason": "shiyan-33", "post": "2026-12-04-china-shiyan-33-space-based-interceptor-test.md"}
