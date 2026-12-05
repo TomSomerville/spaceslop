@@ -8,6 +8,12 @@ sources:
   - name: Space.com
     title: "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement"
     url: https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/The_United_Nations_Office_in_Vienna%2C_Austria_%28un-copuos%29.jpg/1280px-The_United_Nations_Office_in_Vienna%2C_Austria_%28un-copuos%29.jpg
+  alt: "The United Nations Office in Vienna, home of the UN Office for Outer Space Affairs"
+  credit: "IAU CPS/M. Isidro (SKAO) / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:The_United_Nations_Office_in_Vienna,_Austria_(un-copuos).jpg
 ---
 
 Russia has told the United Nations that it will stop sharing information about its military satellite launches, according to Space.com. The change breaks with the Registration Convention, a 1974 UN treaty that asks signatory states to register their spacecraft and make launch and orbital details public.
