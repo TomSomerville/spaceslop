@@ -94,3 +94,6 @@
 {"run": "2026-12-05T01:17Z", "id": "526f0f732a90d667", "title": "Omspace Gujarat", "decision": "write", "reason": "", "post": "2026-12-05-omspace-gujarat-1634-crore-giga-factory-mou.md"}
 {"run": "2026-12-05T01:17Z", "id": "d0efa5388be79878", "title": "Menon marathon", "decision": "write", "reason": "", "post": "2026-12-05-menon-marathon-space-station-treadmill.md"}
 {"run": "2026-12-05T01:17Z", "id": "725c0ac37b5ab07b", "title": "Senate FY27 Space Force budget (Payload)", "decision": "retry", "reason": "paywalled", "post": ""}
+{"run": "2026-12-05T02:14Z", "id": "962dfc1a5484f9a9", "title": "New Glenn\u2019s Second Stage Completes First Hotfire at Stennis", "decision": "write", "reason": "priority company, new test milestone", "post": "2026-12-05-new-glenn-second-stage-first-hotfire-stennis.md"}
+{"run": "2026-12-05T02:14Z", "id": "725c0ac37b5ab07b", "title": "Senate FY27 Space Force Budget", "decision": "retry", "reason": "paywalled (Payload Pro)", "post": ""}
+{"run": "2026-12-05T02:14Z", "id": "*other*", "title": "remaining candidates", "decision": "covered/out-of-scope", "reason": "already on site (chorus, nvs-03, iceye-avio, russia-un, china weapons test, h3 MHI, blue canyon, spacex arizona, ship 43, marathon) or off-beat/stock/astronomy", "post": ""}

@@ -1,22 +1,8 @@
 {
- "962dfc1a5484f9a9": {
-  "first_kept": "2026-12-05T00:17:04+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-05T01:17:34+00:00",
-  "item": {
-   "title": "New Glenn’s Second Stage Completes First Hotfire at Stennis",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSEFzaUlMd2dVd0VjZkJIWmxiWHNJVzJFdWN0UHZWczhkY1RBNzluSGpkWWNscmRsY2V0VERFeERhcy1OUEtPeklXWGJ1VERrLUZKY2xZQzB5V1RwQVNJN3JJMm5wUXA0WWZsM2NHc1ZHX1YtOWtMNTBfNExpSkp3TVI1TWZrM2d2UjJ2bGlCMEFxRHM?oc=5",
-   "summary": "",
-   "published": "2026-12-04T21:50+00:00",
-   "source": "Blue Origin (via Google News)",
-   "needs_original_url": true,
-   "id": "962dfc1a5484f9a9"
-  }
- },
  "725c0ac37b5ab07b": {
   "first_kept": "2026-12-05T00:17:04+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-05T01:17:34+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-05T02:14:35+00:00",
   "item": {
    "title": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
    "url": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
@@ -24,20 +10,6 @@
    "published": "2026-12-03T12:09+00:00",
    "source": "Payload",
    "id": "725c0ac37b5ab07b"
-  }
- },
- "b9ed5b06db9dbbc9": {
-  "first_kept": "2026-12-05T01:17:34+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-05T01:17:34+00:00",
-  "item": {
-   "title": "Italy will set conditions on Iceye's €2B takeover bid for Avio",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQlRlcUFodmFXLTNiZzM2X0x6V1NENlpqNkNxTmliNk40cURHYXF6RzZHVDBUZHRMTWRpdGY2SkljcHJVTjFGbnpCZTBrelg4bE9oZHpqMm41MEpRSGlxTkZMQVI3MVF0M0lndHVDZHA5VEt6VFJYeWx2ZTl0cllVY281ZjRoM3BqU09fOGdOQUlSWm9Odk5vRA?oc=5",
-   "summary": "",
-   "published": "2026-12-04T17:11+00:00",
-   "source": "RuntimeWire (via Google News)",
-   "needs_original_url": true,
-   "id": "b9ed5b06db9dbbc9"
   }
  }
 }
