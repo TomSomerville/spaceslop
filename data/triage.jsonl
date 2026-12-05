@@ -1036,3 +1036,12 @@
 {"run": "2026-12-05T23:40Z", "id": "90ce8f526bf9f048", "title": "US confirms weapons testing in space", "decision": "covered", "reason": "same event", "post": "2026-12-05-meink-confirms-us-space-weapons-testing.md"}
 {"run": "2026-12-05T23:40Z", "id": "d37abd9539eb1c46", "title": "Earth ores vs asteroids economics", "decision": "retry", "reason": "study source unreadable", "post": ""}
 {"run": "2026-12-05T23:40Z", "id": "8c036162aa5a1c2e", "title": "Varda W-7 return", "decision": "covered", "reason": "same event", "post": "2026-12-05-varda-w7-capsule-koonibba-return.md"}
+{"run": "2026-12-05T23:50Z", "id": "52b96634b7175e17", "title": "Jeju private space hub", "decision": "covered", "reason": "same Jeju space story covered", "post": "2026-12-05-korea-second-space-center-goheung-jeju.md"}
+{"run": "2026-12-05T23:50Z", "id": "27032cbfaec89600", "title": "Jeju private space hub (KR)", "decision": "covered", "reason": "duplicate of above", "post": "2026-12-05-korea-second-space-center-goheung-jeju.md"}
+{"run": "2026-12-05T23:50Z", "id": "5f3fe3652630e436", "title": "Redwire stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-05T23:50Z", "id": "f3aa077294cb67e7", "title": "Marathon in zero gravity", "decision": "covered", "reason": "already covered", "post": "2026-12-05-menon-marathon-space-station-treadmill.md"}
+{"run": "2026-12-05T23:50Z", "id": "e984e320f8503c77", "title": "Leupold scope", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-05T23:50Z", "id": "37442792561ea744", "title": "AWS scientist interview", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-05T23:50Z", "id": "aac0b22045e3c654", "title": "BBC Black Sky", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-05T23:50Z", "id": "d37abd9539eb1c46", "title": "Earth ores vs asteroid mining", "decision": "out-of-scope", "reason": "academic economics aggregator, no primary source", "post": ""}
+{"run": "2026-12-05T23:50Z", "id": "1aa0d5f0c92a0e74", "title": "SpaceX 1M data centers", "decision": "out-of-scope", "reason": "investor commentary", "post": ""}
