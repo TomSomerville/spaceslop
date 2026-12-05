@@ -1,1 +1,30 @@
-{}
+{
+ "0396ebbd5d5681b7": {
+  "first_kept": "2026-12-05T04:14:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T04:14:14+00:00",
+  "item": {
+   "title": "이주희 의원, 민간기업 지원 중심 ‘우주항공산업 진흥법’ 발의",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81N2pvS0hjMmV0M0NHVDNVZWJUNHFMTG1CWTNBeGRRSmtnVWx6UlRmSDhQY2VRYnlJRXA0SGJPSkRwbFVRUjVFYzdRT3pCd1JENDEtaE5n?oc=5",
+   "summary": "",
+   "published": "2026-12-05T03:34+00:00",
+   "source": "지디넷코리아 (via Google News)",
+   "needs_original_url": true,
+   "id": "0396ebbd5d5681b7"
+  }
+ },
+ "dfefeed5aa4bd469": {
+  "first_kept": "2026-12-05T04:14:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T04:14:14+00:00",
+  "item": {
+   "title": "[우주산업 도약]이주희 의원, 우주항공산업 민간 중심 전면 개편 추진",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03bUlQVkRmcVJTWGlJVS0xUjlrUnAtem9jSDZYX2tiSjY1YlZhakJGc3EtN0tuVUZiSDZfdEdkNzFfQzMwU0NDaVEwM1NwTmpkaUZHN0Fxc1V1NWxjR0p1RmhlcDhXSTNkbjB6WVF0d3E?oc=5",
+   "summary": "",
+   "published": "2026-12-04T05:51+00:00",
+   "source": "전국뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "dfefeed5aa4bd469"
+  }
+ }
+}
