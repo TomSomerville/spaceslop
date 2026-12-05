@@ -4,6 +4,12 @@ date: 2026-12-05 10:13:55 +0000
 summary: "China's Tianwen-2 probe made contact with near-Earth asteroid 2016 HO3 and collected material with a brush-and-gas mechanism, the country's first asteroid sampling."
 category: moon
 story_key: tianwen-2-asteroid-sampling
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Tianwen-2_spacecraft_diagram.png/1280px-Tianwen-2_spacecraft_diagram.png
+  alt: "Diagram of the Tianwen-2 spacecraft (archive illustration, not a photo of the sampling)"
+  credit: "Kaynouky / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Tianwen-2_spacecraft_diagram.png
 sources:
   - name: CNSA
     title: "China's Tianwen 2 probe retrieves samples from asteroid"
