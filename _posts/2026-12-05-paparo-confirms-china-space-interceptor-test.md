@@ -14,6 +14,12 @@ sources:
   - name: WhatsNewPaper
     title: "U.S. admiral says China tested a space-based missile interceptor"
     url: https://whatsnewpaper.com/story/1u4gl9c
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/ADM_Samuel_J._Paparo_Jr._%283%29.jpg/1280px-ADM_Samuel_J._Paparo_Jr._%283%29.jpg
+  alt: "Official portrait of Adm. Samuel Paparo, commander of US Indo-Pacific Command"
+  credit: "U.S. Navy / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:ADM_Samuel_J._Paparo_Jr._(3).jpg
 ---
 
 A senior US military officer has now described, on the record, what China tested in orbit in October. Speaking at the Reagan National Defense Forum on Saturday, December 5, Adm. Samuel Paparo said China used a space-based payload for missile defense, and called it the first employment of a weapon from space, according to Ars Technica's reporting as summarized by two news digests. Paparo also said China tried to mask the test with a surface-to-air launch at the same time.
