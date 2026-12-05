@@ -11,6 +11,12 @@ sources:
   - name: NetEase (Caiwen, citing CCTV News)
     title: "国际首次 全无线脑机接口随“小鼠航天员”奔赴太空"
     url: https://www.163.com/dy/article/LDDMS7RP0550WHYR.html
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kuaizhou_11_Yao-2_Carrier_Rocket_Launch.png/1280px-Kuaizhou_11_Yao-2_Carrier_Rocket_Launch.png
+  alt: "Archive photo: an earlier Kuaizhou-11 rocket (Yao-2) lifts off"
+  credit: "中国新闻社 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Kuaizhou_11_Yao-2_Carrier_Rocket_Launch.png
 ---
 
 One of the payloads aboard the commercial spacecraft that China launched on December 2 turns out to be alive. Chinese media reported on December 5 that four laboratory mice flew on the Kuaizhou-11 rocket from Jiuquan, housed in an uncrewed habitat called AiTEM-2S, and that two of them carry wireless brain implants.
