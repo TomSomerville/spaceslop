@@ -8,6 +8,12 @@ sources:
   - name: BASENOR
     title: "SpaceX Pad 2 Deluge System Hits Anomaly in First Apex Test Since Flight 15"
     url: https://www.basenor.com/blogs/news/spacex-pad-2-deluge-system-hits-anomaly-in-first-apex-test-since-flight-15
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Starship_SN9_Launch_Pad_2.jpg/1280px-Starship_SN9_Launch_Pad_2.jpg
+  alt: "Archive photo of a Starship launch pad at Starbase, Texas"
+  credit: "Jared Krahn / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starship_SN9_Launch_Pad_2.jpg
 ---
 
 The water deluge system at Starbase's Pad 2 had what observers described as an energetic anomaly on December 5, during its first operational test since the Starship Flight 15 campaign, according to a BASENOR report built on posts from Starbase watchers.
