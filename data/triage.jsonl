@@ -917,3 +917,20 @@
 {"run": "2026-12-05T21:00Z", "id": "2cfeda91474a3ca5", "title": "Payload Space’s Jacqueline Feldscher on Quantum Space’s Path to Going Public", "decision": "out-of-scope", "reason": "video interview recap, no new event", "post": ""}
 {"run": "2026-12-05T21:00Z", "id": "aa082caa4b1bef90", "title": "Rocket Lab Corp. Research & Ratings | RKLB.USD", "decision": "out-of-scope", "reason": "stock ratings page", "post": ""}
 {"run": "2026-12-05T21:00Z", "id": "eb0ebb694f334478", "title": "Russia Expands Five Military Facilities Near Borders of Finland and Norway", "decision": "out-of-scope", "reason": "military bases, not space", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "109eaff1b36a52e9", "title": "SpaceX Falcon 9 Launches NROL-132", "decision": "retry", "reason": "launch in flight; no readable outcome source yet", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "a66e635502a1cb04", "title": "SpaceX launches classified NRO mission", "decision": "retry", "reason": "same NROL-132 event; outcome source unreadable", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "ce6933359577d5d7", "title": "Luzerne court notes", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "0e06cc68577b9423", "title": "dog waste bags", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "576cf77999c674c8", "title": "SpaceX And Tesla Merger", "decision": "covered", "reason": "merger already covered", "post": "2026-11-30-spacex-tesla-nearing-all-stock-merger-wsj.md"}
+{"run": "2026-12-05T21:25Z", "id": "d713941ea2d42a68", "title": "HKUST debris robot", "decision": "duplicate", "reason": "June 2026 funding news, not new", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "b65a3fb6c4a6cd49", "title": "SR-1 Freedom", "decision": "covered", "reason": "architecture covered", "post": "2026-11-24-nasa-sr-1-freedom-mission-architecture-locked.md"}
+{"run": "2026-12-05T21:25Z", "id": "7a845fd78b9a66d0", "title": "HKU Tianwen-4", "decision": "out-of-scope", "reason": "planetary science participation", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "a64add72a29108a9", "title": "SpaceX Bloom", "decision": "covered", "reason": "Bloom permit covered", "post": "2026-12-01-spacex-permit-4-3-gw-bloom-fuel-cells-starbase.md"}
+{"run": "2026-12-05T21:25Z", "id": "ef7e8382d74c522c", "title": "USAF weapons in space", "decision": "covered", "reason": "Meink story", "post": "2026-12-05-meink-confirms-us-space-weapons-testing.md"}
+{"run": "2026-12-05T21:25Z", "id": "1a81f896a4706ae7", "title": "Europa astronautas 2036", "decision": "covered", "reason": "ESA crew capability", "post": "2026-12-03-esa-crew-launch-capability-second-ariane-6-pad.md"}
+{"run": "2026-12-05T21:25Z", "id": "388fe9eb4c2b36f0", "title": "Ariane 6 upper stage hot-firing", "decision": "duplicate", "reason": "old ESA article", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "13f5b92fb2910e9d", "title": "Ursa Major Anduril", "decision": "covered", "reason": "", "post": "2026-12-03-anduril-ursa-major-second-source-solid-rocket-motor.md"}
+{"run": "2026-12-05T21:25Z", "id": "d0d014d6bff379a9", "title": "Arctic Weather Satellite lifts off", "decision": "duplicate", "reason": "2024 article", "post": ""}
+{"run": "2026-12-05T21:25Z", "id": "95da54247222eb65", "title": "Epsilon S exercise", "decision": "covered", "reason": "", "post": "2026-11-30-epsilon-s-block-1-y-0-rehearsal-uchinoura.md"}
+{"run": "2026-12-05T21:25Z", "id": "e6e6a0a15f51bef1", "title": "Texas Space Academy", "decision": "covered", "reason": "", "post": "2026-12-05-texas-houston-us-space-academy-proposal.md"}
+{"run": "2026-12-05T21:25Z", "id": "ac30c8cf805c420b", "title": "Norway AW101", "decision": "out-of-scope", "reason": "not space", "post": ""}
