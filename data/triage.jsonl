@@ -1027,3 +1027,12 @@
 {"run": "2026-12-05T23:05Z", "id": "7de338eb24237289", "title": "NASA의 전 계약자가 4만 달러 이상의 달 탐사차 바퀴를 훔쳐 판매", "decision": "covered", "reason": "VIPER wheel theft already posted", "post": "2026-12-05-viper-wheel-theft-guilty-plea.md"}
 {"run": "2026-12-05T23:05Z", "id": "2480ddbd17c9dc1c", "title": "Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-05T23:05Z", "id": "3a6d953249a4bd67", "title": "Core AI Appoints Dr. Michael Keidar as Chief Scientific Advisor to Lead Sapir Space", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-05T23:40Z", "id": "75e11637b45dbd9c", "title": "China's Shiyan-33 interceptor", "decision": "covered", "reason": "same event", "post": "2026-12-05-paparo-confirms-china-space-interceptor-test.md"}
+{"run": "2026-12-05T23:40Z", "id": "52b96634b7175e17", "title": "Jeju private space hub", "decision": "retry", "reason": "original unreadable", "post": ""}
+{"run": "2026-12-05T23:40Z", "id": "27032cbfaec89600", "title": "Jeju private space hub (KR)", "decision": "retry", "reason": "original unreadable", "post": ""}
+{"run": "2026-12-05T23:40Z", "id": "b251480ac131cda2", "title": "Korean local politics", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-05T23:40Z", "id": "a23b5e1710f6f9cf", "title": "Cochise SpaceX data center debate", "decision": "covered", "reason": "same event", "post": "2026-12-05-spacex-cochise-rezone-600-more-acres.md"}
+{"run": "2026-12-05T23:40Z", "id": "f1a0ed729aac4c85", "title": "Tristan AI reliability", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-05T23:40Z", "id": "90ce8f526bf9f048", "title": "US confirms weapons testing in space", "decision": "covered", "reason": "same event", "post": "2026-12-05-meink-confirms-us-space-weapons-testing.md"}
+{"run": "2026-12-05T23:40Z", "id": "d37abd9539eb1c46", "title": "Earth ores vs asteroids economics", "decision": "retry", "reason": "study source unreadable", "post": ""}
+{"run": "2026-12-05T23:40Z", "id": "8c036162aa5a1c2e", "title": "Varda W-7 return", "decision": "covered", "reason": "same event", "post": "2026-12-05-varda-w7-capsule-koonibba-return.md"}

@@ -1,1 +1,44 @@
-{}
+{
+ "52b96634b7175e17": {
+  "first_kept": "2026-12-05T23:27:57+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T23:27:57+00:00",
+  "item": {
+   "title": "Jeju Seeks Private Space Industry Hub Spanning Satellites, Control and AI",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Um5ZNV95aVA0M2RwbGpaN29FMEJKd0hOOUVZUUVSRU5RSmJPMTBuMWJwYUhnbEpFZ255T0FfdDBHV3JwSjFUZnlUT1luamZkZ2ZnUW1zQUY?oc=5",
+   "summary": "",
+   "published": "2026-12-05T23:10+00:00",
+   "source": "파이낸셜뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "52b96634b7175e17"
+  }
+ },
+ "27032cbfaec89600": {
+  "first_kept": "2026-12-05T23:27:57+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T23:27:57+00:00",
+  "item": {
+   "title": "위성 제조·관제에 AI까지… 제주, 민간 우주산업 거점에 도전하다",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KdzN0Z2JvczBzWTE1VmUyLUdVd3VXUkxjM1FHeHBvM2pjbW1nOXRvOEpwOVd3bmtfdWxJSkVmZUhDSzI4ZktUR0E2YVR2R0Mwc29kdHlTcHlIQQ?oc=5",
+   "summary": "",
+   "published": "2026-12-05T23:10+00:00",
+   "source": "파이낸셜뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "27032cbfaec89600"
+  }
+ },
+ "d37abd9539eb1c46": {
+  "first_kept": "2026-12-05T23:27:57+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T23:27:57+00:00",
+  "item": {
+   "title": "Earth Ores Outperform Most Asteroids in Space Mining Economics",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYi1fLWd1cVFBOTJMUEJBZjBrRC1QZEJJei1RX19xMlhUd1FfZXgyNHJWaHhGcEJJLWpWbUJmWUVLTzZUWWVqM1pCSXFIUVJhVm5pZFBCRFhQTGQ2Q25GSFZlWGJqTDN0QzZqNDZzYl9KZ0tSQXJXZ3VxRldBRGpReTNycE80ZEVHYmdXZFJVZHF0bUVWUHpOUE5DUkNYRnd2RGJQWDUwQ0k?oc=5",
+   "summary": "",
+   "published": "2026-12-05T19:29+00:00",
+   "source": "Dosya Haber (via Google News)",
+   "needs_original_url": true,
+   "id": "d37abd9539eb1c46"
+  }
+ }
+}
