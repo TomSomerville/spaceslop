@@ -8,6 +8,12 @@ sources:
   - name: Focal News
     title: "SpaceX Expands Cochise County Data Center Request to 1,300 Acres Days Before Key Vote"
     url: https://focalnews.org/phoenix-az/local/spacex-expands-cochise-county-data-center-request-to-1300-acres-days-before-key-vote
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "The plume of Starship's sixth flight test seen from the International Space Station (archive photo)"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX has asked Cochise County, Arizona, to rezone roughly 600 more acres for its planned data center campus, bringing the request to more than 1,300 acres, according to Focal News. The company filed an updated 175-page application less than a week before the county's Planning and Zoning Commission takes up the project; other coverage puts that hearing at Dec. 9.
