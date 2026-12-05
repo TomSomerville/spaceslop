@@ -1,8 +1,8 @@
 {
  "0396ebbd5d5681b7": {
   "first_kept": "2026-12-05T04:14:14+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-05T05:14:28+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-05T06:14:04+00:00",
   "item": {
    "title": "이주희 의원, 민간기업 지원 중심 ‘우주항공산업 진흥법’ 발의",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81N2pvS0hjMmV0M0NHVDNVZWJUNHFMTG1CWTNBeGRRSmtnVWx6UlRmSDhQY2VRYnlJRXA0SGJPSkRwbFVRUjVFYzdRT3pCd1JENDEtaE5n?oc=5",
@@ -15,8 +15,8 @@
  },
  "dfefeed5aa4bd469": {
   "first_kept": "2026-12-05T04:14:14+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-05T05:14:28+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-05T06:14:04+00:00",
   "item": {
    "title": "[우주산업 도약]이주희 의원, 우주항공산업 민간 중심 전면 개편 추진",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03bUlQVkRmcVJTWGlJVS0xUjlrUnAtem9jSDZYX2tiSjY1YlZhakJGc3EtN0tuVUZiSDZfdEdkNzFfQzMwU0NDaVEwM1NwTmpkaUZHN0Fxc1V1NWxjR0p1RmhlcDhXSTNkbjB6WVF0d3E?oc=5",
@@ -29,8 +29,8 @@
  },
  "f81ac87b67f46609": {
   "first_kept": "2026-12-05T05:14:28+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-05T05:14:28+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-05T06:14:04+00:00",
   "item": {
    "title": "Chongqing Targets 40 Billion Yuan in Space Tech, Deep-Space Radar and Satellite Internet",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1VT0V2Qm9zWnRlYXZaYVBTVU1DNGlpZ25ZYkdfOWhHWEFPZTJ6TVBCTUEwOHFlUVBTS1JFUVE1bUlyZEpscld0QkJjbHUyX09tdFJBOTRzTHIxM1FfNVJBMU9UTDlKcE9NM25QTjZsT1cyTnpCSVJxOXBFU0hPWXJ4MlJEbVFESFp0N0RfZHZHczM2WXBtVElTYktVVXdPSWNfUVBrcWpZVElJbGZTX2xMY0tNUGwwOVpQLS1JZy1mbUdPMGfSAcsBQVVfeXFMT1lpVnF4bUJ3OUVQNVV3ZEFKdXpvQ0JYVWN6QWh6ZFRwR1BCR2tfNzBxdS1CUmZFMURPRXBZUkktcFF4MnFjN3d1bmlPbG5vYkVEalMxNVRtTjVkeExJOEJpQVpqR200ckI5eGl6a2dFalk0UnRwM0RyRXBQNUJGSXBOSWk1UE5SbXp0TWdiLVo4a21QV1BpN2owSGpaTXhxM2NQZnpySmZ1SHY1c1V1bzgybEVIQXc2Q3ZSSG45U3ZZX3E3bVNCNVdHM3M?oc=5",
@@ -39,6 +39,48 @@
    "source": "iChongqing (via Google News)",
    "needs_original_url": true,
    "id": "f81ac87b67f46609"
+  }
+ },
+ "a1737faee325aeee": {
+  "first_kept": "2026-12-05T06:14:04+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T06:14:04+00:00",
+  "item": {
+   "title": "人工衛星の高頻度打ち上げへ「宇宙の町」挑戦…北海道大樹町に国内初の公共発射場（読売新聞オンライン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1V2xHWmFUX1NQN2dNZXVqbkZBM08wRV94TzJueThYeXdQR2ZaSG5lY0RpT29HOHVDUWFrU3d0SXpKTkU2TGU5amVNMGo3bXB0V29SZ0RTTmpQMzIxYnotWVN0VjE1U01ZMHJzSmlXbmlhNk1oMEpac0J2OGFmSkE?oc=5",
+   "summary": "",
+   "published": "2026-12-05T06:00+00:00",
+   "source": "Yahoo!ニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "a1737faee325aeee"
+  }
+ },
+ "aec4304a437cdc91": {
+  "first_kept": "2026-12-05T06:14:04+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T06:14:04+00:00",
+  "item": {
+   "title": "衛星ロケット発射場完成間近 民間に開放、北海道大樹町",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqeUdpaV9jR2hmUGFPQ1ViSlRsdHJRa0dRTWFyaG1laFFia0JKYnBXVGZJNkl0ZHctQTMtNTVvblM0MEdIMWdwTm5CQ0xsN0FXUzVaSUk2TWVPWGk1c0NFZGE4Q0NlMURUZDNXdlE3RnQwWUZJcFFhVUNmUQ?oc=5",
+   "summary": "",
+   "published": "2026-12-04T10:49+00:00",
+   "source": "山陽新聞 (via Google News)",
+   "needs_original_url": true,
+   "id": "aec4304a437cdc91"
+  }
+ },
+ "de0c855d4df2b80f": {
+  "first_kept": "2026-12-05T06:14:04+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T06:14:04+00:00",
+  "item": {
+   "title": "Korea Aerospace Research Institute reviews 80-ton reusable methane engine design for next-generation launcher",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oZXk0bk1OYmpCNU96ZmVqNzc0MWlTZUFFSm1nNzdoWWMwdTZacGs3M2dHUWR5anRmUWg3cnpHVkZYNmY1UFdSdzlXX203dWs4YlV6RQ?oc=5",
+   "summary": "",
+   "published": "2026-12-04T03:00+00:00",
+   "source": "DongA Science (via Google News)",
+   "needs_original_url": true,
+   "id": "de0c855d4df2b80f"
   }
  }
 }
