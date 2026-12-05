@@ -11,6 +11,12 @@ sources:
   - name: Yahoo News
     title: "Former NASA contractor pleads guilty to stealing wheel from moon rover"
     url: https://www.yahoo.com/news/science/articles/former-nasa-contractor-pleads-guilty-200844591.html
+image:
+  path: https://images-assets.nasa.gov/image/GRC-2022-C-04319/GRC-2022-C-04319~large.jpg
+  alt: "The VIPER rover in the SLOPE Lab at NASA Glenn Research Center (archive photo)"
+  credit: "NASA/GRC/Bridget Caswell"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/GRC-2022-C-04319
 ---
 
 Christopher Garcia, a former NASA contractor who worked at Johnson Space Center, pleaded guilty on December 2 to one count of theft of government property for taking a wheel from NASA's VIPER lunar rover program. Space.com reports the plea came before U.S. District Judge David Hittner in federal court. Yahoo News, which gives his age as 28, says court records put the theft in June 2025.
