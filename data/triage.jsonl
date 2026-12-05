@@ -1016,3 +1016,14 @@
 {"run": "2026-12-05T22:50Z", "id": "4eaa2817ab5b8b3a", "title": "Korean lunar rover AI", "decision": "retry", "reason": "source unreadable", "post": ""}
 {"run": "2026-12-05T22:50Z", "id": "ffe1718639c48b59", "title": "ASTS stock", "decision": "out-of-scope", "reason": "stock page", "post": ""}
 {"run": "2026-12-05T22:50Z", "id": "3a6d953249a4bd67", "title": "Core AI Sapir Space advisor", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "19197c06c6aac5fe", "title": "Pesatti despidió a Roberto Salvarezza: “La ciencia es una herramienta de soberanía y de desarrollo”", "decision": "out-of-scope", "reason": "non-space", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "e250f6548d6c39cd", "title": "ICEYE successfully launches 3 SAR satellites", "decision": "duplicate", "reason": "ICEYE Dec 4 launch already covered", "post": "2026-12-04-falcon-9-launches-mda-chorus-radar-satellites.md"}
+{"run": "2026-12-05T23:05Z", "id": "c683ea5e5b520e0b", "title": "AI 에이전트 행동, 수학으로 통제하는 시대 열린다 : 테크/과학", "decision": "out-of-scope", "reason": "non-space", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "2f209e00659cb932", "title": "Elon Musk Puts Out Urgent Call For Online NVIDIA GB300 Clusters, Says SpaceX “Desperately” Seeks Compute For Grok Inference So Colossus 2 Can Focus Entirely On Training", "decision": "retry", "reason": "source unreadable (Wccftech link 404, no resolvable URL)", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "921296424976c801", "title": "バカリズム『ノンレムの窓』第9弾、キャスト発表 主演は染谷将太、伊藤淳史【過去作一覧】", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "3401fc31c8660067", "title": "ICEYE Launches Three Radar Satellites From Florida", "decision": "duplicate", "reason": "ICEYE Dec 4 launch already covered", "post": "2026-12-04-falcon-9-launches-mda-chorus-radar-satellites.md"}
+{"run": "2026-12-05T23:05Z", "id": "755dc2a8ab205ed1", "title": "BBC emergency plans for ‘Black Sky event’ in UK with ‘three days of food and fuel'", "decision": "out-of-scope", "reason": "non-space", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "4eaa2817ab5b8b3a", "title": "달 탐사 로버에 AI 입힌다…자율주행", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "7de338eb24237289", "title": "NASA의 전 계약자가 4만 달러 이상의 달 탐사차 바퀴를 훔쳐 판매", "decision": "covered", "reason": "VIPER wheel theft already posted", "post": "2026-12-05-viper-wheel-theft-guilty-plea.md"}
+{"run": "2026-12-05T23:05Z", "id": "2480ddbd17c9dc1c", "title": "Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-05T23:05Z", "id": "3a6d953249a4bd67", "title": "Core AI Appoints Dr. Michael Keidar as Chief Scientific Advisor to Lead Sapir Space", "decision": "retry", "reason": "source unreadable", "post": ""}
