@@ -11,6 +11,12 @@ sources:
   - name: NASASpaceFlight
     title: "Blue Origin to conduct New Glenn second stage hot fires on Stennis B-2 stand"
     url: https://www.nasaspaceflight.com/2026/07/blue-ng-gs2-hot-fires-stennis-b-2/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_%288832113%29.jpg/1280px-New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_%288832113%29.jpg
+  alt: "Archive photo: a New Glenn rocket lifts off from Space Launch Complex 36 at Cape Canaveral in January 2025"
+  credit: "U.S. Space Force 45SW by Senior Airman Samuel Becker / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_(8832113).jpg
 ---
 
 Blue Origin announced on December 4 that a New Glenn second stage (GS2) has completed its first hotfire acceptance test at NASA's Stennis Space Center in Mississippi. The stage's propellant tanks were filled and pressurized before its two BE-3U engines were lit, on the B-2 position of the Thad Cochran Test Stand.
