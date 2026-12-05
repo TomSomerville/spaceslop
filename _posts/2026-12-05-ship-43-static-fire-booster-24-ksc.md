@@ -14,6 +14,12 @@ sources:
   - name: NASASpaceflight
     title: "Ship 43 set for static fire as Booster 24 preps for KSC"
     url: https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg/1280px-SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg
+  alt: "Archive photo of a Starship Super Heavy booster on the orbital launch pad at Starbase, Texas, February 2023"
+  credit: "Mobilus In Mobili / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped).jpg
 ---
 
 Less than a month after Flight 15, SpaceX is moving quickly on the next Starship. According to NASASpaceflight, Ship 43 rolled out to Massey's, the Starbase engine test site, on the night of Dec. 4 for its Flight 16 static fires. That is a few days earlier than the previous couple of ships managed, which the site reads as a good sign for turning vehicles around faster.
