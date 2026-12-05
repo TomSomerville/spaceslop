@@ -1,16 +1,30 @@
 {
- "3a050d6e37feb1eb": {
-  "first_kept": "2026-12-05T19:13:59+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-05T20:29:59+00:00",
+ "d713941ea2d42a68": {
+  "first_kept": "2026-12-05T21:02:49+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T21:02:49+00:00",
   "item": {
-   "title": "제주도, 우주 새싹기업 피칭데이 성료…우주기업 유치 시동",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zbC1aYms5WjZQY0pDOEZRb0hLZTc5X2p1VU0yUmFMZmhKbkdaaS0xdkZVNTBMdkoybnFhNjJXUzdFdmRiaTVaemdTWEtxNVJHclhyOTI5YWdiZ1Qwa01kUXpZdEM1UEJ4Y0ZUZE13?oc=5",
+   "title": "【逐夢太空｜同圓航天夢 共襄復興業】科大研仿生機器人清除太空碎片 擬為燃料耗盡衛星加油推動可持續發展 盼2029年前完成太空驗證",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YUy1uaWlsQ1hiTlYxMnRZTk9mLVF1MkI2NE1vX1JablFta1pwSXJwVjkyLTd5NUdsWVJGczZVLUFob3hUR2hWc2lkR0JobnlDc2c0U29jRllHWXNoUGJzVHZWZDF0SFN0TGtjQWtiU05Cbi1nRFJJ?oc=5",
    "summary": "",
-   "published": "2026-12-05T12:30+00:00",
-   "source": "지금제주 (via Google News)",
+   "published": "2026-12-05T20:51+00:00",
+   "source": "香港文匯報 (via Google News)",
    "needs_original_url": true,
-   "id": "3a050d6e37feb1eb"
+   "id": "d713941ea2d42a68"
+  }
+ },
+ "7a845fd78b9a66d0": {
+  "first_kept": "2026-12-05T21:02:49+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-05T21:02:49+00:00",
+  "item": {
+   "title": "港大申請參與「天問四號」木星探測任務",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3LS1Wbjg1aUgyWlQzN1UtQVlhNHhVMUZ5ajNlRjR3MklZTUpDc1dCX0JMeUExU2VfeFZJYUQ3ZE82OHVjSDIzNnZOWWdSMkRCT0xLcG91MlAtOFhSNFdjTU9YSE5LTGhmbG5FOEZ0TlFDVkxYVWNR?oc=5",
+   "summary": "",
+   "published": "2026-12-05T20:50+00:00",
+   "source": "香港文匯報 (via Google News)",
+   "needs_original_url": true,
+   "id": "7a845fd78b9a66d0"
   }
  }
 }
