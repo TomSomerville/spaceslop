@@ -8,6 +8,12 @@ sources:
   - name: ADS Advance
     title: "PM reviews £2.4bn Skynet satellite contract as Airbus and Lockheed make competing jobs pledges"
     url: https://www.adsadvance.co.uk/uk-pm-reviews-skynet-6-satellite-contract/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/d/d5/Skynet-5_satellite.jpg
+  alt: "Artist's impression of a Skynet 5 satellite, an earlier generation of the UK military constellation"
+  credit: "United States Navy / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Skynet-5_satellite.jpg
 ---
 
 A decision on one of Britain's biggest military space contracts is still pending. The £2.4bn Skynet 6 Wideband Satellite System (WSS) covers two geostationary military communications satellites plus ground infrastructure and launch operations, and the contest is between Airbus Defence and Space UK and Lockheed Martin UK. The Times reports that the award is due to be settled by Prime Minister Andy Burnham this week, though the Times article itself could not be read for this piece.
