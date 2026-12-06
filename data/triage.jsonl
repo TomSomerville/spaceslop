@@ -1200,3 +1200,6 @@
 {"run": "2026-12-06T03:50Z", "id": "1c7172b7464b36b5", "title": "Pakistan mine attack", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-06T03:50Z", "id": "20097e266968eafc", "title": "SpaceX Completes Starship Launch Tower at LC-39A", "decision": "retry", "reason": "no readable source found", "post": ""}
 {"run": "2026-12-06T03:50Z", "id": "950df5c9048c5d42", "title": "Trump son fundraising", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T04:15Z", "id": "5d71b5c78113f4c3", "title": "", "decision": "write", "reason": "in scope exec statement", "post": "2026-12-06"}
+{"run": "2026-12-06T04:15Z", "id": "0818fe1ed14385db", "title": "", "decision": "write", "reason": "in scope exec statement", "post": "2026-12-06"}
+{"run": "2026-12-06T04:15Z", "id": "20097e266968eafc", "title": "Starship tower LC-39A", "decision": "retry", "reason": "no readable original source", "post": ""}
