@@ -4,6 +4,12 @@ date: 2026-12-06 08:30:00 +0000
 summary: "Spain's Hisdesat and Oman's Space Communication Technologies agreed a framework to use the PAZ radar satellite for Earth observation projects aimed at the Omani market."
 category: industry
 story_key: hisdesat-omansat-paz-mou
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Paz_satellite_SpaceX.jpg/1280px-Paz_satellite_SpaceX.jpg
+  alt: "The PAZ radar satellite being prepared for launch at SpaceX (archive photo)"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Paz_satellite_SpaceX.jpg
 sources:
   - name: Forbes España
     title: "Hisdesat y OmanSat firman un memorando sobre el satélite radar PAZ"
