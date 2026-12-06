@@ -1194,3 +1194,9 @@
 {"run": "2026-12-06T03:40Z", "id": "8d6fe5095c8bda6b", "title": "Intuitive Machines Inc (J8W.DU) recent insider transactions", "decision": "out-of-scope", "reason": "insider transactions, stock", "post": ""}
 {"run": "2026-12-06T03:40Z", "id": "a31bd4dcdf9ac113", "title": "L3Harris names Dave Zack head of Space & Mission Systems as Lauren Barnes exits", "decision": "covered", "reason": "L3Harris Zack", "post": "2026-12-04-l3harris-names-dave-zack-space-mission-systems-president.md"}
 {"run": "2026-12-06T03:40Z", "id": "725691cfcbb217c7", "title": "Varda's W-7 Capsule Returns to Earth Carrying Space-Made Cancer Medicines", "decision": "covered", "reason": "Varda W-7", "post": "2026-12-05-varda-w7-capsule-koonibba-return.md"}
+{"run": "2026-12-06T03:50Z", "id": "5d71b5c78113f4c3", "title": "Shotwell trades", "decision": "retry", "reason": "no readable original source found", "post": ""}
+{"run": "2026-12-06T03:50Z", "id": "0818fe1ed14385db", "title": "NASA Chief Makes the Case for Working With SpaceX", "decision": "retry", "reason": "no readable original source found", "post": ""}
+{"run": "2026-12-06T03:50Z", "id": "9e65cd6fdf515cbd", "title": "Tianwen-2 sampling", "decision": "covered", "reason": "same event", "post": "2026-12-05-tianwen-2-first-asteroid-sampling-kamooalewa.md"}
+{"run": "2026-12-06T03:50Z", "id": "1c7172b7464b36b5", "title": "Pakistan mine attack", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T03:50Z", "id": "20097e266968eafc", "title": "SpaceX Completes Starship Launch Tower at LC-39A", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2026-12-06T03:50Z", "id": "950df5c9048c5d42", "title": "Trump son fundraising", "decision": "out-of-scope", "reason": "not space", "post": ""}
