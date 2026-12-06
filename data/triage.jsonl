@@ -1721,3 +1721,16 @@
 {"run": "2026-12-06T14:10Z", "id": "6a9444a8fac4b600", "title": "NASA and Italy present plans for a future Moon base", "decision": "covered", "reason": "covered", "post": "2026-12-04-nasa-italy-moon-base-update-italian-space-day.md"}
 {"run": "2026-12-06T14:10Z", "id": "8d73a96c176cc748", "title": "Session on emotional resilience and psychological wellbeing", "decision": "out-of-scope", "reason": "out-of-scope", "post": ""}
 {"run": "2026-12-06T14:10Z", "id": "30592cd0b252fe0c", "title": "Ease of doing business? 2,265 project applications pending in Tamil Nadu", "decision": "out-of-scope", "reason": "out-of-scope", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "b6f44f56247ae3ba", "title": "SpaceTech Weekly Recap – November 30 – December 6, 2026", "decision": "out-of-scope", "reason": "weekly recap aggregator", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "61536bdc6b300e32", "title": "Starlink V4 satellites, not V3, should be able to beat undersea cables, says Elon Musk, after Jamie Dimon said he wants to test them", "decision": "out-of-scope", "reason": "routine Starlink LEO commentary", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "12d5cec1f8938deb", "title": "Billionaire Ron Baron’s Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, SpaceX", "decision": "out-of-scope", "reason": "stock portfolio", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "8dd87d543a4cf6e9", "title": "OHB: Die Luft ist erstmal raus, aber... - Aktienanalyse", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "8b797d3a06a6c411", "title": "香港特首政策組組長：香港可做國家航天企業出海的國際平台", "decision": "out-of-scope", "reason": "vague policy remark, no readable source", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "61338ab7c17adc6f", "title": "解放軍055型驅逐艦珠海號抵達航展", "decision": "out-of-scope", "reason": "naval news", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "50d4db8b1ac657b6", "title": "Neosat: boosting Europe in the geostationary market", "decision": "retry", "reason": "ESA page 404, no readable source", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "62d476eaa40c1bb8", "title": "Today's Tips: Daily Horse Racing Preview & Best Bets", "decision": "out-of-scope", "reason": "horse racing", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "67a7e1d98e7b56a4", "title": "[경제인칼럼] 제조 중심 경남, 이제는 창업도시로 도약해야- 노충식(경남창조경제혁신센터 대표)", "decision": "out-of-scope", "reason": "column", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "96d8d662447b7999", "title": "Grok 4.8 teaser hints at December 9 release date", "decision": "out-of-scope", "reason": "AI model", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "396c1f0afbdca542", "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "0e96c37a26ce276a", "title": "경남도, 우주항공복합도시 특별법 제정 속도…연내 공청회 추진", "decision": "retry", "reason": "source unreadable via search", "post": ""}
+{"run": "2026-12-06T14:25Z", "id": "752e8c454594041d", "title": "AST SpaceMobile Earnings, Revenue Miss Amid Satellite Launch Delays", "decision": "covered", "reason": "earnings commentary; launch delays covered", "post": "2026-11-28-berenberg-cuts-ast-spacemobile-launch-delays-new-glenn.md"}
