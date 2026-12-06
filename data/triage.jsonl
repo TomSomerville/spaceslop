@@ -1928,3 +1928,12 @@
 {"run": "2026-12-06T18:28:11Z", "id": "a474b4c265f949ed", "title": "Bundesregierung: Luft- und Raumfahrtindustrie gut aufgestellt", "decision": "out-of-scope", "reason": "general German industry statement, no specific event", "post": ""}
 {"run": "2026-12-06T18:28:11Z", "id": "b6098dfc8d7f12d9", "title": "beker%252525252525252525252525252520van%252525252525252525252525252520belgie", "decision": "out-of-scope", "reason": "not space industry / stock or consumer / routine", "post": ""}
 {"run": "2026-12-06T18:28:11Z", "id": "6d15bc3c8ecfbb99", "title": "Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate \u2018Quantum\u2019 teaching laboratories in institutions ", "decision": "out-of-scope", "reason": "not space industry / stock or consumer / routine", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "7dd4fb4cd4b64cf1", "title": "SpaceX $19.6B quarter", "decision": "out-of-scope", "reason": "stock/financial commentary", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "8d157675e47ac815", "title": "Marlins", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "a369886d8c2bd92b", "title": "Stock Market Today SpaceX debut", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "c3b73c2d410718da", "title": "BIPM lunar time", "decision": "retry", "reason": "no readable source confirming outcome", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "56f13de81793fed7", "title": "Lori Glaze retire", "decision": "covered", "reason": "same event", "post": "2026-12-03-nasa-human-spaceflight-chief-lori-glaze-retiring.md"}
+{"run": "2026-12-06T18:55:00Z", "id": "3dfb4e14a97efa79", "title": "RBI", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "210bf271c8765cd9", "title": "AHRC", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "e73ec41eea012fb9", "title": "Premarket movers ASTS", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-06T18:55:00Z", "id": "8d1f18072c72c6fc", "title": "ASTS stock CEO payout", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
