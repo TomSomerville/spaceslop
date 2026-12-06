@@ -1526,3 +1526,13 @@
 {"run": "2026-12-06T10:43Z", "id": "d2888c209101a5c9", "title": "NVS-03 and the NavIC navigation system", "decision": "covered", "reason": "NVS-03 explainer", "post": "2026-12-05-nvs-03-operational-navic-pnt-restored.md"}
 {"run": "2026-12-06T10:43Z", "id": "a66458cdbf4e1686", "title": "ASSOCHAM and Airbnb Launch Voluntary Guide to Promote Responsible Hosting in Residential Societies", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-06T10:43Z", "id": "35d36ed62890bd6e", "title": "CA Foundation September result declared: 19,736 candidates pass; Hisar and Hyderabad candidates share AIR 1", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-06T11:20:00Z", "id": "7ec19d44af4f79dc", "title": "Sunol nuclear battery local concerns", "decision": "out-of-scope", "reason": "local nuclear battery project, not space industry", "post": ""}
+{"run": "2026-12-06T11:20:00Z", "id": "c3f9480a094d1922", "title": "Amazon next-gen satellites cadence", "decision": "covered", "reason": "Amazon Leo gen2/launch deals already covered; source unreadable", "post": "2026-12-03-amazon-leo-120-new-glenn-launches.md"}
+{"run": "2026-12-06T11:20:00Z", "id": "09cdff263f07f251", "title": "Can Europe save Amazon LEO plans", "decision": "duplicate", "reason": "commentary on already-covered Vulcan failure/Ariane/New Glenn status; source unreadable", "post": "2026-11-20-amazon-leo-service-rollout-after-vulcan-loss.md"}
+{"run": "2026-12-06T11:20:00Z", "id": "b49e1391dacd884c", "title": "SATELYX funding Headline Asia", "decision": "covered", "reason": "same event", "post": "2026-12-01-satelyx-headline-asia-shared-in-orbit-testing.md"}
+{"run": "2026-12-06T11:20:00Z", "id": "eb01e8d06e64025b", "title": "ICEYE orbit decay", "decision": "out-of-scope", "reason": "satellite tracking blog, no news", "post": ""}
+{"run": "2026-12-06T11:20:00Z", "id": "a0e51c4a5a459a37", "title": "Winnipeg students astronaut", "decision": "out-of-scope", "reason": "outreach", "post": ""}
+{"run": "2026-12-06T11:20:00Z", "id": "00aba4c7ef420120", "title": "ESA magnetic damping", "decision": "out-of-scope", "reason": "research feature", "post": ""}
+{"run": "2026-12-06T11:20:00Z", "id": "34201896931d0384", "title": "Great Wall from space", "decision": "out-of-scope", "reason": "photo feature", "post": ""}
+{"run": "2026-12-06T11:20:00Z", "id": "6b7f57f4800be510", "title": "Musk American hero", "decision": "out-of-scope", "reason": "opinion", "post": ""}
+{"run": "2026-12-06T11:20:00Z", "id": "002c4afcd1f080bf", "title": "Stade Toulousain ESA shirt", "decision": "out-of-scope", "reason": "sports sponsorship", "post": ""}
