@@ -1,8 +1,8 @@
 {
  "20097e266968eafc": {
   "first_kept": "2026-12-06T01:58:38+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-06T02:44:23+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-06T02:58:49+00:00",
   "item": {
    "title": "SpaceX Official: Starship Tower At LC-39A Is Ready To Launch",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2p2YkJxcFhTNlFJYUFzd3loOEx6eEdsdTdlVE5Yc3g2bUJlNzA0NFVadkVDWlFwczhOMWdwWS1MU2V1NGlYb1Z4ZV82WWF2UDdZYW5BeGluN2FlcFFaRGszN1VORzBpREVoMHctQnBlNFMxa2hVTkxHQ1BINGxvY2p4WmFYS3ROU0VhY0h6SWxaamdpQTRpVWxrMnI0Y2gyMWc?oc=5",
@@ -11,6 +11,20 @@
    "source": "TalkOfTitusville.com (via Google News)",
    "needs_original_url": true,
    "id": "20097e266968eafc"
+  }
+ },
+ "c52eafa4500fdc7b": {
+  "first_kept": "2026-12-06T02:58:49+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-06T02:58:49+00:00",
+  "item": {
+   "title": "Tiny thrusters 3D-printed in space",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQjRMVmpzRU9HanlTSDY5cWlzS0hjLVp0bFpxTzhjc0pQVHhIcnp6TW00c05NQndpa1pNZnZKcFNSTFlwTmh0dFhjTU40MWx6WWlYTENHemdoY3JEVng3UXdtbTFQQTRkWnN4ZUFYdF9nRk9SOEdjb2dQRThZYTZzYjEzTzlncmxQOEpuVGtMazRESXlpSDZaVXBxa3NaVG9fTnFIOVc2QXYzOXdFaW1zQk1ZZDRnbjVpTEJrQw?oc=5",
+   "summary": "",
+   "published": "2026-12-06T01:47+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "c52eafa4500fdc7b"
   }
  }
 }
