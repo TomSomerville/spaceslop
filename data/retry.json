@@ -1,8 +1,8 @@
 {
  "fc869d7059f37452": {
   "first_kept": "2026-12-06T16:14:23+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-06T16:43:24+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-06T17:05:31+00:00",
   "item": {
    "title": "From Launch Pad to Landing Pad: China Writes Its First Standards for Reusable Rockets",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnMzdVdNWUtMaDFJTUhSRFY1d05DZHZuZExPOU02VHpqbm1FdzNPRmRQMm43R3VRS2l6MDY0Z1JBX1NmYmpnbjRndmFZYWhqUUpRX3FvS2xxUENiMm1vbDYwd01XcW9LZ3ZSejkxdG9oa2RhRTgtQTF1OEI0NUVNTE5EcWJjMTQ?oc=5",
@@ -15,8 +15,8 @@
  },
  "af1f00317fa007d3": {
   "first_kept": "2026-12-06T16:43:24+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-06T16:43:24+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-06T17:05:31+00:00",
   "item": {
    "title": "Neosat: boosting Europe in the geostationary market",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTEV6bHJCUXlQT05mWHg0a2t6VjJUMjluZWRZSGNjeVhfVG1rLUZUT2JIY2dzb2I5STItS2Q2TnUzdlkyUkgtVGUwNzFTRlNqejVQTFRLMS1HaTBiejBlUkFVWlNZYWVSQ1ZKYUwtb004LXZSR2p6Qk40UXdOclFBX2FYWTJkMm5uUGhwdFFLUllvYVptNXFVLVp0MVhDWHBrRDlaX1VQZGRyREpyU0NPWGVpMEctN0VMUmZHd2NnRDh3MnE0MmV3ZGIyQ0VCOEprOHlhYkhzWEFzTHdZX3I0Rw?oc=5",
@@ -25,6 +25,20 @@
    "source": "ESA (via Google News)",
    "needs_original_url": true,
    "id": "af1f00317fa007d3"
+  }
+ },
+ "c3b73c2d410718da": {
+  "first_kept": "2026-12-06T17:05:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-06T17:05:31+00:00",
+  "item": {
+   "title": "The official time on the Moon: BIPM approves a historic resolution",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUHlSVjFxSHdMNFVpWDhwTFFpd1dKaHN5X3lWVVd1eG9iUlJ3YVJjQzhWdTVSbFJNSkMzMkVIdWt1YVhZVXhYUEdfa21fczdWQU1lS1RINXR0aTZKQ0JNaFI3Rm1YTklibm5IUE93VnB4S21jNVNzTHQtT0JSc3pBUHVEODlQeUlsQTBnUU9vRGo1ei1xbk1sWllVVHJScHJ3VWl1cFF5MEdzS25KMWc?oc=5",
+   "summary": "",
+   "published": "2026-12-06T14:38+00:00",
+   "source": "Foro3D (via Google News)",
+   "needs_original_url": true,
+   "id": "c3b73c2d410718da"
   }
  }
 }
