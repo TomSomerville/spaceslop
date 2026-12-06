@@ -1,1 +1,30 @@
-{}
+{
+ "9a67e49d74498675": {
+  "first_kept": "2026-12-06T11:28:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-06T11:28:34+00:00",
+  "item": {
+   "title": "Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZklhQmh4X0pTeUV4NUVsTGItNHI4ZUlUaHZ5eHJHLWtOZVRDSTIwelE3Ujl0dWxacU1YUEpmeTlVMHNXTkFnZzFpTlBLZ1hwYmxTRlh1OEliSHE3eXBYN1ZFdFpDUDNLdWdBc1NyYnUzdG5UZmExVDhjNG43LXVzbzdJdnNqX2lzYVVWTGFPd1UwOVA3VFQw?oc=5",
+   "summary": "",
+   "published": "2026-12-06T04:49+00:00",
+   "source": "Yahoo Finance (via Google News)",
+   "needs_original_url": true,
+   "id": "9a67e49d74498675"
+  }
+ },
+ "2773e0036420836a": {
+  "first_kept": "2026-12-06T11:28:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-06T11:28:34+00:00",
+  "item": {
+   "title": "Musk: SpaceX 100-Ton Starship Puts Orbit Mass on S-Curve",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZldNb01aRDRFbm9rdEwwS2JJdE90NF9ubFVuZXpEZUNNWDkwM3ZNd1cxTnYyMHYtZVJ6ZDlWZTBWeUQ0S3l2ejZLbVRGY0htbUZUcVBoWHMxNkdMRm9kTlp4LVpnb2p4VUFjZFVJblZRRDNLUmdrbFhrMG50dlJZSnluMWdYd1NsZTFpSA?oc=5",
+   "summary": "",
+   "published": "2026-12-05T17:00+00:00",
+   "source": "shattered.io (via Google News)",
+   "needs_original_url": true,
+   "id": "2773e0036420836a"
+  }
+ }
+}
