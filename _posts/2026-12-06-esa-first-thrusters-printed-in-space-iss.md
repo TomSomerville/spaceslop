@@ -8,6 +8,12 @@ sources:
   - name: ESA
     title: "Tiny thrusters 3D-printed in space"
     url: https://www.esa.int/ESA_Multimedia/Images/2026/10/Tiny_thrusters_3D-printed_in_space
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Columbus_module_-_cropped.jpg/1280px-Columbus_module_-_cropped.jpg
+  alt: "Archive view of the ISS forward end with ESA's Columbus module, where the metal printer is installed"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Columbus_module_-_cropped.jpg
 ---
 
 ESA's metal 3D printer aboard the International Space Station has produced what the agency describes as the first thrusters ever made in space. They are two small satellite propulsion parts, printed as part of the machine's fifth sample, which has now returned to Earth.
