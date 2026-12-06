@@ -11,6 +11,12 @@ sources:
   - name: ISRO
     title: "Ground test of third stage of PSLV (PS3) conducted successfully"
     url: https://www.isro.gov.in/Ground_test_of_third_stage_of_PSLV_PS3.html
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/KSC-08pd3405_PSLV-C11.jpg/1280px-KSC-08pd3405_PSLV-C11.jpg
+  alt: "Archive photo of a PSLV lifting off from Sriharikota (PSLV-C11, 2008)"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KSC-08pd3405_PSLV-C11.jpg
 ---
 
 ISRO's public line on the November 12 ground test of the PSLV's redesigned third stage was that it succeeded. Its chairman has now added a caveat: V. Narayanan said the PS3 solid motor "went through successfully," but that "there was a minor problem towards the end of the motor operation," according to WION, which reported his remarks from the INAE 2026 Annual Convention at Sriharikota.
