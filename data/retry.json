@@ -1,1 +1,30 @@
-{}
+{
+ "8b797d3a06a6c411": {
+  "first_kept": "2026-12-06T13:59:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-06T13:59:14+00:00",
+  "item": {
+   "title": "香港特首政策組組長：香港可做國家航天企業出海的國際平台",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRT1JLWDQ2b19fbjNaMlczRmcxZ2U5RE1HWGVYLWJ5QlBIZ0RON0k1QlFWWC0yRkJLc0VKdkNVR0FGb3BidTRWNG14X3RoNUJtRnRybUZ5cDZxUzVrOVBPaXZ0UDRaRXM3SG5rMDhSQQ?oc=5",
+   "summary": "",
+   "published": "2026-12-06T13:06+00:00",
+   "source": "www.hkcna.hk (via Google News)",
+   "needs_original_url": true,
+   "id": "8b797d3a06a6c411"
+  }
+ },
+ "0e96c37a26ce276a": {
+  "first_kept": "2026-12-06T13:59:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-06T13:59:14+00:00",
+  "item": {
+   "title": "경남도, 우주항공복합도시 특별법 제정 속도…연내 공청회 추진",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NZkVTTXBkTkJVTWI3eHhhbVV0S3lidlA0MDMxdVB3QmNXLS1JOUZRcGhjMUxsNjh4T3NKTDZIT3BNTlJSSS1CSTN5T0wxSWNya1NMWkRScHY?oc=5",
+   "summary": "",
+   "published": "2026-12-06T04:30+00:00",
+   "source": "경남신문 (via Google News)",
+   "needs_original_url": true,
+   "id": "0e96c37a26ce276a"
+  }
+ }
+}
