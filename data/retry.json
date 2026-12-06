@@ -1,22 +1,8 @@
 {
- "fc869d7059f37452": {
-  "first_kept": "2026-12-06T16:14:23+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-06T17:47:17+00:00",
-  "item": {
-   "title": "From Launch Pad to Landing Pad: China Writes Its First Standards for Reusable Rockets",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnMzdVdNWUtMaDFJTUhSRFY1d05DZHZuZExPOU02VHpqbm1FdzNPRmRQMm43R3VRS2l6MDY0Z1JBX1NmYmpnbjRndmFZYWhqUUpRX3FvS2xxUENiMm1vbDYwd01XcW9LZ3ZSejkxdG9oa2RhRTgtQTF1OEI0NUVNTE5EcWJjMTQ?oc=5",
-   "summary": "",
-   "published": "2026-12-06T15:57+00:00",
-   "source": "Trending on Weibo (via Google News)",
-   "needs_original_url": true,
-   "id": "fc869d7059f37452"
-  }
- },
  "c3b73c2d410718da": {
   "first_kept": "2026-12-06T17:05:31+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-06T17:47:17+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-06T17:59:55+00:00",
   "item": {
    "title": "The official time on the Moon: BIPM approves a historic resolution",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUHlSVjFxSHdMNFVpWDhwTFFpd1dKaHN5X3lWVVd1eG9iUlJ3YVJjQzhWdTVSbFJNSkMzMkVIdWt1YVhZVXhYUEdfa21fczdWQU1lS1RINXR0aTZKQ0JNaFI3Rm1YTklibm5IUE93VnB4S21jNVNzTHQtT0JSc3pBUHVEODlQeUlsQTBnUU9vRGo1ei1xbk1sWllVVHJScHJ3VWl1cFF5MEdzS25KMWc?oc=5",
@@ -25,6 +11,20 @@
    "source": "Foro3D (via Google News)",
    "needs_original_url": true,
    "id": "c3b73c2d410718da"
+  }
+ },
+ "54764d9c0949af8b": {
+  "first_kept": "2026-12-06T17:59:55+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-06T17:59:55+00:00",
+  "item": {
+   "title": "Pakistan begins preparations to send its first locally made robotic rover to the moon",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydjAyZGI2Rk91X2Q1OFExYVZBbjRrZkZqWjUwbnhFNHRZS0RYZjFlNXpSVC1XNGpQcDh5aDZ0QnhDeGZBNHBEV01iQldodkVFT3B3bUdQWXo0U25vTnJHY0Y2a3lkRDBobmNoRlF6YzdiajhRejNUbw?oc=5",
+   "summary": "",
+   "published": "2026-12-06T17:43+00:00",
+   "source": "Pakistan Connect (via Google News)",
+   "needs_original_url": true,
+   "id": "54764d9c0949af8b"
   }
  }
 }
