@@ -1113,3 +1113,14 @@
 {"run": "2026-12-06T04:30Z", "id": "ad4d3bba79bb5df6", "title": "US Navy Receives 10,000th Tomahawk Cruise Missile", "decision": "out-of-scope", "reason": "out of scope", "post": ""}
 {"run": "2026-12-06T04:30Z", "id": "0af08753c155abc4", "title": "OHB: Langweilig? Mitnichten! Aktienanalyse", "decision": "out-of-scope", "reason": "out of scope", "post": ""}
 {"run": "2026-12-06T04:30Z", "id": "55d791493071eeed", "title": "黎家盈凱旋│創多項紀錄 有望獲「英雄航天員」稱號", "decision": "out-of-scope", "reason": "out of scope", "post": ""}
+{"run": "2026-12-06T01:44Z", "id": "fad1e2344c366379", "title": "China\u2019s Shiyan-33 reportedly attempted an orbital missile intercept", "decision": "covered", "reason": "same event", "post": "2026-12-04-china-shiyan-33-space-based-interceptor-test.md"}
+{"run": "2026-12-06T01:44Z", "id": "6fbb8d3bd3e986ac", "title": "SpaceX Texas air permit: proposed fuel-cell filing", "decision": "covered", "reason": "same filing", "post": "2026-12-01-spacex-permit-4-3-gw-bloom-fuel-cells-starbase.md"}
+{"run": "2026-12-06T01:44Z", "id": "491d354c8237ccb0", "title": "US concern over China space weapon test", "decision": "covered", "reason": "same event", "post": "2026-12-05-paparo-confirms-china-space-interceptor-test.md"}
+{"run": "2026-12-06T01:44Z", "id": "d96978d28f3f7848", "title": "L3Harris $3B expansion missile demand", "decision": "out-of-scope", "reason": "missile production, not space; figure unverified", "post": ""}
+{"run": "2026-12-06T01:44Z", "id": "828a4f5359ba60a6", "title": "To a space station and back", "decision": "out-of-scope", "reason": "opinion/feature, no news", "post": ""}
+{"run": "2026-12-06T01:44Z", "id": "a8c171c769e00c7f", "title": "ICEYE successfully launches 3 SAR satellites", "decision": "retry", "reason": "could not resolve original source", "post": ""}
+{"run": "2026-12-06T01:44Z", "id": "5af538bdcc066d3f", "title": "Falcon 9 launch lights up Chattanooga sky", "decision": "covered", "reason": "NROL-132 launch", "post": "2026-12-05-nrol-132-falcon-9-launches-vandenberg.md"}
+{"run": "2026-12-06T01:44Z", "id": "24036450a7faf43f", "title": "NHK Mars photography plan MMX", "decision": "retry", "reason": "no readable primary source", "post": ""}
+{"run": "2026-12-06T01:44Z", "id": "2fb5857e9975a409", "title": "L3Harris appoints David Zack", "decision": "covered", "reason": "same appointment", "post": "2026-12-04-l3harris-names-dave-zack-space-mission-systems-president.md"}
+{"run": "2026-12-06T01:44Z", "id": "8b813ccf93585102", "title": "Trexity raises $15M", "decision": "out-of-scope", "reason": "delivery startup, not space", "post": ""}
+{"run": "2026-12-06T01:44Z", "id": "a4cf56132ec8aa4d", "title": "A State of Exploration \u2014 Ohio in Space", "decision": "out-of-scope", "reason": "regional feature", "post": ""}
