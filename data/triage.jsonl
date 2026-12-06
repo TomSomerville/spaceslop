@@ -1070,3 +1070,10 @@
 {"run": "2026-12-06T00:20Z", "id": "8096fea6179cf46a", "title": "", "decision": "covered", "reason": "Bloom permit", "post": "2026-12-01-spacex-permit-4-3-gw-bloom-fuel-cells-starbase.md"}
 {"run": "2026-12-06T00:20Z", "id": "b5e637185d97f7d0", "title": "", "decision": "covered", "reason": "Rassvet Russian constellation", "post": "2026-12-03-rassvet-third-batch-soyuz-plesetsk.md"}
 {"run": "2026-12-06T00:20Z", "id": "76fed935eb2568d1", "title": "", "decision": "covered", "reason": "Australia-US framework", "post": "2026-12-05-australia-us-space-framework-agreement-in-force.md"}
+{"run": "2026-12-06T00:35Z", "id": "fd1c61023d2a429a", "title": "Wakayama Kushimoto illuminations", "decision": "out-of-scope", "reason": "local lights event", "post": ""}
+{"run": "2026-12-06T00:35Z", "id": "7f605c9785b47f17", "title": "Russia accuses US of endangering world with weapons in space", "decision": "covered", "reason": "same theme as existing US/China/Russia space weapons posts; aggregator only", "post": "2026-12-05-meink-confirms-us-space-weapons-testing.md"}
+{"run": "2026-12-06T00:35Z", "id": "fed807aff2a2649f", "title": "Tim Rex in Space TV listing", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-06T00:35Z", "id": "f6776913cd8bd283", "title": "Weekly ISS update Canadarm2 captures Cygnus XL", "decision": "covered", "reason": "Cygnus capture covered", "post": "2026-12-01-ng-25-cygnus-xl-station-capture.md"}
+{"run": "2026-12-06T00:35Z", "id": "a8c171c769e00c7f", "title": "ICEYE launches 3 SAR satellites", "decision": "retry", "reason": "could not resolve original or confirm date", "post": ""}
+{"run": "2026-12-06T00:35Z", "id": "f01f50c55ffe4c1f", "title": "ESA parabolic flights", "decision": "out-of-scope", "reason": "microgravity research campaign, no industry news", "post": ""}
+{"run": "2026-12-06T00:35Z", "id": "9899fa5ce95de1e9", "title": "Epsilon S rehearsal finished, launch FY2026", "decision": "covered", "reason": "Epsilon S rehearsal and Feb 1 2027 launch date covered", "post": "2026-12-01-epsilon-s-demo-launch-set-feb-1-2027.md"}
