@@ -1236,3 +1236,9 @@
 {"run": "2026-12-06T04:45Z", "id": "dd9aa1f9be5b1b5e", "title": "WP Rocket", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-06T04:45Z", "id": "a68feba7c42ef3b7", "title": "F135 contract", "decision": "out-of-scope", "reason": "aircraft engine", "post": ""}
 {"run": "2026-12-06T04:45Z", "id": "590ca55c7881a8d7", "title": "SpaceX 1M data centers", "decision": "out-of-scope", "reason": "investor commentary", "post": ""}
+{"run": "2026-12-06T05:05Z", "id": "cc8eda117171f27c", "title": "SpaceX completes Starship upper stage's static fire test, Flight 17 Booster moves towards Florida", "decision": "covered", "reason": "Ship 43 static fire already covered", "post": "2026-12-05-ship-43-static-fire-booster-24-ksc.md"}
+{"run": "2026-12-06T05:05Z", "id": "04d0e3a1c2344a80", "title": "Astronaut Anil Menon to Run St. Jude Memphis Marathon Aboard Space Station", "decision": "covered", "reason": "same event", "post": "2026-12-05-menon-marathon-space-station-treadmill.md"}
+{"run": "2026-12-06T05:05Z", "id": "38cdc37c63f9c60a", "title": "Una nueva revoluci\u00f3n en los sat\u00e9lites europeos frente al clima extremo", "decision": "out-of-scope", "reason": "climate/EO science feature, no industry event", "post": ""}
+{"run": "2026-12-06T05:05Z", "id": "774bfdb9466a93c3", "title": "L3Harris names Dave Zack head of space unit as Lauren Barnes leaves", "decision": "covered", "reason": "same event", "post": "2026-12-04-l3harris-names-dave-zack-space-mission-systems-president.md"}
+{"run": "2026-12-06T05:05Z", "id": "65626986707a6caf", "title": "\u30ed\u30b1\u30c3\u30c8\u306e\u6b8b\u9ab8\u3001\u6708\u306b\u885d\u7a81\u304b", "decision": "out-of-scope", "reason": "telescope observation of impact crater, science result", "post": ""}
+{"run": "2026-12-06T05:05Z", "id": "7f2b46d7723920ca", "title": "Hyderabad to be positioned as a 'Quantum City'", "decision": "out-of-scope", "reason": "not space", "post": ""}
