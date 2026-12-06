@@ -11,6 +11,12 @@ sources:
   - name: Business Upturn
     title: "Made in Gujarat, Bound for Florida: Giant INOXCVA Tanks Arrive for Starship Launch Site"
     url: https://businessupturn.com/nation/made-in-gujarat-bound-for-florida-giant-inoxcva-tanks-arrive-for-starship-launch-site/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg/1280px-SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg
+  alt: "Starship's Super Heavy booster B7 on the orbital launch pad at Starbase, Texas, in February 2023 (archive photo)"
+  credit: "Mobilus In Mobili / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped).jpg
 ---
 
 Two very large cryogenic propellant tanks built in Gujarat, India, have arrived at Port Canaveral, Florida. Indian outlets and industry watchers say they are destined for SpaceX's Starship launch infrastructure. Neither company has confirmed that.
