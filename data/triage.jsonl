@@ -1077,3 +1077,13 @@
 {"run": "2026-12-06T00:35Z", "id": "a8c171c769e00c7f", "title": "ICEYE launches 3 SAR satellites", "decision": "retry", "reason": "could not resolve original or confirm date", "post": ""}
 {"run": "2026-12-06T00:35Z", "id": "f01f50c55ffe4c1f", "title": "ESA parabolic flights", "decision": "out-of-scope", "reason": "microgravity research campaign, no industry news", "post": ""}
 {"run": "2026-12-06T00:35Z", "id": "9899fa5ce95de1e9", "title": "Epsilon S rehearsal finished, launch FY2026", "decision": "covered", "reason": "Epsilon S rehearsal and Feb 1 2027 launch date covered", "post": "2026-12-01-epsilon-s-demo-launch-set-feb-1-2027.md"}
+{"run": "2026-12-06T00:42:49Z", "id": "dbbab8085028eca4", "title": "Yanchep fatal crash", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "fecb422c4f68270b", "title": "\uff08\u6709\u7247\uff09\u4e2d\u570b\u822a\u5929\u9996\u6b21\uff01\u4eba\u985e\u63a1\u6a23\u6700\u5c0f\u5929\u9ad4\u8207\u570b\u65d7\u540c\u6846- \u795e\u5dde", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "f7a72ff62869027a", "title": "Astronauts Capture Cygnus XL Cargo Ship at Space Station", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "2186f057526d8170", "title": "2 people shot in suspected domestic dispute in Hamden", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "a8c171c769e00c7f", "title": "ICEYE successfully launches 3 SAR satellites", "decision": "retry", "reason": "no readable source or launch found", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "ea341515c7c7e594", "title": "19:20 Newcastle", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "b0b237e5d24e5097", "title": "Lake Wales vs Winter Haven - Boys Varsity Basketball 12/04/2026 | Watch Live & On Demand", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "79afe95a1598bd9b", "title": "Falcon 9 MDA CHORUS Launches from Cape Canaveral Space Force Station [Image 2 of 7]", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "db59ac06212b9743", "title": "Quantum Space CEO Jim Bridensteine \u2018Next Space Race is About Mobility in Space\u2019", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-06T00:42:49Z", "id": "829b8339ba34f73b", "title": "LATAM expands Brazil network with new E195-E2 jets", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
