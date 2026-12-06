@@ -1223,3 +1223,16 @@
 {"run": "2026-12-06T04:20Z", "id": "759046e54a9c5833", "title": "ASTS stocks plunge", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
 {"run": "2026-12-06T04:20Z", "id": "67c3320adb23988e", "title": "Shinhan Futures Lab", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-06T04:20Z", "id": "4e65ec7200ea7e62", "title": "ASTS stock price", "decision": "out-of-scope", "reason": "stock quote", "post": ""}
+{"run": "2026-12-06T04:45Z", "id": "3d51066a1f9fdba7", "title": "SpaceX NROL-132", "decision": "covered", "reason": "same launch", "post": "2026-12-05-nrol-132-falcon-9-launches-vandenberg.md"}
+{"run": "2026-12-06T04:45Z", "id": "86fea1f4f3cfb48b", "title": "SpaceX NRO launch", "decision": "covered", "reason": "same launch", "post": "2026-12-05-nrol-132-falcon-9-launches-vandenberg.md"}
+{"run": "2026-12-06T04:45Z", "id": "c9467570dbcd4426", "title": "NROL-132", "decision": "covered", "reason": "same launch", "post": "2026-12-05-nrol-132-falcon-9-launches-vandenberg.md"}
+{"run": "2026-12-06T04:45Z", "id": "0d240eec762bc0c1", "title": "Hwaseong aerospace hub", "decision": "out-of-scope", "reason": "municipal political plan, no new concrete event", "post": ""}
+{"run": "2026-12-06T04:45Z", "id": "a9d2ff2c26084117", "title": "Alien Trilogy trailer", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-06T04:45Z", "id": "865ccabaf598cb26", "title": "Menon marathon", "decision": "covered", "reason": "same event", "post": "2026-12-05-menon-marathon-space-station-treadmill.md"}
+{"run": "2026-12-06T04:45Z", "id": "273782f264a242b9", "title": "Menon marathon", "decision": "covered", "reason": "same event", "post": "2026-12-05-menon-marathon-space-station-treadmill.md"}
+{"run": "2026-12-06T04:45Z", "id": "e03d6b5c8925e18d", "title": "Europe astronauts 2036", "decision": "covered", "reason": "ESA vote covered", "post": "2026-11-29-esa-rome-vote-first-european-human-spaceflight-programme.md"}
+{"run": "2026-12-06T04:45Z", "id": "c1cf303ff8bbd184", "title": "Europe astronauts 2036", "decision": "covered", "reason": "ESA vote covered", "post": "2026-11-29-esa-rome-vote-first-european-human-spaceflight-programme.md"}
+{"run": "2026-12-06T04:45Z", "id": "3dff59a642e78547", "title": "Europe astronauts 2036", "decision": "covered", "reason": "ESA vote covered", "post": "2026-11-29-esa-rome-vote-first-european-human-spaceflight-programme.md"}
+{"run": "2026-12-06T04:45Z", "id": "dd9aa1f9be5b1b5e", "title": "WP Rocket", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T04:45Z", "id": "a68feba7c42ef3b7", "title": "F135 contract", "decision": "out-of-scope", "reason": "aircraft engine", "post": ""}
+{"run": "2026-12-06T04:45Z", "id": "590ca55c7881a8d7", "title": "SpaceX 1M data centers", "decision": "out-of-scope", "reason": "investor commentary", "post": ""}
