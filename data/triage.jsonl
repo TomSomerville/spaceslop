@@ -1358,3 +1358,14 @@
 {"run": "2026-12-06T07:50Z", "id": "9574b760ea2a839c", "title": "\u30ed\u30b1\u30c3\u30c8\u30fb\u30e9\u30dc\uff08RKLB\uff09\u306e\u682a\u4fa1\u306f\u3001\u30ad\u30e3\u30c3\u30b7\u30e5\u30d5\u30ed\u30fc\u306e\u89b3\u70b9\u304b\u3089\u9069\u6b63\u4fa1\u5024\u3092\u4e0b\u56de\u3063\u3066\u3044\u308b\u3088\u3046\u306b\u898b\u3048\u308b", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-06T07:50Z", "id": "4b9ae24f9ab186c5", "title": "emrecan%252520bulut", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-06T07:50Z", "id": "3dbd81b3a8e5d31f", "title": "Joint operation by Ukrainian and Polish security services exposes Russian espionage and sabotage net", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "adc6c58e0c40a3d8", "title": "51 new industrial parks announced for Telangana summit", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "b8067eb11619515f", "title": "Bruno Mars wrestling", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "a95ebbd021200ed3", "title": "Gujarat-Built 400-Tonne Rocket Fuel Tanks Land in Florida", "decision": "write", "reason": "new event", "post": "2026-12-06-inoxcva-giant-cryogenic-tanks-port-canaveral-starship.md"}
+{"run": "2026-12-06T08:20Z", "id": "55e31a75c37b659f", "title": "China tests weapon that could take missile defence into space", "decision": "covered", "reason": "same event", "post": "2026-12-05-paparo-confirms-china-space-interceptor-test.md"}
+{"run": "2026-12-06T08:20Z", "id": "9adbb89d478961d8", "title": "real avila cf", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "8a9a95d36a8a37da", "title": "Lockheed Martin backlog", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "e0898e84d45468e4", "title": "\u5927\u9678\u822a\u592a\u5d1b\u8d77\u7684\u5168\u7403\u610f\u7fa9", "decision": "out-of-scope", "reason": "opinion editorial", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "484bf356907cee81", "title": "RKLB stock rally Iridium deal", "decision": "duplicate", "reason": "stock commentary on June deal", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "2602b4a931c91e0b", "title": "Blue Ghost Heat Flow", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-06T08:20Z", "id": "ffb1c6e95f1a860d", "title": "Musk SpaceX rent out compute", "decision": "covered", "reason": "same event", "post": "2026-12-05-musk-spacex-desperately-wants-gb300-compute.md"}
+{"run": "2026-12-06T08:20Z", "id": "3093f1c73152274c", "title": "Saving Cherry Netflix", "decision": "out-of-scope", "reason": "not space", "post": ""}
