@@ -2027,3 +2027,15 @@
 {"run": "2026-12-06T21:05Z", "id": "a29979e87e921579", "title": "고흥 미래성장 동력 ‘우주산업’ 탄력받는다", "decision": "covered", "reason": "same event already posted", "post": "2026-12-05-korea-second-space-center-goheung-jeju.md"}
 {"run": "2026-12-06T21:05Z", "id": "edb23000ab105229", "title": "陸天問二號首次成功採集小行星樣本 預計明年底返回地球 | 大陸政經 | 兩岸", "decision": "covered", "reason": "same event already posted", "post": "2026-12-05-tianwen-2-first-asteroid-sampling-kamooalewa.md"}
 {"run": "2026-12-06T21:05Z", "id": "de93fdd1e2636313", "title": "航天學會會長：以天時地利人和打造航天交流樞紐", "decision": "out-of-scope", "reason": "not space industry or stock/commentary/unrelated", "post": ""}
+{"run": "2026-12-06 21:14", "id": "6837eed88ba50bd2", "title": "Goheung second space center", "decision": "covered", "reason": "same event", "post": "2026-12-05-korea-second-space-center-goheung-jeju.md"}
+{"run": "2026-12-06 21:14", "id": "59b4b65e448039ee", "title": "Goheung second space center", "decision": "covered", "reason": "same event", "post": "2026-12-05-korea-second-space-center-goheung-jeju.md"}
+{"run": "2026-12-06 21:14", "id": "c963a7b1f1448a63", "title": "Korea parts makers Brazil", "decision": "covered", "reason": "same delegation", "post": "2026-12-05-korea-mexico-brazil-space-delegation.md"}
+{"run": "2026-12-06 21:14", "id": "842bd6bfd5be58ae", "title": "Falcon 9 retirement Japan opportunity", "decision": "out-of-scope", "reason": "opinion/analysis piece on reported wind-down; no new event", "post": ""}
+{"run": "2026-12-06 21:14", "id": "0453b0852a290abc", "title": "China orbital weapon test", "decision": "covered", "reason": "same event", "post": "2026-12-04-china-orbital-weapon-test-october-2026"}
+{"run": "2026-12-06 21:14", "id": "df7d55c973c67b75", "title": "TPWD statement SpaceX park land", "decision": "duplicate", "reason": "Boca Chica sale already covered; no readable new source", "post": "2026-12-04-boca-chica-park-sale-dec-11-special-meeting.md"}
+{"run": "2026-12-06 21:14", "id": "bcfe98bd45e27bd9", "title": "Moka armchair", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06 21:14", "id": "b21cad76d7516367", "title": "HK aerospace education", "decision": "out-of-scope", "reason": "education feature", "post": ""}
+{"run": "2026-12-06 21:14", "id": "90b8fcd0a6691e43", "title": "Musk Google compute", "decision": "covered", "reason": "Nov 28 remark, covered in musk-gb300 post", "post": "2026-12-05-musk-spacex-desperately-wants-gb300-compute.md"}
+{"run": "2026-12-06 21:14", "id": "ce13251df0a54ab4", "title": "Afronauts play review", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-06 21:14", "id": "2889c1e106556078", "title": "China reusable rocket standards", "decision": "retry", "reason": "could not find readable source", "post": ""}
+{"run": "2026-12-06 21:14", "id": "ba9331a4b00f5007", "title": "NASA-4 gallery", "decision": "out-of-scope", "reason": "photo gallery", "post": ""}
