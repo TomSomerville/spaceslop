@@ -1,8 +1,8 @@
 {
  "c3b73c2d410718da": {
   "first_kept": "2026-12-06T17:05:31+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-06T17:59:55+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-06T18:14:55+00:00",
   "item": {
    "title": "The official time on the Moon: BIPM approves a historic resolution",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUHlSVjFxSHdMNFVpWDhwTFFpd1dKaHN5X3lWVVd1eG9iUlJ3YVJjQzhWdTVSbFJNSkMzMkVIdWt1YVhZVXhYUEdfa21fczdWQU1lS1RINXR0aTZKQ0JNaFI3Rm1YTklibm5IUE93VnB4S21jNVNzTHQtT0JSc3pBUHVEODlQeUlsQTBnUU9vRGo1ei1xbk1sWllVVHJScHJ3VWl1cFF5MEdzS25KMWc?oc=5",
@@ -13,18 +13,18 @@
    "id": "c3b73c2d410718da"
   }
  },
- "54764d9c0949af8b": {
-  "first_kept": "2026-12-06T17:59:55+00:00",
+ "a474b4c265f949ed": {
+  "first_kept": "2026-12-06T18:14:55+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-06T17:59:55+00:00",
+  "last_tried": "2026-12-06T18:14:55+00:00",
   "item": {
-   "title": "Pakistan begins preparations to send its first locally made robotic rover to the moon",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydjAyZGI2Rk91X2Q1OFExYVZBbjRrZkZqWjUwbnhFNHRZS0RYZjFlNXpSVC1XNGpQcDh5aDZ0QnhDeGZBNHBEV01iQldodkVFT3B3bUdQWXo0U25vTnJHY0Y2a3lkRDBobmNoRlF6YzdiajhRejNUbw?oc=5",
+   "title": "Bundesregierung: Luft- und Raumfahrtindustrie gut aufgestellt",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMXc0MHh3U3hja1hPVF9nWTF5ckFQV3ZmUjBhenY1dlQ0Q2h5VDFwandEV0VYMTFqa2c5MGp4TTdlVGdPcGY0U2NWY1E3d0d0eS1UTHFBck12VExyZ3FGcTM2S1FIUDVHMzJRZEc0TGxDUHNrZEZpcUNDUXpFVTBtdXFZNGY3d19NZ1Z3M0hUMXpHN01oeFg1c3JySUhtbUdFbzFlZk9ZbDVIbHc?oc=5",
    "summary": "",
-   "published": "2026-12-06T17:43+00:00",
-   "source": "Pakistan Connect (via Google News)",
+   "published": "2026-12-06T06:55+00:00",
+   "source": "AktienCheck.de (via Google News)",
    "needs_original_url": true,
-   "id": "54764d9c0949af8b"
+   "id": "a474b4c265f949ed"
   }
  }
 }

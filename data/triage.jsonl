@@ -1913,3 +1913,9 @@
 {"run": "2026-12-06T17:59Z", "id": "7058ad29b52c8fbd", "title": "NASA Says 18 Volunteer Groups Tracked Artemis II's Orion Capsule", "decision": "out-of-scope", "reason": "not space-industry news or stale/unreadable", "post": ""}
 {"run": "2026-12-06T17:59Z", "id": "653c0d137a7c1015", "title": "Hadjar Brings Space-Age Inspiration to Abu Dhabi Finale", "decision": "out-of-scope", "reason": "not space-industry news or stale/unreadable", "post": ""}
 {"run": "2026-12-06T17:59Z", "id": "780918a5af621c62", "title": "What is today\u2019s moon phase on December 5, 2026? Here\u2019s how the waning crescent will look", "decision": "out-of-scope", "reason": "not space-industry news or stale/unreadable", "post": ""}
+{"run": "2026-12-06T18:30Z", "id": "4826a164a9faed94", "title": "Syrian naval chief / Michael Caine roundup", "decision": "out-of-scope", "reason": "general news roundup", "post": ""}
+{"run": "2026-12-06T18:30Z", "id": "54764d9c0949af8b", "title": "Pakistan begins preparations to send first rover to the moon", "decision": "duplicate", "reason": "Jinnah-1 rover named Aug 2026; no new information found", "post": ""}
+{"run": "2026-12-06T18:30Z", "id": "c3b73c2d410718da", "title": "Official time on the Moon: BIPM resolution", "decision": "retry", "reason": "in scope; could not find readable original reporting", "post": ""}
+{"run": "2026-12-06T18:30Z", "id": "2d9412a20ccc6fc4", "title": "Mynaric Kapitalerh\u00f6hung Aktienanalyse", "decision": "out-of-scope", "reason": "stock commentary; Mynaric acquired by Rocket Lab in April", "post": ""}
+{"run": "2026-12-06T18:30Z", "id": "a474b4c265f949ed", "title": "Bundesregierung: Luft- und Raumfahrtindustrie gut aufgestellt", "decision": "retry", "reason": "policy; could not resolve original", "post": ""}
+{"run": "2026-12-06T18:30Z", "id": "c9b2afa8c74d7c3c", "title": "RKLB stock forecast 2027", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
