@@ -1162,3 +1162,12 @@
 {"run": "2026-12-06T02:35Z", "id": "8a58848ac511354a", "title": "RKLB Electron abort", "decision": "out-of-scope", "reason": "stock commentary; no source found for event", "post": ""}
 {"run": "2026-12-06T02:35Z", "id": "614551d6bb3479cd", "title": "Kuipers to ISS", "decision": "out-of-scope", "reason": "no evidence of current event; archival ESA material", "post": ""}
 {"run": "2026-12-06T02:35Z", "id": "20097e266968eafc", "title": "Starship tower LC-39A ready", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "c375cf72f20b8fb1", "title": "NROL-132 spy satellites", "decision": "covered", "reason": "same launch", "post": "2026-12-05-nrol-132-falcon-9-launches-vandenberg.md"}
+{"run": "2026-12-06T02:50Z", "id": "20097e266968eafc", "title": "Starship tower LC-39A ready", "decision": "retry", "reason": "no readable source found after web search", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "164c0dbde196b46a", "title": "Luxury home", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "10e740a29221a4bf", "title": "Tesla SpaceX merger odds", "decision": "out-of-scope", "reason": "betting/stock commentary", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "6f644fd159675731", "title": "Tesla-SpaceX merger votes", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "1e29a569d34dabcb", "title": "$10,000 split", "decision": "out-of-scope", "reason": "stock listicle", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "30ed9156d8f1ec4c", "title": "Zhuhai airshow humanoid soldiers", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "63d018ad5f50acd8", "title": "Firefly charts", "decision": "out-of-scope", "reason": "stock chart", "post": ""}
+{"run": "2026-12-06T02:50Z", "id": "643bd0808f504a0c", "title": "Seraphim earnings transcript", "decision": "out-of-scope", "reason": "investment trust transcript, no readable news", "post": ""}
