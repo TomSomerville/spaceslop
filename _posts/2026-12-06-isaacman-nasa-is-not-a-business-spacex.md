@@ -8,6 +8,12 @@ sources:
   - name: TeslaNorth
     title: "NASA Chief Makes the Case for Working With SpaceX"
     url: https://teslanorth.com/2026/12/05/nasa-chief-spacex-partnership-isaacman/
+image:
+  path: https://images-assets.nasa.gov/image/SSC-20260115-s00033H/SSC-20260115-s00033H~large.jpg
+  alt: "NASA Administrator Jared Isaacman speaks with employees at Stennis Space Center in January 2026 (archive photo)"
+  credit: "Danny Nowlin / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/SSC-20260115-s00033H
 ---
 
 NASA Administrator Jared Isaacman used a reply on X this week to lay out how he sees the agency's relationship with SpaceX: buy commercial services where a market exists, and keep in-house builders for everything else.

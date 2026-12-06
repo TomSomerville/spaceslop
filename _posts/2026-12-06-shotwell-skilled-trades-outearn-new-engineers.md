@@ -8,6 +8,12 @@ sources:
   - name: TokenPost
     title: "Shotwell Says SpaceX Tradespeople Earn More Than Starting Engineers"
     url: https://www.tokenpost.com/news/people/69506
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg/1280px-Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg
+  alt: "Gwynne Shotwell speaking at a 2013 pre-launch briefing at Kennedy Space Center (archive photo)"
+  credit: "Kim Shiflett / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_(KSC-2013-1704).jpg
 ---
 
 SpaceX President and COO Gwynne Shotwell said on Saturday that skilled tradespeople at the company's factories and data centers now earn more than engineers straight out of college, TokenPost reported on December 5.
