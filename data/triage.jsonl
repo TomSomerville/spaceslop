@@ -1094,3 +1094,9 @@
 {"run": "2026-12-06T01:05Z", "id": "5bb1a4719f9d8952", "title": "CSUSB wins the 2026 DII volleyball championship", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-06T01:05Z", "id": "a8c171c769e00c7f", "title": "ICEYE successfully launches 3 SAR satellites", "decision": "retry", "reason": "no readable source found", "post": ""}
 {"run": "2026-12-06T01:05Z", "id": "fd87028686cf5010", "title": "Quantum Space Inc. Cl. A Research & Ratings | QSPC", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-06T01:20Z", "id": "0849739a967b844e", "title": "Discovery Loop seed roundup", "decision": "out-of-scope", "reason": "AI/startup roundup, not space", "post": ""}
+{"run": "2026-12-06T01:20Z", "id": "2e6c68c0dc6b2d8c", "title": "NASA rover wheel theft", "decision": "covered", "reason": "same event", "post": "2026-12-05-viper-wheel-theft-guilty-plea.md"}
+{"run": "2026-12-06T01:20Z", "id": "d08cdd614f68f772", "title": "Ex-NASA contractor rover wheel", "decision": "covered", "reason": "same event", "post": "2026-12-05-viper-wheel-theft-guilty-plea.md"}
+{"run": "2026-12-06T01:20Z", "id": "a8c171c769e00c7f", "title": "ICEYE launches 3 SAR satellites", "decision": "retry", "reason": "could not resolve original source", "post": ""}
+{"run": "2026-12-06T01:20Z", "id": "26a49cbcc4d47984", "title": "Starship orbital flight milestone", "decision": "out-of-scope", "reason": "old Flight 14 syndicated story, no new info", "post": ""}
+{"run": "2026-12-06T01:20Z", "id": "c54b690c80e8791d", "title": "Columbus spacesuit storage", "decision": "out-of-scope", "reason": "2021 ESA video re-surfaced", "post": ""}
