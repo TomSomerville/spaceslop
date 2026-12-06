@@ -8,6 +8,12 @@ sources:
   - name: New Space Economy
     title: "Northrop Grumman sixth Falcon 9 Cygnus launch"
     url: https://newspaceeconomy.ca/2026/11/24/northrop-grumman-sixth-falcon-9-cygnus-launch/
+image:
+  path: https://images-assets.nasa.gov/image/iss075e0155789/iss075e0155789~large.jpg
+  alt: "Northrop Grumman's Cygnus XL berthed to the ISS Unity module (archive photo, Sept. 2026)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss075e0155789
 ---
 
 Northrop Grumman has booked a sixth Falcon 9 launch for its Cygnus cargo spacecraft. Dave Schiller, the company's vice president of civil space and sciences, confirmed it at the NG-25 prelaunch briefing on 23 November, as relayed by New Space Economy, which credits NASASpaceflight with reporting the briefing.
