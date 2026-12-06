@@ -8,6 +8,12 @@ sources:
   - name: Al Jazeera
     title: "Pakistan's first astronaut returns to Earth after historic space mission"
     url: https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/4/4d/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%BA%8C%E5%8F%B7%E5%8F%91%E5%B0%84%E4%BB%BB%E5%8A%A12.png
+  alt: "Archive image of a Shenzhou crewed mission launch (Shenzhou-22), not the landing itself"
+  credit: "中国新闻社 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%BA%8C%E5%8F%B7%E5%8F%91%E5%B0%84%E4%BB%BB%E5%8A%A12.png
 ---
 
 Muhammad Zeeshan Ali, a 40-year-old Pakistan Air Force pilot and payload specialist, came back to Earth on Monday, 30 November, shortly before sunrise, landing at the Dongfeng site in northern China's Inner Mongolia region. He rode home in the Shenzhou-23 capsule with two Chinese crewmates, closing out about five days aboard the Tiangong space station, according to Al Jazeera.
