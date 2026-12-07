@@ -2426,3 +2426,18 @@
 {"run": "2026-12-07T05:10Z", "id": "4ff84cbad6ccc50a", "title": "CITY LIGHTS FROM SPACE \ud83d\ude80 Astronaut Don Pettit captured a photo of the city lights \"in a 30-second time exposure\" while aboard the International Space Station. (\ud83d\udcf8: Pettit/Instagram)", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-07T05:10Z", "id": "b6a90c1a2fb63871", "title": "UTSA and Air Force to meet in 24th Annual Lockheed Martin Armed Forces Bowl", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-07T05:10Z", "id": "2d7056a3272c7642", "title": "U-M fires Head Football Coach Kyle Whittingham", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "1180f3237b68043c", "title": "F-35 fuselage parts Weeze", "decision": "out-of-scope", "reason": "aviation", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "6d92d25ddfd22ebb", "title": "Rassvet failures L'Express", "decision": "out-of-scope", "reason": "Rassvet already covered; commentary, no source read", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "aa77371c70d1c146", "title": "Hanwha K-DEX", "decision": "out-of-scope", "reason": "defense expo showcase; Hanwha launcher already covered", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "465918498a62e34d", "title": "Hanwha K-DEX", "decision": "out-of-scope", "reason": "defense expo showcase", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "e59a5fdae74c43ff", "title": "IKO linear guide", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "59f2238ae27c9eca", "title": "Cyberattacks Asia", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "2846b04fc5f26ba0", "title": "HK 18C review commercial space", "decision": "retry", "reason": "could not read source", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "cf63661e4d229071", "title": "Cyberattacks Asia", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "b192d879d6d720e2", "title": "Cyberattacks Asia", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "ec4f6797e905f01f", "title": "23-hour trading", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "aae899bc0a225382", "title": "Tianyun camera", "decision": "retry", "reason": "could not resolve original source", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "d89b19920b743b15", "title": "Hanwha K-DEX", "decision": "out-of-scope", "reason": "defense expo", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "84dd303e5bf45185", "title": "Tianyun camera", "decision": "duplicate", "reason": "same as aae899bc", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "68fb2e9b629d9598", "title": "Zhuhai airshow satellites", "decision": "out-of-scope", "reason": "exhibition", "post": ""}
+{"run": "2026-12-07T05:20Z", "id": "50ce35a1e318e423", "title": "MENA broadcast", "decision": "out-of-scope", "reason": "digest", "post": ""}
