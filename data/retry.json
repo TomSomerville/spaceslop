@@ -1,8 +1,8 @@
 {
  "4e150f8ed5741501": {
   "first_kept": "2026-12-06T23:58:36+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-07T00:30:52+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-07T00:44:05+00:00",
   "item": {
    "title": "中國發布可重複使用運載火箭標準體系",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOa1JhVjJZc2VVM3hSYXpic2pRYVlBUXZTU2d4eEdKRm16T1pHUkRKa3Q2VHFKY1NPUjYxNTFta29zMUY3WWxlZml1UXZiVTVwbkNqY2NJSjN5SXZOdmNmemRHU29Tc2JZLVo5TjU4NHM3ajZ3bmp0dVB2dGlKQ0pFWVBiRG1qQldwalI2aXA1bUhvTXZoVWNDNE5mcC1LOFhfQS1xZDJOSlpSMTRxX2pEWERsMDVDaWMwR2NiMkxPdmtMS2kzd1BjTUU3bkowajRxNHpYZVZMMzh3ODNscW9lSEJLemdZRF9ZSG5xMjVab1BNbGh6cGpobzlXd1E1aHF4akhhOHJGVlBQSFlZQi1OQW13bGRTNE15UjZETHlhNlRoYkpaN01pOTVqV3JEYV9QWEE?oc=5",
@@ -11,6 +11,20 @@
    "source": "巴士的報 (via Google News)",
    "needs_original_url": true,
    "id": "4e150f8ed5741501"
+  }
+ },
+ "4d830dbd1c3abeb5": {
+  "first_kept": "2026-12-07T00:44:05+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T00:44:05+00:00",
+  "item": {
+   "title": "한화, K-DEX 2026서 '우주·AI 통합 방산 솔루션' 선보인다",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcUVFUW1nNWtMcVJZRGZTZmpNNFM0dWhfT3pWblo5VDZ2YWJlWDRucEhTNXZnajAyYS1ZZW1meFJ3c1FNSDRJTDdZbkEwbnlGYTZDWU1RREMwZEtoWjgxU9IBeEFVX3lxTFBDOE1WemNzQXhsaEQ5T1doYjJCRTBVS29WWkdUY0ctOG4wWFNadC1RT21yWkxZRnc3cVQtcXpGTHV2ckVHTDBGZlR2UW96VTdEVEF0RXFhZ2wxS2J0UFdCZ2NHTjhjWTVKcTJrZUU0c2JwVHp1YzVUdg?oc=5",
+   "summary": "",
+   "published": "2026-12-07T00:24+00:00",
+   "source": "뉴시스 (via Google News)",
+   "needs_original_url": true,
+   "id": "4d830dbd1c3abeb5"
   }
  }
 }
