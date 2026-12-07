@@ -4,6 +4,12 @@ date: 2026-12-07 13:00:00 +0000
 summary: "On Tim Pool's podcast, Musk said the first Starship Mars landing would be uncrewed and is five to six years out, with a Moon landing hoped for in 2028."
 category: vehicles
 story_key: musk-mars-timeline-dec-2026
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg/1280px-SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg
+  alt: "Archive photo of a Starship Super Heavy booster on the orbital launch pad at Starbase, Texas, February 2023"
+  credit: "Mobilus In Mobili / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped).jpg
 sources:
   - name: 1news.az
     title: "Musk expects to send Starship to Mars in the next five to six years"
