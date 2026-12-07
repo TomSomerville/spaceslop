@@ -1,8 +1,8 @@
 {
  "4e150f8ed5741501": {
   "first_kept": "2026-12-06T23:58:36+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-07T00:44:05+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-07T00:59:34+00:00",
   "item": {
    "title": "中國發布可重複使用運載火箭標準體系",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOa1JhVjJZc2VVM3hSYXpic2pRYVlBUXZTU2d4eEdKRm16T1pHUkRKa3Q2VHFKY1NPUjYxNTFta29zMUY3WWxlZml1UXZiVTVwbkNqY2NJSjN5SXZOdmNmemRHU29Tc2JZLVo5TjU4NHM3ajZ3bmp0dVB2dGlKQ0pFWVBiRG1qQldwalI2aXA1bUhvTXZoVWNDNE5mcC1LOFhfQS1xZDJOSlpSMTRxX2pEWERsMDVDaWMwR2NiMkxPdmtMS2kzd1BjTUU3bkowajRxNHpYZVZMMzh3ODNscW9lSEJLemdZRF9ZSG5xMjVab1BNbGh6cGpobzlXd1E1aHF4akhhOHJGVlBQSFlZQi1OQW13bGRTNE15UjZETHlhNlRoYkpaN01pOTVqV3JEYV9QWEE?oc=5",
@@ -15,8 +15,8 @@
  },
  "4d830dbd1c3abeb5": {
   "first_kept": "2026-12-07T00:44:05+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-07T00:44:05+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-07T00:59:34+00:00",
   "item": {
    "title": "한화, K-DEX 2026서 '우주·AI 통합 방산 솔루션' 선보인다",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIcUVFUW1nNWtMcVJZRGZTZmpNNFM0dWhfT3pWblo5VDZ2YWJlWDRucEhTNXZnajAyYS1ZZW1meFJ3c1FNSDRJTDdZbkEwbnlGYTZDWU1RREMwZEtoWjgxU9IBeEFVX3lxTFBDOE1WemNzQXhsaEQ5T1doYjJCRTBVS29WWkdUY0ctOG4wWFNadC1RT21yWkxZRnc3cVQtcXpGTHV2ckVHTDBGZlR2UW96VTdEVEF0RXFhZ2wxS2J0UFdCZ2NHTjhjWTVKcTJrZUU0c2JwVHp1YzVUdg?oc=5",
@@ -25,6 +25,76 @@
    "source": "뉴시스 (via Google News)",
    "needs_original_url": true,
    "id": "4d830dbd1c3abeb5"
+  }
+ },
+ "f13d182a3c21a1ea": {
+  "first_kept": "2026-12-07T00:59:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T00:59:34+00:00",
+  "item": {
+   "title": "한화, 우주·AI로 미래 전장 바꾼다…K9부터 위성·드론 방어까지 총출동",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Fd29LQzBqcW9zNTZWTVk3NkRXd19SMXpjel9qNmcwNTJRZ3hFOHpZSW54Ml94aGRGc1d1emJqdTdfaHZBNUI2SHpnaVRQYzg3WjR4Y1drWEdvdWZzN0hjakhWYjVPZzZQMHQyM01Ibk0?oc=5",
+   "summary": "",
+   "published": "2026-12-07T00:43+00:00",
+   "source": "코리아데일리 (via Google News)",
+   "needs_original_url": true,
+   "id": "f13d182a3c21a1ea"
+  }
+ },
+ "c524d28fde28e93a": {
+  "first_kept": "2026-12-07T00:59:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T00:59:34+00:00",
+  "item": {
+   "title": "한화, 우주·AI 기반 '초연결 통합 방산 솔루션' 공개",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBON2VzNmlfS1czMFpKMzlIcGhoT1BfVkJraUd2VkhtTmlUbDdaZDJMS3BWQmozNmplZ2t1LVhhMXh6OTdNSHdfV1ZJUmdKT0lPUWY0c0ZxajhhMV9Bc08tQ25md2JjRF9SZ1ZHZml1SjA?oc=5",
+   "summary": "",
+   "published": "2026-12-07T00:39+00:00",
+   "source": "신아일보 (via Google News)",
+   "needs_original_url": true,
+   "id": "c524d28fde28e93a"
+  }
+ },
+ "116a356245987a8c": {
+  "first_kept": "2026-12-07T00:59:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T00:59:34+00:00",
+  "item": {
+   "title": "中国国家航天局が再使用ロケット標準体系を発表、商業宇宙は「型式確定年」に",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SM3Foc1g2dG1OcTMzOGNnRThhb3NKODlRdVhPYlo4ajU2S2ZvX2xhRE9DNDZIN1dBRzU5aTdpWF9EQ05acHNiWmNDNi12ODhLbS0yM2xyRXBlY1lac2FZRnFNTTZrQUFmMUlLZmhMNU9sU053?oc=5",
+   "summary": "",
+   "published": "2026-12-07T00:25+00:00",
+   "source": "BigGo ファイナンス (via Google News)",
+   "needs_original_url": true,
+   "id": "116a356245987a8c"
+  }
+ },
+ "e505a10a7b2e4298": {
+  "first_kept": "2026-12-07T00:59:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T00:59:34+00:00",
+  "item": {
+   "title": "中國國家航天局發布可重複使用火箭標準體系，商業航太迎來「定型年」",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45c01lV1BTbDNoMVlMVHB1NEdpSGVhUm1jVlQ1V3dUWlpiUDJsbTBteDRCaHJPZVpkOHRucG50anZLelcwd3BOVTdkUGJHdVN2OGZJeEFrTk14NldLZ1B1TnNNWEZfcENIQWw5OGg3YkJrbTBtRkMtZktB?oc=5",
+   "summary": "",
+   "published": "2026-12-07T00:25+00:00",
+   "source": "BigGo 財經 (via Google News)",
+   "needs_original_url": true,
+   "id": "e505a10a7b2e4298"
+  }
+ },
+ "6fa28f7f6e92bf56": {
+  "first_kept": "2026-12-07T00:59:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T00:59:34+00:00",
+  "item": {
+   "title": "한화, 'K-DEX 2026' 참가…우주·AI 결합한 미래 방산기술 공개",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vbURFcklkNDZtXy0zMVBBTVM1SndWOGdJTGQ2Q2taNnhqZXZ2QWRMSTFqVkE3QVJmWk5ZQ1FGVnRyYXlBU21WY19meHNwU1JzQW9Bd2syckotZVo2M1NlWHFubTMyYzdnMUlFN09oNEx1YUZjcEtr0gF3QVVfeXFMTW9tREVySWQ0Nm1fLTMxUEFNUzVKd1Y4Z0lMZDZDa1o2eGpldnZBZExJMWpWQTdBUmZaTllDUUZWdHJheUFTbVZjX2Z4c3BTUnNBb0F3azJySi1lWjYzU2VYcW5tMzJjN2cxSUU3T2g0THVhRmNwS2s?oc=5",
+   "summary": "",
+   "published": "2026-12-07T00:00+00:00",
+   "source": "핀포인트뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "6fa28f7f6e92bf56"
   }
  }
 }
