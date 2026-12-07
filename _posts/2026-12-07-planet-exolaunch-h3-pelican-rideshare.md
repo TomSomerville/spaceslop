@@ -8,6 +8,12 @@ sources:
   - name: SatNews
     title: "Planet signs Exolaunch deal for H3 rideshares to diversify from SpaceX"
     url: https://satnews.com/2026/12/04/planet-signs-exolaunch-deal-for-h3-rideshares-to-diversify-from-spacex/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/H3_rocket_model_in_Kakamigahara_Aerospace_Science_Museum_November_8%2C_2019_02.jpg/1280px-H3_rocket_model_in_Kakamigahara_Aerospace_Science_Museum_November_8%2C_2019_02.jpg
+  alt: "A 1/20-scale model of the H3 rocket at a Japanese aerospace museum (archive photo, not the launch)"
+  credit: "Hunini / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:H3_rocket_model_in_Kakamigahara_Aerospace_Science_Museum_November_8,_2019_02.jpg
 ---
 
 Earth-imaging company Planet has signed a multi-launch agreement with rideshare specialist Exolaunch, announced Dec. 2. The first flight under it is planned for late 2027 on Mitsubishi Heavy Industries' H3 rocket from Japan.
