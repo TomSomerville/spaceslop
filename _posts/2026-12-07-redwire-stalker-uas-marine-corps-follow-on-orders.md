@@ -8,6 +8,12 @@ sources:
   - name: The Defense Post
     title: "US Marines to upgrade Stalker drones"
     url: https://thedefensepost.com/2026/12/04/us-marines-stalker-drone-upgrades/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/USMC_Stalker_VXE-30_UAS_1.jpg/1280px-USMC_Stalker_VXE-30_UAS_1.jpg
+  alt: "Marines fly a Stalker VXE-30 unmanned aircraft system in North Carolina (archive photo)"
+  credit: "U.S. Marine Corps photo by Cpl. Jose D. Cruz / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:USMC_Stalker_VXE-30_UAS_1.jpg
 ---
 
 Redwire, better known for space structures and in-orbit systems, has picked up further orders from the US Marine Corps for its Stalker small drone, taking the Corps' 2026 investment in the system to more than $56 million, according to the company's announcement as reported by The Defense Post.
