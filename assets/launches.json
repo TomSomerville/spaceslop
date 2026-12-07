@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:28:14+00:00",
+ "updated": "2026-12-07T20:43:06+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -30,9 +30,9 @@
    "location": "Taiyuan Satellite Launch Center, People's Republic of China"
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+   "name": "Falcon 9 Block 5 | USSF-321",
    "net": "2026-12-13T00:20:00Z",
-   "status": "To Be Confirmed",
+   "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },
