@@ -4,6 +4,12 @@ date: 2026-12-07 10:10:00 +0000
 summary: "ispace says it will build its own lunar communications network, starting with a first orbiting satellite as early as 2027, backed by KDDI and NTT agreements."
 category: moon
 story_key: ispace-lunar-communications-strategy
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/ISPACE_M1_Launch_%287574875%29.jpeg/1280px-ISPACE_M1_Launch_%287574875%29.jpeg
+  alt: "A Falcon 9 carrying ispace's HAKUTO-R Mission 1 lander lifts off from Cape Canaveral in December 2022 (archive photo)"
+  credit: "U.S. Space Force photo by Joshua Conti / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:ISPACE_M1_Launch_(7574875).jpeg
 sources:
   - name: ispace
     title: "Connecting the earth and the moon: ispace's lunar communications strategy and collaborations with KDDI and NTT"
