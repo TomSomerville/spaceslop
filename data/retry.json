@@ -1,8 +1,8 @@
 {
  "0521986df647f453": {
   "first_kept": "2026-12-07T07:16:54+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-07T08:44:32+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-07T08:58:47+00:00",
   "item": {
    "title": "Fabriquer à terme jusqu'à deux satellites par jour » : Univity va construire une usine à Toulouse pour sa constellation 5G",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRTk1bEVYVEJSSUdQeS1vLXB2bXFuUDVKM1I0N25DdXpWWDlIVDBVN0R2RDloY3dMT1J0MXczRHRMWmY5ckxBcmpEZUVUMUZkTVVSMmVEOEo0VVhlX3Y0WlZHZm5KUHAtdGF1LUttNzBTTDdTUERtMjhlTEhyeXlYNGpFcGswOWNMeTVJM3FmOG9WY1pPZy1mb0NBNUFBSGpoM1prOGJ0cWtFX1ZvMXBSNUxOMkQyZkJkbUloVmFKRlF6dmFyNi1SdDBRQk96RmVKZnV2ZVZYXzBBNFRHbTZ5T0ZGZHY2NkN6VU5IN2pfdUN3dXRTaUw0?oc=5",
@@ -15,8 +15,8 @@
  },
  "fbd62b21ce4f33b6": {
   "first_kept": "2026-12-07T08:44:32+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-07T08:44:32+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-07T08:58:47+00:00",
   "item": {
    "title": "한총리 “우주발사체 투자 뒷받침할 발사 수요 확보해야”",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zR3BrbXo3UVlId21namNaR2wwbHoycFQwOGREYjNUcVJtZU41cmpvVzNJSkFQX2hmSU1Yc01RbXB2ekpKNjNveENjc1BrUlVsNWtKTjUwT0hidTBDYlIzdlNzRjRxZE9hajVjQWZR?oc=5",
@@ -29,8 +29,8 @@
  },
  "4c0a3bcac0821d1b": {
   "first_kept": "2026-12-07T08:44:32+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-07T08:44:32+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-07T08:58:47+00:00",
   "item": {
    "title": "CSpO Initiative Principals Meeting Emphasizes Cooperation Amid Degrading Orbital Environments",
    "url": "https://spacewatch.global/2026/12/cspo-initiative-principals-meeting-emphasizes-cooperation-amid-degrading-orbital-environments/",
@@ -38,6 +38,34 @@
    "published": "2026-12-07T07:00+00:00",
    "source": "SpaceWatch.Global",
    "id": "4c0a3bcac0821d1b"
+  }
+ },
+ "c14a8d401031f06c": {
+  "first_kept": "2026-12-07T08:58:47+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T08:58:47+00:00",
+  "item": {
+   "title": "韓총리 \"우주발사체, 우주경제 시대 가장 핵심적인 인프라\"",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12c3ppVzJVNW1CQW5ZaHVzUHhSbmpMbzE4X1NMUFBmbU1ESmVhdFYxV2UyV1BwVGY5X2hGdzhLNjdhNldraFpTLTVyNnk1RnYtZDE2NVRWemNyZk0?oc=5",
+   "summary": "",
+   "published": "2026-12-07T08:36+00:00",
+   "source": "뉴스1 (via Google News)",
+   "needs_original_url": true,
+   "id": "c14a8d401031f06c"
+  }
+ },
+ "78ebe579ea82311b": {
+  "first_kept": "2026-12-07T08:58:47+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T08:58:47+00:00",
+  "item": {
+   "title": "한총리 “우주발사체 투자 뒷받침할 발사 수요 확보해야”",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQUpJeXR1NlVtR1JSRmNaOVM5YzNXWmp6amwxRHNoNFBzX1NuRWZ0X3VheU9SSmpicFBXcm02Um5KTFlWWUh5eEplekZsRFNjcWZrWQ?oc=5",
+   "summary": "",
+   "published": "2026-12-07T08:16+00:00",
+   "source": "이투데이 (via Google News)",
+   "needs_original_url": true,
+   "id": "78ebe579ea82311b"
   }
  }
 }
