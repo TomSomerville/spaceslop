@@ -8,6 +8,12 @@ sources:
   - name: TipRanks (summary of Axios/TheFly)
     title: "U.S. plans to ease rocket launch regulations, Axios reports"
     url: https://www.tipranks.com/news/the-fly/u-s-plans-to-ease-rocket-launch-regulations-axios-reports-thefly-news
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/DOT-FAA_Headquarters_by_Matthew_Bisanz.JPG/1280px-DOT-FAA_Headquarters_by_Matthew_Bisanz.JPG
+  alt: "The Wilbur Wright Federal Building in Washington, D.C., one of two FAA headquarters buildings (file photo)"
+  credit: "MBisanz / Wikimedia Commons"
+  license: "CC BY-SA 3.0"
+  source_url: https://commons.wikimedia.org/wiki/File:DOT-FAA_Headquarters_by_Matthew_Bisanz.JPG
 ---
 
 The US government plans to ease commercial rocket launch rules further, Axios reported on Monday, as part of a stated goal of 10,000 federally licensed launches a year by 2035.
