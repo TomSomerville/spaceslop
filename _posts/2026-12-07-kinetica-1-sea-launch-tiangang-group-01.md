@@ -31,4 +31,4 @@ The three Tiangang Group 01 satellites were built by Huoyan Location Digital Int
 
 Dou Xu'an, the rocket's deputy chief engineer, told Yicai: "We plan to conduct a second sea launch before the end of this year." The aim is to verify high-frequency sea-launch delivery. CAS Space and local companies have formed Guangdong Commercial Aerospace Technology Service to coordinate sea launches and build a local industrial base, and Yangjiang is a designated key city for commercial aerospace. Local authorities are seeking state approval for a satellite launch home port and sea-launch base there, per Yicai.
 
-Sea launch lets Chinese operators reach orbital inclinations and drop zones that inland sites constrain, and it is a growing part of the country's commercial launch market. We covered the shipping of the second sea-launch rocket [earlier](/2026/11/23/kinetica-1-second-sea-launch-rocket-shipped/).
+Earlier on the site: [Kinetica-1 second sea-launch rocket shipped](/2026/11/23/kinetica-1-second-sea-launch-rocket-shipped/).
