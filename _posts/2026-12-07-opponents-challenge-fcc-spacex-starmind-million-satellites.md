@@ -8,6 +8,12 @@ sources:
   - name: Space.com
     title: "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites"
     url: https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg
+  alt: "Archive photo of a SpaceX Starlink mission"
+  credit: "Official SpaceX Photos / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg
 ---
 
 The fight over SpaceX's plan for up to one million orbital data-center satellites has moved from public comment to the question of how, and where, the approval could be undone. Space.com reports that opponents in the US and abroad are exploring legal and diplomatic routes against the FCC's decision, which we covered when it was issued in [our earlier article](/2026/11/25/fcc-authorizes-spacex-starmind-million-satellites/).
