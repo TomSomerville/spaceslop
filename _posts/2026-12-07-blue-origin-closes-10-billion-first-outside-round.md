@@ -4,6 +4,12 @@ date: 2026-12-07 10:55:00 +0000
 summary: "Blue Origin has closed its first-ever outside financing, more than $10 billion at roughly a $140 billion valuation, after 25 years of being funded almost entirely by Jeff Bezos."
 category: industry
 story_key: blue-origin-first-outside-round
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/6/63/Blue_Origin_New_Glenn_flight_2.jpg
+  alt: "A New Glenn rocket launches from Space Launch Complex 36 in November 2025 (archive photo)"
+  credit: "U.S. Space Force photo by Senior Airman Samuel Becker / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Blue_Origin_New_Glenn_flight_2.jpg
 sources:
   - name: IBTimes UK
     title: "Jeff Bezos' $30B Blue Origin Bet Is Now Worth $140B as He Takes on Elon Musk's SpaceX"
