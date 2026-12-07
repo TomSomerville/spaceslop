@@ -4,6 +4,12 @@ date: 2026-12-07 01:55:00 +0000
 summary: "The China National Space Administration released version 1.0 of a standards framework covering design, launch, recovery and reuse of reusable launch vehicles."
 category: policy
 story_key: china-reusable-rocket-standard-system
+image:
+  path: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bullseye%21_LandSpace_Zhuque-3_Y2_Opens_the_Door_to_Reusable_Rockets_in_China1.png/1280px-Bullseye%21_LandSpace_Zhuque-3_Y2_Opens_the_Door_to_Reusable_Rockets_in_China1.png"
+  alt: "First stage of LandSpace's Zhuque-3 rocket at the moment of a successful landing"
+  credit: "中国新闻社 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Bullseye!_LandSpace_Zhuque-3_Y2_Opens_the_Door_to_Reusable_Rockets_in_China1.png
 sources:
   - name: Xinhua
     title: "我国为重复使用火箭设立标准体系"
