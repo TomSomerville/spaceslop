@@ -4,6 +4,12 @@ date: 2026-12-07 23:10:00 +0000
 summary: "US Ambassador Bernie Navarro delivered a space-surveillance telescope to the Peruvian Air Force at La Joya, tying Peru into US-led tracking of satellites and debris."
 category: policy
 story_key: peru-sda-telescope-donation
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Space_Surveillance_Telescope.jpg/1280px-Space_Surveillance_Telescope.jpg
+  alt: "Archive image of the dome of the US Space Surveillance Telescope, a different instrument from the one delivered to Peru"
+  credit: "DARPA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Space_Surveillance_Telescope.jpg
 sources:
   - name: Agencia Andina
     title: "Estados Unidos entrega un telescopio de vigilancia espacial al Perú"
