@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:45:05+00:00",
+ "updated": "2026-12-07T07:59:57+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -28,6 +28,13 @@
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-11T03:10:00Z",
+   "status": "Go for Launch",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
@@ -98,13 +105,6 @@
    "status": "To Be Determined",
    "provider": "Rocket Lab",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-  },
-  {
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
   }
  ]
 }
