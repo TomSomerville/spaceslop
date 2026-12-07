@@ -11,6 +11,12 @@ sources:
   - name: TokenPost
     title: "Space42, Amazon Leo Plan UAE Satellite Broadband Service by Q4 2027"
     url: https://www.tokenpost.com/news/business/70225
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/KA-03_cropped.png/1280px-KA-03_cropped.png
+  alt: "An Atlas V carrying the Kuiper 3 mission (archive photo) lifts off from Cape Canaveral"
+  credit: "U.S. Space Force photo by Gwendolyn Kurzen / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KA-03_cropped.png
 ---
 
 Space42, the Abu Dhabi satellite company, and Amazon Leo announced an agreement on Monday to bring low Earth orbit broadband to the United Arab Emirates. The service will be sold as Space42 Connect, "powered by Amazon Leo", and is expected to become available in the UAE in the fourth quarter of 2027.
