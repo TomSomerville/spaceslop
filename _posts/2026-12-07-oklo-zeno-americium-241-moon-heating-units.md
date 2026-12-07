@@ -4,6 +4,12 @@ date: 2026-12-07 14:40:00 +0000
 summary: "Oklo's isotope unit signed multi-year, multi-million-dollar supply deals to fuel Zeno Power's americium-241 batteries, which are aimed at keeping Moon Base hardware alive through the lunar night."
 category: moon
 story_key: oklo-zeno-am241-supply
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20250114-PH-KLS01_0033/KSC-20250114-PH-KLS01_0033~large.jpg
+  alt: "Archive photo: a Falcon 9 carrying Firefly's Blue Ghost Mission 1 lander before its January 2025 launch"
+  credit: "NASA/Kim Shiflett"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20250114-PH-KLS01_0033
 sources:
   - name: Oklo
     title: "Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries"
