@@ -4,6 +4,12 @@ date: 2026-12-07 21:45:00 +0000
 summary: "China sent the Yaogan-50 04 remote-sensing satellite to orbit on Nov. 27 on a Long March 6 variant, the 682nd flight of the Long March family."
 category: launch
 story_key: yaogan-50-04-long-march-6a
+image:
+  path: "https://upload.wikimedia.org/wikipedia/commons/8/89/%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E5%A4%A9%E7%BB%98%E4%BA%94%E5%8F%B7%E5%8D%AB%E6%98%9F2.png"
+  alt: "A Long March 6A rocket at ignition during an earlier launch (Tianhui-5 mission)"
+  credit: "China News Service / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E5%A4%A9%E7%BB%98%E4%BA%94%E5%8F%B7%E5%8D%AB%E6%98%9F2.png"
 sources:
   - name: CGTN
     title: "China launches new remote sensing satellite"
