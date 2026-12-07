@@ -11,6 +11,12 @@ sources:
   - name: Space.com
     title: "'This is really intolerable': Astronomers protest giant orbiting mirror project and SpaceX's million AI satellites"
     url: https://www.space.com/space-exploration/satellites/this-is-really-intolerable-astronomers-protest-giant-orbiting-mirror-project-and-spacexs-million-ai-satellites
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Predicted_amount_of_scattered_light_caused_by_Reflect_Orbital%E2%80%99s_planned_50_000_satellites_%28eso2607c%29.jpg/1280px-Predicted_amount_of_scattered_light_caused_by_Reflect_Orbital%E2%80%99s_planned_50_000_satellites_%28eso2607c%29.jpg
+  alt: "ESO illustration of the sky brightness predicted if Reflect Orbital's planned 50,000 mirror satellites were in orbit"
+  credit: "ESO/O. Hainaut / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Predicted_amount_of_scattered_light_caused_by_Reflect_Orbital%E2%80%99s_planned_50_000_satellites_(eso2607c).jpg
 ---
 
 Reflect Orbital, the California startup that wants to sell sunlight after dark, is running into a regulatory fight that is larger than the one its first licence settled. A CNN report on Friday says public comments on its Eärendil-1 test satellite have passed 1,800, far more than a typical satellite application attracts, and the objections now reach well beyond astronomy.
