@@ -11,6 +11,12 @@ sources:
   - name: The War Zone
     title: "This Chinese satellite just fired a space-based anti-missile interceptor: report"
     url: https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report
+image:
+  path: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_%2853264414596%29.jpg/1280px-Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_%2853264414596%29.jpg"
+  alt: "Archive radar (SAR) image of the Taiyuan Satellite Launch Center, from 2023"
+  credit: "SpaceFrom.Space / Wikimedia Commons (SAR data Umbra Lab, CC BY 4.0)"
+  license: "CC BY 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Taiyuan_Satellite_Launch_Center_in_SAR_-_2023-06-20_(53264414596).jpg
 ---
 
 Fresh detail has emerged on China's reported orbital weapon test, which [we covered earlier this week](/2026/12/04/china-shiyan-33-space-based-interceptor-test/). Reuters, citing three anonymous sources, reported on December 4 that Shiyan-33 released a projectile in late October in an attempt to shoot down a missile launched from Earth. Reuters said it is unclear whether the test worked, though one source said it likely produced valuable data either way.
