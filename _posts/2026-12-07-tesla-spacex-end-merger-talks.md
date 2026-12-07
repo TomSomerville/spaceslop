@@ -11,6 +11,12 @@ sources:
   - name: Perivis
     title: "Tesla Ends SpaceX Business Combination Talks and Dissolves Special Committee"
     url: https://blog.perivis.com/2026/12/07/tesla-ends-spacex-business-combination-talks-and-dissolves-special-committee/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "A Falcon 9 stands vertical at Vandenberg Air Force Base (2016 archive photo)"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 ---
 
 Tesla and SpaceX have called off their talks about a possible business combination. In a Form 8-K filed on December 7 under "Other Events", Tesla said the two companies "have terminated discussions regarding a potential business combination."
