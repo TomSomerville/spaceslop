@@ -4224,3 +4224,15 @@
 {"run": "2026-12-07T22:10Z", "id": "2326dc95f0a24f16", "title": "Space42 Amazon Leo", "decision": "covered", "reason": "same event as post", "post": "2026-12-07-space42-amazon-leo-uae-broadband-q4-2027.md"}
 {"run": "2026-12-07T22:10Z", "id": "33d39f7fe14a2b88", "title": "AZSpace Haidian-1", "decision": "covered", "reason": "same event as post", "post": "2026-12-02-kuaizhou-11-haidian-1-azspace-dear-6-dear-11.md"}
 {"run": "2026-12-07T22:10Z", "id": "cc28a87ae057f547", "title": "SpaceX Trump accounts", "decision": "covered", "reason": "same event as post", "post": "2026-11-25-spacex-one-share-every-trump-account.md"}
+{"run": "2026-12-07T22:45Z", "id": "e83c75e91cba67dc", "title": "Tesla wipeout SpaceX merger run", "decision": "covered", "reason": "stock commentary; merger end already posted", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-07T22:45Z", "id": "11db1390d728b9b5", "title": "Form 8K NEUTRON HOLDINGS", "decision": "out-of-scope", "reason": "unrelated filing", "post": ""}
+{"run": "2026-12-07T22:45Z", "id": "1203d9cfe04232a2", "title": "Blue Origin raises over $10B", "decision": "covered", "reason": "", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2026-12-07T22:45Z", "id": "54fa5dedf2f6e124", "title": "When SpaceX Starship could launch from Florida", "decision": "retry", "reason": "only unconfirmed secondary sources, no readable primary", "post": ""}
+{"run": "2026-12-07T22:45Z", "id": "024039e85588fac6", "title": "Antaris $3M SPARX", "decision": "write", "reason": "", "post": "2026-12-07-antaris-3-million-sparx-mirai-japan.md"}
+{"run": "2026-12-07T22:45Z", "id": "8c6558d171377df8", "title": "Musk probed on SpaceX data centers", "decision": "write", "reason": "", "post": "2026-12-07-raskin-presses-musk-qts-data-center-ndas.md"}
+{"run": "2026-12-07T22:45Z", "id": "e53e53f273bfc749", "title": "Tesla SpaceX merger off table", "decision": "covered", "reason": "", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-07T22:45Z", "id": "69510d97a69e7edf", "title": "Space data centers study", "decision": "out-of-scope", "reason": "academic study, not industry event", "post": ""}
+{"run": "2026-12-07T22:45Z", "id": "d592f8d7aa620b03", "title": "Lockheed fairly valued", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-07T22:45Z", "id": "77a53f65143b4f69", "title": "Lunar Resources LR-1 oxygen", "decision": "write", "reason": "", "post": "2026-12-07-lunar-resources-nasa-molten-regolith-oxygen-lr-1.md"}
+{"run": "2026-12-07T22:45Z", "id": "58526e7750b6a5c4", "title": "SES co-founder India investment", "decision": "out-of-scope", "reason": "generic remarks", "post": ""}
+{"run": "2026-12-07T22:45Z", "id": "cb179799e5e6dfcd", "title": "ISRO chief cryo growth", "decision": "out-of-scope", "reason": "generic remarks", "post": ""}
