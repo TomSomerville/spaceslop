@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T17:15:12+00:00",
+ "updated": "2026-12-07T17:28:04+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
    "net": "2026-12-07T15:50:00Z",
-   "status": "Launch in Flight",
+   "status": "Payload Deployed",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },
