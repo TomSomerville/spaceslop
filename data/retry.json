@@ -1,8 +1,8 @@
 {
  "4e150f8ed5741501": {
   "first_kept": "2026-12-06T23:58:36+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-07T01:15:04+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-07T01:28:24+00:00",
   "item": {
    "title": "中國發布可重複使用運載火箭標準體系",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOa1JhVjJZc2VVM3hSYXpic2pRYVlBUXZTU2d4eEdKRm16T1pHUkRKa3Q2VHFKY1NPUjYxNTFta29zMUY3WWxlZml1UXZiVTVwbkNqY2NJSjN5SXZOdmNmemRHU29Tc2JZLVo5TjU4NHM3ajZ3bmp0dVB2dGlKQ0pFWVBiRG1qQldwalI2aXA1bUhvTXZoVWNDNE5mcC1LOFhfQS1xZDJOSlpSMTRxX2pEWERsMDVDaWMwR2NiMkxPdmtMS2kzd1BjTUU3bkowajRxNHpYZVZMMzh3ODNscW9lSEJLemdZRF9ZSG5xMjVab1BNbGh6cGpobzlXd1E1aHF4akhhOHJGVlBQSFlZQi1OQW13bGRTNE15UjZETHlhNlRoYkpaN01pOTVqV3JEYV9QWEE?oc=5",
@@ -15,8 +15,8 @@
  },
  "116a356245987a8c": {
   "first_kept": "2026-12-07T00:59:34+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-07T01:15:04+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-07T01:28:24+00:00",
   "item": {
    "title": "中国国家航天局が再使用ロケット標準体系を発表、商業宇宙は「型式確定年」に",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SM3Foc1g2dG1OcTMzOGNnRThhb3NKODlRdVhPYlo4ajU2S2ZvX2xhRE9DNDZIN1dBRzU5aTdpWF9EQ05acHNiWmNDNi12ODhLbS0yM2xyRXBlY1lac2FZRnFNTTZrQUFmMUlLZmhMNU9sU053?oc=5",
@@ -29,8 +29,8 @@
  },
  "e505a10a7b2e4298": {
   "first_kept": "2026-12-07T00:59:34+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-07T01:15:04+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-07T01:28:24+00:00",
   "item": {
    "title": "中國國家航天局發布可重複使用火箭標準體系，商業航太迎來「定型年」",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45c01lV1BTbDNoMVlMVHB1NEdpSGVhUm1jVlQ1V3dUWlpiUDJsbTBteDRCaHJPZVpkOHRucG50anZLelcwd3BOVTdkUGJHdVN2OGZJeEFrTk14NldLZ1B1TnNNWEZfcENIQWw5OGg3YkJrbTBtRkMtZktB?oc=5",
@@ -39,34 +39,6 @@
    "source": "BigGo 財經 (via Google News)",
    "needs_original_url": true,
    "id": "e505a10a7b2e4298"
-  }
- },
- "8ff4b85cfab1c21f": {
-  "first_kept": "2026-12-07T01:15:04+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-07T01:15:04+00:00",
-  "item": {
-   "title": "우주로 가는 한화, 독자 발사체 HLV·초고해상 위성 UHR SAR·차세대 K9 공개",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BdjUwdnh4amc5dlJybXh2UjRKN0Q5R2R2VDBTUVI3cEN1cUJ4UEdxd1prX1JkRjBYbUUzbzNJNkJfTENYT25HSUY3eE1iMmc3X1NPS3JRWjBOcEk0dzVzYlh0M0FIYTk3TVRiVkgxRGg?oc=5",
-   "summary": "",
-   "published": "2026-12-07T01:06+00:00",
-   "source": "위키리크스한국 (via Google News)",
-   "needs_original_url": true,
-   "id": "8ff4b85cfab1c21f"
-  }
- },
- "1b4eecb72def20a9": {
-  "first_kept": "2026-12-07T01:15:04+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-07T01:15:04+00:00",
-  "item": {
-   "title": "한화, K-DEX서 우주·AI 결합한 '초연결 방산 솔루션' 선보인다",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DWHdlc25CWF9sQmplVl9uOXJhbFVvNkkyY1ljanBkR1FEX3VFSHFpeHRtOVdHRmtkamVBVjJXN0JZQlduWU9qSlRCZWR0eTl3Ny1UUjV3TQ?oc=5",
-   "summary": "",
-   "published": "2026-12-07T00:55+00:00",
-   "source": "데일리안 (via Google News)",
-   "needs_original_url": true,
-   "id": "1b4eecb72def20a9"
   }
  }
 }
