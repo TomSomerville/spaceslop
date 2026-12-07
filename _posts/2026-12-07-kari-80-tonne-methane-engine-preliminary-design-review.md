@@ -4,6 +4,12 @@ date: 2026-12-07 07:52:00 +0000
 summary: "Korea's space agency and KARI held a preliminary design review of the reusable 80-tonne methane engine that will power the launcher meant to put a 1.8-tonne lunar lander on the Moon by 2032."
 category: vehicles
 story_key: korea-next-gen-launcher-engine-pdr
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/d/d8/Nuri_KSLV-II_TLV.jpg
+  alt: "A Nuri (KSLV-II) rocket test vehicle, South Korea's current launcher (archive photo)"
+  credit: "Kiyoen569 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Nuri_KSLV-II_TLV.jpg
 sources:
   - name: Yonhap News Agency (via Korean Center)
     title: "우주청·항우연, 엔진 예비설계 검토회의 개최"
