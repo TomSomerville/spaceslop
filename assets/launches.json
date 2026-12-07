@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:28:11+00:00",
+ "updated": "2026-12-07T13:43:03+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -14,13 +14,6 @@
    "status": "Go for Launch",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
-  {
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "net": "2026-12-10T07:00:00Z",
-   "status": "To Be Confirmed",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "location": "Wenchang Space Launch Site, People's Republic of China"
   },
   {
    "name": "Falcon 9 Block 5 | NROL-53",
@@ -42,6 +35,13 @@
    "status": "To Be Confirmed",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2026-12-14T07:25:00Z",
+   "status": "Go for Launch",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "location": "Wenchang Space Launch Site, People's Republic of China"
   },
   {
    "name": "Ariane 62 | Metop-SG B1",
