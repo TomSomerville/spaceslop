@@ -1,8 +1,8 @@
 {
  "69510d97a69e7edf": {
   "first_kept": "2026-12-07T20:58:23+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-07T20:58:23+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-07T21:14:16+00:00",
   "item": {
    "title": "Space data centers cannot meet projected AI demand, Michigan-led study finds",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQek5HN1NSdG1JajJxeHlSNWp0emNEbjJSLUNXSHg1YTNLVVZDTHNKaHdsUnZOYnlpMGRTZWVLTW5XYW13eG9qak1MVkFPT1c4SHF3b0NGZ3N1UWxxQ05DeE5sY3FBZVNDSHdIalNfNVhGZFlIX09lMmsyMkhTNFVfTUEtc0UwOTNZa3ZLWFJob2RaTXJVOF9zNzVQSTVFNkZSZWVyZVJmdkV6THhFN3c?oc=5",
@@ -11,6 +11,34 @@
    "source": "Superpower Daily (via Google News)",
    "needs_original_url": true,
    "id": "69510d97a69e7edf"
+  }
+ },
+ "8c2c5be27d3a1b1d": {
+  "first_kept": "2026-12-07T21:14:16+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T21:14:16+00:00",
+  "item": {
+   "title": "La «primera estación espacial comercial» de China es, de momento, una nave de carga que vuelve con experimentos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOME4wSFBrUFlJYTcxaU1NVXM2OW1POTNOLXVCODRHOEV1N1NKeUhnRnBQdURSSmFlZ0Nqd3RrYVhwS2pGeWxXa2FSUXBDQTJfZllRbWEwODcxN2Q4TTVqSjVBcjZ4M3pSZFJZb1U5VEt6cVVlVU5XM0xsYjJYbkRGcTNFSnNPakI2U0IzZE1qdGxUTTIwN0tMdUk2ZWM0QQ?oc=5",
+   "summary": "",
+   "published": "2026-12-07T21:06+00:00",
+   "source": "WWWhat's new (via Google News)",
+   "needs_original_url": true,
+   "id": "8c2c5be27d3a1b1d"
+  }
+ },
+ "8f5d975690891d65": {
+  "first_kept": "2026-12-07T21:14:16+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T21:14:16+00:00",
+  "item": {
+   "title": "Meet Cary Howard, SEOPS’ New CFO",
+   "url": "https://seops.space/news/meet-cary-howard-seopss-new-cfo/",
+   "summary": "New post on SEOPS's official news page (Rideshare integration and launch services).",
+   "published": null,
+   "source": "SEOPS newsroom",
+   "company": "SEOPS",
+   "id": "8f5d975690891d65"
   }
  }
 }
