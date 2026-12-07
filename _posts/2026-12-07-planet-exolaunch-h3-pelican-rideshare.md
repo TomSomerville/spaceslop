@@ -16,10 +16,10 @@ Exolaunch will arrange the rideshare accommodations. The first spacecraft covere
 
 ## Why it matters
 
-Planet flies large numbers of satellites, and most smallsat operators lean on SpaceX's Transporter rideshare missions because they are frequent and cheap. That concentration means a single provider's manifest or a grounding can delay a whole constellation. Adding an H3 pathway widens the options for scheduling and protects fleet deployment against launch bottlenecks, the reasons SatNews gives for the deal.
+Smallsat operators commonly lean on SpaceX rideshare missions. That concentration means a single provider's manifest or a grounding can delay a whole constellation. Adding an H3 pathway widens the options for scheduling and protects fleet deployment against launch bottlenecks, the reasons SatNews gives for the deal.
 
 For Exolaunch, the contract is another non-SpaceX customer for a rideshare service that has historically been built on Falcon 9 flights.
 
 ## What is not known
 
-The announcement as reported carries no contract value, no count of satellites and no executive quotes. Work now moves to mission integration and payload preparation ahead of the late-2027 flight. Planet has also arranged separate Pelican launch plans on other vehicles; this agreement is an additional path, not a replacement for them.
+The announcement as reported carries no contract value, no count of satellites and no executive quotes. Work now moves to mission integration and payload preparation ahead of the late-2027 flight.
