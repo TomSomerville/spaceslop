@@ -2294,3 +2294,17 @@
 {"run": "2026-12-07T02:29Z", "id": "618232ea95a8bc88", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-07-kanagawa-university-hybrid-rocket-30km-nagasaki.md"}
 {"run": "2026-12-07T02:29Z", "id": "c28bbfd3a8016401", "title": "", "decision": "out-of-scope", "reason": "ESA page originally published May 2024, not news", "post": ""}
 {"run": "2026-12-07T02:29Z", "id": "e836af30a93b0ea8", "title": "", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "b0b17dab50ddbcc2", "title": "[퓨처플랫폼] 한화, K-DEX 2026서 육해공·우주 아우르는 AI 초연결 통합 방산 솔루션 공개", "decision": "out-of-scope", "reason": "defense expo/orbital compute opinion, no new event", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "35d2092f0b35d04e", "title": "72顆GPU奔向太空：美國搶先佈局軌道資料中心，中美算力競爭進入新階段| 科技", "decision": "out-of-scope", "reason": "defense expo/orbital compute opinion, no new event", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "986d7d6a00957682", "title": "Musk says SpaceX shares could reach Trump Accounts within a week", "decision": "covered", "reason": "2026-11-28-musk-spacex-share-every-child-every-year.md", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "dc8622e04cef95d8", "title": "China unveils first standard system for reusable carrier rockets", "decision": "covered", "reason": "china-reusable-rocket-standard-system-1-0", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "3b5d77d047f4dcf3", "title": "드론 탐지부터 레이저 요격까지… 한화, 통합 방산 솔루션 공개", "decision": "out-of-scope", "reason": "defense expo/orbital compute opinion, no new event", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "4142531101156980", "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging", "decision": "covered", "reason": "musk-gb300-rental-call", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "cc6f4af99b3fbabe", "title": "우주청 \"제2우주센터 건립지 9일 최종 확정\"", "decision": "write", "reason": "Goheung reported pick", "post": "2026-12-07-korea-second-space-center-goheung-reported-pick.md"}
+{"run": "2026-12-07T03:10Z", "id": "9791f7de57b6e5ce", "title": "'국비 1조원' 제2우주센터 부지에 고흥 유력…9일 최종 확정", "decision": "write", "reason": "Goheung reported pick", "post": "2026-12-07-korea-second-space-center-goheung-reported-pick.md"}
+{"run": "2026-12-07T03:10Z", "id": "f0d4bd6f4f0a58d5", "title": "Construction of ESA’s ambitious LISA mission begins", "decision": "out-of-scope", "reason": "LISA astronomy mission", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "ec94374a734d346f", "title": "5개 부처 모태펀드 예산 총 1.9조…2년 새 두배 늘었다", "decision": "out-of-scope", "reason": "Korean fund budget, not space", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "05e6998b610494f6", "title": "한화, K-DEX서 우주·AI 결합한 '초연결 방산 솔루션' 선보인다", "decision": "out-of-scope", "reason": "defense expo/orbital compute opinion, no new event", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "dda39ca6e19a2793", "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "0623a578577e493b", "title": "NASA重鎮大規模人才流失任務安全響警號- 國際", "decision": "covered", "reason": "goddard-national-academies", "post": ""}
+{"run": "2026-12-07T03:10Z", "id": "988e0d18a64aaef6", "title": "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
