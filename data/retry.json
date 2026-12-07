@@ -1,8 +1,8 @@
 {
  "0521986df647f453": {
   "first_kept": "2026-12-07T07:16:54+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-07T08:29:23+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-07T08:44:32+00:00",
   "item": {
    "title": "Fabriquer à terme jusqu'à deux satellites par jour » : Univity va construire une usine à Toulouse pour sa constellation 5G",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRTk1bEVYVEJSSUdQeS1vLXB2bXFuUDVKM1I0N25DdXpWWDlIVDBVN0R2RDloY3dMT1J0MXczRHRMWmY5ckxBcmpEZUVUMUZkTVVSMmVEOEo0VVhlX3Y0WlZHZm5KUHAtdGF1LUttNzBTTDdTUERtMjhlTEhyeXlYNGpFcGswOWNMeTVJM3FmOG9WY1pPZy1mb0NBNUFBSGpoM1prOGJ0cWtFX1ZvMXBSNUxOMkQyZkJkbUloVmFKRlF6dmFyNi1SdDBRQk96RmVKZnV2ZVZYXzBBNFRHbTZ5T0ZGZHY2NkN6VU5IN2pfdUN3dXRTaUw0?oc=5",
@@ -11,6 +11,33 @@
    "source": "Les Echos (via Google News)",
    "needs_original_url": true,
    "id": "0521986df647f453"
+  }
+ },
+ "fbd62b21ce4f33b6": {
+  "first_kept": "2026-12-07T08:44:32+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T08:44:32+00:00",
+  "item": {
+   "title": "한총리 “우주발사체 투자 뒷받침할 발사 수요 확보해야”",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zR3BrbXo3UVlId21namNaR2wwbHoycFQwOGREYjNUcVJtZU41cmpvVzNJSkFQX2hmSU1Yc01RbXB2ekpKNjNveENjc1BrUlVsNWtKTjUwT0hidTBDYlIzdlNzRjRxZE9hajVjQWZR?oc=5",
+   "summary": "",
+   "published": "2026-12-07T08:16+00:00",
+   "source": "이투데이 (via Google News)",
+   "needs_original_url": true,
+   "id": "fbd62b21ce4f33b6"
+  }
+ },
+ "4c0a3bcac0821d1b": {
+  "first_kept": "2026-12-07T08:44:32+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-07T08:44:32+00:00",
+  "item": {
+   "title": "CSpO Initiative Principals Meeting Emphasizes Cooperation Amid Degrading Orbital Environments",
+   "url": "https://spacewatch.global/2026/12/cspo-initiative-principals-meeting-emphasizes-cooperation-amid-degrading-orbital-environments/",
+   "summary": "The ten member countries of the Combined Space Operations (CSpO) Initiative have reaffirmed their commitment to maintaining a safe, secure, stable and sustainable space environment amid what they describe as the accelerating degradation of the strategic environment in the space domain.",
+   "published": "2026-12-07T07:00+00:00",
+   "source": "SpaceWatch.Global",
+   "id": "4c0a3bcac0821d1b"
   }
  }
 }
