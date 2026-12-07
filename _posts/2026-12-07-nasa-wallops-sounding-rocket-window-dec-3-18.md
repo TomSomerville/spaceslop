@@ -4,6 +4,12 @@ date: 2026-12-07 11:20:00 +0000
 summary: "NASA's Wallops Flight Facility will support a suborbital launch sometime between December 3 and 18, with no livestream and no live status updates."
 category: launch
 story_key: wallops-sounding-rocket-december-2026
+image:
+  path: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000703/GSFC_20171208_Archive_e000703~large.jpg
+  alt: "Archive photo: a NASA suborbital sounding rocket launched from Wallops in 2017"
+  credit: "GSFC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/GSFC_20171208_Archive_e000703
 sources:
   - name: NASA Wallops
     title: "NASA Wallops to Support December Sounding Rocket Launch"
