@@ -8,6 +8,12 @@ sources:
   - name: Breaking Defense
     title: "As the space arms race speeds up, UN talks on preventing war in the heavens stall"
     url: https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg
+  alt: "Flags outside the Palais des Nations, the UN's Geneva headquarters"
+  credit: "MediaSociety / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg
 ---
 
 United Nations negotiations on keeping weapons out of orbit closed their latest session in Geneva with little to show, according to Breaking Defense. The Nov. 25-27 meeting of the Open-Ended Working Group on the Prevention of an Arms Race in Outer Space (PAROS) marked the second year of a four-year mandate, and attendees told the outlet there was little sign of agreement on any agenda item, from voluntary transparency measures to concepts for binding limits on certain weapons.
