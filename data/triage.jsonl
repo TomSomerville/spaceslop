@@ -2441,3 +2441,12 @@
 {"run": "2026-12-07T05:20Z", "id": "84dd303e5bf45185", "title": "Tianyun camera", "decision": "duplicate", "reason": "same as aae899bc", "post": ""}
 {"run": "2026-12-07T05:20Z", "id": "68fb2e9b629d9598", "title": "Zhuhai airshow satellites", "decision": "out-of-scope", "reason": "exhibition", "post": ""}
 {"run": "2026-12-07T05:20Z", "id": "50ce35a1e318e423", "title": "MENA broadcast", "decision": "out-of-scope", "reason": "digest", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "a18eb44eefb99e6a", "title": "Anthropic, SpaceX and OpenAI have transformed the venture capital market", "decision": "out-of-scope", "reason": "n/a", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "4c7bccc516d0124c", "title": "NASA Astronaut Anil Menon Creates History by Completing 42.\u2026", "decision": "covered", "reason": "Menon marathon", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "0c4237952c985efc", "title": "Redwire Wins $56 Million+ in 2026 US Marine Corps UAS Orders", "decision": "write", "reason": "Redwire Stalker", "post": "2026-12-07-redwire-stalker-uas-marine-corps-follow-on-orders.md"}
+{"run": "2026-12-07T05:30Z", "id": "c7bd9a7479c27787", "title": "How an ANU ground station helped bring Artemis II home", "decision": "out-of-scope", "reason": "ANU ground station Artemis II recap", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "2846b04fc5f26ba0", "title": "\u9673\u8302\u6ce2\uff1a\u6574\u9ad4\u6aa2\u8996\u4e0a\u5e02\u898f\u5247\u7b2c18C\u7ae0 \u4fbf\u5546\u696d\u822a\u5929\u7b49\u672a\u4f86\u7522\u696d\u96c6\u8cc7", "decision": "retry", "reason": "could not read source", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "ac97552a2d60e451", "title": "China sets its first reusable rocket standards in race to catch up with SpaceX", "decision": "covered", "reason": "china reusable standard", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "9c5e64bfc372a6aa", "title": "Tiny thrusters 3D-printed in space", "decision": "covered", "reason": "esa thrusters", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "aae899bc0a225382", "title": "\u9ece\u5bb6\u76c8\u592a\u7a7a\u64cd\u4f5c\u5929\u97fb\u76f8\u6a5f \u9805\u76ee\u8ca0\u8cac\u4eba\u7a31\u5f71\u50cf\u9054\u6a19\u9047\u6311\u6230", "decision": "out-of-scope", "reason": "HK camera operation minor", "post": ""}
+{"run": "2026-12-07T05:30Z", "id": "ae26db40619cd9d5", "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
