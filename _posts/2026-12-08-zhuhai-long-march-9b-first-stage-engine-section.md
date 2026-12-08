@@ -4,6 +4,12 @@ date: 2026-12-08 02:50:00 +0000
 summary: "A full-scale model of the 30-engine first-stage cluster for China's Starship-class Long March-9B is on public display, next to a 1:10 scale model of the rocket."
 category: vehicles
 story_key: long-march-9b-zhuhai-engine-section
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/90/CZ-9_mockup_2022.jpg
+  alt: "Archive photo of a Long March 9 mockup at the 2022 Zhuhai air show"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:CZ-9_mockup_2022.jpg
 sources:
   - name: South China Morning Post
     title: "Zhuhai air show visitors get a first look at engine for China's Starship rival"
