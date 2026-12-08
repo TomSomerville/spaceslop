@@ -1,8 +1,8 @@
 {
  "4668113c4790dfae": {
   "first_kept": "2026-12-08T11:45:14+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-08T12:59:16+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-08T13:24:29+00:00",
   "item": {
    "title": "Ramon.Space Appoints Eran Antebi as Chief Financial Officer",
    "url": "https://ramon.space/press/ramon-space-appoints-eran-antebi-as-chief-financial-officer/",
@@ -11,34 +11,6 @@
    "source": "Ramon.Space newsroom",
    "company": "Ramon.Space",
    "id": "4668113c4790dfae"
-  }
- },
- "7fbd0866123d80f4": {
-  "first_kept": "2026-12-08T12:44:35+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-08T12:59:16+00:00",
-  "item": {
-   "title": "Kazakhstan begins assembling its own Earth observation satellites",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUTFGVXUtWXU2b2VGTzhiYUdmWi1wM2FsX3pVZ1VtMmRERHhrMkc2MEVSSE5JalFrVWIzN09nNWs1cGc5MmdDOUhJb0ZmWWZFWWNseTZHYnhOY2d5ck5mV1F5R1hHMlpGQ3dZdndLMTdIM1pSZkdiZ3pKMjRIRXloX0FvSV9Na01FVjZpVVBpbXZUeWg1b0NmTUtRanBUd9IBngFBVV95cUxPUTFGVXUtWXU2b2VGTzhiYUdmWi1wM2FsX3pVZ1VtMmRERHhrMkc2MEVSSE5JalFrVWIzN09nNWs1cGc5MmdDOUhJb0ZmWWZFWWNseTZHYnhOY2d5ck5mV1F5R1hHMlpGQ3dZdndLMTdIM1pSZkdiZ3pKMjRIRXloX0FvSV9Na01FVjZpVVBpbXZUeWg1b0NmTUtRanBUdw?oc=5",
-   "summary": "",
-   "published": "2026-12-08T08:03+00:00",
-   "source": "El.kz (via Google News)",
-   "needs_original_url": true,
-   "id": "7fbd0866123d80f4"
-  }
- },
- "dec9240a81d07062": {
-  "first_kept": "2026-12-08T12:59:16+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T12:59:16+00:00",
-  "item": {
-   "title": "U.S. Space Force Historical Foundation Announces Legacy of Launch, a $250 Million Campaign at Cape Canaveral",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV0NGWlkzeU9SZnBxUlprVks1Q0o0d3owRTR4TC1HcENFYjBOS3dKanNEVzZVeXd2cDQ4RmI3aWRHNWJOcFNKQm5nLWFCR0dkS0pzYjJkWWNkal9WYmRNWFdZbFRtREFlWVZIR0RPcUNESDd1QThlMzVIZ0wyUWpvRTBjT1NJNW80MlFfMzRHNHVIU2VZZWN4ZXlBNXVYdVpKMmlxS0I3X0Y0QWF6dDZ0NXFlckptVXMzblo0X3NBdUVLTHNmaGVCQVkzcUFYS3F2d2FxVEZGWDRIbXJTNVBlNg?oc=5",
-   "summary": "",
-   "published": "2026-12-08T12:50+00:00",
-   "source": "EIN News (via Google News)",
-   "needs_original_url": true,
-   "id": "dec9240a81d07062"
   }
  }
 }
