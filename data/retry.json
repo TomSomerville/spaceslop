@@ -1,8 +1,8 @@
 {
  "22a5964ce7326b73": {
   "first_kept": "2026-12-08T22:58:38+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-08T23:32:41+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-08T23:47:29+00:00",
   "item": {
    "title": "Vantor Introduces AI-Powered Space Object Monitoring",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakVPSG9MSkJHTmVpTnQ2Zzg2SHQxYXJZenV0eUZUbU1DaUtMSVJNcHpFcThrMXNZRF84QkFPbGVPUHFWR01ERXBOaGVjUGFfYlpHWHNJLTVRaDJjUE9LUm8wa3FlOXBIcHRhQnh4dnZ1Vm1NMlVVcVhYcmRrcGNrd0poQ3NEMFZfRnE2SXV1TGJXVGhSQktRZXRNRlZRZmpaUmc?oc=5",
@@ -15,8 +15,8 @@
  },
  "cfe560db34e47664": {
   "first_kept": "2026-12-08T22:58:38+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-08T23:32:41+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-08T23:47:29+00:00",
   "item": {
    "title": "York Space Leaders Hit With Derivative Suit Over Disclosures",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT05ZNFNxUnRNUXZsR1Y3NWN4UDlRc3dqOXBIaXdDZHpkbjlJYTU0dW9uNHJ3SDlham1RSld2TVhuM2x6LVJzYXJiLWZtT3FITzRnQmVNM2FOMzhvaUYyQkxnNU5CVmMtTlZwLTNLWHRkYWFhSjNZNjM4WkFIZ0NZWG5JaEV4R1BWTnJzZ09RMGFJVjZqcWZIWDhOT2FwMk9FSzFNT1RFVlI4Sll4WUlWc2pn0gFWQVVfeXFMTThxblZndnJyQllweWFTQnlBajlpdFkxcG1BMjEzN2I4VkdXUGI5Z3dTTEx4WGZvTmdORjAtUVNfSWtDNDdOWGZhbjhKSFctUmFOZXhPRHc?oc=5",
@@ -27,18 +27,32 @@
    "id": "cfe560db34e47664"
   }
  },
- "bae20a2536dd1a37": {
-  "first_kept": "2026-12-08T23:32:41+00:00",
+ "eb98378147728db2": {
+  "first_kept": "2026-12-08T23:47:29+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-08T23:32:41+00:00",
+  "last_tried": "2026-12-08T23:47:29+00:00",
   "item": {
-   "title": "NVIDIA Unveils GeoNeMo AI Toolkit as Planet Labs Adopts It for Satellites",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2FscG5sQVZMRGxHbzlDSzh3d08wSlZtaGY5eGtPLXZNMVBqZjg0cU02N2FlS1ljM2Uwd2FkcFVKSXNIcWo4OTVJd3JmTjQwcnVXVVFTNVZYSFhuV2MyTnp6SGdrTno2V0UxaGxyekZaUEJMckswUFVSVlQ4dGJ4dTVhSDM2OGp4MGtDLWlFMWxjcFFMUjRaNFh3?oc=5",
+   "title": "Zelenskyy and Finnish President Stubb Discuss Cooperation With ICEYE and Nokia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXRxM19RS0NzWktJdkhSV1NORmd1aDZncGNQMzFvRDNoOXVRdGVzbmJtbzkxWldoSEtQWTNZcXlYaFF5V0xlcXZoZFBxVHBjWWxLSHBONE9ZRVlpY2g2NnMzVG53V1JFYS14dzdBN3ZKdGJIcUpYWFBuYUV0ZUtMS29IOGp6YXkxYTlBQTdmU3Z6cFdzQk8yTnJuNTlBSnc?oc=5",
    "summary": "",
-   "published": "2026-12-08T23:12+00:00",
-   "source": "MLQ.ai (via Google News)",
+   "published": "2026-12-08T21:50+00:00",
+   "source": "uatv.ua (via Google News)",
    "needs_original_url": true,
-   "id": "bae20a2536dd1a37"
+   "id": "eb98378147728db2"
+  }
+ },
+ "88f74800c381d14a": {
+  "first_kept": "2026-12-08T23:47:29+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T23:47:29+00:00",
+  "item": {
+   "title": "York Space Leaders Hit With Derivative Suit Over Disclosures",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUHpfTmZZOGVyMmN1dU9OTHg2WVpIOF9FbmRHMG9BZkY4UDBWOTZBVjZGd0V3SmZQUVphU3dmTGxKRjY4VkxHWVhzblR4b0tTbVBXRHZoSXlpZTFPbjRZVlI2RXpMVGRRTWRORnFnZUtkSmRLdjNsZGNsRFFyRk11eVUwQWlWWkxvWUJGRGttazhmaEtKamR6cUFzZS02ZEtsWWNSWHY1YXY3WFdfbjVMejZfSUJSTHJIWXhtbzU5ZGFib3psdU5qRlUydFZuQkHSAVZBVV95cUxNOHFuVmd2cnJCWXB5YVNCeUFqOWl0WTFwbUEyMTM3YjhWR1dQYjlnd1NMTHhYZm9OZ05GMC1RU19Ja0M0N05YZmFuOEpIVy1SYU5leE9Edw?oc=5",
+   "summary": "",
+   "published": "2026-12-08T20:55+00:00",
+   "source": "Law360 (via Google News)",
+   "needs_original_url": true,
+   "id": "88f74800c381d14a"
   }
  }
 }
