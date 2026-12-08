@@ -1,8 +1,8 @@
 {
  "acb6df6a0d2134c1": {
   "first_kept": "2026-12-08T15:46:18+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-08T16:44:28+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-08T16:59:23+00:00",
   "item": {
    "title": "Chinese commercial space firms explore new opportunities in Africa",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wZVE4bVFpNDFzcEFJTlpLQmEyWTAwTndyTG5udnhsVlBYUGNBWG0zM240eDNWSVlwRUs5VVkyU2o5MWJCRTJLdERSUWZnaC1fTDZzek8xSG4zekYyUmRjSUpR?oc=5",
@@ -11,20 +11,6 @@
    "source": "Global Times (via Google News)",
    "needs_original_url": true,
    "id": "acb6df6a0d2134c1"
-  }
- },
- "6a5d1217e54b999a": {
-  "first_kept": "2026-12-08T15:59:15+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-08T16:44:28+00:00",
-  "item": {
-   "title": "Germany wants to make medicines in space. It's Israel's opportunity",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZlBvSDhNOFdHa0piZkFZMDZ1S1QzTzA2dkJNSjh4TTJmR0steUdKcWZkMEdfY1ZJRE0xN1o5UG9PdS1iN01nSXBEbWl3UFZZb0pjYzFTY2N6Vzd5NEVWVUIycHVnSzdC?oc=5",
-   "summary": "",
-   "published": "2026-12-07T08:00+00:00",
-   "source": "גלובס (via Google News)",
-   "needs_original_url": true,
-   "id": "6a5d1217e54b999a"
   }
  }
 }
