@@ -5222,3 +5222,12 @@
 {"run": "2026-12-08T12:55Z", "id": "0b92b2eff8dd6cdc", "title": "Isar Aerospace opens rocket production facility with capacity for forty launches annually", "decision": "write", "reason": "", "post": "2026-12-08-isar-aerospace-munich-factory-40-rockets-year.md"}
 {"run": "2026-12-08T12:55Z", "id": "835831892deaad81", "title": "SES and Elveo mobile successfully demonstrate multi-orbit direct-to-device relay", "decision": "covered", "reason": "same event already published", "post": "2026-12-08-elveo-ses-multi-orbit-relay-demo.md"}
 {"run": "2026-12-08T12:55Z", "id": "4668113c4790dfae", "title": "Ramon.Space Appoints Eran Antebi as Chief Financial Officer", "decision": "retry", "reason": "source 403", "post": ""}
+{"run": "2026-12-08T13:20Z", "id": "3a9c0bc08ab03d78", "title": "Tesla shed $168 billion... SpaceX talks ended", "decision": "covered", "reason": "stock commentary; merger talks end already covered", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-08T13:20Z", "id": "793a4e2452b9fff8", "title": "Morning Call Sheet: Tesla-SpaceX merger fallout", "decision": "covered", "reason": "same event", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-08T13:20Z", "id": "ff70fe75aa0e1a7c", "title": "Satellite ETFs surge", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-08T13:20Z", "id": "8e6ef103fd2b04b6", "title": "KAI Synergy IB agreement", "decision": "covered", "reason": "already published", "post": "2026-12-08-kai-synergy-ib-aerospace-startup-open-innovation.md"}
+{"run": "2026-12-08T13:20Z", "id": "7fbd0866123d80f4", "title": "Kazakhstan begins assembling EO satellites", "decision": "retry", "reason": "original article not found", "post": ""}
+{"run": "2026-12-08T13:20Z", "id": "956d714e18fbcb6e", "title": "ArianeGroup names new COO", "decision": "write", "reason": "published", "post": "2026-12-08-arianegroup-martin-werner-chief-operating-officer.md"}
+{"run": "2026-12-08T13:20Z", "id": "0fb2dbd5179d950c", "title": "Viasat stock quote page", "decision": "out-of-scope", "reason": "stock page", "post": ""}
+{"run": "2026-12-08T13:20Z", "id": "d7db3d2fd1c3dbb5", "title": "Raksha Expo Telangana", "decision": "out-of-scope", "reason": "defence expo, not space", "post": ""}
+{"run": "2026-12-08T13:20Z", "id": "4668113c4790dfae", "title": "Ramon.Space appoints CFO", "decision": "retry", "reason": "403 on source", "post": ""}
