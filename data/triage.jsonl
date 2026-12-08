@@ -5058,3 +5058,19 @@
 {"run": "2026-12-08T10:14Z", "id": "ffa2267f8db4b6f2", "title": "Trust account supervision failures lead to real estate agent ban (Darrell John Crouch)", "decision": "out-of-scope", "reason": "not space industry / skywatching / stock / routine Starlink / old", "post": ""}
 {"run": "2026-12-08T10:14Z", "id": "ffa73307aa33ec02", "title": "SpaceX plans Falcon 9 launches from Vandenberg this week. See schedule - Visalia Times-Delta", "decision": "out-of-scope", "reason": "not space industry / skywatching / stock / routine Starlink / old", "post": ""}
 {"run": "2026-12-08T10:14Z", "id": "b98b56049a6c21e7", "title": "神二十四完成全區合練 發射就緒", "decision": "covered", "reason": "same event on site", "post": "2026-11-25-shenzhou-24-launches-first-foreign-astronaut.md"}
+{"run": "2026-12-08T11:10Z", "id": "bbc95ec17e4935cc", "title": "NYT sues SpaceX over Grok", "decision": "covered", "reason": "auto-triage", "post": "2026-12-08-nyt-sues-spacexsi-grok-copyright.md"}
+{"run": "2026-12-08T11:10Z", "id": "a55b9110da0abbed", "title": "SpaceX shipping 1st Starship booster to Florida", "decision": "write", "reason": "auto-triage", "post": "2026-12-08-starship-booster-leaves-texas-lc-39a-ready.md"}
+{"run": "2026-12-08T11:10Z", "id": "f1f66b9974bee111", "title": "Tesla stock slides, merger falls apart", "decision": "covered", "reason": "auto-triage", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-08T11:10Z", "id": "ef258b73c3abe336", "title": "NYT opinion Tesla SpaceX merger", "decision": "out-of-scope", "reason": "auto-triage", "post": ""}
+{"run": "2026-12-08T11:10Z", "id": "2899f37c4d6f0edc", "title": "LG Energy cyberattack", "decision": "out-of-scope", "reason": "auto-triage", "post": ""}
+{"run": "2026-12-08T11:10Z", "id": "3674f3a9507ce68b", "title": "AstroX Miyako balloon tether test", "decision": "write", "reason": "auto-triage", "post": "2026-12-08-astrox-miyako-balloon-tether-test-rockoon.md"}
+{"run": "2026-12-08T11:10Z", "id": "a6aa52cb80f8bb0b", "title": "Tesla and SpaceX call off merger", "decision": "covered", "reason": "auto-triage", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-08T11:10Z", "id": "879ecb2e09282638", "title": "Blue Origin raises $10B", "decision": "covered", "reason": "auto-triage", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2026-12-08T11:10Z", "id": "e68fcc45aefc3ca7", "title": "CGTN China reusable rocket feature", "decision": "out-of-scope", "reason": "auto-triage", "post": ""}
+{"run": "2026-12-08T11:10Z", "id": "7ffc21c76e347d51", "title": "Chandrayaan-4 sample arm", "decision": "covered", "reason": "auto-triage", "post": "2026-12-08-chandrayaan-4-sample-arm-demo-isro.md"}
+{"run": "2026-12-08T11:10Z", "id": "8687e7f293c241b4", "title": "K-DEX defense expo", "decision": "out-of-scope", "reason": "auto-triage", "post": ""}
+{"run": "2026-12-08T11:10Z", "id": "f4f93f22e3c882d6", "title": "Tesla SpaceX merger call off", "decision": "covered", "reason": "auto-triage", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-08T11:10Z", "id": "89ac13d7dff2d6b8", "title": "ISS wound healing research", "decision": "out-of-scope", "reason": "auto-triage", "post": ""}
+{"run": "2026-12-08T11:10Z", "id": "220485554dcaed13", "title": "Eutelsat OneWeb satellites", "decision": "covered", "reason": "auto-triage", "post": "2026-12-07-falcon-9-launches-first-32-oneweb-renewal-satellites.md"}
+{"run": "2026-12-08T11:10Z", "id": "9a5b9a13aef4e2b5", "title": "Falcon 9 Vandenberg schedule", "decision": "out-of-scope", "reason": "auto-triage", "post": ""}
+{"run": "2026-12-08T11:10Z", "id": "91e52c786fa3092d", "title": "WISeSat stock page", "decision": "out-of-scope", "reason": "auto-triage", "post": ""}
