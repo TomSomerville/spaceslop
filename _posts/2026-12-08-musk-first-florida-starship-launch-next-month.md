@@ -8,6 +8,12 @@ sources:
   - name: ClickOrlando (WKMG)
     title: "SpaceX Starship will launch from Florida in January 2027, Elon Musk says"
     url: https://www.clickorlando.com/news/local/2026/12/08/spacex-starship-will-launch-from-florida-in-january-2027-elon-musk-says/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the ISS in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 Elon Musk has put a month on the first Starship launch from Florida. In a social media post he wrote that "Starship launches from Cape Canaveral for the first time next month," which places it in January 2027. SpaceX itself has not published a launch date.
