@@ -4581,3 +4581,8 @@
 {"run": "2026-12-08T02:50Z", "id": "b50d8a781e5c3b03", "title": "Blue Origin raise", "decision": "covered", "reason": "Blue Origin $10bn round", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
 {"run": "2026-12-08T02:50Z", "id": "9d9875125400b602", "title": "Sacheon airport", "decision": "out-of-scope", "reason": "airport development plan, no space news", "post": ""}
 {"run": "2026-12-08T02:50Z", "id": "3a7d5f081b2b14ee", "title": "K-DEX", "decision": "out-of-scope", "reason": "defense exhibition preview", "post": ""}
+{"run": "2026-12-08T02:58:34Z", "id": "5e8eabdec86e92bb", "title": "NASA unveils first images from Roman Space Telescope", "decision": "out-of-scope", "reason": "astronomy imagery", "post": ""}
+{"run": "2026-12-08T02:58:34Z", "id": "668a7e7c3edcf522", "title": "Lunar subsurface lava tunnels", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-08T02:58:34Z", "id": "85a0db1c996a842f", "title": "Blue Origin raises $10B", "decision": "covered", "reason": "same event", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2026-12-08T02:58:34Z", "id": "fb63d60a1410eb12", "title": "India startup funding Nov", "decision": "out-of-scope", "reason": "general startup funding, not space", "post": ""}
+{"run": "2026-12-08T02:58:34Z", "id": "99174a75f59d2041", "title": "Space42, Amazon Leo UAE", "decision": "covered", "reason": "same event", "post": "2026-12-07-space42-amazon-leo-uae-broadband-q4-2027.md"}
