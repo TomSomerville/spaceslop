@@ -1,8 +1,8 @@
 {
  "243861432c9a640f": {
   "first_kept": "2026-12-08T08:59:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T08:59:00+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T09:14:28+00:00",
   "item": {
    "title": "KAI, 시너지IB투자와 맞손…항공우주 기술기업 발굴·육성",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DVm9GSEVEdVpoUHM1Ymtrb3F6OVZFUHpTWTkxWlQxcHJCM09CM1NLcnhYb3BzZlpGZWZpVDJCNmFNdEJiYmQwV0M2bkJIUG55em1mcGVuYllVdk9JbThfM0l5dkNpeGVSalBtTnJ0QXE?oc=5",
@@ -15,8 +15,8 @@
  },
  "7eea028d12b1ee17": {
   "first_kept": "2026-12-08T08:59:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T08:59:00+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T09:14:28+00:00",
   "item": {
    "title": "KAI, 시너지IB투자와 우주항공 혁신기업 지원 협력",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iSlBrX0o0anhZRlQxZ2VfN1dGbTZHQlFpeXJYYjhLQ0dqbUFiSlFOYnhpRXR2dGUzRlBsUGZyQnhoS2xMb0g4MW5qTUU2dndsUjdtbjdhdHM4U0XSAWBBVV95cUxPczhqa01qTlEzQjJLZnlHUTNxNG5FQ2ZwcHFoRE8xcnZQUmpHUHFadm1kZkQybnNmaFVXYUNFR1BaUW9NbmxfU3VEUkxra01PR3hjbkZGbXV1UmZMZVRhRjA?oc=5",
@@ -25,6 +25,48 @@
    "source": "연합뉴스 (via Google News)",
    "needs_original_url": true,
    "id": "7eea028d12b1ee17"
+  }
+ },
+ "32825db3e2800c70": {
+  "first_kept": "2026-12-08T09:14:28+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T09:14:28+00:00",
+  "item": {
+   "title": "KAI, 시너지IB투자와 MOU 체결…항공우주 혁신기업 육성",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4ZVVUMUtDMF9SUnh1c09hTXZJaXg3QWppYnFKajRzTkJUZEZHZlN4WjVCNmUzUFV0TU5LVWQ3YzJwbTZOWC1sRlk2b0wtWWo4VU81OTZZSndvMzNMZkN3S29CdlpZOS1XNFpMZdIBckFVX3lxTE1DYVN3Mm8tR2tGZGtXaWVOekEyWERfaG1pMUNqNVNaaE1lalN3TjFTVWlWRUJrRmEyN01iTk5LSGUybzFmVEc1dW0ydHZTZzJ2UlhVSVFNcUlXbmUwR3lHVTlSN0RwZTVxdU9yMFRZSk9oUQ?oc=5",
+   "summary": "",
+   "published": "2026-12-08T09:02+00:00",
+   "source": "머니투데이 (via Google News)",
+   "needs_original_url": true,
+   "id": "32825db3e2800c70"
+  }
+ },
+ "3188d95532e040a5": {
+  "first_kept": "2026-12-08T09:14:28+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T09:14:28+00:00",
+  "item": {
+   "title": "KAI, '항공우주 유망기업 발굴 추진' 시너지IB투자와 맞손",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYRU5VeWRlT00yREtIQ0dJYzNOMzRGTS1wUnJQYmwydmhvSlJmTjZlWldrdmFLYnRSYUlwWjdvbm1RMjZiN21BaWFNM01EVFRwLUtjMFY0NzNZOFp3V2ZuRXdfcGQ?oc=5",
+   "summary": "",
+   "published": "2026-12-08T08:48+00:00",
+   "source": "뉴스1 (via Google News)",
+   "needs_original_url": true,
+   "id": "3188d95532e040a5"
+  }
+ },
+ "aa48df6cac1f7281": {
+  "first_kept": "2026-12-08T09:14:28+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T09:14:28+00:00",
+  "item": {
+   "title": "KAI, 시너지IB투자와 손잡고 우주항공 혁신기업 키운다",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RX0hXanRkZnJNZVM0RXVkaURPTnA0RDdNcGIzeVBNQU5tNjlTWXo5NW5xUXUxOE44R1VqLUtjVU9PN0ltS0t3MWM3RHVvYVNBME1YRG1qX2JuRDcxbkdpNndXcXk0YUd6VjBQX2k0YXhGRjg?oc=5",
+   "summary": "",
+   "published": "2026-12-08T08:02+00:00",
+   "source": "대한경제 (via Google News)",
+   "needs_original_url": true,
+   "id": "aa48df6cac1f7281"
   }
  }
 }
