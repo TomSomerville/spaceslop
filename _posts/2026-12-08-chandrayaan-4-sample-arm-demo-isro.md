@@ -4,6 +4,12 @@ date: 2026-12-08 10:05:00 +0000
 summary: "An ISRO engineer demonstrated the scoop-and-store mechanism for Chandrayaan-4's lunar sample return; the flight arm is about four metres long and in final development."
 category: moon
 story_key: chandrayaan-4-sample-arm
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/d/db/Chandrayaan_3_Vikram_lander_stereo_%2853167467822%29_crop.png
+  alt: "Archive image of the Chandrayaan-3 Vikram lander on the Moon, ISRO's previous lunar landing"
+  credit: "ISRO/Simeon Schmauß / Wikimedia Commons"
+  license: "CC BY 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Chandrayaan_3_Vikram_lander_stereo_(53167467822)_crop.png
 sources:
   - name: Khanlist (syndicating India Today)
     title: "Watch how Isro's Chandrayaan-4 will pick up soil, rocks from the Moon"
