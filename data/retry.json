@@ -1,8 +1,8 @@
 {
  "edf70afdeab9192c": {
   "first_kept": "2026-12-08T14:01:02+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-08T14:14:55+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-08T14:29:19+00:00",
   "item": {
    "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUI0Tk9saTVyd2Nmb2pleWwtaGdKdmVONXBQemc0eERGZ1RaaWFDeERVWXU3SDRVbVFJZER3NTZhSmxYdWVRSW9zQ3JwdjQ3cnh1SEtiNGZkdkdPXzJpNlJKdThoY0FBT1g3UXpfYUZCYzVpdFZzVG9BZ2pseEFEdE1IeHJ0R202bGtPTi1BYVYwU05oY3haUlAwMHVIMXFM?oc=5",
@@ -15,8 +15,8 @@
  },
  "25f7b00c78845a8e": {
   "first_kept": "2026-12-08T14:14:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T14:14:55+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T14:29:19+00:00",
   "item": {
    "title": "SpaceX & Blue Origin Bet on -162°C LNG Rocket Fuel",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmxlT0xpRGlRVjEtMFVOUzFkdFpXdmhvWndhbld0c0wyQm1zelVnelEtSUFXb3pEcE9vdlk0V25LcUw3TFM3N3ExcmRXenNGN0hwMTVMb0J0NEpGa0Z4Z1laUHY1ZDVob29mcklEcG1rTWdsSmtQXzVZd3lxa3FKNEFSMmNyZ0N4M25ORDlkZHBCVDZK?oc=5",
@@ -25,20 +25,6 @@
    "source": "shattered.io (via Google News)",
    "needs_original_url": true,
    "id": "25f7b00c78845a8e"
-  }
- },
- "3e2e708c7d91d155": {
-  "first_kept": "2026-12-08T14:14:55+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T14:14:55+00:00",
-  "item": {
-   "title": "Virgin Galactic collaborates with Dr Anna-Lisa Paul for real-time plant science experiment in space",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTDNpa29vVU9YWVRGdDlsOGlVb3ozMlFwTkVVdzJheWJ3Rkl6dFE4QktaeXpScFdKUXBxVE5ITGRyVzlIUzlWRE5hR2ZQTTdYRTl2cW1fNmtFRF9hX1lzVzNWQWhxV25jTzJvdm1FUTN1QkhLMjd0ZHVRX0sya3JiOGVVMVVpN2ZXcE1BTg?oc=5",
-   "summary": "",
-   "published": "2026-12-07T22:10+00:00",
-   "source": "Traders Union (via Google News)",
-   "needs_original_url": true,
-   "id": "3e2e708c7d91d155"
   }
  }
 }
