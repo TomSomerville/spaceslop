@@ -1,8 +1,8 @@
 {
  "acb6df6a0d2134c1": {
   "first_kept": "2026-12-08T15:46:18+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-08T16:59:23+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-08T17:15:07+00:00",
   "item": {
    "title": "Chinese commercial space firms explore new opportunities in Africa",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wZVE4bVFpNDFzcEFJTlpLQmEyWTAwTndyTG5udnhsVlBYUGNBWG0zM240eDNWSVlwRUs5VVkyU2o5MWJCRTJLdERSUWZnaC1fTDZzek8xSG4zekYyUmRjSUpR?oc=5",
@@ -11,6 +11,20 @@
    "source": "Global Times (via Google News)",
    "needs_original_url": true,
    "id": "acb6df6a0d2134c1"
+  }
+ },
+ "496d6fe2c9b86e12": {
+  "first_kept": "2026-12-08T17:15:07+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T17:15:07+00:00",
+  "item": {
+   "title": "BlackSky: Here's our route to 30% rev growth and 40% EBITDA margin over five years; early prep for Starship mega-capacity",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNU9FeDVucGlHOTRrQkZrdlFua0NmR3ZvMU5hcWJkcHBidE04cmFZUEE2N3lpMjF5aHpvd0xzYkVoZF9nelk2MVJpN1RSVk9rYTd2eXJvQnhPY2htQnJNVFZRY28yQU12SEgxRS00T1pkVjZ4ejF1MjhtS2Nid1VFSktkSXdKN1RjR0pSM0JMR1hYYkpQZ1pkaV9Fc1JSeWExOFZXaEUxT2F4M296VHRmWVhqTW0yQ0IxMFlRQVpwcVhJbEU0NGp3akZvbEh0U1A5ME5vNndpUUczU3dZVVdKbTRWQi0?oc=5",
+   "summary": "",
+   "published": "2026-12-08T16:23+00:00",
+   "source": "Space Intel Report (via Google News)",
+   "needs_original_url": true,
+   "id": "496d6fe2c9b86e12"
   }
  }
 }
