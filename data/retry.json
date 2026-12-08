@@ -1,16 +1,44 @@
 {
- "496d6fe2c9b86e12": {
-  "first_kept": "2026-12-08T17:15:07+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-08T17:29:06+00:00",
+ "260375d8950ea9aa": {
+  "first_kept": "2026-12-08T17:43:20+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T17:43:20+00:00",
   "item": {
-   "title": "BlackSky: Here's our route to 30% rev growth and 40% EBITDA margin over five years; early prep for Starship mega-capacity",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNU9FeDVucGlHOTRrQkZrdlFua0NmR3ZvMU5hcWJkcHBidE04cmFZUEE2N3lpMjF5aHpvd0xzYkVoZF9nelk2MVJpN1RSVk9rYTd2eXJvQnhPY2htQnJNVFZRY28yQU12SEgxRS00T1pkVjZ4ejF1MjhtS2Nid1VFSktkSXdKN1RjR0pSM0JMR1hYYkpQZ1pkaV9Fc1JSeWExOFZXaEUxT2F4M296VHRmWVhqTW0yQ0IxMFlRQVpwcVhJbEU0NGp3akZvbEh0U1A5ME5vNndpUUczU3dZVVdKbTRWQi0?oc=5",
+   "title": "SpaceX Mexico Airspace: FAA Eyes 456 Launches a Year",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGZQMVlsMlFBS05qQ3JCeHZGNVV2MktGMlFSLUVtNWRpT2RxWEZ1bi1FNURSbHM1REVzSHJTdlFzNjUxZWxkWU9paE04X25RdXR6ZmlpZWJZU1JJX1NVY2R5RGFDdEZMWFdxckw0QzVNS2dqRXNmLUExejFja0lET2ZqcmFleDQ1Yl9JWXhrRzBSbVc1alE?oc=5",
    "summary": "",
-   "published": "2026-12-08T16:23+00:00",
-   "source": "Space Intel Report (via Google News)",
+   "published": "2026-12-08T17:04+00:00",
+   "source": "shattered.io (via Google News)",
    "needs_original_url": true,
-   "id": "496d6fe2c9b86e12"
+   "id": "260375d8950ea9aa"
+  }
+ },
+ "c2ab721c6aff5b1f": {
+  "first_kept": "2026-12-08T17:43:20+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T17:43:20+00:00",
+  "item": {
+   "title": "Kymeta Kestrel u5 Approved on SES GEO Flex Network",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUVZYZHpJVW9XSEZSZjVOWkxvbFBHYmdXd0tSWllJTEt4NU1Pb3ZUNzJrcGtjZks5bjJuY0FQQmJUSkYzekJ3MDJzMUdBUExla195UmxQM3hhbTRCWmEtby11eEhlWC04a0xnT3VEY3BhX2RhMVhod2RQNGEybVdYRGdtdks?oc=5",
+   "summary": "",
+   "published": "2026-12-08T14:28+00:00",
+   "source": "Wisevoter (via Google News)",
+   "needs_original_url": true,
+   "id": "c2ab721c6aff5b1f"
+  }
+ },
+ "3151817d670a536b": {
+  "first_kept": "2026-12-08T17:43:20+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T17:43:20+00:00",
+  "item": {
+   "title": "民間宇宙旅行時代到来！「ASTRAX月面シティビジネスコミュニティ」のメンバー400事業者を達成！今後新規メンバーシッ",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sbkZ1cDQzTmpuazJPRXA0OWFzX0o5Z0dHM1p0bXRuVGZoSXB6VVVCZDMyMUpLSFJLb0VJNmdWcUZaSkt0WnNuZVBFNDFmY25aYlhFTjlGcTdldE1oS0lzaWJWcXA4ZFc3cXFPSVZB?oc=5",
+   "summary": "",
+   "published": "2026-12-08T01:09+00:00",
+   "source": "ニコニコニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "3151817d670a536b"
   }
  }
 }
