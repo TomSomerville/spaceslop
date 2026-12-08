@@ -4,6 +4,12 @@ date: 2026-12-08 11:00:00 +0000
 summary: "Space Systems Command gave SpaceX the SDA-5 mission: one Falcon 9 from Cape Canaveral to loft Rocket Lab-built Tranche 2 Transport Layer satellites in early fiscal 2028."
 category: policy
 story_key: spacex-sda-5-task-order
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409240009/NHQ202409240009~large.jpg
+  alt: "Archive photo: a Falcon 9 with Dragon on the pad at Space Launch Complex 40, Cape Canaveral, in 2024"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409240009
 sources:
   - name: Satellite Evolution (Space Systems Command release)
     title: "Space Force awards task orders to launch space vehicles for high-volume data connectivity"
