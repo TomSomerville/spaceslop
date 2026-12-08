@@ -28,8 +28,8 @@ Alan Dillon, the Irish minister who chaired the session under Ireland's presiden
 
 ## Space Act still pending
 
-The EU Space Act, the separate and more contested rulemaking on safety, resilience and sustainability for space operators, is on a different track. Dillon said it has reached a third compromise text that "made a breakthrough on several key issues", but negotiations continue under Lithuania, which takes over the presidency in January. Our earlier report covers the [Parliament committee's vote on the Space Act](/2026/11/28/eu-space-act-itre-committee-vote-trilogues/).
+The EU Space Act, a separate piece of legislation, is on a different track. Dillon said it has reached a third compromise text that "made a breakthrough on several key issues", but negotiations continue under Lithuania, which takes over the presidency in January. Our earlier report covers the [Parliament committee's vote on the Space Act](/2026/11/28/eu-space-act-itre-committee-vote-trilogues/).
 
 ## Why it matters
 
-EUSPA operates the Galileo navigation service and the GOVSATCOM secure connectivity effort, so the rules that govern its crisis role matter to anyone selling into European institutional space. The Council's stance gives Parliament something concrete to negotiate against. The Irish department said talks with Parliament can now start; no date was given in the material we read.
+The agency's current remit covers the Union Space Programme and secure connectivity tasks, so the rules that govern its crisis role matter to anyone selling into European institutional space. The Council's stance gives Parliament something concrete to negotiate against. The Irish department said talks with Parliament can now start; no date was given in the material we read.
