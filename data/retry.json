@@ -1,8 +1,8 @@
 {
  "e7b156714d0bd9bd": {
   "first_kept": "2026-12-08T04:58:33+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T04:58:33+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T05:14:05+00:00",
   "item": {
    "title": "[스타트UP] 비싼 우주 태양전지 판 바꾼다…서리스페이스솔라, ‘탠덤’ 국산화 도전",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTFONnJyUE1IaFV0TWtFaVVLeVJqaFQtSENtdi1xdEhTSEdydHlld25TZ3BpTXBqX0VZX2cycUlfMXdGVUV3WUNPWTloUXR5amJhcmNtOWN1OVRMdkRMVS1WcFVZc3NISWlNWnZESG1XUXRZb0JCWmEyTDlTdURrREs5a2Z2TXZXakdxT09tQ1nSAaQBQVVfeXFMT21rM2FZUy0tQzhnYjl1RFJ0YXg0MFgyaUZ5cWZxRWNQTmJOT3p5cnBEVkh5TFNwZVRPR0ZkdThITjJzRnExU2VTalkyRHZINVhuUkc0R3VkdmZEX3BhcThnSkl3dG9TYU9RX1VoaFVWSzhQamk4QTlWRUNBeEplZlFSOEJ4NUVXRk9hajFxaGZ0NWdmZTBOMjRFRm04LUp0WUFwZHY?oc=5",
@@ -11,6 +11,34 @@
    "source": "Chosunbiz (via Google News)",
    "needs_original_url": true,
    "id": "e7b156714d0bd9bd"
+  }
+ },
+ "efcfa9f2fede2b61": {
+  "first_kept": "2026-12-08T05:14:05+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T05:14:05+00:00",
+  "item": {
+   "title": "Japan weighs domestic-rocket preference to give its space industry a steadier market",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1A4QXVaQXZFQ09nWFVqUXNqRTJxeDhHd0VrRUNJaERmb25sMHB5dFhlenB1S0o4SW5MNFVqWFpndWYyZzA5NzFkVnBwOW9WbDBIZ2xfeG5TS1FaaW53d2dVRmxpOVRSN2xZdEZ0c2dabjd3VDY0WGN3MlEyNFd2OW9GQlZyVUNFb2ZFZGxyY3NGdlBCdkp1VTVlcFFvdzNi?oc=5",
+   "summary": "",
+   "published": "2026-12-08T04:22+00:00",
+   "source": "www.razonysaber.com (via Google News)",
+   "needs_original_url": true,
+   "id": "efcfa9f2fede2b61"
+  }
+ },
+ "ddd548e8191a9d8e": {
+  "first_kept": "2026-12-08T05:14:05+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T05:14:05+00:00",
+  "item": {
+   "title": "AST SpaceMobile Targets $1 Billion in First-Year Service Revenue",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BRWF3cG80M2puU0FXWGxoMWFheVZiRzIxZnlQSGxXZUVWdXlTVDhYSDE2SzZ5VzVhZGh2YUY0Mkg2eFF0cEdSU09aTVBYdnNOQ0xfeGp1dUY?oc=5",
+   "summary": "",
+   "published": "2026-12-08T04:01+00:00",
+   "source": "www.tokenpost.com (via Google News)",
+   "needs_original_url": true,
+   "id": "ddd548e8191a9d8e"
   }
  }
 }
