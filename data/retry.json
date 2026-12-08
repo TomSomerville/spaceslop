@@ -1,8 +1,8 @@
 {
  "7fd7edf59e9bfb0b": {
   "first_kept": "2026-12-07T23:59:20+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-08T00:44:27+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-08T00:59:02+00:00",
   "item": {
    "title": "SpaceX sends Starship parts to Florida",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScW05d1R6MGFIU2psUEU1Nm1JWlBCS3NyWS01VXlFTnRabWRLT3ZVdzdvUGppcWg5YTlIU0hTOUloclYyUXFTc1NTcTUxWUg1R0xtb3VGcjB3dmh2dW1nUmM2ZHVVd9IBa0FVX3lxTFBzaWV4cnFFUjFRQThOdTJ0eU11VDFwQTZuM1B6bmxEMFE2TGp2c2dBUEl0bS0wVzUxVHZWZE80Y3JGMktVdUhMTnJqSVVRcmVfZldaU2dBWEpNNEgxNUh4TlZOa3liZG45cjRj?oc=5",
@@ -13,18 +13,18 @@
    "id": "7fd7edf59e9bfb0b"
   }
  },
- "f9b1c44094a23005": {
-  "first_kept": "2026-12-08T00:14:56+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-08T00:44:27+00:00",
+ "54d4b76a4cce1ee6": {
+  "first_kept": "2026-12-08T00:59:02+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T00:59:02+00:00",
   "item": {
-   "title": "Space Force Awards Task Orders to Launch Space Vehicles for High-Volume Data Connectivity",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM1p6WmxYRGY5cEJVUVlNNGJjcGlueTRjREtPM0lOZGdfeFZGaEZwNXVVRjJ1RGUyMTBHM09NMEZxZGJQVHBibUgwUnN6dVZ6MlhqSktYc0g4MUF0eHZ2ZGF2blFTSTFuZGdzWjlRemdadWhIRmFFenAyMk52cDdRTkY0SXVkaWMzTW82QVE2b3JyZm5pMnpkRC1vbXFCU2d0X09pSWNwWW5NSlVUOGlpbWFRbnBjWEVuTWEtSlhTY2VpM3YzZy1xQ3JJOTVQQVRZ?oc=5",
+   "title": "Launch Complex 39A ready for liftoff as SpaceX moves Starship pieces to Florida",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkJTSHE1eU5HbE5VM0tJZ3d0UmE1OHpqc01mdkhOZEFzRU9oU2R5WFNsdVozTk5yOGUtaTBtU0JUdXF5eHVSaWs0SFZDNnJ0UUpNLVFlUnBKdUpkbHZ1RWdVZnFGT3BTVUZGSnhiVlRpMmVUNXBtZUhyQzUxTG5GLU8xWGpxMWV1d09QM2FXVFdLZzZGcmhrMWhuTldUUER2R0REdWhn0gGrAUFVX3lxTFB5UVpzbzd2YnFBUFdseENyMDh5dndVdUt2SkpLMHdQR0NkcmdUcTVVNFlGNWNOT0lFYno0c3gwd1VkaklDTFl4dzZkOWZraEJFWUs5WVkzUVRlbWdZUk9STkxxQWJzeGZzTDdLNUNMelhab0l4UjBTUHVfZWEzc3g0bG0yWlhjaGVnSkZnOURRTVJVdTVWbm5nOElLZVF3dFpGTUhXUlEzTG5YWQ?oc=5",
    "summary": "",
-   "published": "2026-12-07T23:25+00:00",
-   "source": "Space Systems Command (.mil) (via Google News)",
+   "published": "2026-12-08T00:36+00:00",
+   "source": "FOX 35 Orlando (via Google News)",
    "needs_original_url": true,
-   "id": "f9b1c44094a23005"
+   "id": "54d4b76a4cce1ee6"
   }
  }
 }
