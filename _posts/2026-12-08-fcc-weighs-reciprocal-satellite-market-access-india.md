@@ -11,6 +11,12 @@ sources:
   - name: Sakshi Post
     title: "US May Tighten Satellite Rules: Indian Space Companies Like Pixxel and Digantara Could Face Challenges"
     url: https://www.sakshipost.com/news/technology/us-may-tighten-satellite-rules-indian-space-companies-pixxel-and-digantara-could
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg
+  alt: "The Federal Communications Commission headquarters building in Washington, D.C."
+  credit: "Ser Amantio di Nicolao / Wikimedia Commons"
+  license: "CC BY 3.0"
+  source_url: https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg
 ---
 
 The US Federal Communications Commission is looking at changes to its satellite market-access rules that would tie a foreign operator's treatment in the United States to how American satellite companies are treated in that operator's home country. Indian press coverage frames the move as a risk for Indian space startups. Nothing has been adopted yet, and the details of any final rule are unconfirmed.
