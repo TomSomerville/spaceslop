@@ -1,8 +1,8 @@
 {
  "3292905ba46adf37": {
   "first_kept": "2026-12-08T15:46:18+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T15:46:18+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T15:59:15+00:00",
   "item": {
    "title": "IN-SPACe looks to engage retired scientists as resident experts",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXpwZEFlS3ktMWJwNTN6MGVVWmhOZHNSZlgtWlRzOExtaGJrQ2hqb0N1U29tSmppa2NKQWdwYlk3LUdxYUZrQVR4TDFEb0JvdnpySHp1R1gtZHlVamlXc3dWRjd2aER6UVd0UFZnV1hkRUE4YVBKaVFjSzRmLTN0TWQtMFpxbDNsbHJnQnItaVZYbGZaVnpDMDdtXzRyd0M0WDlSOW00ZHJHN2JfZEtzUi1acW9GTE830gG_AUFVX3lxTE82OU4wWkRrVFluSUN6UWFDM2VCX3RlN1RxeFMzZEtXcF95Y29SeEhQbFQxalZlTTlSSkZ3VjlrazExOW5kZVhaRUNUVFRRRE5rZkFxZzdEcDFGMEFzUFJxQVlxUi1oR2VBRGRNYXJUYjlYYXBHdHJKQVNMMzExZ3dXUkxmMUJ1Zm9sVXVhQmRwVFBCenhkOGpFbjY2V2NCZkdBNXB3SWhsNzdNOHNmQnNkZkRFdENiTVV4NUFZajhN?oc=5",
@@ -15,8 +15,8 @@
  },
  "acb6df6a0d2134c1": {
   "first_kept": "2026-12-08T15:46:18+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T15:46:18+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T15:59:15+00:00",
   "item": {
    "title": "Chinese commercial space firms explore new opportunities in Africa",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wZVE4bVFpNDFzcEFJTlpLQmEyWTAwTndyTG5udnhsVlBYUGNBWG0zM240eDNWSVlwRUs5VVkyU2o5MWJCRTJLdERSUWZnaC1fTDZzek8xSG4zekYyUmRjSUpR?oc=5",
@@ -25,6 +25,34 @@
    "source": "Global Times (via Google News)",
    "needs_original_url": true,
    "id": "acb6df6a0d2134c1"
+  }
+ },
+ "0d29d96230f8084b": {
+  "first_kept": "2026-12-08T15:59:15+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T15:59:15+00:00",
+  "item": {
+   "title": "UK Space Agency Seeks Bids for NHS Heat Risk Satellite Research",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONkZraXlUcUpNR214UUtkRFg4bmJLRUJQMDF5d1BrVTBCdWNFeEhfMXJEbDhLWlJXc3JJbTJfWWpBQnNYRTZoc2ZXTkxmdmk4dXZYb0hOZ2QzN3hQMEphdlJXdmVobXRsT3hkeGtpSFRGNEFZSlZiQjFpVjlad1d0NXpua3JOR0ZCS0FQQVJHWQ?oc=5",
+   "summary": "",
+   "published": "2026-12-08T14:36+00:00",
+   "source": "Wisevoter (via Google News)",
+   "needs_original_url": true,
+   "id": "0d29d96230f8084b"
+  }
+ },
+ "6a5d1217e54b999a": {
+  "first_kept": "2026-12-08T15:59:15+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T15:59:15+00:00",
+  "item": {
+   "title": "Germany wants to make medicines in space. It's Israel's opportunity",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZlBvSDhNOFdHa0piZkFZMDZ1S1QzTzA2dkJNSjh4TTJmR0steUdKcWZkMEdfY1ZJRE0xN1o5UG9PdS1iN01nSXBEbWl3UFZZb0pjYzFTY2N6Vzd5NEVWVUIycHVnSzdC?oc=5",
+   "summary": "",
+   "published": "2026-12-07T08:00+00:00",
+   "source": "גלובס (via Google News)",
+   "needs_original_url": true,
+   "id": "6a5d1217e54b999a"
   }
  }
 }

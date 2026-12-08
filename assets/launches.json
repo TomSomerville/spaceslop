@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-08T15:43:45+00:00",
+ "updated": "2026-12-08T15:58:35+00:00",
  "upcoming": [
-  {
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-07T15:50:00Z",
-   "status": "Launch Successful",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
-  },
   {
    "name": "Long March 4B | Unknown Payload",
    "net": "2026-12-09T23:25:00Z",
@@ -105,6 +98,13 @@
    "status": "To Be Determined",
    "provider": "Avio S.p.A",
    "location": "Guiana Space Centre, French Guiana"
+  },
+  {
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Rocket Lab",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   }
  ]
 }
