@@ -5757,3 +5757,8 @@
 {"run": "2026-12-08T18:30Z", "id": "c2ab721c6aff5b1f", "title": "Kymeta Kestrel u5 Approved on SES GEO Flex Network", "decision": "retry", "reason": "no readable source this run", "post": ""}
 {"run": "2026-12-08T18:30Z", "id": "d581bbcea20da60d", "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation", "decision": "covered", "reason": "Blue Origin round already posted", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
 {"run": "2026-12-08T18:30Z", "id": "58ca93ba5d6b1e55", "title": "Pre-Earnings Check-In with Planet Labs Stock", "decision": "out-of-scope", "reason": "stock commentary, filler or non-space", "post": ""}
+{"run": "2026-12-08T18:43:47Z", "id": "27e5ea9a7b175a01", "title": "Golden Dome Caucus", "decision": "write", "reason": "in scope", "post": "2026-12-08-golden-dome-caucus-loses-third-of-members.md"}
+{"run": "2026-12-08T18:43:47Z", "id": "0a27511183b9d081", "title": "Aitech NASA RCB", "decision": "write", "reason": "in scope", "post": "2026-12-08-aitech-nasa-sr-1-freedom-reactor-control-box.md"}
+{"run": "2026-12-08T18:43:47Z", "id": "331a201100789321", "title": "Honeywell OneWeb", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-08T18:43:47Z", "id": "ee6f9246fa1e97cd", "title": "Honeywell OneWeb", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-08T18:43:47Z", "id": "9cc0fb8f6f501240", "title": "Ramon.Space CFO", "decision": "retry", "reason": "source unreadable", "post": ""}
