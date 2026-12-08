@@ -11,6 +11,12 @@ sources:
   - name: Louisiana Economic Development
     title: "SpaceX in Louisiana"
     url: https://www.opportunitylouisiana.gov/spacex
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg/1280px-SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg
+  alt: "Archive photo of a Starship Super Heavy booster on the orbital launch pad at Starbase, Texas, in 2023"
+  credit: "Mobilus In Mobili / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped).jpg
 ---
 
 SpaceX has made the first cash payment under its Louisiana spaceport deal. According to sheriff's office records cited by TeslaNorth, Vermilion Parish received $20 million on Nov. 24 and sent checks to six local public bodies the same day.
