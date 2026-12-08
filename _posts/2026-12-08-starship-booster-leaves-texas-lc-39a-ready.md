@@ -4,6 +4,12 @@ date: 2026-12-08 10:50:00 +0000
 summary: "SpaceX is moving a Super Heavy booster from Starbase to Kennedy Space Center and says its Starship facilities at Launch Complex 39A are complete, though no Florida launch date exists."
 category: vehicles
 story_key: starship-flight-16
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/SpaceX_Starbase_launch_facility_%2851438071556%29.jpg/1280px-SpaceX_Starbase_launch_facility_%2851438071556%29.jpg
+  alt: "Archive view of the Starbase launch facility in Texas with a Starship booster, a ship and the launch tower"
+  credit: "Lars Plougmann from United States / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starbase_launch_facility_(51438071556).jpg
 sources:
   - name: FOX 35 Orlando
     title: "Launch Complex 39A ready for liftoff as SpaceX moves Starship pieces to Florida"
