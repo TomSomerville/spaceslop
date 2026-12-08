@@ -14,6 +14,12 @@ sources:
   - name: Democrata
     title: "The 27 agree to strengthen the response to threats from the European Agency for Space Services"
     url: https://www.democrata.es/en/international/the-27-agree-to-strengthen-the-response-to-threats-from-the-european-agency-for-space-services/amp/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Galileo_launch_on_Soyuz%2C_21_Oct_2011_%286266227357%29.jpg/1280px-Galileo_launch_on_Soyuz%2C_21_Oct_2011_%286266227357%29.jpg
+  alt: "Archive photo: the first Galileo satellites launch on a Soyuz from Guiana Space Centre in October 2011"
+  credit: "DLR German Aerospace Center / Wikimedia Commons"
+  license: "CC BY 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Galileo_launch_on_Soyuz,_21_Oct_2011_(6266227357).jpg
 ---
 
 EU space ministers meeting at the Competitiveness Council in Brussels on 4 December agreed the Council's negotiating position on the regulation that would give the EU's space agency a new legal foundation. With the position set, talks with the European Parliament can begin.
