@@ -8,6 +8,12 @@ sources:
   - name: Wisevoter
     title: "Senate Panel to Hear Miller's Space Command Nomination"
     url: https://wisevoter.com/world/us/2026/12/07/miller-space-command-confirmation-hearing
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/U_S_Space_Command_Headquarters_%289479590%29.jpg/1280px-U_S_Space_Command_Headquarters_%289479590%29.jpg
+  alt: "Front of U.S. Space Command headquarters and sign at Peterson Space Force Base"
+  credit: "U.S. Space Command photo by Petty Officer 1st Class Shannon Burns / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:U_S_Space_Command_Headquarters_(9479590).jpg
 ---
 
 The Senate Armed Services Committee has scheduled a confirmation hearing for Thursday, Dec. 10, for Space Force Lt. Gen. David N. Miller Jr., the president's choice to lead U.S. Space Command. The hearing is set for 8:30 a.m. Central, according to one report; another outlet lists a different start time. It is a joint session that will also take up Lt. Gen. Patrick D. Frank's nomination to head Northern Command and NORAD.
