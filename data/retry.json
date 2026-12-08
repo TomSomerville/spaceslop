@@ -1,8 +1,8 @@
 {
  "4776337d0758bf0c": {
   "first_kept": "2026-12-08T14:59:07+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T14:59:07+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T15:14:53+00:00",
   "item": {
    "title": "Telangana SpaceTech Policy targets ₹25,000 crore investment",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04M2xWeVBYWk44MzJEeEtPeDFlLXJzalFGZy1wVElQcFVMb01uWjJtZnktZnM1ZGZPOTlLODRxN19aamtpUjhKa1RvcUVHQ2d6MDFZQ19TTFE4WkRrRmpQdEFnRUhfWmd2UThZN0JOZkZ3UmpyV0Q5cktB?oc=5",
@@ -13,18 +13,32 @@
    "id": "4776337d0758bf0c"
   }
  },
- "d6149133378d1d8a": {
-  "first_kept": "2026-12-08T14:59:07+00:00",
+ "33103e2062f60dd3": {
+  "first_kept": "2026-12-08T15:14:53+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-08T14:59:07+00:00",
+  "last_tried": "2026-12-08T15:14:53+00:00",
   "item": {
-   "title": "Longtime Navy/ Space Force lead Mike Roberts named Interim President of Galapagos Federal Systems",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzQzbDdWeGh5bk5GT09iQ1BROU5YV0xQY2E0cEpWQk02T3BjdWpYVmdHcUJNdFF5ZXB4LWNMLUNOZWxGUEV1OWJmcHFrMS15dXhIQW93UUk3dHBlQjBlVy0xOWlXZlRzZXZkNW1ZQnI4MTg0Tmh5SkVmNjRtTFZBU0xrNEg5SERWNE1IUlB0OTA4R2hCSnRSV3hUOVlzbldldnJYdmxIM0JuNnVEMkRSRlpPbWVRSXdDSWNWVm13?oc=5",
+   "title": "Legacy of Launch Campaign to Preserve Cape Canaveral History",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlRVNnRRaGdsMXB2akxPdGlYbEFmQ2FlNlo0X05JYnFpVnBOTzJfeWdVOFFUWkFGRHNtY2l2Y1FTX0Z5eUVYS2tPZ3dXdHpfWVpTVlQxcGlldjdLOHFnM0ozZ0pZSTBWeEFyamoxQ3A3amluUmhXeTVmaUllUEt3ZF9JV1RWNGs0YVBNSS1LcDc0UHdTc25nWWd1T2hzMmVrMXl6emVZdi1kbzJaN3RvNm9jMjlYQ2dkSWw4?oc=5",
    "summary": "",
-   "published": "2026-12-08T04:03+00:00",
-   "source": "OrangeSlices AI (via Google News)",
+   "published": "2026-12-08T15:00+00:00",
+   "source": "TalkOfTitusville.com (via Google News)",
    "needs_original_url": true,
-   "id": "d6149133378d1d8a"
+   "id": "33103e2062f60dd3"
+  }
+ },
+ "2fac14ddd8f86974": {
+  "first_kept": "2026-12-08T15:14:53+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T15:14:53+00:00",
+  "item": {
+   "title": "U.S. Space Force Historical Foundation Announces Legacy of Launch, a $250 Million Campaign at Cape Canaveral",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNazZSWkU0TTgzVTgzNXNiQ2VXWjFuVlpHdWUzLUpoZ01jS3pWTWFKUzlyajB4NDNseGhHdVktTGxJbXh5aGV1dWVaX2ZfWUZGNXBtMkpaakN4ZTU2MTJDWWlxYTF2eVRGeFZGWVBmRUxBXzNQSVZzeG8wVm1RWXZyZjhuQUpDYjNPem9faDRrb28yRDJDTWVOVlhEU1kzWWFzQ0NEeXlmVzlqc3FBTmVzcC1iaWVNNkp2azJjYXhmQTUyQktYb3k4djZCbWhDZVpma0NNb3l1Q3dEdGM1d3VHT1FVMVpoYVk?oc=5",
+   "summary": "",
+   "published": "2026-12-08T12:50+00:00",
+   "source": "EIN Presswire (via Google News)",
+   "needs_original_url": true,
+   "id": "2fac14ddd8f86974"
   }
  }
 }
