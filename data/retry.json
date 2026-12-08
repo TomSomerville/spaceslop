@@ -1,22 +1,8 @@
 {
- "260375d8950ea9aa": {
-  "first_kept": "2026-12-08T17:43:20+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T17:43:20+00:00",
-  "item": {
-   "title": "SpaceX Mexico Airspace: FAA Eyes 456 Launches a Year",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGZQMVlsMlFBS05qQ3JCeHZGNVV2MktGMlFSLUVtNWRpT2RxWEZ1bi1FNURSbHM1REVzSHJTdlFzNjUxZWxkWU9paE04X25RdXR6ZmlpZWJZU1JJX1NVY2R5RGFDdEZMWFdxckw0QzVNS2dqRXNmLUExejFja0lET2ZqcmFleDQ1Yl9JWXhrRzBSbVc1alE?oc=5",
-   "summary": "",
-   "published": "2026-12-08T17:04+00:00",
-   "source": "shattered.io (via Google News)",
-   "needs_original_url": true,
-   "id": "260375d8950ea9aa"
-  }
- },
  "c2ab721c6aff5b1f": {
   "first_kept": "2026-12-08T17:43:20+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T17:43:20+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T17:58:51+00:00",
   "item": {
    "title": "Kymeta Kestrel u5 Approved on SES GEO Flex Network",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUVZYZHpJVW9XSEZSZjVOWkxvbFBHYmdXd0tSWllJTEt4NU1Pb3ZUNzJrcGtjZks5bjJuY0FQQmJUSkYzekJ3MDJzMUdBUExla195UmxQM3hhbTRCWmEtby11eEhlWC04a0xnT3VEY3BhX2RhMVhod2RQNGEybVdYRGdtdks?oc=5",
@@ -27,18 +13,18 @@
    "id": "c2ab721c6aff5b1f"
   }
  },
- "3151817d670a536b": {
-  "first_kept": "2026-12-08T17:43:20+00:00",
+ "ee6f9246fa1e97cd": {
+  "first_kept": "2026-12-08T17:58:51+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-08T17:43:20+00:00",
+  "last_tried": "2026-12-08T17:58:51+00:00",
   "item": {
-   "title": "民間宇宙旅行時代到来！「ASTRAX月面シティビジネスコミュニティ」のメンバー400事業者を達成！今後新規メンバーシッ",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sbkZ1cDQzTmpuazJPRXA0OWFzX0o5Z0dHM1p0bXRuVGZoSXB6VVVCZDMyMUpLSFJLb0VJNmdWcUZaSkt0WnNuZVBFNDFmY25aYlhFTjlGcTdldE1oS0lzaWJWcXA4ZFc3cXFPSVZB?oc=5",
+   "title": "Honeywell adds OneWeb satellite service in bid for U.S. military aviation market",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnlCcHEtTk9uSzhwSnRKMURmaFFzcmwxVWhDcDg0Qm14SjI1c2JBMHBxcDJKUjJJdzVtX2ViZTdFOGZ0cUZNZUlwTEtvTUp3ZFpPSHZXQ2dIdnVEaWVYUWk4MVkwU2ZlSHRJdkJqT0RCQlJtZjJYaTRMSWV0UUVXdllzamhKRlVUOVhLUW9ESV9wQUthbEF2Tl8tX0FfM3A4QTYyYQ?oc=5",
    "summary": "",
-   "published": "2026-12-08T01:09+00:00",
-   "source": "ニコニコニュース (via Google News)",
+   "published": "2026-12-08T17:48+00:00",
+   "source": "SpaceNews (via Google News)",
    "needs_original_url": true,
-   "id": "3151817d670a536b"
+   "id": "ee6f9246fa1e97cd"
   }
  }
 }
