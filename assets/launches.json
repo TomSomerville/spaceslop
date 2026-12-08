@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:14:05+00:00",
+ "updated": "2026-12-08T20:28:21+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Unknown Payload",
@@ -65,6 +65,13 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net": "2026-12-21T20:30:00Z",
+   "status": "Go for Launch",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "net": "2026-12-31T00:00:00Z",
    "status": "To Be Determined",
@@ -98,13 +105,6 @@
    "status": "To Be Determined",
    "provider": "Avio S.p.A",
    "location": "Guiana Space Centre, French Guiana"
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   }
  ]
 }
