@@ -1,8 +1,8 @@
 {
  "7fd7edf59e9bfb0b": {
   "first_kept": "2026-12-07T23:59:20+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-08T00:14:56+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-08T00:29:29+00:00",
   "item": {
    "title": "SpaceX sends Starship parts to Florida",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScW05d1R6MGFIU2psUEU1Nm1JWlBCS3NyWS01VXlFTnRabWRLT3ZVdzdvUGppcWg5YTlIU0hTOUloclYyUXFTc1NTcTUxWUg1R0xtb3VGcjB3dmh2dW1nUmM2ZHVVd9IBa0FVX3lxTFBzaWV4cnFFUjFRQThOdTJ0eU11VDFwQTZuM1B6bmxEMFE2TGp2c2dBUEl0bS0wVzUxVHZWZE80Y3JGMktVdUhMTnJqSVVRcmVfZldaU2dBWEpNNEgxNUh4TlZOa3liZG45cjRj?oc=5",
@@ -15,8 +15,8 @@
  },
  "d0f8a34a9530a8e0": {
   "first_kept": "2026-12-08T00:14:56+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T00:14:56+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T00:29:29+00:00",
   "item": {
    "title": "SpaceX: Space Data Network To Be ‘Very Operational’ By End Of 2026",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGFFUzhvU0pHdlNyeTFnZml4R01BemZRZ2wxTjZhd2kydFUzUDhfNlFNakdHWWFyalJuWW9nX1dnTmYxQWF0QWxISXRaMmp3WFdwQkhINXZkNXcxTkFzNVVzaTVKdEotQ01XOEtwaWF4djhGUElaY0FNSHc4MkNsM3J1S29weHNZNG1STTd5akJXaXB4eVNLTHlRV0dxUnpiUmk1amRKQ2U5NjV2U3RaNExn?oc=5",
@@ -29,8 +29,8 @@
  },
  "f9b1c44094a23005": {
   "first_kept": "2026-12-08T00:14:56+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T00:14:56+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T00:29:29+00:00",
   "item": {
    "title": "Space Force Awards Task Orders to Launch Space Vehicles for High-Volume Data Connectivity",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM1p6WmxYRGY5cEJVUVlNNGJjcGlueTRjREtPM0lOZGdfeFZGaEZwNXVVRjJ1RGUyMTBHM09NMEZxZGJQVHBibUgwUnN6dVZ6MlhqSktYc0g4MUF0eHZ2ZGF2blFTSTFuZGdzWjlRemdadWhIRmFFenAyMk52cDdRTkY0SXVkaWMzTW82QVE2b3JyZm5pMnpkRC1vbXFCU2d0X09pSWNwWW5NSlVUOGlpbWFRbnBjWEVuTWEtSlhTY2VpM3YzZy1xQ3JJOTVQQVRZ?oc=5",
@@ -39,6 +39,20 @@
    "source": "Space Systems Command (.mil) (via Google News)",
    "needs_original_url": true,
    "id": "f9b1c44094a23005"
+  }
+ },
+ "a81835c037ab74a1": {
+  "first_kept": "2026-12-08T00:29:29+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T00:29:29+00:00",
+  "item": {
+   "title": "Lunar Terrain Vehicles",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mdHhIcDdQSFdrc3B0YXh1YWNnSFlxNEdueU5LMEYyNWF5Q3ZPWWFuRzFlcFVTWHdJaDhjNVdPNjZMZkJIcVMzRHM2Zi1fQjhURVQ3cno2d2tmMzhJbk5sLWJqOU1VVTRaYmxz?oc=5",
+   "summary": "",
+   "published": "2026-12-07T21:59+00:00",
+   "source": "NASA (.gov) (via Google News)",
+   "needs_original_url": true,
+   "id": "a81835c037ab74a1"
   }
  }
 }
