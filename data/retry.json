@@ -1,8 +1,8 @@
 {
  "664eb943212097f1": {
   "first_kept": "2026-12-08T09:29:30+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T09:29:30+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T09:44:11+00:00",
   "item": {
    "title": "Japan's Best Shot at Private Orbit Is a Dairy Town in Hokkaido",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SNEQ1X1ZQS0U2b3RvRU5hUTdoa0YwU3Brc3hoSXp4WkZmR0lvbVFneEpERzRHZXdPQWVNeXdIbzQ2elVlbWFma3dkTFp4Y3dQdExQY0xWT2ZzczI0THdWTDZydWVRVURzT2c?oc=5",
@@ -15,8 +15,8 @@
  },
  "24eb39d365ad94a4": {
   "first_kept": "2026-12-08T09:29:30+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T09:29:30+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T09:44:11+00:00",
   "item": {
    "title": "The race to put an Aussie in space just got cheaper",
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPXzF0bkpSU25JVE1ENGNpd0c0RVpLZWtNdnlCRWlGTkFMWW16b2k1UmR2ZTJPLVFtZWhfdTV2bFdoTmhKSmQyX3kyTHRWWlE4OW92UFNFWGpoMlVlN3VxODF5YmF5NGh2UktDUHhITF9tUjZ3TUJVSlBBNWZMajZneEFuRkE4SUdZVmVVa2hyd2RHY0hmYUVzTE14M29jRW5fdFQwMHJTNkEyRUF4aFFFYXRxTXBPQ3JlT2ZGbkpSQ1BaWkl3aEhIdjVJZ1pWSHVNMnNBZFUwaEhUMzA2VFZIZkpmaGJmRU9pZHJPaTBXSTZrSEFYRjBJNkdQU1I5SzFETmcxdVFacUxsdVY1clcxOGF5ZjZqUQ?oc=5",
@@ -25,6 +25,48 @@
    "source": "Adelaide Now (via Google News)",
    "needs_original_url": true,
    "id": "24eb39d365ad94a4"
+  }
+ },
+ "6ce163e37cbdb167": {
+  "first_kept": "2026-12-08T09:44:11+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T09:44:11+00:00",
+  "item": {
+   "title": "한화, K-DEX 2026서 우주 인프라와 AI 기반 통합 방산 솔루션 공개",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ldWpua1RjX2tKTHVQTXphZVJmS3pIaTRLZ2VpaXpydUlZdXRXclN0RFRtU0RCeXhUcHlsZXpMazh1MkJ0LUdJQ2FvYXhhQm12bVJqV2N2SlAtdWVON1o0SnZ5SG1idw?oc=5",
+   "summary": "",
+   "published": "2026-12-08T09:36+00:00",
+   "source": "이슈투데이 (via Google News)",
+   "needs_original_url": true,
+   "id": "6ce163e37cbdb167"
+  }
+ },
+ "c50362e4f39115d0": {
+  "first_kept": "2026-12-08T09:44:11+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T09:44:11+00:00",
+  "item": {
+   "title": "中國工程師助伊朗受制裁航天企業安裝設備",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPdnE4U3dGdkVmdnZoY05UbnNpeEFET0lsMlRBOVlpOTAzaVQxaG85eENSblBuYVc1SkhMeTVoY2F0MEtqU3NrM09IVTFHRVJqRmRhQm5pQzZ3WDN5blJhT1VLOGxXX0RYMWhkellqaTMwcFZJTzZPcGdQcUgyQ2hjQ3R0Y2hNVl93QXM1VTREajdHTWJ2Qkt0aHQzX1U3bjZNQ0x2Ul9iaTNqLUU4ZkpacEU1eFk4dWhGUUJVN3NyZzhpZ3dXa0NZWFNnWFJsemZISWhUYng1Wk9YOFd4TmQ1R0g5TG9TQVF0M3g0S0RqUll2bUMzNVFyZXJnRks4QVhOWlQwUW05R1NtQlRZU2RqQXo5UG5BQ2JEeFc2alFiR2l4UXhhZlc0V3FYU3ZHS3ZxNHZEaDhjRjlNOU05MEZCUnhn?oc=5",
+   "summary": "",
+   "published": "2026-12-08T09:12+00:00",
+   "source": "metrohk.com.hk (via Google News)",
+   "needs_original_url": true,
+   "id": "c50362e4f39115d0"
+  }
+ },
+ "7a6241da841d40af": {
+  "first_kept": "2026-12-08T09:44:11+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T09:44:11+00:00",
+  "item": {
+   "title": "[중화학 ON] 한화, 우주·AI 기반 ‘초연결 통합 방산 솔루션’ 공개 外",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwSVhOaFFYNUJfTGttb3hqelgyNG9qQ1pIRDhDbmpHX2ZYLWN2M19JNjBkUjByVGpQR2tmSE1DRlZHOXBhSS1vX3F4emp1RDg?oc=5",
+   "summary": "",
+   "published": "2026-12-08T06:27+00:00",
+   "source": "딜사이트 (via Google News)",
+   "needs_original_url": true,
+   "id": "7a6241da841d40af"
   }
  }
 }
