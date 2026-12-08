@@ -8,6 +8,12 @@ sources:
   - name: U.S. Space Force Historical Foundation
     title: "Legacy of Launch"
     url: https://legacyoflaunch.pages.dev/
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202110160009/NHQ202110160009~large.jpg
+  alt: "Archive photo: an Atlas V rocket launches from Space Launch Complex 41 at Cape Canaveral Space Force Station in 2021"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202110160009
 ---
 
 The U.S. Space Force Historical Foundation, a 501(c)(3) nonprofit, is running a campaign called Legacy of Launch that aims to raise "$250 million for the next 250 years of American launch," according to the campaign's own site. A press release circulating this week announced the effort; the campaign is billed as a "250 for 250" drive.
