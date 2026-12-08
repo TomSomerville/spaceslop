@@ -1,8 +1,8 @@
 {
  "22a5964ce7326b73": {
   "first_kept": "2026-12-08T22:58:38+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-08T23:20:05+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-08T23:32:41+00:00",
   "item": {
    "title": "Vantor Introduces AI-Powered Space Object Monitoring",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakVPSG9MSkJHTmVpTnQ2Zzg2SHQxYXJZenV0eUZUbU1DaUtMSVJNcHpFcThrMXNZRF84QkFPbGVPUHFWR01ERXBOaGVjUGFfYlpHWHNJLTVRaDJjUE9LUm8wa3FlOXBIcHRhQnh4dnZ1Vm1NMlVVcVhYcmRrcGNrd0poQ3NEMFZfRnE2SXV1TGJXVGhSQktRZXRNRlZRZmpaUmc?oc=5",
@@ -15,8 +15,8 @@
  },
  "cfe560db34e47664": {
   "first_kept": "2026-12-08T22:58:38+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-08T23:20:05+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-08T23:32:41+00:00",
   "item": {
    "title": "York Space Leaders Hit With Derivative Suit Over Disclosures",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT05ZNFNxUnRNUXZsR1Y3NWN4UDlRc3dqOXBIaXdDZHpkbjlJYTU0dW9uNHJ3SDlham1RSld2TVhuM2x6LVJzYXJiLWZtT3FITzRnQmVNM2FOMzhvaUYyQkxnNU5CVmMtTlZwLTNLWHRkYWFhSjNZNjM4WkFIZ0NZWG5JaEV4R1BWTnJzZ09RMGFJVjZqcWZIWDhOT2FwMk9FSzFNT1RFVlI4Sll4WUlWc2pn0gFWQVVfeXFMTThxblZndnJyQllweWFTQnlBajlpdFkxcG1BMjEzN2I4VkdXUGI5Z3dTTEx4WGZvTmdORjAtUVNfSWtDNDdOWGZhbjhKSFctUmFOZXhPRHc?oc=5",
@@ -25,6 +25,20 @@
    "source": "Law360 (via Google News)",
    "needs_original_url": true,
    "id": "cfe560db34e47664"
+  }
+ },
+ "bae20a2536dd1a37": {
+  "first_kept": "2026-12-08T23:32:41+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-08T23:32:41+00:00",
+  "item": {
+   "title": "NVIDIA Unveils GeoNeMo AI Toolkit as Planet Labs Adopts It for Satellites",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2FscG5sQVZMRGxHbzlDSzh3d08wSlZtaGY5eGtPLXZNMVBqZjg0cU02N2FlS1ljM2Uwd2FkcFVKSXNIcWo4OTVJd3JmTjQwcnVXVVFTNVZYSFhuV2MyTnp6SGdrTno2V0UxaGxyekZaUEJMckswUFVSVlQ4dGJ4dTVhSDM2OGp4MGtDLWlFMWxjcFFMUjRaNFh3?oc=5",
+   "summary": "",
+   "published": "2026-12-08T23:12+00:00",
+   "source": "MLQ.ai (via Google News)",
+   "needs_original_url": true,
+   "id": "bae20a2536dd1a37"
   }
  }
 }
