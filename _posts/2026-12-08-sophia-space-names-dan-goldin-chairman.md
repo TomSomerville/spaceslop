@@ -8,6 +8,12 @@ sources:
   - name: Sophia Space
     title: "Former NASA Administrator Dan Goldin Named Chairman of Sophia Space"
     url: https://sophia.space/news/former-nasa-administrator-dan-goldin-named-chairman-of-sophia-space
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/3/30/KSC-JohnGlenn-0017_%2831144903950%29.jpg
+  alt: "Archive photo: then-NASA Administrator Dan Goldin walks with Sen. John Glenn in November 1998"
+  credit: "NASA Kennedy / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KSC-JohnGlenn-0017_(31144903950).jpg
 ---
 
 Sophia Space, a Pasadena, California company building computing hardware for orbit, has named Daniel S. Goldin chairman of its board, effective immediately. Goldin ran NASA from 1992 to 2001, the longest tenure of any administrator, across three presidents.
