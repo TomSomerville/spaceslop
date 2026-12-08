@@ -1,8 +1,8 @@
 {
  "ee6f9246fa1e97cd": {
   "first_kept": "2026-12-08T17:58:51+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-08T18:58:46+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-08T19:14:36+00:00",
   "item": {
    "title": "Honeywell adds OneWeb satellite service in bid for U.S. military aviation market",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnlCcHEtTk9uSzhwSnRKMURmaFFzcmwxVWhDcDg0Qm14SjI1c2JBMHBxcDJKUjJJdzVtX2ViZTdFOGZ0cUZNZUlwTEtvTUp3ZFpPSHZXQ2dIdnVEaWVYUWk4MVkwU2ZlSHRJdkJqT0RCQlJtZjJYaTRMSWV0UUVXdllzamhKRlVUOVhLUW9ESV9wQUthbEF2Tl8tX0FfM3A4QTYyYQ?oc=5",
@@ -15,8 +15,8 @@
  },
  "331a201100789321": {
   "first_kept": "2026-12-08T18:14:35+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-08T18:58:46+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-08T19:14:36+00:00",
   "item": {
    "title": "Press Release: Honeywell Aerospace expands defense IFC with OneWeb",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVzVEMkozb3VqQXpFbGJEX2JIcDVnMUt2bVY2Uzh1cnEtRXhzbmZ3UzBlenpoN1lPSzRIUkRlMXFNY0FxdGJ0Q0l0dlJGODJqenM4RzlqRTNxWXItQVZWMFhhSHVPUGhPTzRHTV9tRUhOZW9TTkdyNGJoWm1NcGludFVsdUM0MEh2aHl3dmkzcVF3Z1E5cFMzSEtjTzRxMXZKalhTRFBkU2M0MmlXUEN2NkJjSzBQNkpraWhsUzFzWkIwcEhscWV3MUZZaWdrWTVtNG92VVNR?oc=5",
@@ -27,24 +27,10 @@
    "id": "331a201100789321"
   }
  },
- "9cc0fb8f6f501240": {
-  "first_kept": "2026-12-08T18:14:35+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-08T18:58:46+00:00",
-  "item": {
-   "title": "Ramon.Space Appoints Eran Antebi as Chief Financial Officer",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc296Z21WRHZZRzZEYi1zRTlUR3N1YU9kTXJoaHpyejYyQjdSc0E0V3VwbW83R1BlMGttZVUtcGdPN1I3YTJlTjYzaGFLRUhuTlptWndWaEFCWlBuTlAwWVZzUzRLbVJjM1l2ZjdoR1JxdVFiNDhqdWxPZFU1S1J2cFRlN0lqaEhkbjFWMkxGM3A?oc=5",
-   "summary": "",
-   "published": "2026-12-08T15:41+00:00",
-   "source": "AeroMorning.com (via Google News)",
-   "needs_original_url": true,
-   "id": "9cc0fb8f6f501240"
-  }
- },
  "8a0c57a50e98114b": {
   "first_kept": "2026-12-08T18:58:46+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T18:58:46+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-08T19:14:36+00:00",
   "item": {
    "title": "Zelenskyy Discussed the Development of Satellite Communications for Ukraine with Nokia",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORzA5TTlSUDUtRFU2djRZRm1PRGpLaVNyZVVfUDB5UHg3M2l5M1BUS0lfTTVpZko3NFhxaFozb3JCSmVfTEVlMUNqNWdXZ3VXMzIzbW9EbHZoR2hxT25zVFhibmV5RjE0RHREa2tuS1JWbG0tTW5YMlJvTE4yd1NKQjJXaUU2STluYjBvcjdKUUVsVW5JTEdncHB5dVVLNXBzS3hVbDRtbnRPOWJMcXVpUW5YRExKZFptazhHbDFZZTZRcEk?oc=5",
@@ -55,74 +41,18 @@
    "id": "8a0c57a50e98114b"
   }
  },
- "08eeb1218f710d73": {
-  "first_kept": "2026-12-08T18:58:46+00:00",
+ "97765ae6a8b668a6": {
+  "first_kept": "2026-12-08T19:14:36+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-08T18:58:46+00:00",
+  "last_tried": "2026-12-08T19:14:36+00:00",
   "item": {
-   "title": "Zelenskyy and Stubb discuss Ukraine's satellite communications progress with Nokia and Iceye",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPQ2l6QUtTd1l4WmQtVmFNaXNCOGdMamNuVzBCbXgtMjc4ajB1U0VmZnl3MEZ1MWlYMkRVVmVtbElsR1VVTExHZk5VQTd2MTFOY3JJTEhJV2JydlgxS2g1aEtCNFTSAXBBVV95cUxNeUhJaVJXMjE2UlNTbF9JbWhmVWpFT3B6SnZSVm1sNVFTYmhfZU0zSWp6TXktZTVmQVRhYWhDZVJMOHVvMnlRRklQN2tmVzdHTTg5UEV2cUwzdERqT3NxS3h3VjliS2QtcWd2SzdZWEFt?oc=5",
+   "title": "Kazakhstan takes steps to build its own space industry",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdmFPTHRWc2xGeUFZU2UtQlFkUUZFVk5ranhDdUM4TjJXdEh2NnFadTZ5b2Zic1F1aVRqUXVHX0Rya2FEV3AxSFFRbmRyY1c0WVV1NkZrTFBwOWo5dWVPNHBHQlRUMEU5b3NXRl9PRUg1Y1J6OWoxTjhzcDhybUZSU2owR0xHcGRDUkHSAY8BQVVfeXFMUE5rTy10YmZ1WVlLREdwN1ozVVVlVFUySEhxRUdIS1phZVJLbF9ZVXBLZzZNcXNIUUlIcFZrMGRGNFd6VHRhRTctMHQ4TGozUThNY0lNSlhNYmR0S1JBa2w2YVpRclY4TDFBTnhNMHBKWE1rZENVMS1Tb0dtU0pxcVZQa1RuOVRDZG9rMjRETFk?oc=5",
    "summary": "",
-   "published": "2026-12-08T17:56+00:00",
-   "source": "Українська правда (via Google News)",
+   "published": "2026-12-08T18:38+00:00",
+   "source": "El.kz (via Google News)",
    "needs_original_url": true,
-   "id": "08eeb1218f710d73"
-  }
- },
- "8faafcf0d6ac9a12": {
-  "first_kept": "2026-12-08T18:58:46+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T18:58:46+00:00",
-  "item": {
-   "title": "Zelenskyy met with the leadership of ICEYE and Nokia in Finland: satellite communications among the topics",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUU5CRUI0TkFKYUdlcEw4QmZTM1N4eTZmNVZKSnc1UGpLTHEtZ25GQUtkUDdvTndnNUthR005clE0ck5jQjhaNS1uVS1JdFZaa0RPQjNKa1BteEdpSzVrOHhfSldEZGVkQUpoSjJJVjA5T25LSjc5cERfVm5yT1FRd1VBZ0FMZGxpWE1NVmtwY0ZLZHAxdUsyOGtUVVJfallSbzd1U1VudHMxM0lUY3Q2X3lFaF81U2xRcjZ4eERiUGNjREthS0ZV0gHGAUFVX3lxTE5LR2dDbFktMVpLcGdmeEtkMXNwNjltOGE2N2VFRHlKZ05BT1lHYk5ucy05MEZoWVllcnRUcUJ1MFEtQ0RXdDRPdXlLZ0pNQVdDVkIyUmxZN0dwUXc0VVJtaXNES1pjTzZqT2xWNUVYdnFJRnI5VWZqYWprU3RXS2t3WFRMVlNqUW5pNENFTHR3RkJ3ZzMxQUViREF0QzRXdVFVT0VORnNuZXd3cWdtZ3oxdEFTTEtKcERoc2ZHZlMtWEhSQnU3dw?oc=5",
-   "summary": "",
-   "published": "2026-12-08T17:40+00:00",
-   "source": "Українські Національні Новини (УНН) (via Google News)",
-   "needs_original_url": true,
-   "id": "8faafcf0d6ac9a12"
-  }
- },
- "f44839db98dacbd3": {
-  "first_kept": "2026-12-08T18:58:46+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T18:58:46+00:00",
-  "item": {
-   "title": "市場傳聞：隨着火箭發射推動燃料需求增長，SpaceX計劃建設液化天然氣供應管道",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkJyXzZRWG0tMklnM2dXOF9EVEdaeUR0WDZXSFE4VER6MnVMaml4NE0tRVlMbUlOU192dnNyMzhfOW5EWTJvMzMzQ3BDRkRKYnc0el9RdnhFS2Z1M2cweEdQV0NLWEx4S3NhNjNlaEpSNlJhay13VTlkblUwNV84Um5HdUNuZVdpVmVBSW0xX2IxMEtZVE9yVDIzR2FaM1ZCeTNkZ1BjNG5TMzFVVll5a2JJRTZQYm8?oc=5",
-   "summary": "",
-   "published": "2026-12-08T14:53+00:00",
-   "source": "Moomoo (via Google News)",
-   "needs_original_url": true,
-   "id": "f44839db98dacbd3"
-  }
- },
- "a45c8c22eefeb3f9": {
-  "first_kept": "2026-12-08T18:58:46+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T18:58:46+00:00",
-  "item": {
-   "title": "The Leaders of Ukraine and Finland Met with Executives of ICEYE and Nokia to Discuss Further Development of Mutually Beneficial Partnership — Official website of the President of Ukraine - Офіційне інтернет-представництво Президента України",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0JEb2NCMnNnWWlWckdiNDJVa2V6UmtwQnNKLUw5SFNocERLYVd0WkJZYVB4dlVnTmRpTVpnN0RDckVGOU9kbDU3dlQwQ19QcnlSdWJwYVNRRHdoNU5GZk5HeGhrS01lSFlUVU5JNU91WUtiNlpqUDFNZDB2SkRuODdMMGNmSmc3X3drRXEtNFVDOWtwWFJUeWZ6RFA2Z2FIMGpfV1pncw?oc=5",
-   "summary": "",
-   "published": "2026-12-08T12:32+00:00",
-   "source": "Офіційне інтернет-представництво Президента України (via Google News)",
-   "needs_original_url": true,
-   "id": "a45c8c22eefeb3f9"
-  }
- },
- "0df0c79dd941183e": {
-  "first_kept": "2026-12-08T18:58:46+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-08T18:58:46+00:00",
-  "item": {
-   "title": "政府衛星に国産ロケット優先案 宇宙産業を支える需要の確保へ",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXc4V2E0M01ETlh3SmtBTWdwVmd3NUJWaXZLYmJySFF3NVpDbUxMWGZtbmdPNEkxQjhsem1hVVBySTItSVNRYk5mSGNBaWM0M2txaU9MNlpBcmRmUHR1LTFueHdZdHFHM1BRd3ZuZmJHS3FIbGxYNjhzYW5HZUp3azEtVnRvbzZRY2FBYlUwcUhvT05uN2hucVdFMkxwSE0?oc=5",
-   "summary": "",
-   "published": "2026-12-08T04:22+00:00",
-   "source": "www.razonysaber.com (via Google News)",
-   "needs_original_url": true,
-   "id": "0df0c79dd941183e"
+   "id": "97765ae6a8b668a6"
   }
  }
 }
