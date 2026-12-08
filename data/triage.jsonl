@@ -5173,3 +5173,24 @@
 {"run": "2026-12-08T12:10Z", "id": "35e54a5ab2b5087a", "title": "Arms makers\u2019 revenues hit record $766 billion, SIPRI says", "decision": "out-of-scope", "reason": "not space industry / astronomy / stock", "post": ""}
 {"run": "2026-12-08T12:10Z", "id": "044bb26f8799db54", "title": "U.S. plans to ease rocket launch regulations, Axios reports", "decision": "covered", "reason": "same event already posted", "post": "2026-12-07-us-plans-two-more-faa-launch-rule-cuts.md"}
 {"run": "2026-12-08T12:10Z", "id": "4668113c4790dfae", "title": "Ramon.Space Appoints Eran Antebi as Chief Financial Officer", "decision": "retry", "reason": "", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "703f72a0cf83ab48", "title": "Canadensys cryovac facility now testing lunar hardware", "decision": "covered", "reason": "same event", "post": "2026-12-03-canadensys-cryovac-facility-lunar-hardware.md"}
+{"run": "2026-12-08T12:30Z", "id": "27be8281da2deae1", "title": "Tesla Terafab Could Top $100B After SpaceX Merger Ends", "decision": "covered", "reason": "merger end covered", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-08T12:30Z", "id": "e5f7d779ab13e9a4", "title": "ISRO RISAT-1 explainer", "decision": "out-of-scope", "reason": "explainer", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "6feb7e1f05acf181", "title": "Barron's stocks roundup", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "32008c8ef02a58c2", "title": "HK chief executive visits Xi'an aerospace", "decision": "out-of-scope", "reason": "political visit", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "aa71bc16161ff4e4", "title": "SpaceX million satellites environmental impact", "decision": "covered", "reason": "same FCC million satellites story", "post": "2026-12-07-opponents-challenge-fcc-spacex-starmind-million-satellites.md"}
+{"run": "2026-12-08T12:30Z", "id": "2c337bcf8dcbd0d0", "title": "Early SpaceX backer supports orbital data centers", "decision": "out-of-scope", "reason": "opinion", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "509c3849d4777382", "title": "Tesla SpaceX merger called off", "decision": "covered", "reason": "same event", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-08T12:30Z", "id": "223fabf42c4addce", "title": "Satellite ETF surge", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "eee279e938ccd1be", "title": "KAI Synergy IB", "decision": "covered", "reason": "same event", "post": "2026-12-08-kai-synergy-ib-aerospace-startup-open-innovation.md"}
+{"run": "2026-12-08T12:30Z", "id": "32e26f4cbd7fc96e", "title": "NYT sues SpaceX", "decision": "covered", "reason": "same event", "post": "2026-12-08-nyt-sues-spacexsi-grok-copyright.md"}
+{"run": "2026-12-08T12:30Z", "id": "b74d4f07da2b99a7", "title": "Musk wealth tax comment", "decision": "out-of-scope", "reason": "political commentary", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "cc6b1ea5a4e0de3d", "title": "Indo Borax Kronox Axiom", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "baec8dae2c2327fc", "title": "KAI ecosystem", "decision": "covered", "reason": "same event", "post": "2026-12-08-kai-synergy-ib-aerospace-startup-open-innovation.md"}
+{"run": "2026-12-08T12:30Z", "id": "6a19d1930c2f4d1b", "title": "Starship booster shipping to Florida", "decision": "covered", "reason": "same event", "post": "2026-12-08-starship-booster-leaves-texas-lc-39a-ready.md"}
+{"run": "2026-12-08T12:30Z", "id": "85164c4e16f36e75", "title": "Gyeonggi foreign investment", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "d26b1350038e60c8", "title": "Million SpaceX satellites approved blog", "decision": "covered", "reason": "FCC story", "post": "2026-12-07-opponents-challenge-fcc-spacex-starmind-million-satellites.md"}
+{"run": "2026-12-08T12:30Z", "id": "bc2b46214f0beb51", "title": "Lonsdale library", "decision": "out-of-scope", "reason": "irrelevant", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "70f14be03017dd3b", "title": "Hanwha Aerospace-Systems defense solutions", "decision": "out-of-scope", "reason": "defense expo showcase, no verifiable space news", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "b8dedc8bc92ce407", "title": "Luxembourg student rocket competition", "decision": "out-of-scope", "reason": "student event", "post": ""}
+{"run": "2026-12-08T12:30Z", "id": "4668113c4790dfae", "title": "Ramon.Space CFO", "decision": "retry", "reason": "source 403, no other source", "post": ""}
