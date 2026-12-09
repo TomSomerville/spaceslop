@@ -1,8 +1,8 @@
 {
  "0d4ca7768a44242b": {
   "first_kept": "2026-12-09T08:29:38+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-09T09:13:58+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-09T09:29:15+00:00",
   "item": {
    "title": "David Paradice tips into $18m Hunter Valley rocket start-up Endeavour",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXZlMHI2VGNEMENBSGU3OUdZYTV4MkR6TVFDQ2g4eVpwalFXeEtNVWNZbV9Nek5uYjdQZ2x2QlhGTTEyUVRaeDRfa0NPNS1DNFhnNEpXT0JWUkYtZXhjQ0czTFJhOHROUWFaSUVlcW1Gb2l6UDRNMlRKeHV1ZzNZYXMtYWVjekx6ZnpsSTR2dWNKaV9XZVRlRXd4OG5vZVNMX1lsdHVEYlIwUjlNcmZ5YlNnOV9ZSUE?oc=5",
@@ -11,20 +11,6 @@
    "source": "AFR (via Google News)",
    "needs_original_url": true,
    "id": "0d4ca7768a44242b"
-  }
- },
- "45fa4c8b9439d871": {
-  "first_kept": "2026-12-09T08:58:54+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T09:13:58+00:00",
-  "item": {
-   "title": "Arlington laser startup Beacon Photonics plans to triple staff, double space after $20M seed round",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHFQVHgxN1pOVGR4RTdjV3J6bG13dllZMVA1NUdqU29nSmZxd0JSR3JmN0plTDNxcmlhdWJXYmdfekIzV0w5UlRweDlyMWFlV3EzdGdrV0tBdTQ2LTJ2cnpuNEVVbjd6di1UOTMyM3VvZjY1ZGRlRFprOUdLOXBtSDVtcldHTVZkYVZvclZTLXE5TzlkMW92RjI4V2FLVlVSWG11elUtNUtjYzlfd0E?oc=5",
-   "summary": "",
-   "published": "2026-12-08T13:00+00:00",
-   "source": "The Business Journals (via Google News)",
-   "needs_original_url": true,
-   "id": "45fa4c8b9439d871"
   }
  }
 }
