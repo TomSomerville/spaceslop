@@ -1,8 +1,8 @@
 {
  "1e589d7a9178992e": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-09T20:59:08+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-09T21:16:22+00:00",
   "item": {
    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
@@ -14,8 +14,8 @@
  },
  "c9acd9502bfde4a7": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-09T20:59:08+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-09T21:16:22+00:00",
   "item": {
    "title": "SpaceX Derides AT&T's 'Flagging Satellite Investments' With AST SpaceMobile",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMm5WM0tMWVFuSXpub3cwYy0zRmQ1dXB1LS1nWnNPOGdTcmtXbUdMenB4MFZKUDFXWmNSYTlqblNOem83dWlOeHVhNmNLcm81TG9nVjQ5cEFzSGpDMFFyX1lHQldTZEtXT1pWLVlYM1QyNTRKdlRtclRaa2RlQUtDU2I2QlV0UTlrUDRoWWRaTHZBRTR5aHdBMkhuRnhZMHBuV2pZa2taSGxHSHhVQ2F5T3p0Z2FCTkVj?oc=5",
@@ -28,8 +28,8 @@
  },
  "2724b7e35e2e2ad4": {
   "first_kept": "2026-12-09T20:59:08+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T20:59:08+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T21:16:22+00:00",
   "item": {
    "title": "US aims to test space-based interceptor in 2027 if Golden Dome funding is secured",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1N1NTVGeTctVVFMZHlMQmREaEtXeXZXcHl1cjFCR2ljd2pHMHo2cElrWTNRNkRGT01UTXhoYnlfaDl5ZEJWOFd5YmJCeTZDYWZCdWQ3TldKSXg1b0QzRzBsT1dYb1hoQ2pzc1dLQUVrVklHV3FqZURrZkZyQ0pkcEhTRGQ2dXFOUXQwc2Qwam9OSWFlZzU5VFVnUjlrRWlFUHotQkZCTXRXWXFteXRrLW1zUkk4TFN6Wnc?oc=5",
@@ -38,6 +38,49 @@
    "source": "ProtoThema English (via Google News)",
    "needs_original_url": true,
    "id": "2724b7e35e2e2ad4"
+  }
+ },
+ "7064c33a396b4e74": {
+  "first_kept": "2026-12-09T21:16:22+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T21:16:22+00:00",
+  "item": {
+   "title": "Blue Origin’s Speedy Launchpad Fixes Set Stage for Pivotal 2027",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDhYMDJZcURiVExvYmZQVmpjUFBOSndYUW85R0FURkVCc3dXQU1nSkhjaUxsRERQejdzalFpd2h2NFZ6X1NaelhPQ1JGYVRXNzlzSDRpUGp5VWdkQmpLR2kyMFE2WFdmdmxTamxLR3pSd0dRUnVOVHMwSnpjRjBGSWZoNzJGVFZka3NTUXFxcUZpWjZtUnNQTUhabnR0NmtWWVlKWU5PZ3RWRjhGZE9kVVR2anA?oc=5",
+   "summary": "",
+   "published": "2026-12-09T21:08+00:00",
+   "source": "Bloomberg (via Google News)",
+   "needs_original_url": true,
+   "priority": "Blue Origin",
+   "id": "7064c33a396b4e74"
+  }
+ },
+ "4f9380bea0cf913b": {
+  "first_kept": "2026-12-09T21:16:22+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T21:16:22+00:00",
+  "item": {
+   "title": "Thales Alenia Space to proceed with building habitation module for future Moon base",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd0ItRWJHZnR4VEJ0Y1d5WFRRTk5PUFRORFlTRkhxT3VoenZxSkJaSS13RkJ3VG5yZ3lZMkR6Smw3WjQyTWJjLV9xSmZnZVZ4OFZ1TnNJSzdKWnVESW15TWxWUC1yRC1aaFhVVUxwVXpLaUdvZ3hyOEFjY0taODhPY2pHRW1SVDBRdEZ6MGlicDM0SEZkYlhsMXZDVFNmeVdheHhiR1NVb3RyUV9NUUN4SDNzU1owSWc1OUsyV2Z2X0dpZTRkWDVFRGwwWQ?oc=5",
+   "summary": "",
+   "published": "2026-12-09T20:57+00:00",
+   "source": "FlightGlobal (via Google News)",
+   "needs_original_url": true,
+   "id": "4f9380bea0cf913b"
+  }
+ },
+ "e73460d5d75598a8": {
+  "first_kept": "2026-12-09T21:16:22+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T21:16:22+00:00",
+  "item": {
+   "title": "NASA Partners with Rocket Lab to Launch Photon, an Electric Spacecraft for Studying Solar Activity",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYXhXR0gtbWJRclhiTG9kNUk5MDBlaUYwZEVCamk5SEdzcHZoZGttUEJvRENPTXQ4a0Z5YzdHRThibWszTlJSd2hMTHRPSHQwS000dzJPZ3I0Q0gxY3hDUi1WZGx0WWR3NEZFTXhVQWZoMjZMUnVBbG91THNxc0xXLW1reTZUUnJRZW1iN1l2Q3p3ZTMwdnM5SFd5OHZzRUlFY1kyZkczNjBFd291TDlUV3c2UTFEdXl1RUVHM3psYW1ybEhiVnRYcTFzOGpuLW9YRnNNdTlRdFbSAdgBQVVfeXFMT2F4V0dILW1iUXJYYkxvZDVJOTAwZWlGMGRFQmppOUhHc3B2aGRrbVBCb0RDT010OGtGeWM3R0U4Ym1rM05SUndoTEx0T0h0MEtNNHcyT2dyNENIMWN4Q1ItVmRsdFlkdzRGRU14VUFmaDI2TFJ1QWxvdUxzcXNMVy1ta3k2VFJyUWVtYjdZdkN6d2UzMHZzOUhXeTh2c0VJRWNZMmZHMzYwRXdvdUw5VFd3NlExRHV5dUVFRzN6bGFtcmxIYlZ0WHExczhqbi1vWEZzTXU5UXRW?oc=5",
+   "summary": "",
+   "published": "2026-12-09T16:40+00:00",
+   "source": "Inkorr (via Google News)",
+   "needs_original_url": true,
+   "id": "e73460d5d75598a8"
   }
  }
 }
