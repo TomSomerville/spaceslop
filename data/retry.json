@@ -1,8 +1,8 @@
 {
  "1e589d7a9178992e": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-09T20:44:15+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-09T20:59:08+00:00",
   "item": {
    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
@@ -14,8 +14,8 @@
  },
  "c9acd9502bfde4a7": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-09T20:44:15+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-09T20:59:08+00:00",
   "item": {
    "title": "SpaceX Derides AT&T's 'Flagging Satellite Investments' With AST SpaceMobile",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMm5WM0tMWVFuSXpub3cwYy0zRmQ1dXB1LS1nWnNPOGdTcmtXbUdMenB4MFZKUDFXWmNSYTlqblNOem83dWlOeHVhNmNLcm81TG9nVjQ5cEFzSGpDMFFyX1lHQldTZEtXT1pWLVlYM1QyNTRKdlRtclRaa2RlQUtDU2I2QlV0UTlrUDRoWWRaTHZBRTR5aHdBMkhuRnhZMHBuV2pZa2taSGxHSHhVQ2F5T3p0Z2FCTkVj?oc=5",
@@ -26,32 +26,18 @@
    "id": "c9acd9502bfde4a7"
   }
  },
- "5839febdce3398e5": {
-  "first_kept": "2026-12-09T20:28:35+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T20:44:15+00:00",
-  "item": {
-   "title": "Blue Origin reconstruye New Glenn tras la explosión",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTZ6U1F3bkt3NU5QeDBRRTI2MWFfWUR1SzZLUjMxUFJyd2xYQjBDUldqRDRsV1ZxS0dkZlZqVGY4TEMwalZteE1FUUtxeE51QzdjdnZILWM2TUhyRUwxX2J2NXQzUi03X3hvT0ZBUFphQkpldkxFRll3THJWZS1mc2dUTFNEUF9VdkE?oc=5",
-   "summary": "",
-   "published": "2026-12-09T20:09+00:00",
-   "source": "El Ecosistema Startup (via Google News)",
-   "needs_original_url": true,
-   "id": "5839febdce3398e5"
-  }
- },
- "768661a5c3bcdf15": {
-  "first_kept": "2026-12-09T20:44:15+00:00",
+ "2724b7e35e2e2ad4": {
+  "first_kept": "2026-12-09T20:59:08+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-09T20:44:15+00:00",
+  "last_tried": "2026-12-09T20:59:08+00:00",
   "item": {
-   "title": "NorthStar names Shereen Zahawi as VP of investor relations",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHFqRHU2RnBxT1J1RmlSYTVYLU9lU2QxajE3cWk4RW16RmQ1X1RZMnVtNWlNU1BCOWJ0Rk56YjlUZE56eE92SThXRnFYdVF6THJsa1Y5ZTBvYm1yQWZnWnlDV1h1UXdsUk1sdUFoNmpkWTVWUHlobW5tbkhCNDNXc0R3VG1lZG9zWklZQ3ZPVi1mcDBtV254el83bUd0Q2NPb3llQ0EzM2ExTzhad3d4cEQzZ2NsaE1sZmo3SUpn?oc=5",
+   "title": "US aims to test space-based interceptor in 2027 if Golden Dome funding is secured",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1N1NTVGeTctVVFMZHlMQmREaEtXeXZXcHl1cjFCR2ljd2pHMHo2cElrWTNRNkRGT01UTXhoYnlfaDl5ZEJWOFd5YmJCeTZDYWZCdWQ3TldKSXg1b0QzRzBsT1dYb1hoQ2pzc1dLQUVrVklHV3FqZURrZkZyQ0pkcEhTRGQ2dXFOUXQwc2Qwam9OSWFlZzU5VFVnUjlrRWlFUHotQkZCTXRXWXFteXRrLW1zUkk4TFN6Wnc?oc=5",
    "summary": "",
-   "published": "2026-12-09T20:06+00:00",
-   "source": "StreetInsider (via Google News)",
+   "published": "2026-12-09T20:39+00:00",
+   "source": "ProtoThema English (via Google News)",
    "needs_original_url": true,
-   "id": "768661a5c3bcdf15"
+   "id": "2724b7e35e2e2ad4"
   }
  }
 }
