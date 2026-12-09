@@ -3498,14 +3498,21 @@
   "slingshot.space/news/trinity-capital"
  ],
  "Xona Space Systems": [
+  "xonaspace.com/news/news",
+  "xonaspace.com/news/blog",
+  "xonaspace.com/news/press",
+  "xonaspace.com/news/series-d",
   "xonaspace.com/news/pulsars-first-deployment",
   "xonaspace.com/news/building-for-constellation-scale",
   "xonaspace.com/news/plant-level-precision",
+  "xonaspace.com/news/fcc-authorization",
   "xonaspace.com/news/introducing-pulsar-verified",
   "xonaspace.com/news/seeing-is-believing",
-  "xonaspace.com/news/murata-and-xona-sign-mou-to-leverage-leo-satellite-navigation-capabilities-for-industrial-applications",
+  "xonaspace.com/news/canada-nrc",
   "xonaspace.com/news/achieving-native-centimeter-level-positioning-from-space",
   "xonaspace.com/news/burlingame-factory-opening",
+  "xonaspace.com/news/series-c",
+  "xonaspace.com/news/murata-and-xona-sign-mou-to-leverage-leo-satellite-navigation-capabilities-for-industrial-applications",
   "xonaspace.com/news/engineering-the-signal-of-tomorrow-for-the-devices-of-today",
   "xonaspace.com/news/topcon-secures-early-access-to-xona%e2%80%99s-pulsar-satellite-navigation-service",
   "xonaspace.com/news/partnering-with-furuno-to-advance-industrial-timing",
@@ -3529,14 +3536,7 @@
   "xonaspace.com/news/xona-space-systems-certifies-spirent-s-low-earth-orbit-satnav-constellation-simulator",
   "xonaspace.com/news/xona-broadcasts-demo-pnt-signals-from-low-earth-orbit",
   "xonaspace.com/news/syntony-gnss-partners-with-xona-space-systems",
-  "xonaspace.com/news/safran-to-provide-gnss-simulators-for-xona-s-leo-pnt-service",
-  "xonaspace.com/news/news",
-  "xonaspace.com/news/blog",
-  "xonaspace.com/news/press",
-  "xonaspace.com/news/series-d",
-  "xonaspace.com/news/fcc-authorization",
-  "xonaspace.com/news/canada-nrc",
-  "xonaspace.com/news/series-c"
+  "xonaspace.com/news/safran-to-provide-gnss-simulators-for-xona-s-leo-pnt-service"
  ],
  "Starcloud": [
   "starcloud.com/blog/first-ai-datacenters-in-space-exclusive-starcloud-tour",
