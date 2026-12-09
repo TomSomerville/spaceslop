@@ -7672,3 +7672,20 @@
 {"run": "2026-12-09T19:44Z", "id": "da5d9f4a4c02a537", "title": "Chang'e-6 lunar water", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
 {"run": "2026-12-09T19:44Z", "id": "cd2827e57f6fc3f2", "title": "Leonardo DRS stock", "decision": "out-of-scope", "reason": "stock quote", "post": ""}
 {"run": "2026-12-09T19:44Z", "id": "b5d1d282b8090621", "title": "Space PAEs initial capability", "decision": "retry", "reason": "source 403", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "28e1d7193df9f187", "title": "NASA Invites Media to Artemis III Short Stack Tanking Test", "decision": "write", "reason": "", "post": "2026-12-09-artemis-iii-short-stack-tanking-test-pad-39b.md"}
+{"run": "2026-12-09T19:58Z", "id": "1e589d7a9178992e", "title": "Ars: New Glenn failure transformed Blue Origin", "decision": "retry", "reason": "Ars blocked to fetch; retry", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "5c0cc2f50405cdc1", "title": "Ars: New Glenn failure (Google dup)", "decision": "retry", "reason": "same story, source unreadable", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "4cfa1775d999487d", "title": "Senate Releases CR, NDAA", "decision": "covered", "reason": "NDAA and CR already covered", "post": "2026-12-08-house-stopgap-march-19-nasa-funding.md"}
+{"run": "2026-12-09T19:58Z", "id": "3166c98969992574", "title": "NASA unveils Moon base design", "decision": "covered", "reason": "covered by ASI Moon base habitat post", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-09T19:58Z", "id": "a0fe03fe8ac5adef", "title": "NASA unveils Moon base design", "decision": "covered", "reason": "same", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-09T19:58Z", "id": "689eb5b739e4274a", "title": "NASA unveils Moon base design", "decision": "covered", "reason": "same", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-09T19:58Z", "id": "11d103266374ee36", "title": "NASA picks two companies solar storms", "decision": "covered", "reason": "covered", "post": "2026-12-08-nasa-picks-rocket-lab-impulse-space-weather-constellation.md"}
+{"run": "2026-12-09T19:58Z", "id": "edd447a48aab25c3", "title": "NASA and Italy Moon", "decision": "covered", "reason": "covered", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-09T19:58Z", "id": "96aac95c7ac446a8", "title": "Eutelsat launches 32 satellites", "decision": "covered", "reason": "covered", "post": "2026-12-09-falcon-9-launches-first-32-oneweb-renewal-satellites.md"}
+{"run": "2026-12-09T19:58Z", "id": "786df90373df6bb0", "title": "Korea second space center", "decision": "covered", "reason": "covered", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "6e5e920ce3f8a6ba", "title": "US to test space weapon 2027", "decision": "retry", "reason": "Google link unresolved, not read", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "c9acd9502bfde4a7", "title": "SpaceX vs AT&T AST", "decision": "retry", "reason": "source not read", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "260020c3393df2c6", "title": "H3 launch Dec 10 Michibiki", "decision": "retry", "reason": "source not read", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "b5d1d282b8090621", "title": "Space Force PAEs", "decision": "retry", "reason": "403 on source", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "b4c00a61971fdca5", "title": "Lockheed power beaming", "decision": "retry", "reason": "not read, time", "post": ""}
+{"run": "2026-12-09T19:58Z", "id": "7f242deb1d560c21", "title": "Cochise SpaceX data center vote", "decision": "retry", "reason": "not read, time", "post": ""}
