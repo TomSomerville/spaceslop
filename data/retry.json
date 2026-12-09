@@ -1,22 +1,8 @@
 {
- "b5d1d282b8090621": {
-  "first_kept": "2026-12-09T18:58:40+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-09T20:28:35+00:00",
-  "item": {
-   "title": "Department of the Air Force Declares Initial Capability for Space PAEs",
-   "url": "https://www.spaceforce.mil/News/Article-Display/Article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes/",
-   "summary": "New post on US Space Force's official news page (Military space service).",
-   "published": null,
-   "source": "US Space Force newsroom",
-   "company": "US Space Force",
-   "id": "b5d1d282b8090621"
-  }
- },
  "1e589d7a9178992e": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-09T20:28:35+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-09T20:44:15+00:00",
   "item": {
    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
@@ -28,8 +14,8 @@
  },
  "c9acd9502bfde4a7": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-09T20:28:35+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-09T20:44:15+00:00",
   "item": {
    "title": "SpaceX Derides AT&T's 'Flagging Satellite Investments' With AST SpaceMobile",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMm5WM0tMWVFuSXpub3cwYy0zRmQ1dXB1LS1nWnNPOGdTcmtXbUdMenB4MFZKUDFXWmNSYTlqblNOem83dWlOeHVhNmNLcm81TG9nVjQ5cEFzSGpDMFFyX1lHQldTZEtXT1pWLVlYM1QyNTRKdlRtclRaa2RlQUtDU2I2QlV0UTlrUDRoWWRaTHZBRTR5aHdBMkhuRnhZMHBuV2pZa2taSGxHSHhVQ2F5T3p0Z2FCTkVj?oc=5",
@@ -42,8 +28,8 @@
  },
  "5839febdce3398e5": {
   "first_kept": "2026-12-09T20:28:35+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T20:28:35+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T20:44:15+00:00",
   "item": {
    "title": "Blue Origin reconstruye New Glenn tras la explosión",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTZ6U1F3bkt3NU5QeDBRRTI2MWFfWUR1SzZLUjMxUFJyd2xYQjBDUldqRDRsV1ZxS0dkZlZqVGY4TEMwalZteE1FUUtxeE51QzdjdnZILWM2TUhyRUwxX2J2NXQzUi03X3hvT0ZBUFphQkpldkxFRll3THJWZS1mc2dUTFNEUF9VdkE?oc=5",
@@ -54,18 +40,18 @@
    "id": "5839febdce3398e5"
   }
  },
- "05e0547292bf74be": {
-  "first_kept": "2026-12-09T20:28:35+00:00",
+ "768661a5c3bcdf15": {
+  "first_kept": "2026-12-09T20:44:15+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-09T20:28:35+00:00",
+  "last_tried": "2026-12-09T20:44:15+00:00",
   "item": {
-   "title": "Michael Dell : un centre de données IA dans l'espace devrait voir le jour dans les années 2030",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYlBtMnBvVGV2NDhZT3FEeU1PRWFRa2drVUdNNFVQclZfaEppNUVyb3lWdmdpT3JQaVZjRm9wT1pPX0c3cEYweFk4RWRuTUthUDBHVTlSWjhDQXFMWlc2VlQ1d243d01TdG84T1BrRmJ0Z2hsZ2FVbU56WFV5UHVyU0ZidmNmX2R0bjJ3RlVxOXRDMU9kRGxoYnRwRktacllIWDlfYVZNVkZ2cDJiMl90WHB2WlJyZWpTRUVPeVJlOHU2SUhqbWhod0E3YTJ2eHBGUENGUEh1d0pvWE5iWHc?oc=5",
+   "title": "NorthStar names Shereen Zahawi as VP of investor relations",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHFqRHU2RnBxT1J1RmlSYTVYLU9lU2QxajE3cWk4RW16RmQ1X1RZMnVtNWlNU1BCOWJ0Rk56YjlUZE56eE92SThXRnFYdVF6THJsa1Y5ZTBvYm1yQWZnWnlDV1h1UXdsUk1sdUFoNmpkWTVWUHlobW5tbkhCNDNXc0R3VG1lZG9zWklZQ3ZPVi1mcDBtV254el83bUd0Q2NPb3llQ0EzM2ExTzhad3d4cEQzZ2NsaE1sZmo3SUpn?oc=5",
    "summary": "",
-   "published": "2026-12-09T08:40+00:00",
-   "source": "IDNFinancials (via Google News)",
+   "published": "2026-12-09T20:06+00:00",
+   "source": "StreetInsider (via Google News)",
    "needs_original_url": true,
-   "id": "05e0547292bf74be"
+   "id": "768661a5c3bcdf15"
   }
  }
 }
