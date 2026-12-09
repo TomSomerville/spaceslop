@@ -1,8 +1,8 @@
 {
  "b5d1d282b8090621": {
   "first_kept": "2026-12-09T18:58:40+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-09T20:16:19+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-09T20:28:35+00:00",
   "item": {
    "title": "Department of the Air Force Declares Initial Capability for Space PAEs",
    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes/",
@@ -15,8 +15,8 @@
  },
  "1e589d7a9178992e": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T20:16:19+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-09T20:28:35+00:00",
   "item": {
    "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
@@ -26,24 +26,10 @@
    "id": "1e589d7a9178992e"
   }
  },
- "5c0cc2f50405cdc1": {
-  "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T20:16:19+00:00",
-  "item": {
-   "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWthU1NNTS1mQzFEUHhZN2hIQWNtY3pFaTNvTV9TSUJYY3FBYUxzZjFBbXdOQUdpZGx1alJCbzFWZ2w1U3BxTXRrTU9ja0hUMXF5MVlVSXRDZi1tYUotZ2FHamlKN283aHJlZ3AwTkZZTGhicWdrN29OS1RDVVFIemE1ZTEtVk9kZjRKbklQbXhLNnlnWW1NdnJEOGRxZkx2V0R6cG1ZSzFQYnRfVDc1TEZiMA?oc=5",
-   "summary": "",
-   "published": "2026-12-09T19:50+00:00",
-   "source": "Ars Technica (via Google News)",
-   "needs_original_url": true,
-   "id": "5c0cc2f50405cdc1"
-  }
- },
  "c9acd9502bfde4a7": {
   "first_kept": "2026-12-09T19:58:43+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T20:16:19+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-09T20:28:35+00:00",
   "item": {
    "title": "SpaceX Derides AT&T's 'Flagging Satellite Investments' With AST SpaceMobile",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMm5WM0tMWVFuSXpub3cwYy0zRmQ1dXB1LS1nWnNPOGdTcmtXbUdMenB4MFZKUDFXWmNSYTlqblNOem83dWlOeHVhNmNLcm81TG9nVjQ5cEFzSGpDMFFyX1lHQldTZEtXT1pWLVlYM1QyNTRKdlRtclRaa2RlQUtDU2I2QlV0UTlrUDRoWWRaTHZBRTR5aHdBMkhuRnhZMHBuV2pZa2taSGxHSHhVQ2F5T3p0Z2FCTkVj?oc=5",
@@ -52,6 +38,34 @@
    "source": "PCMag Australia (via Google News)",
    "needs_original_url": true,
    "id": "c9acd9502bfde4a7"
+  }
+ },
+ "5839febdce3398e5": {
+  "first_kept": "2026-12-09T20:28:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T20:28:35+00:00",
+  "item": {
+   "title": "Blue Origin reconstruye New Glenn tras la explosión",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTZ6U1F3bkt3NU5QeDBRRTI2MWFfWUR1SzZLUjMxUFJyd2xYQjBDUldqRDRsV1ZxS0dkZlZqVGY4TEMwalZteE1FUUtxeE51QzdjdnZILWM2TUhyRUwxX2J2NXQzUi03X3hvT0ZBUFphQkpldkxFRll3THJWZS1mc2dUTFNEUF9VdkE?oc=5",
+   "summary": "",
+   "published": "2026-12-09T20:09+00:00",
+   "source": "El Ecosistema Startup (via Google News)",
+   "needs_original_url": true,
+   "id": "5839febdce3398e5"
+  }
+ },
+ "05e0547292bf74be": {
+  "first_kept": "2026-12-09T20:28:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T20:28:35+00:00",
+  "item": {
+   "title": "Michael Dell : un centre de données IA dans l'espace devrait voir le jour dans les années 2030",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYlBtMnBvVGV2NDhZT3FEeU1PRWFRa2drVUdNNFVQclZfaEppNUVyb3lWdmdpT3JQaVZjRm9wT1pPX0c3cEYweFk4RWRuTUthUDBHVTlSWjhDQXFMWlc2VlQ1d243d01TdG84T1BrRmJ0Z2hsZ2FVbU56WFV5UHVyU0ZidmNmX2R0bjJ3RlVxOXRDMU9kRGxoYnRwRktacllIWDlfYVZNVkZ2cDJiMl90WHB2WlJyZWpTRUVPeVJlOHU2SUhqbWhod0E3YTJ2eHBGUENGUEh1d0pvWE5iWHc?oc=5",
+   "summary": "",
+   "published": "2026-12-09T08:40+00:00",
+   "source": "IDNFinancials (via Google News)",
+   "needs_original_url": true,
+   "id": "05e0547292bf74be"
   }
  }
 }
