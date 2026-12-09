@@ -4,6 +4,12 @@ date: 2026-12-09 09:30:00 +0000
 summary: "The Nyx capsule developer has named former Adevinta CFO Élisabeth Peyraube as finance chief, while Antoine Mondésert shifts to run operations."
 category: industry
 story_key: exploration-company-cfo-coo-2026-12
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Nyx_Spacecraft_2026.png/1280px-Nyx_Spacecraft_2026.png
+  alt: "Illustration of The Exploration Company's Nyx spacecraft"
+  credit: "Animalculum / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Nyx_Spacecraft_2026.png
 sources:
   - name: The Exploration Company
     title: "Elisabeth Peyraube appointed CFO, Antoine Mondésert becomes COO"
