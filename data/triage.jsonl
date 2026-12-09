@@ -7909,3 +7909,16 @@
 {"run": "2026-12-09T22:16Z", "id": "997b9c2ca7bfc7c8", "title": "ETF午評|上證指數升0.95%，商業航天+房地產板塊聯袂上升，通用航空ETF、房地產ETF和航空航天ETF升超5%", "decision": "out-of-scope", "reason": "not space industry / astronomy / filler", "post": ""}
 {"run": "2026-12-09T22:16Z", "id": "3a0090d6972d5b7f", "title": "Eutelsat deploys new OneWeb satellites in expansion effort", "decision": "covered", "reason": "OneWeb renewal launch", "post": "2026-12-07-falcon-9-launches-first-32-oneweb-renewal-satellites.md"}
 {"run": "2026-12-09T22:16Z", "id": "5fbb9fe2ec4ea69b", "title": "Seops honored at 2026 spacenews icon awards", "decision": "out-of-scope", "reason": "award honor, no news", "post": ""}
+{"run": "2026-12-09T22:40Z", "id": "12712b389f87a297", "title": "Blue Origin $10B raise", "decision": "covered", "reason": "already on site or not space industry", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2026-12-09T22:40Z", "id": "231d06d51686b7a2", "title": "a.i. solutions task order", "decision": "covered", "reason": "already on site or not space industry", "post": "2026-12-09-nasa-ai-solutions-moon-base-transportation-engineering.md"}
+{"run": "2026-12-09T22:40Z", "id": "6476e626a3adcde2", "title": "FCC more space data center approvals", "decision": "covered", "reason": "already on site or not space industry", "post": "2026-12-05-fcc-starmind-approval-conditions-deadlines.md"}
+{"run": "2026-12-09T22:40Z", "id": "ecc0e2c72a54b912", "title": "Broadcom dividend", "decision": "out-of-scope", "reason": "already on site or not space industry", "post": ""}
+{"run": "2026-12-09T22:40Z", "id": "d9920e5997fbb3a0", "title": "Adobe ARR", "decision": "out-of-scope", "reason": "already on site or not space industry", "post": ""}
+{"run": "2026-12-09T22:40Z", "id": "2d48de9f5003463e", "title": "Korean reusable launcher / Goheung", "decision": "covered", "reason": "already on site or not space industry", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-09T22:40Z", "id": "b8273303327fb7f1", "title": "SpaceX-Tesla merger nixed video", "decision": "covered", "reason": "already on site or not space industry", "post": "2026-12-09-tesla-spacex-merger-talks-called-off.md"}
+{"run": "2026-12-09T22:40Z", "id": "263c32926907e3fb", "title": "Teitel night sky opinion", "decision": "out-of-scope", "reason": "already on site or not space industry", "post": ""}
+{"run": "2026-12-09T22:40Z", "id": "a6b6709e7e56e20f", "title": "USAF combat drones", "decision": "out-of-scope", "reason": "already on site or not space industry", "post": ""}
+{"run": "2026-12-09T22:40Z", "id": "a62802aaf31abd15", "title": "HK Wen Wei Po quote piece", "decision": "out-of-scope", "reason": "already on site or not space industry", "post": ""}
+{"run": "2026-12-09T22:40Z", "id": "15921885f9c96364", "title": "L3Harris Marine Corps", "decision": "covered", "reason": "already on site or not space industry", "post": "2026-12-09-l3harris-96m-marine-corps-mcws-x-panther-ii.md"}
+{"run": "2026-12-09T22:40Z", "id": "93411b21bfbc2bc2", "title": "L3Harris Bangladesh army", "decision": "out-of-scope", "reason": "already on site or not space industry", "post": ""}
+{"run": "2026-12-09T22:40Z", "id": "4447363bf893f400", "title": "Biomass fully loaded", "decision": "out-of-scope", "reason": "already on site or not space industry", "post": ""}
