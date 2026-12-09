@@ -1,8 +1,8 @@
 {
  "652294d100100051": {
   "first_kept": "2026-12-09T22:59:17+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T23:16:01+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-09T23:29:25+00:00",
   "item": {
    "title": "HEO, Macquarie University and Infinity Avionics to bring hyperspectral imaging to GEO",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFdUWWpEQzZVbnNac0pjU3NwTUt5eEpiaU1FQzl3cmZWak5IamF4QUpOYnBSa2ljSkFTNWVtcXJrT1pacUFncUxYSXV4OERPdE9UMjVOMGFKcU81dEhMVmd2V1Y3eDN6NHhCOTdXeFl5NEg1dW9RSExIU2kyQllIdWtzdnQ3bzJSYVVQdnRockRlSEh3VHVGYy12cWJpdXlSTDB1bXo2TjRFaW9RU2EyVzdUcnIyeU9oaDE1V05TOEtCY0ZSUFVaamtyUQ?oc=5",
@@ -13,17 +13,46 @@
    "id": "652294d100100051"
   }
  },
- "ec2452d71ae6ee1f": {
-  "first_kept": "2026-12-09T23:16:01+00:00",
+ "972d4d4517b6f116": {
+  "first_kept": "2026-12-09T23:29:25+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-09T23:16:01+00:00",
+  "last_tried": "2026-12-09T23:29:25+00:00",
   "item": {
-   "title": "NASA's Mars Odyssey orbiter ends record-setting mission",
-   "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-   "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+   "title": "Kennedy Space Center director says Starship hardware arriving this weekend",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnRYUEVqcmhGZnJwaC1pOGJPUENWdHNPMmhTY2RjR25pb2psZTV2Umc4TC1rTzlORUlQc3VTNVduUXVfYVR0S2RyWk8tTXdHNjBab3QxdGd4djZSbmQ5Q0ItNDVHam9rai16RnhZWkx3WVpUWjlUTmIwNnpLSWF1aFdldlkxZGNWcnJucklaazhObjc4QVNOWXNaLThZS0NuaElYdVRhdFRZMThfRTRMS3VVMThRLWJTUFcyaVdiWVlEXzU2cmgw?oc=5",
+   "summary": "",
    "published": "2026-12-09T23:04+00:00",
-   "source": "Ars Technica Space",
-   "id": "ec2452d71ae6ee1f"
+   "source": "WKMG (via Google News)",
+   "needs_original_url": true,
+   "id": "972d4d4517b6f116"
+  }
+ },
+ "21007865b69679ed": {
+  "first_kept": "2026-12-09T23:29:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T23:29:25+00:00",
+  "item": {
+   "title": "El mayor rival espacial de Elon Musk junto a Amazon acelera en España con una fábrica de piezas en Cataluña y planes para crecer en Madrid",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGVoNDZTVkc5d1FsUkxCTFoydTJROUhxS0F2Q1NFckNuYTJkaHNpM1JEM2hVY0ZUOGMyX3dXVFVqWUNIaFZrb19JRmNCT1dtM3RBTUJFNjNLWUlQWW1pc0hPZXdvbWQ0N0JJaTBreXZtckNHTHZaRHZzSmRyMkRhNXMtUE04QmJl0gGIAUFVX3lxTE4tQ1pBTkd0eV84WWk3Zm5RLXNhZk1CLTI5bENwM0lkbGxEU00wSFpTbF9fSU14ZU1jcmFkekg5cncycWxJcHZZR1NaTW1iZXlPWTBIcUlJUlk1aVBTbHF4VkNwdk1BV2hzQW5OYUk2cThJUVB4U2I5RTVqNFF1MzFEbWJ4d0pCNGY?oc=5",
+   "summary": "",
+   "published": "2026-12-09T23:01+00:00",
+   "source": "El Mundo (via Google News)",
+   "needs_original_url": true,
+   "id": "21007865b69679ed"
+  }
+ },
+ "047202531aa38de2": {
+  "first_kept": "2026-12-09T23:29:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T23:29:25+00:00",
+  "item": {
+   "title": "Is Cochise the right place for SpaceX gigafactory? County set to vote",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKWDBpRGxReUNieEJIZ2Y3WHZmY1ZTdjZfdFlxNDhpdVFZU3Zid1dlT0hMeDlnczFlNkF0UG9OaGotbGdNNDQ3ZmJZeHlxNnlDWi01NlVnTDRoQkQxaEJCMTdId3o2YWx1NjQ3UGJTOVItS2xOZjhCdVlWcw?oc=5",
+   "summary": "",
+   "published": "2026-12-09T22:43+00:00",
+   "source": "Modesto Bee (via Google News)",
+   "needs_original_url": true,
+   "id": "047202531aa38de2"
   }
  }
 }
