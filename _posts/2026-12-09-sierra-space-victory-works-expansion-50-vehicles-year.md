@@ -8,6 +8,12 @@ sources:
   - name: Sierra Space
     title: "Sierra Space Reinforces Long-Term Colorado Investment, Expands Victory Works Facility"
     url: https://www.sierraspace.com/press-releases/sierra-space-reinforces-long-term-colorado-investment-expands-victory-works-facility/
+image:
+  path: https://images-assets.nasa.gov/image/GRC-2024-C-01582/GRC-2024-C-01582~large.jpg
+  alt: "Archive photo: Sierra Space's Dream Chaser spaceplane prepared for vibration testing at NASA's Neil Armstrong Test Facility in 2024"
+  credit: "NASA/Jordan Salkin"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/GRC-2024-C-01582
 ---
 
 Sierra Space has formally dedicated the expanded Victory Works facility in Centennial, Colorado, giving the company a larger plant to build satellites for national security customers. Local outlets picked up the news this week; Sierra Space's own release is dated November 16, the day of the ceremony.
