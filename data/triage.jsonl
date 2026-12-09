@@ -6779,3 +6779,23 @@
 {"run": "2026-12-09T10:45Z", "id": "9691a2432ce87d56", "title": "Ariane 5 launches pioneering reprogrammable telecommunications satellite", "decision": "out-of-scope", "reason": "old Ariane 5 ESA item, not new", "post": ""}
 {"run": "2026-12-09T10:45Z", "id": "c8b8481a295ad7bb", "title": "La NASA revela las impresionantes primeras im\u00e1genes del telescopio espacial Nancy Grace Roman", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
 {"run":"2026-12-09T10:45Z","id":"94469262cdac92a3","title":"Andøya Space Weltraumbahnhof","decision":"covered","reason":"Andøya already covered","post":"2026-12-01-andoya-define-sounding-rocket-170-km.md"}
+{"run": "2026-12-09T11:15Z", "id": "f903633d4669bbd5", "title": "First Thrusters Made in Space Return", "decision": "covered", "reason": "same event covered", "post": "2026-12-06-esa-first-thrusters-printed-in-space-iss.md"}
+{"run": "2026-12-09T11:15Z", "id": "592fd4561d1798c7", "title": "Pentagon $13B satellite services", "decision": "covered", "reason": "PLEO on-ramp covered; opinion piece", "post": "2026-11-27-space-force-pleo-13-billion-on-ramp-new-vendors.md"}
+{"run": "2026-12-09T11:15Z", "id": "0b66513099418f46", "title": "NASA ends Mars Odyssey", "decision": "out-of-scope", "reason": "planetary science mission end", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "e72774db300bdece", "title": "Menon marathon in space", "decision": "out-of-scope", "reason": "human interest", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "4169ddc9aff1dc67", "title": "Second space center Naro", "decision": "covered", "reason": "covered", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-09T11:15Z", "id": "059e57946ca84090", "title": "NASA Italien Mondbasis", "decision": "covered", "reason": "covered", "post": "2026-12-04-nasa-italy-moon-base-update-italian-space-day.md"}
+{"run": "2026-12-09T11:15Z", "id": "d5fbc9ab5130d2ce", "title": "UK space groups TASTI", "decision": "out-of-scope", "reason": "trade show, thin", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "7d2d6e7900e31641", "title": "Korea 20 launches by 2035", "decision": "covered", "reason": "covered", "post": "2026-11-24-korea-20-launches-a-year-space-transport-strategy.md"}
+{"run": "2026-12-09T11:15Z", "id": "3a2b64577ff86b34", "title": "SES Condor", "decision": "write", "reason": "published", "post": "2026-12-09-ses-condor-multi-orbit-wifi-airbus-fleet.md"}
+{"run": "2026-12-09T11:15Z", "id": "0c300b8aadffbc79", "title": "Kendrick Entarian", "decision": "retry", "reason": "source blocked (403)", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "c3d5ce7c980d139e", "title": "PierSight defence", "decision": "retry", "reason": "could not find original Dec 9 article", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "22e665794d2e11ad", "title": "Europ\u00e4ische Raumfahrt Unterst\u00fctzung", "decision": "out-of-scope", "reason": "poll, thin", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "b24a6bef59512a07", "title": "1VERSE MV", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "b3981bc249c394d7", "title": "OneWeb 32 satellites Toulouse", "decision": "covered", "reason": "covered", "post": "2026-12-07-falcon-9-launches-first-32-oneweb-renewal-satellites.md"}
+{"run": "2026-12-09T11:15Z", "id": "2185c68652a26eed", "title": "Roman telescope images", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "549093ca59ec037c", "title": "India industrial frontiers", "decision": "out-of-scope", "reason": "generic", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "bec351ec47e5e309", "title": "ESA 2036 astronauts digest", "decision": "out-of-scope", "reason": "newsletter digest", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "43d502145dde9839", "title": "Rocket Lab stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "dee85a7d92377e5a", "title": "NASA Teleskop Bilder", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-09T11:15Z", "id": "7f7aef63e0c487bb", "title": "CAA drone policy", "decision": "out-of-scope", "reason": "drones, not space", "post": ""}
