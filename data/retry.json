@@ -1,8 +1,8 @@
 {
  "f7fc794d2ada16db": {
   "first_kept": "2026-12-09T05:59:12+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T05:59:12+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T06:15:12+00:00",
   "item": {
    "title": "우주 발사체 스타트업 케이마쉬, 日 홋카이도 스페이스포트 활용 모색",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rQVVWalY4NWtTSjlNbnNYNTFtRUVMa2R0cEpZc0dmUmxONTFlblNiUzA0UmlpV1hPbE1jNm1QOTB5b1pheWZDejBOWnJwVmx0ZHpaS3BranhxMmt3SWo0aHNMZw?oc=5",
@@ -15,8 +15,8 @@
  },
  "184287f8e54259b4": {
   "first_kept": "2026-12-09T05:59:12+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T05:59:12+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T06:15:12+00:00",
   "item": {
    "title": "달 건설 로봇부터 AI 기상학자까지…‘컴업’서 만난 K스타트업",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiYU00VEdraDY2RWtWTjhRcFFfRDBMNFpycU5IODJkY25MSTJwMUIzLWkwS0J6Ymo0SWRCeFZIcnRNeWQ0NGNwRFd1TnhMWmktOS1najg2WTgxWlZnMXRKX3ctaUh1b0VWemZkQ193?oc=5",
@@ -29,8 +29,8 @@
  },
  "9d7807eee461653f": {
   "first_kept": "2026-12-09T05:59:12+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T05:59:12+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T06:15:12+00:00",
   "item": {
    "title": "Maritime platforms: Demonstration launch off the Azores planned for 2027",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWw4Ui1yVm9RSWdnZUxydlNjckVoRG5nX3pqWjU5SnNEcXZkZGZRRFBfRVFsYm5xZ2FwUTJGZHVGN181MjVabTg4Mkl0YXpkTWlNUjlqT1hHR2R6dkxmbkh5M196WEJFNzVJZTBLZ3l5dlJVMVBhVlZ2QTJpRVJFTy1BTjNDQkJVSTRndnZnSGlodnBGRjFDV2dGZlVWUXlyODZCQkMtUHN1NkRw?oc=5",
@@ -39,6 +39,20 @@
    "source": "Table.Briefings (via Google News)",
    "needs_original_url": true,
    "id": "9d7807eee461653f"
+  }
+ },
+ "12410e5b60877377": {
+  "first_kept": "2026-12-09T06:15:12+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T06:15:12+00:00",
+  "item": {
+   "title": "Maritime Plattform: Demoflug vor den Azoren für 2027 geplant",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlcweWJHdzlub3Jsams1NU1uSW0wMGJrOVZiOU91ZXlZRG1GYkNTZW15WmdNUXdXNEdDVFR5UmtqVEV3akYxeWVFaXVzcGlxZHdCU1dCd2N1MkpMU083NmM0RVNDeTVMUF9qdVFNNE45SGFGNW1YbXFaNWc0VW41UGhuRldVZWRtZnR2blA1MThlblR1eWc?oc=5",
+   "summary": "",
+   "published": "2026-12-09T04:32+00:00",
+   "source": "Table.Briefings (via Google News)",
+   "needs_original_url": true,
+   "id": "12410e5b60877377"
   }
  }
 }
