@@ -4,6 +4,12 @@ date: 2026-12-09 17:30:00 +0000
 summary: "The Pentagon's top space acquisition official said a plan to raise launch capacity and ready new rocket providers is coming soon, ahead of what he called a major crunch in the next two to three years."
 category: policy
 story_key: space-force-launch-acceleration-initiative
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "Archive photo of a Falcon 9 vertical on the pad at Vandenberg"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 sources:
   - name: Aerospace America
     title: "Space Force planning launch acceleration initiative, official says"
