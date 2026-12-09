@@ -8,6 +8,12 @@ sources:
   - name: SpaceQ
     title: "CSA seeks teams for lunar surface logistics study"
     url: https://spaceq.ca/csa-lunar-surface-logistics-study/
+image:
+  path: "https://images-assets.nasa.gov/image/Gateway Summer Req Images Rev2_18/Gateway Summer Req Images Rev2_18~large.jpg"
+  alt: "Illustration of the Canadarm3 robotic system, originally designed for the Lunar Gateway"
+  credit: "Alberto Bertolin, Bradley Reynolds / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/Gateway%20Summer%20Req%20Images%20Rev2_18
 ---
 
 The Canadian Space Agency has issued a request for proposals for a lunar surface logistics study, the first new addition to its Lunar Surface Exploration Initiative since that programme's five technology areas were set, SpaceQ reported on December 9.
