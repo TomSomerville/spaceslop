@@ -1,8 +1,8 @@
 {
  "8bfedba45e6fa86e": {
   "first_kept": "2026-12-09T05:28:47+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T05:28:47+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T05:50:55+00:00",
   "item": {
    "title": "한화에어로, 노르웨이 KSAT과 우주발사체 지상 인프라 확보 추진",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14T0hRbC1OR2stTmMycWNHMTBhQzVTeUZ0MV8zaF92WFBtUF94Vnh1S0MwbE1qNHZYRndCRXdVZEl5T1VMbDIxbmlyNDB5NVkzUFlNOHNRNUtuMk84U21TRGdONDR1VTB3RmxjdXRB?oc=5",
@@ -11,6 +11,62 @@
    "source": "이투데이 (via Google News)",
    "needs_original_url": true,
    "id": "8bfedba45e6fa86e"
+  }
+ },
+ "758c38dfaa587dda": {
+  "first_kept": "2026-12-09T05:50:55+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T05:50:55+00:00",
+  "item": {
+   "title": "한화에어로, 노르웨이 KSAT과 맞손…글로벌 우주발사 인프라 확보",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ja2VOdVY0RXRiRlhsMFV2TEpnaVZrM2JKZmNCZzJBQWZvMU9GaWVCQlRCQjVLWXVycHlmNVlxa2tVZTdxbHRpMnEwT29MdVdyOWU1S2hYbWpRUFBxbVFoMA?oc=5",
+   "summary": "",
+   "published": "2026-12-09T05:37+00:00",
+   "source": "아시아경제 (via Google News)",
+   "needs_original_url": true,
+   "id": "758c38dfaa587dda"
+  }
+ },
+ "ddbcc14fbb43bedc": {
+  "first_kept": "2026-12-09T05:50:55+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T05:50:55+00:00",
+  "item": {
+   "title": "한화에어로스페이스, 노르웨이 KSAT과 발사체 지상 인프라 확보 나서",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeUlUSno3TWtvMHJJaDcyLXNhRWpxNks5cUJzRlBEbXBCUGNndVVBYzM5STRxU041R0MzOW91VWdLRUZ4cGZfMFVYQkc4WEdEcHBsYkw1R0x0X2NxWUdfYlpXUGZkVlowR1lTcXRQRXVYbjNxeTRZcS0tVy1nLUtFTkdZUzVzeWxES0ZocmxGbUlRSEV3V0ZVbS01eXIzMXJFVEhJQ2Z3LWZCN2tZc0tWNnFKZFA5cWtKS0VqUFNrSFBzWUo0RlNhV2k2NU1UdVFFQ09tVGFkOG0tcGdoU2dJSERyMzdGMVRlU3pDeGVEdEFENXZ1RjYyRnUzRWhncFRiOC1LWFg0MXNnQjZJOUE?oc=5",
+   "summary": "",
+   "published": "2026-12-09T05:27+00:00",
+   "source": "데일리안 (via Google News)",
+   "needs_original_url": true,
+   "id": "ddbcc14fbb43bedc"
+  }
+ },
+ "6585270ad506c3cd": {
+  "first_kept": "2026-12-09T05:50:55+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T05:50:55+00:00",
+  "item": {
+   "title": "한화에어로, 노르웨이 KSAT과 우주발사체 지상 인프라 확보 추진",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqRThWQkg3Nm0tbTg3T2pnRWhFXzhWcmFCelZrb1pXcENVRDRfSzA1VG5FQUIyY1lEZ21LUTF3aWh2NUpISmdjbTNDNnVjWFVKelM0MQ?oc=5",
+   "summary": "",
+   "published": "2026-12-09T05:10+00:00",
+   "source": "이투데이 (via Google News)",
+   "needs_original_url": true,
+   "id": "6585270ad506c3cd"
+  }
+ },
+ "b16aada4cbd7863e": {
+  "first_kept": "2026-12-09T05:50:55+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T05:50:55+00:00",
+  "item": {
+   "title": "Lagodinsky: Bundesregierung soll Blockade des EU Space Act aufgeben",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOczRHUXRiRndhQkVwN0lRZzlrWnA3cTByTk9EbktuUExaNHgwSldwMnRnS2Q0SlNmSlZBZWtFQW85RTlCNzBodUxQdk1rRy1BOUJiYUhPOW4wQzBIdlpna1BJXzlMQXVwWDVHa0kzV3FES0JlbHV1UDlMaVFid0JTTkpVUlFvdm9WWlRQdjBqN0ZhMHZ5QmxhcnNId3RUdw?oc=5",
+   "summary": "",
+   "published": "2026-12-09T04:32+00:00",
+   "source": "Table.Briefings (via Google News)",
+   "needs_original_url": true,
+   "id": "b16aada4cbd7863e"
   }
  }
 }
