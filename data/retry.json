@@ -1,22 +1,8 @@
 {
- "f8b1c86125609b40": {
-  "first_kept": "2026-12-09T00:14:47+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-09T00:59:05+00:00",
-  "item": {
-   "title": "KENTECH, 월면 주행에 최적화한 '초소형 4륜 달 탐사 로버' 개발",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PT1BhZWJIMGo1UzF1aF9ydE9HMjhac0ExaGJvaU1Gc1ZyS1hyUU9YSzBZX2ljdmRRd1VmMXFSdE1IRlZGeVRVTDBucXNpZw?oc=5",
-   "summary": "",
-   "published": "2026-12-08T23:52+00:00",
-   "source": "전자신문 (via Google News)",
-   "needs_original_url": true,
-   "id": "f8b1c86125609b40"
-  }
- },
  "e929a4cfbe46dedf": {
   "first_kept": "2026-12-09T00:44:27+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T00:59:05+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-09T01:18:35+00:00",
   "item": {
    "title": "AP위성, 천리안위성 5호 전력 공급·발사장 지원장비 개발 계약",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83d2JVX1VPQkhpNjNJSTBMdzdSQlRINndyc29rVUtHZjd1LUx5MnRLY2ZmdEt4RlVyZHVfQl9nakFLeVRBTDh0emFDYVBSRUplZDgxSXhReUhiR1ZF?oc=5",
@@ -29,8 +15,8 @@
  },
  "bdd5353b426d3a77": {
   "first_kept": "2026-12-09T00:59:05+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T00:59:05+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T01:18:35+00:00",
   "item": {
    "title": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjlRUDNILUNHMjd3eWg5VFU2Q2kyNHE4TEpUS3ZqZmRUTldLbW04QnNZLWktam1WS2NkZHd0ODJQMU0tMHBmV0tQcXd3Znkxamp4WGVhVVdxZkFOV1RTdmZUdU85aVMwV3dablJodUVvbmZWNVNId2R1WDVndUJEMVdDVEtUT1hXWE9ybjM3YlV1UE1fTF9NWDdwRGd6dGJvMElWS0YxcVJxSGxlRGFhenhEQTBPVC1MSmlpa0hKSnhGb2pBTVRN?oc=5",
@@ -39,6 +25,62 @@
    "source": "TIKR.com (via Google News)",
    "needs_original_url": true,
    "id": "bdd5353b426d3a77"
+  }
+ },
+ "e3a30a0303b90e1c": {
+  "first_kept": "2026-12-09T01:18:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T01:18:35+00:00",
+  "item": {
+   "title": "ISRO racing against time for launches",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1ByYzFGLTNoam55RnhBZVFrbWRDSnhPQ2JndjNrMnN2bDFtSkpnSUVSZS11c0tTTU5DZFNCM09QQVRYOHpDWDVJYVR5cWpxNU1rd2NCYS1ObWREWnc4XzNqRFd4eEhuSGFIZVJRVU9ad0pFcnlScUVxSWRwbXJYN2h0UG1iNktBVnVCTUFiRGRiYk5hSkRFSEJpcTFXZE1T0gGuAUFVX3lxTFBiYUU1WjJUbnJGckJXa0NQdWlseDU1c2IyWmo0Znd0Tk96QzlWV2tqTXRZeUFTRWw4YzF5X09zV1hia2NIaFVGRXAtZE9hNmZxdTBDY0JvWlJnaTBkMUFmMlFITnJEZGhVTlJ5OG01UEVyVGxxVzdYM1V1QWRLM2FUY2lSVE5sWXJhYW9pLTBjcHpDVmQtczB6ZTA3TmlMdXVydE10bkZUZ1ozYVVfUQ?oc=5",
+   "summary": "",
+   "published": "2026-12-09T00:47+00:00",
+   "source": "The New Indian Express (via Google News)",
+   "needs_original_url": true,
+   "id": "e3a30a0303b90e1c"
+  }
+ },
+ "3a050e9364bdd179": {
+  "first_kept": "2026-12-09T01:18:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T01:18:35+00:00",
+  "item": {
+   "title": "Zelensky and Stubb meet with ICEYE and Nokia executives",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOWRud0RzMnNsUkdGaFFWcElJc1RpaHM3V2pjaDREM2ZKVGRQYlFUZ3ZybWVFYzlWQzlKcXMwY3NjTkhtNGItSnBEdDV0UFdFMzl6YWNzZUpXVmd2TFByMFRUc0IyN1RZSmV6bG9LOVVZOUxtVENPVUVBNExtdDZJdTVyOA?oc=5",
+   "summary": "",
+   "published": "2026-12-08T21:10+00:00",
+   "source": "Mezha.net (via Google News)",
+   "needs_original_url": true,
+   "id": "3a050e9364bdd179"
+  }
+ },
+ "4ad0fd59c5e50be9": {
+  "first_kept": "2026-12-09T01:18:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T01:18:35+00:00",
+  "item": {
+   "title": "LUNA is taking shape",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWVE0QUpSRWNkdnJuRmhTLVlzMUlQVGIxdENYX0NXVXFSVXBpYXF1X3luM2JLS0JTYk0zeGVMR28yMkFQVmpQd1MtMGo1S0JiTDFuak82LTB0ZHR3QkRUejFkWVBmRUhTWHgybXExNHN4WWp5VG9FZ2tZeklWZTNVV2t6dFVmYUVnQ1hKa3JDaWx4RkJISUkwZ0liZ1Q0WlF1Z1NCaFBCcw?oc=5",
+   "summary": "",
+   "published": "2026-12-08T04:43+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "4ad0fd59c5e50be9"
+  }
+ },
+ "1c75cea4466f17b0": {
+  "first_kept": "2026-12-09T01:18:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T01:18:35+00:00",
+  "item": {
+   "title": "Strengthening Space Collaboration: Luxembourg's Economic Mission to Japan",
+   "url": "https://space-agency.public.lu/en/news-events/news/2024/luinjapan2024.html",
+   "summary": "New post on Luxembourg Space Agency's official news page (Luxembourg space agency, space resources).",
+   "published": null,
+   "source": "Luxembourg Space Agency newsroom",
+   "company": "Luxembourg Space Agency",
+   "id": "1c75cea4466f17b0"
   }
  }
 }

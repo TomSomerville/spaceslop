@@ -6160,3 +6160,16 @@
 {"run": "2026-12-09T01:00Z", "id": "9b4416410d3f5a5f", "title": "中國航展首個專業觀眾日人氣爆棚", "decision": "out-of-scope", "reason": "astronomy, stock commentary, or non-space", "post": ""}
 {"run": "2026-12-09T01:00Z", "id": "8c1f18917c30ece6", "title": "La NASA revela primeras imágenes \"mágicas\" del telescopio Roman", "decision": "out-of-scope", "reason": "astronomy, stock commentary, or non-space", "post": ""}
 {"run": "2026-12-09T01:00Z", "id": "bf4281060f76a2cf", "title": "Opinion | Better Antibiotics Would Mean Big Profit for Big Pharma", "decision": "out-of-scope", "reason": "astronomy, stock commentary, or non-space", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "5a998a588c445f8a", "title": "NASA selects Rocket Lab GDC", "decision": "write", "reason": "", "post": "2026-12-09-nasa-gdc-rocket-lab-impulse-space-first-vendors.md"}
+{"run": "2026-12-09T12:00Z", "id": "f8b1c86125609b40", "title": "KENTECH DARON rover", "decision": "write", "reason": "", "post": "2026-12-09-kentech-daron-2kg-lunar-rover.md"}
+{"run": "2026-12-09T12:00Z", "id": "0ff35e400a199ae1", "title": "KENTECH DARON rover", "decision": "write", "reason": "", "post": "2026-12-09-kentech-daron-2kg-lunar-rover.md"}
+{"run": "2026-12-09T12:00Z", "id": "b1b67f609d0988dd", "title": "KENTECH DARON rover", "decision": "write", "reason": "", "post": "2026-12-09-kentech-daron-2kg-lunar-rover.md"}
+{"run": "2026-12-09T12:00Z", "id": "e929a4cfbe46dedf", "title": "AP위성 Cheollian-5 contract", "decision": "retry", "reason": "not reached this run", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "e3a30a0303b90e1c", "title": "ISRO racing against time", "decision": "retry", "reason": "not reached this run", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "3a050e9364bdd179", "title": "ICEYE Nokia Zelensky", "decision": "retry", "reason": "not reached this run", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "4ad0fd59c5e50be9", "title": "ESA LUNA", "decision": "retry", "reason": "not reached this run", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "1c75cea4466f17b0", "title": "Luxembourg mission Japan", "decision": "retry", "reason": "not reached this run", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "bdd5353b426d3a77", "title": "Rocket Lab Neutron 50%", "decision": "retry", "reason": "not reached this run", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "701e6a409be17588", "title": "Tesla-SpaceX merger dead", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "e28063550e7f4965", "title": "Yantai sea launch 30", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-09T12:00Z", "id": "753e4e76bd51e27c", "title": "Schiess", "decision": "covered", "reason": "already on site", "post": ""}
