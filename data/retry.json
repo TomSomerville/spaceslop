@@ -1,8 +1,8 @@
 {
  "05819af2f746b338": {
   "first_kept": "2026-12-09T15:30:38+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-09T16:43:40+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-09T17:00:00+00:00",
   "item": {
    "title": "Astroscale nears delivery of Space Force refueler as military explores orbital logistics",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzBGM0hFRFdNeDV6SVc5TWE0aENlVndLWFpqUXF3MjZ5TTlOcm9TaWd6bV9id3JDNXBuSnZVaERRTUxkUS1XLUpfck9WT015TWNTalI3eXpjM1h6Rm1RczVJMUN2bjNwTE5vUnc1TEFRdWV3bFlBVHNVTUJrYkpTTm0tX2Nmc1ZlaEcwamZDdXlYNm4wemQ1QkFPYzZQZ1Z1M0FmS1FXa05ZdU1LcUhsOA?oc=5",
@@ -15,8 +15,8 @@
  },
  "dab8b600309eb19d": {
   "first_kept": "2026-12-09T16:43:40+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T16:43:40+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T17:00:00+00:00",
   "item": {
    "title": "After 15-year legal battle, Karnataka High Court clears land acquisition for ISRO’s Gaganyaan mission related projects in Devanahalli near Bengaluru",
    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOUXZqZGVWUlk2MWtRQ2pUTmp4WTh1dWc1ZWJseS1UODdINWtRWVlTRXVGbXEwZDJCSkdqLVBvWUZpTWk0eE5VeXpYN1RISV9pcXJNOGNqeF9OdC1MdUlDeDN4czN4eVRBUGdNVTFDR1ViZVpNUEtMOUJNU1pfQWVFelZ0TWhOVjR2ZWxLcVRLN2pkTXNLa3hZVlZFQ0NOcmpETVotZkh2cDNabkM1TDRmeEdVb3JqRmxlQWJlcDdtV2h5Q0dIVUxqRWhnQ2M5S05VZ2I3bFlsTkFNaWUwTVdVUWNQUGpwNjNIMVhCM3ZkQURBcXRZRUFiS1ZSOC1OWmRhNkNnbkUtZ2tEdjgtYTlSN3BYSUFfQUxEMU1WdkFtS2lBenNlUTJaeWsyclIwN3FmYy0tNTlWRy1WTXfSAcICQVVfeXFMTVdQWS0wS3hhbUVNWXVpMEpiSWxjUE5VV01xeUtSRkIxcDd2OWJIR0RnVUt0UW9BQm12dnB5R0JmSWJKS2FjVHRHRHZ2RUVTVDlwei15V1lnamJPcWFUZC1pVlA0a2tkckFKYjdLaWxfazBnSnU0MWFPZDFROHZscmhuTHRuWldNY0ozdjhqXzdrSC1CTmFoWmJIVzIwUGZSWXFnalltaE9kaTE4S2dsLWM0eHJ0Y29aclc4QTl3R0d6eF9zYXh3WDM0Qkt6V0F3NFNxa3ptTTliLWVIUEVkaWZlX1Q1WUtsWjVEcDB5ZVBMeWhTNTZaWFJMUmRzQzRTQXc3T0VUakx3a05NdVgwNEVURXRpSUlyUVpqRWhQZzRJQXJBdmZiVWR4YzhVX1VGVlp3RGFseGlaV05IeWVRTzQzQQ?oc=5",
@@ -25,6 +25,48 @@
    "source": "The Hindu (via Google News)",
    "needs_original_url": true,
    "id": "dab8b600309eb19d"
+  }
+ },
+ "543a70f2e0a810ed": {
+  "first_kept": "2026-12-09T17:00:00+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T17:00:00+00:00",
+  "item": {
+   "title": "Thales stock: Italian agency contract covers two satellites - ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbDgxNzRGcFBqYzMzd2ZuTlY4QTB6Y3pJMkFleW91a1ZhUHI0bkZldmVEd1FJVXFKanlkV3IzeEZ1REp4UDU1dm8yTl82dTRfX3h4Z2xvZlM1WlI4dVJpLWdFNWpQdnpSTkMtRWhXakpxc25xYmd1WHNfNFhOWW1qTVVtRGptQ0R0X0pCb2l6S09lSC1ZVUNZMDhhenBQY1pmb3FhanRoTDNVQ2VvbUx5Vjg2Z2d3d3k5THJrWkJn?oc=5",
+   "summary": "",
+   "published": "2026-12-09T16:29+00:00",
+   "source": "ad-hoc-news.de (via Google News)",
+   "needs_original_url": true,
+   "id": "543a70f2e0a810ed"
+  }
+ },
+ "ea326e87df51c5c4": {
+  "first_kept": "2026-12-09T17:00:00+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T17:00:00+00:00",
+  "item": {
+   "title": "MBRSC and HCT announce Ghaith-SAT to advance global water security and marine environmental monitoring from space",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZlVESW9TMjFiVk5vbFM3MzBFaC1VdnFYYUt3b2FhVDV2VGxJN1FRM0oxeFdsYl8zeGhnZ3o2VXpQc09QRE10WU16emFvcElOZ2VrX1lDY2Z4eTFXbnR6VF9YQlFGSlAtcURHcVRLcXFFMzJSLU4yRlVOazhYQjNoMkZSc19QOGJDaTgxdHBQMVR4NC1kTEZ6dXZNdUF6WHpTNFV4aU54ODBvUERrbGY1THFTV1h4bUZzNno3OUFwZnFXdFN3NERoa0tRWHNsaWVzS18wX09MY0JNQlU0VnJ3NTh5Vk1vM0RpaHZVakJnY2ZVZEg3WXlUaUJUdld2R1BKSC1GU053?oc=5",
+   "summary": "",
+   "published": "2026-12-09T16:08+00:00",
+   "source": "Zawya (via Google News)",
+   "needs_original_url": true,
+   "id": "ea326e87df51c5c4"
+  }
+ },
+ "288fa3a9194b8539": {
+  "first_kept": "2026-12-09T17:00:00+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T17:00:00+00:00",
+  "item": {
+   "title": "“小鼠航天员”奔赴太空 助力人类飞向深空",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjFuZnh3TXFET3A2UFdTcjhaQ1BpajZfVUVhazRRb2xCU3FBM0EtVmxXWjJZSHhYT2J3T19YM3FLdU1zbTJzQ0FXQlE4LVVmOWNwVFVKT1pNY25mWngzbDZCVGhCZERyc05fNS1WSDUxcnRpTTdKOWJUdlB3d0lRTFVoeUtCQ2ZVbkdJckxnVndzOUhHZGhWLXA1MGxtV0k?oc=5",
+   "summary": "",
+   "published": "2026-12-09T15:50+00:00",
+   "source": "TDM (via Google News)",
+   "needs_original_url": true,
+   "id": "288fa3a9194b8539"
   }
  }
 }
