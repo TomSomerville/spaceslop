@@ -6110,3 +6110,15 @@
 {"run": "2026-12-09T00:30Z", "id": "d49cd6c373a92546", "title": "SpaceX soars 6% Morgan Stanley target", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
 {"run": "2026-12-09T00:30Z", "id": "645111cc12f60c71", "title": "NASA and Italy lunar habitat deal", "decision": "covered", "reason": "already covered", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
 {"run": "2026-12-09T00:30Z", "id": "627f5b16f38c3d92", "title": "High school basketball", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "b8d35eda6f25cb93", "title": "SpaceX $93M Rocket Lab launch stock", "decision": "covered", "reason": "spacex-sda-5 post", "post": "2026-12-08-spacex-sda-5-falcon-9-93m-rocket-lab-transport-layer.md"}
+{"run": "2026-12-09T00:30Z", "id": "f6552bed3f0595be", "title": "Motorcyclist crash", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "2a35056fb106255b", "title": "Korea second space center decision today", "decision": "covered", "reason": "previews covered; outcome not yet published", "post": "2026-12-07-korea-second-space-center-goheung-reported-pick.md"}
+{"run": "2026-12-09T00:30Z", "id": "b5d5d8166c79c849", "title": "ASTRAX space tourism event", "decision": "out-of-scope", "reason": "promotional event, no industry news", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "4b9772e1a21eaca9", "title": "KENTECH lunar rover", "decision": "retry", "reason": "no source readable", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "8a7ada1d45264e4e", "title": "NASA Rocket Lab GDC contract", "decision": "covered", "reason": "already posted", "post": "2026-12-08-nasa-picks-rocket-lab-impulse-space-weather-constellation.md"}
+{"run": "2026-12-09T00:30Z", "id": "04e8681fd1957bf4", "title": "Tianwen-2 sampling footage", "decision": "out-of-scope", "reason": "planetary science / footage", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "99838c7c7e14652b", "title": "Chanos SpaceX funding", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "5142584508f20b03", "title": "aerospace employee charged", "decision": "out-of-scope", "reason": "not industry news", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "f5e3815d1626bd3b", "title": "Zhuhai counter-drone", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "27d167013fdc33c6", "title": "brokerage rating", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "152a404afee84313", "title": "Loft Orbital BULL HORN", "decision": "write", "reason": "published", "post": "2026-12-09-loft-orbital-bull-horn-deorbit-device.md"}

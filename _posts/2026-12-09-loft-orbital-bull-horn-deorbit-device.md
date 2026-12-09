@@ -26,4 +26,4 @@ HORN grew out of a seven-year collaboration between BULL and JAXA through the ag
 
 "Demonstrating responsible, sustainable space operations is essential as orbital activity continues to scale," said Loft CEO Pierre-Damien Vaujour. BULL CEO Yasuhito Uto called the mission "a vital step toward establishing standardized, reliable debris mitigation solutions." JAXA's Shinichi Takata said the agency was pleased that the long collaboration had produced the partnership.
 
-Passive drag devices are a crowded niche, and the test will show how HORN performs against rivals. For BULL, a ride on a commercial platform with a regular launch cadence gives it flight heritage without building a satellite of its own.
+For BULL, a ride on a commercial platform gives HORN flight heritage without the company having to build a satellite of its own.
