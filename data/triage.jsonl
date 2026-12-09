@@ -6099,3 +6099,14 @@
 {"run": "2026-12-08T23:59Z", "id": "3fb71ec90ceb1aa9", "title": "Kodak's \"pre-invented\" Lunar Orbiter camera; or, the fate of SAMOS Readout", "decision": "out-of-scope", "reason": "out-of-scope", "post": ""}
 {"run": "2026-12-08T23:59Z", "id": "d6472fa69050e5e3", "title": "Brazilian flattop: Brazil's aircraft carrier Minas Gerais spotted from space", "decision": "out-of-scope", "reason": "out-of-scope", "post": ""}
 {"run": "2026-12-08T23:59Z", "id": "6f21719e3835b1b2", "title": "Review: The Art of Air and Space", "decision": "out-of-scope", "reason": "out-of-scope", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "1e671b09be2794f5", "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites", "decision": "covered", "reason": "same FCC approval already covered", "post": "2026-12-07-opponents-challenge-fcc-spacex-starmind-million-satellites.md"}
+{"run": "2026-12-09T00:30Z", "id": "34b7d661848e213a", "title": "Santa Rosa motorcyclist crash", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "52044d80e1f95df6", "title": "\uacfc\ud559\uae30\uc220", "decision": "out-of-scope", "reason": "generic section title, no story", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "9f9d0ffbf29a869c", "title": "Musk SpaceX shares to children Trump Accounts", "decision": "covered", "reason": "same pledge covered", "post": "2026-11-28-musk-spacex-share-every-child-every-year.md"}
+{"run": "2026-12-09T00:30Z", "id": "3f850ce7c1cd8721", "title": "TechCrunch Tesla-SpaceX merger opinion", "decision": "covered", "reason": "merger end already covered; opinion piece", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-09T00:30Z", "id": "f706445ef5d3f8c2", "title": "TechCrunch Tesla-SpaceX merger (Google News dup)", "decision": "duplicate", "reason": "dup of 3f850ce7c1cd8721", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "f8b1c86125609b40", "title": "KENTECH ultra-compact 4-wheel lunar rover", "decision": "retry", "reason": "no source could be read; original article not found", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "9aeeb718d4d147e7", "title": "Arizona AG Mayes presses SpaceX on Cochise data center", "decision": "retry", "reason": "could not read the KGUN source; Dec 9 vote outcome pending", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "d49cd6c373a92546", "title": "SpaceX soars 6% Morgan Stanley target", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-09T00:30Z", "id": "645111cc12f60c71", "title": "NASA and Italy lunar habitat deal", "decision": "covered", "reason": "already covered", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-09T00:30Z", "id": "627f5b16f38c3d92", "title": "High school basketball", "decision": "out-of-scope", "reason": "not space", "post": ""}
