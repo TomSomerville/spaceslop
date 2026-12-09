@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:29:03+00:00",
+ "updated": "2026-12-09T19:43:34+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Unknown Payload",
@@ -79,6 +79,13 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "net": "2026-12-19T08:53:00Z",
+   "status": "Go for Launch",
+   "provider": "SpaceX",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
    "name": "Long March 8A | SatNet LEO Group TBD?",
    "net": "2026-12-20T23:00:00Z",
    "status": "To Be Confirmed",
@@ -98,13 +105,6 @@
    "status": "To Be Determined",
    "provider": "Avio S.p.A",
    "location": "Guiana Space Centre, French Guiana"
-  },
-  {
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "Cape Canaveral SFS, FL, USA"
   }
  ]
 }

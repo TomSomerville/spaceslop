@@ -7656,3 +7656,19 @@
 {"run": "2026-12-09T19:29Z", "id": "2387948d15446bb2", "title": "\u5df4\u7e3d\u7406\u8207\u5df4\u822a\u5929\u54e1\u5c55\u958b\u5929\u5730\u901a\u8a71", "decision": "covered", "reason": "Pakistan astronaut call", "post": "2026-11-28-pakistan-leaders-call-zeeshan-ali-tiangong.md"}
 {"run": "2026-12-09T19:29Z", "id": "7f8af82984b9f337", "title": "L3harris supporting bangladesh army modernized battlefield", "decision": "out-of-scope", "reason": "Army battlefield comms, not space", "post": ""}
 {"run": "2026-12-09T19:29Z", "id": "b5d1d282b8090621", "title": "Department of the Air Force Declares Initial Capability for Space PAEs", "decision": "retry", "reason": "Space PAE initial capability; source 403, no other source", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "1f6cddba470ff5c7", "title": "La sociedad ya no cabe en una foto de la tierra", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "a6e3939b65d92d69", "title": "NYT sues SpaceX Grok", "decision": "covered", "reason": "same event", "post": "2026-12-08-nyt-sues-spacexsi-grok-copyright.md"}
+{"run": "2026-12-09T19:44Z", "id": "18dc948479f0f092", "title": "SpaceX-Tesla merger nixed", "decision": "covered", "reason": "same event", "post": "2026-12-09-tesla-spacex-merger-talks-called-off.md"}
+{"run": "2026-12-09T19:44Z", "id": "3223de506eba299d", "title": "Mexico asks US to make SpaceX remove debris", "decision": "covered", "reason": "same ongoing story", "post": "2026-11-27-mexico-seeks-us-talks-spacex-airspace.md"}
+{"run": "2026-12-09T19:44Z", "id": "8c0c271040396988", "title": "Texas A&M space institute", "decision": "write", "reason": "NASA primary", "post": "2026-12-09-texas-am-space-institute-opens-near-johnson.md"}
+{"run": "2026-12-09T19:44Z", "id": "548ad1dd8a1a32fe", "title": "Rocket Lab shares fell", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "4cfa1775d999487d", "title": "Senate releases CR, NDAA", "decision": "retry", "reason": "site behind bot check", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "045b0e4e7b440b35", "title": "MIT study SpaceX Texas", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "9ac913e265447d24", "title": "NASA unveils Moon base design", "decision": "duplicate", "reason": "May 2026 plan, already covered", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "012494d5ed4bbaa5", "title": "NASA unveils Moon base design", "decision": "duplicate", "reason": "same", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "d0af074f3c4c14ba", "title": "NASA unveils Moon base design", "decision": "duplicate", "reason": "same", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "8075a7044ed495a4", "title": "NASA Photon Rocket Lab", "decision": "covered", "reason": "same event", "post": "2026-12-08-nasa-picks-rocket-lab-impulse-space-weather-constellation.md"}
+{"run": "2026-12-09T19:44Z", "id": "48f38dc7305d271b", "title": "BNP Paribas SpaceX coverage", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "da5d9f4a4c02a537", "title": "Chang'e-6 lunar water", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "cd2827e57f6fc3f2", "title": "Leonardo DRS stock", "decision": "out-of-scope", "reason": "stock quote", "post": ""}
+{"run": "2026-12-09T19:44Z", "id": "b5d1d282b8090621", "title": "Space PAEs initial capability", "decision": "retry", "reason": "source 403", "post": ""}

@@ -1,8 +1,8 @@
 {
  "b5d1d282b8090621": {
   "first_kept": "2026-12-09T18:58:40+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-09T19:29:43+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-09T19:44:26+00:00",
   "item": {
    "title": "Department of the Air Force Declares Initial Capability for Space PAEs",
    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes/",
@@ -15,8 +15,8 @@
  },
  "045b0e4e7b440b35": {
   "first_kept": "2026-12-09T19:29:43+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T19:29:43+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T19:44:26+00:00",
   "item": {
    "title": "MIT study raises troubling questions about SpaceX's Texas mega project",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0JaLWttTkpUNEpuWmN5UmdwUVBZaEFUaFBiR2ZJanBNMFRyWTZENWkwZThBZGJDQm00RHNyMGFydVZyXzM1c0Q3MVhsbEcyNnRZRndSSERoMHVOTnM4bXhVTzgzU2FGX3UxVERiVXZMekNqeVpJX1ZVMGJFSTU1UmRXT0dnVzNOZEZfcVZCRUw4S2M2WkhCVy1Lcw?oc=5",
@@ -25,6 +25,19 @@
    "source": "Yahoo (via Google News)",
    "needs_original_url": true,
    "id": "045b0e4e7b440b35"
+  }
+ },
+ "4cfa1775d999487d": {
+  "first_kept": "2026-12-09T19:44:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T19:44:26+00:00",
+  "item": {
+   "title": "Senate Releases CR, NDAA, as Deadline Looms",
+   "url": "https://spacepolicyonline.com/news/senate-releases-cr-ndaa-as-deadline-looms/",
+   "summary": "Last night the Senate Appropriations Committee released its version of a Continuing Resolution (CR) to keep the government operating after the current CR expires on Friday. Later in the evening, […]",
+   "published": "2026-12-09T19:24+00:00",
+   "source": "SpacePolicyOnline",
+   "id": "4cfa1775d999487d"
   }
  }
 }
