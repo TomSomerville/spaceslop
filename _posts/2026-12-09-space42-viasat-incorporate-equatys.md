@@ -8,6 +8,12 @@ sources:
   - name: MarketMinute (GlobeNewswire release)
     title: "Space42 and Viasat Incorporate Equatys"
     url: https://www.marketminute.com/article/gnwcq-2026-12-9-space42-and-viasat-incorporate-equatys
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Viasat-2-satellite.jpg/1280px-Viasat-2-satellite.jpg
+  alt: "Archive picture of a Viasat-2 satellite model, not related to the Equatys announcement"
+  credit: "Cesarhenriquebrandao / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Viasat-2-satellite.jpg
 ---
 
 Space42 and Viasat have formally incorporated Equatys, their joint venture for shared direct-to-device (D2D) satellite infrastructure, and the new company has already handed Viasat a contract worth up to $2.6 billion.
