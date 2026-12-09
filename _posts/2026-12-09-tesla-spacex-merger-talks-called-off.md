@@ -11,6 +11,12 @@ sources:
   - name: Digital Trends
     title: "Tesla and SpaceX end merger talks after failing to agree on terms, leaving Musk's empire separate"
     url: https://www.digitaltrends.com/cars/tesla-and-spacex-end-merger-talks-after-failing-to-agree-on-terms-leaving-musks-empire-separate/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of SpaceX's Starship Flight 6, seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 The proposed combination of Tesla and SpaceX is off. In regulatory filings released on Monday, December 7, both companies said the independent board committees set up to study a deal had been unable to agree on terms, "including, among other things, with respect to valuation," according to Tesla's SEC filing as reported by AP. Tesla said its special committee has been dissolved, and Digital Trends reports it also ended its advisers' engagements.
