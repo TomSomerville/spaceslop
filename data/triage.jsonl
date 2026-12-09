@@ -7061,3 +7061,15 @@
 {"run": "2026-12-09T13:20Z", "id": "baf280d59e8a4cb4", "title": "China's Tianwen-2 spacecraft snags first-ever sample of a 'quasi-moon' near Earth, new video reveals", "decision": "covered", "reason": "same event already on site", "post": "2026-12-05-tianwen-2-first-asteroid-sampling-kamooalewa.md"}
 {"run": "2026-12-09T13:20Z", "id": "afea02e0415de04e", "title": "OpenAI, Nvidia back Bezos’s wild space dream", "decision": "covered", "reason": "same event already on site", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
 {"run": "2026-12-09T13:20Z", "id": "925c224966fc8549", "title": "Kamo'oalewa from Tianwen-2", "decision": "covered", "reason": "same event already on site", "post": "2026-12-05-tianwen-2-first-asteroid-sampling-kamooalewa.md"}
+{"run": "2026-12-09T13:45Z", "id": "e3b29ab0b7ec04c2", "title": "NASA Rocket Lab $36.8M Space Weather Contract Explained", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-08-nasa-picks-rocket-lab-impulse-space-weather-constellation.md"}
+{"run": "2026-12-09T13:45Z", "id": "710de0130af025cc", "title": "Space Grade Linux Foundation", "decision": "retry", "reason": "no readable primary source found", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "9ece389776fd8cfe", "title": "Sequoia AI fund", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "a7e8ea0f1af66e6b", "title": "Mexico demands SpaceX pay for debris removal", "decision": "covered", "reason": "Facebook only; topic covered", "post": "2026-12-05-mexico-matamoros-debris-spacex-denies-origin.md"}
+{"run": "2026-12-09T13:45Z", "id": "899be20fe978b9a8", "title": "AP Satellite lunar lander computer contract", "decision": "duplicate", "reason": "contract announced July 2026; no new info found", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "61307243008eb4d8", "title": "Backyard Power Tycoon Codes", "decision": "out-of-scope", "reason": "gaming", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "c95dd3998ec5244d", "title": "Japan space basic plan domestic rockets", "decision": "retry", "reason": "Google link unresolved", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "32d2646496b07f64", "title": "Shenlong payload bay", "decision": "covered", "reason": "Vantor post", "post": "2026-12-08-vantor-shows-inside-china-spaceplane-payload-bay.md"}
+{"run": "2026-12-09T13:45Z", "id": "566fe2b6f25d968d", "title": "Plato exoplanet telescope tests", "decision": "out-of-scope", "reason": "astronomy mission science/testing", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "fee81d0b95e83734", "title": "Roman telescope images", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "41f08e94e182b93a", "title": "Space arms race opinion", "decision": "out-of-scope", "reason": "opinion", "post": ""}
+{"run": "2026-12-09T13:45Z", "id": "62f7e5bd8fcd7e33", "title": "Secondaries investors", "decision": "out-of-scope", "reason": "not space", "post": ""}
