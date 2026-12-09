@@ -4,6 +4,12 @@ date: 2026-12-09 11:10:00 +0000
 summary: "Condor will fit SES electronically steered antennas to its A330neos from September 2027 and upgrade existing 2Ku aircraft, with a second-generation antenna for A320neos and A321neos due in 2029."
 category: industry
 story_key: ses-condor-multi-orbit-inflight
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/O3b_mPower_Satellite_Model.jpg/1280px-O3b_mPower_Satellite_Model.jpg
+  alt: "Desktop promotional model of an SES O3b mPOWER satellite (archive image, not from the announcement)"
+  credit: "Blervis / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:O3b_mPower_Satellite_Model.jpg
 sources:
   - name: Business Wire (via FinancialContent)
     title: "Condor Airlines Expands Partnership with SES to Elevate and Transform In-flight Wi-Fi Experience"
