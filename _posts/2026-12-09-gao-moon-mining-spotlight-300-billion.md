@@ -4,6 +4,12 @@ date: 2026-12-09 04:50:00 +0000
 summary: "The Government Accountability Office's two-page Moon Mining primer says no technology has been shown in an active lunar mining operation and no binding international framework covers resource disputes."
 category: policy
 story_key: gao-moon-mining-spotlight
+image:
+  path: https://images-assets.nasa.gov/image/as11-37-5505/as11-37-5505~large.jpg
+  alt: "Archive Apollo 11 photo of footprints and the lunar module shadow on the lunar surface, 1969"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/as11-37-5505
 sources:
   - name: GAO
     title: "Science & Tech Spotlight: Moon Mining (GAO-27-109433)"
