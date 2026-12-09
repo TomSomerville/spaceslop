@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:58:04+00:00",
+ "updated": "2026-12-09T18:15:15+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Unknown Payload",
@@ -93,14 +93,14 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-31T00:00:00Z",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-23T00:00:00Z",
    "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "Cape Canaveral SFS, FL, USA"
+   "provider": "Avio S.p.A",
+   "location": "Guiana Space Centre, French Guiana"
   },
   {
-   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "net": "2026-12-31T00:00:00Z",
    "status": "To Be Determined",
    "provider": "SpaceX",
