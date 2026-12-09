@@ -1,8 +1,8 @@
 {
  "2b425d9ffea60fa6": {
   "first_kept": "2026-12-09T02:59:03+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T02:59:03+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T03:14:45+00:00",
   "item": {
    "title": "ANT61 and Space Compass Plan Integrated Satellite Data Service Cutting Downloads to Minutes",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWHVuLU9NX21SbDJNMC1QR09LWjFGcEFpSG44aC1JZ2dmSEVFOEtBZVUxcXRzU2hFQ1BUUTRySnlwNTQ4bFVDSVJBTzF6X213VzFEbk1mRmhOaW5aUHdKNGtvMEpTTXpCTTJxM3BDVl9jN3ZzM0NhMUNFOUM3eWNrcHpUd1hOYWxENUhGbA?oc=5",
@@ -15,8 +15,8 @@
  },
  "ed7b38fd9feaf964": {
   "first_kept": "2026-12-09T02:59:03+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T02:59:03+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T03:14:45+00:00",
   "item": {
    "title": "HASC Releases Final FY2027 NDAA",
    "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/",
@@ -24,6 +24,20 @@
    "published": "2026-12-09T02:42+00:00",
    "source": "SpacePolicyOnline",
    "id": "ed7b38fd9feaf964"
+  }
+ },
+ "2bdc5bb8a1800332": {
+  "first_kept": "2026-12-09T03:14:45+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T03:14:45+00:00",
+  "item": {
+   "title": "ESA supports development of European spacecraft for servicing geostationary satellites",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVkRySzFweEd2R2h1N3hWd0RrLVdvRXJRZFJMdE9jUTMzbWhVQlliajJQZXotV0lzSFl6NzlxYnBBTFpXM3I4TGZLbFRIUUhzc3VoYkdEMHpFY1BVMWhzMFlHYVFLRldCSmlJWXFxNGVyWk9xc1BZcWtqdmpBdmVzNFVITThSNWpESS1mc0NwZVZEWmRuWl8xUzBQRmZQTzZJZDdQUjRyVVNlbENCWWo3b1pGQTRYcThBOHBBN0xjZTV1RXNBZ2luZVdmT2FRN19VRG1JOTUzMGIxVHZseWJaNndRMXVsNmpSVVpydXZmTm9FVzB6X3BVaS0xMkNqVlBsU29uYVJwcXJQU1k?oc=5",
+   "summary": "",
+   "published": "2026-12-08T20:13+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "2bdc5bb8a1800332"
   }
  }
 }
