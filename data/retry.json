@@ -1,16 +1,44 @@
 {
- "878e5479b4314d82": {
-  "first_kept": "2026-12-09T13:44:11+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T13:58:37+00:00",
+ "98a4b10881b6718b": {
+  "first_kept": "2026-12-09T14:15:58+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T14:15:58+00:00",
   "item": {
-   "title": "Applied Atomics joins NATO SpaceTech initiative",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakZZck52NWpZNFFOZ1c5cFlWQjdQWTVQT0lIbFBjTWNMcEtRUDg3cXBjOEktekZiaTFkYVJ0YnY2Y01pNHp3YlBBU0laT3lTNjlLdENxYnlxd1hMR0R0bzcxbUdaNDNvcVduaW1jUGdSUUtWRzJrZTl0MDZPN1RkV1FJZWNYb1R1UC1oWUc1VQ?oc=5",
+   "title": "UK Delays £2 Billion Satellite Contract Decision to Next Year",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWVOODFnQmM1aGhkYndEbTFkaVc5Ql9WdVFGWW1YZWtZSnRjOGw3TkZ6VXJ0Z0FFc2l0bjc1dWRCT2tWUEtIOWIwdnlmYm9LOHNEU2FsN0FLSDFyT2xSc0xnVmZ1WTNhY2h0djF2V2c4bmxOdGFnYnhnYWtjYVozR0NvUVFLeFVhNFBzTXhlT1FfZ0s1cWdrWjJRd29ocF9XUXphbHRxeTJ3NDhfX1dNYg?oc=5",
    "summary": "",
-   "published": "2026-12-08T08:00+00:00",
-   "source": "Business Weekly (via Google News)",
+   "published": "2026-12-09T13:58+00:00",
+   "source": "Bloomberg.com (via Google News)",
    "needs_original_url": true,
-   "id": "878e5479b4314d82"
+   "id": "98a4b10881b6718b"
+  }
+ },
+ "0b89312111ec1c40": {
+  "first_kept": "2026-12-09T14:15:58+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T14:15:58+00:00",
+  "item": {
+   "title": "NASA plans space weather mission for 2027, but a key decision remains",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVV9tcGZFOHFvRVp1dmxGbmNrMnUzQWpYZWR0Nkt2SlRuUHF3VWx2cjgzOXJrRXhncnAxRzlQdzFJdnl0RnlSajJ6WUQxNTVFOFMwSTFWQ3BFTTVsb1o4UThkN3VzU19qbXk1MU1wdVpIT05MSUJ1SG1IXzZWSjcxTDZB?oc=5",
+   "summary": "",
+   "published": "2026-12-09T12:50+00:00",
+   "source": "AOL.com (via Google News)",
+   "needs_original_url": true,
+   "id": "0b89312111ec1c40"
+  }
+ },
+ "c4f56ad8aff82678": {
+  "first_kept": "2026-12-09T14:15:58+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T14:15:58+00:00",
+  "item": {
+   "title": "Arizona Presses SpaceX on Who Pays for Its $3.6B Grid Upgrades",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcE95QWEwd0JMckFLdG9qV25CRk9PcmRPYmJpeldmLUxCT1RramhNcVJ5dmdQdk1YbFVMY2thQ1htYVpJT0o0QWpDblY3aGdtM0swX215NWFUZ2Q2ampDbXN2MmVXZERHUERpTVFHTWdvX2pFWHp2Tm9oOTBwbGRBZg?oc=5",
+   "summary": "",
+   "published": "2026-12-09T12:10+00:00",
+   "source": "TeslaNorth.com (via Google News)",
+   "needs_original_url": true,
+   "id": "c4f56ad8aff82678"
   }
  }
 }
