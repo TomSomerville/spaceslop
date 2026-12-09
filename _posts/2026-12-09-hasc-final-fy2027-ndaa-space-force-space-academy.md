@@ -8,6 +8,12 @@ sources:
   - name: SpacePolicyOnline
     title: "HASC Releases Final FY2027 NDAA"
     url: https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/93/US_Space_Force_Seal.png
+  alt: "Official seal of the U.S. Space Force"
+  credit: "U.S. Government / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:US_Space_Force_Seal.png
 ---
 
 The House Armed Services Committee released the final, conciliated text of the FY2027 National Defense Authorization Act on Tuesday, a 4,110-page bill that SpacePolicyOnline says lands very close to the Space Force's budget request. The House Rules Committee is expected to take it up on Wednesday.
