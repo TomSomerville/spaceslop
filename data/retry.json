@@ -1,8 +1,8 @@
 {
  "652294d100100051": {
   "first_kept": "2026-12-09T22:59:17+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T22:59:17+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T23:16:01+00:00",
   "item": {
    "title": "HEO, Macquarie University and Infinity Avionics to bring hyperspectral imaging to GEO",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFdUWWpEQzZVbnNac0pjU3NwTUt5eEpiaU1FQzl3cmZWak5IamF4QUpOYnBSa2ljSkFTNWVtcXJrT1pacUFncUxYSXV4OERPdE9UMjVOMGFKcU81dEhMVmd2V1Y3eDN6NHhCOTdXeFl5NEg1dW9RSExIU2kyQllIdWtzdnQ3bzJSYVVQdnRockRlSEh3VHVGYy12cWJpdXlSTDB1bXo2TjRFaW9RU2EyVzdUcnIyeU9oaDE1V05TOEtCY0ZSUFVaamtyUQ?oc=5",
@@ -11,6 +11,19 @@
    "source": "Space Connect (via Google News)",
    "needs_original_url": true,
    "id": "652294d100100051"
+  }
+ },
+ "ec2452d71ae6ee1f": {
+  "first_kept": "2026-12-09T23:16:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T23:16:01+00:00",
+  "item": {
+   "title": "NASA's Mars Odyssey orbiter ends record-setting mission",
+   "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+   "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+   "published": "2026-12-09T23:04+00:00",
+   "source": "Ars Technica Space",
+   "id": "ec2452d71ae6ee1f"
   }
  }
 }
