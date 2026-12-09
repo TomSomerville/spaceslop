@@ -8,6 +8,12 @@ sources:
   - name: Starlust
     title: "Blue Origin sets new burn record with test of BE-7 engine meant for New Glenn rocket's third stage"
     url: https://starlust.org/blue-origin-sets-new-burn-record-with-test-of-be-7-engine-meant-for-new-glenn-rockets-third-stage/
+image:
+  path: https://images-assets.nasa.gov/image/NHQ20260113_admin_0007/NHQ20260113_admin_0007~large.jpg
+  alt: "NASA Administrator Jared Isaacman views Blue Origin's Blue Moon Mark 1 lander at Lunar Plant 1 in Florida (January 2026 file photo)"
+  credit: "NASA/John Kraus"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ20260113_admin_0007
 ---
 
 Blue Origin has run its BE-7 hydrolox engine for 72 minutes straight in a qualification test, according to CEO Dave Limp. Limp posted footage on X on Sunday, December 6, describing the burn as "a very happy (but boring) ending" and calling it the longest static-fire qualification burn for any single engine. That is a company claim; we found no independent confirmation or technical write-up from Blue Origin itself, and the reporting we could read does not say where the test took place or give the exact date.
