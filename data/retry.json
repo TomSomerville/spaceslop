@@ -1,8 +1,8 @@
 {
  "05819af2f746b338": {
   "first_kept": "2026-12-09T15:30:38+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-09T16:15:00+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-09T16:29:28+00:00",
   "item": {
    "title": "Astroscale nears delivery of Space Force refueler as military explores orbital logistics",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzBGM0hFRFdNeDV6SVc5TWE0aENlVndLWFpqUXF3MjZ5TTlOcm9TaWd6bV9id3JDNXBuSnZVaERRTUxkUS1XLUpfck9WT015TWNTalI3eXpjM1h6Rm1RczVJMUN2bjNwTE5vUnc1TEFRdWV3bFlBVHNVTUJrYkpTTm0tX2Nmc1ZlaEcwamZDdXlYNm4wemQ1QkFPYzZQZ1Z1M0FmS1FXa05ZdU1LcUhsOA?oc=5",
@@ -11,34 +11,6 @@
    "source": "SpaceNews (via Google News)",
    "needs_original_url": true,
    "id": "05819af2f746b338"
-  }
- },
- "768f2e32115f9c82": {
-  "first_kept": "2026-12-09T16:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T16:15:00+00:00",
-  "item": {
-   "title": "Taiwan im Gespräch mit Großbritannien und den USA bezüglich nationaler Raumfahrtstrategie",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JbUxnQXkzQmpjWm1CWFlvZG9iSzNySnBvRkUtUTd1UGlWVTNlNUJodDZueXhjbEZOVUo4MXdQMVViMFlibC1lckVBekdadWZfLUpWWWZ5TUcwX1Q0?oc=5",
-   "summary": "",
-   "published": "2026-12-09T15:52+00:00",
-   "source": "Rti 中央廣播電臺 (via Google News)",
-   "needs_original_url": true,
-   "id": "768f2e32115f9c82"
-  }
- },
- "ac10c2ecd1610e9e": {
-  "first_kept": "2026-12-09T16:15:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T16:15:00+00:00",
-  "item": {
-   "title": "AST SpaceMobile Wins From Blue Origin’s $10 Billion Raise: Its BlueBirds 17 to 19 Are Booked on New Glenn",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMERjbVdBVnZqT0E4dGo0REVUaWd3VWphUERaX3JTT3EyZzl6NjBUUUtydHY1bFY4UFNneHFWTjJZcVNhVXRfS0pvVGd4MDRHa3JYdkZDUTVFRTJIWVhaLXBWUXlMMlUtWG03bGJ1aHdHdzEtZEFuWnJZWHhSdWNxMVVhXzIzSkJDaG4zcC1sWmZFeXBMNUhiV3VBc05OSDh2c2Q3Qm5DMUItWFgtYzRzZnpPYWtUWjRMdmVQbUtDQ3RlOHh5N1ZvS253aw?oc=5",
-   "summary": "",
-   "published": "2026-12-08T17:07+00:00",
-   "source": "TIKR.com (via Google News)",
-   "needs_original_url": true,
-   "id": "ac10c2ecd1610e9e"
   }
  }
 }
