@@ -1,30 +1,44 @@
 {
- "f7fc794d2ada16db": {
-  "first_kept": "2026-12-09T05:59:12+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-09T06:44:33+00:00",
+ "2dd5e407858a348e": {
+  "first_kept": "2026-12-09T06:59:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T06:59:01+00:00",
   "item": {
-   "title": "우주 발사체 스타트업 케이마쉬, 日 홋카이도 스페이스포트 활용 모색",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rQVVWalY4NWtTSjlNbnNYNTFtRUVMa2R0cEpZc0dmUmxONTFlblNiUzA0UmlpV1hPbE1jNm1QOTB5b1pheWZDejBOWnJwVmx0ZHpaS3BranhxMmt3SWo0aHNMZw?oc=5",
+   "title": "Judge sides with hunters in lawsuit against SpaceX and Louisiana",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWdmcE1pajhZTXJuaU1yMTFScTh5TnlLLVg3NFVlcXE1ak0yNXBnVDlKek41cUdUVWhsQmpfX0x6QldkYlV3U2dDaTA4RndpSzdxd3YtaGt4aTJKWGoweHItWWk3NjB1OVAyeEl0WVBSQlVFOWdPcWlIS0Q1dXM2amFKdkdqYUwzazhicl9vSi1lT1YtLUhRVkh3LXFTM1BVS0dCZmdn?oc=5",
    "summary": "",
-   "published": "2026-12-09T04:52+00:00",
-   "source": "더구루 (via Google News)",
+   "published": "2026-12-09T06:41+00:00",
+   "source": "FOX Carolina News (via Google News)",
    "needs_original_url": true,
-   "id": "f7fc794d2ada16db"
+   "id": "2dd5e407858a348e"
   }
  },
- "12410e5b60877377": {
-  "first_kept": "2026-12-09T06:15:12+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-09T06:44:33+00:00",
+ "163f9c4f5b853c5b": {
+  "first_kept": "2026-12-09T06:59:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T06:59:01+00:00",
   "item": {
-   "title": "Maritime Plattform: Demoflug vor den Azoren für 2027 geplant",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlcweWJHdzlub3Jsams1NU1uSW0wMGJrOVZiOU91ZXlZRG1GYkNTZW15WmdNUXdXNEdDVFR5UmtqVEV3akYxeWVFaXVzcGlxZHdCU1dCd2N1MkpMU083NmM0RVNDeTVMUF9qdVFNNE45SGFGNW1YbXFaNWc0VW41UGhuRldVZWRtZnR2blA1MThlblR1eWc?oc=5",
+   "title": "Judge sides with hunters in lawsuit against SpaceX and Louisiana",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGxZVy1qSi0wMm95bG1sVDh3clJQZ1dNZkRkNWM4bkZ4SmlvaUVvaVJvNk1rRTdobFBXTXlOZ0hieHdVNnItSC01bVZ5M2lTNWVqZW5Wd2F0dnU4ZktXWDg2eFl4amkzVlRjTnlLalJkcnlPd0I4VnF0dkV6QmhVdS1BWUFkc01pSl9MVWRCdldsQkZzdHA3WGY5Qzg4Zw?oc=5",
    "summary": "",
-   "published": "2026-12-09T04:32+00:00",
-   "source": "Table.Briefings (via Google News)",
+   "published": "2026-12-09T06:41+00:00",
+   "source": "WDBJ7 (via Google News)",
    "needs_original_url": true,
-   "id": "12410e5b60877377"
+   "id": "163f9c4f5b853c5b"
+  }
+ },
+ "c4a47512bda0fbf7": {
+  "first_kept": "2026-12-09T06:59:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T06:59:01+00:00",
+  "item": {
+   "title": "Judge sides with hunters in lawsuit against SpaceX and Louisiana",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWlF3VHh3eE5VZFBmUjBYRkEtQ2VKbkVhYVBoNVpxaXlNUkk1bG5oOHllbVFXdE40dmJVcnJlOGhQVjVfS0M3clB1NFVFQkVxRGIxOE5tVlVyR2psUG9JN0V0NDlOSWNfU24zbkpfYnM1MzhxbnQ2QVRoMUpBRVZnWVZJZVdfQWt0RThYdXd4RTVoekdLLU5LamlzNGk?oc=5",
+   "summary": "",
+   "published": "2026-12-09T06:41+00:00",
+   "source": "WFSB (via Google News)",
+   "needs_original_url": true,
+   "id": "c4a47512bda0fbf7"
   }
  }
 }
