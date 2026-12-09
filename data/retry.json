@@ -1,1 +1,29 @@
-{}
+{
+ "2b425d9ffea60fa6": {
+  "first_kept": "2026-12-09T02:59:03+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T02:59:03+00:00",
+  "item": {
+   "title": "ANT61 and Space Compass Plan Integrated Satellite Data Service Cutting Downloads to Minutes",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWHVuLU9NX21SbDJNMC1QR09LWjFGcEFpSG44aC1JZ2dmSEVFOEtBZVUxcXRzU2hFQ1BUUTRySnlwNTQ4bFVDSVJBTzF6X213VzFEbk1mRmhOaW5aUHdKNGtvMEpTTXpCTTJxM3BDVl9jN3ZzM0NhMUNFOUM3eWNrcHpUd1hOYWxENUhGbA?oc=5",
+   "summary": "",
+   "published": "2026-12-09T02:45+00:00",
+   "source": "Wisevoter (via Google News)",
+   "needs_original_url": true,
+   "id": "2b425d9ffea60fa6"
+  }
+ },
+ "ed7b38fd9feaf964": {
+  "first_kept": "2026-12-09T02:59:03+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T02:59:03+00:00",
+  "item": {
+   "title": "HASC Releases Final FY2027 NDAA",
+   "url": "https://spacepolicyonline.com/news/hasc-releases-final-fy2027-ndaa/",
+   "summary": "The House Armed Services Committee released the final version of the FY2027 National Defense Authorization Act (NDAA) today. The 4,110 page bill includes other legislation, but in terms of funding […]",
+   "published": "2026-12-09T02:42+00:00",
+   "source": "SpacePolicyOnline",
+   "id": "ed7b38fd9feaf964"
+  }
+ }
+}
