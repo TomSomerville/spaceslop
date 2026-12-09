@@ -6710,3 +6710,7 @@
 {"run": "2026-12-09 09:44", "id": "5c2fbb75dc9a5fd3", "title": "Ex-NASA Contractor Listed a $40,000 Lunar Rover Wheel for $2,000—Then Pleaded Guilty", "decision": "out-of-scope", "reason": "crime story, not industry", "post": ""}
 {"run": "2026-12-09 09:44", "id": "eee9ca4a47fb0a5f", "title": "Cómo podrían reaccionar los inversores ante el retraso en el lanzamiento del «Neutron» de Rocket Lab (RKLB)", "decision": "out-of-scope", "reason": "stock commentary on October Neutron delay", "post": ""}
 {"run": "2026-12-09 09:44", "id": "4ba4b875a8b0a879", "title": "Allegiant Targets More Credit Card Revenue, Says Expedia Deal Added $15 Million", "decision": "out-of-scope", "reason": "airline", "post": ""}
+{"run": "2026-12-09 10:05", "id": "87ad4685c2ced243", "title": "OHB's Record Order Book Meets a Cash-Flow Reality Check", "decision": "out-of-scope", "reason": "financial commentary", "post": ""}
+{"run": "2026-12-09 10:05", "id": "3531c8324b557349", "title": "KAI-Synergy IB investment MOU aerospace innovation firms", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-08-kai-synergy-ib-aerospace-startup-open-innovation.md"}
+{"run": "2026-12-09 10:05", "id": "c3d5ce7c980d139e", "title": "PierSight expands radar technology into defence", "decision": "retry", "reason": "original BusinessLine article not found", "post": ""}
+{"run": "2026-12-09 10:05", "id": "c5f372242fe30827", "title": "Kerala founder company powering PSLV", "decision": "out-of-scope", "reason": "human-interest profile", "post": ""}
