@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:28:38+00:00",
+ "updated": "2026-12-09T15:43:38+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Unknown Payload",
@@ -42,6 +42,13 @@
    "status": "Go for Launch",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
+   "name": "HASTE | Blizzard",
+   "net": "2026-12-14T17:30:00Z",
+   "status": "Go for Launch",
+   "provider": "Rocket Lab",
+   "location": "Wallops Flight Facility, Virginia, USA"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
@@ -98,13 +105,6 @@
    "status": "To Be Determined",
    "provider": "SpaceX",
    "location": "SpaceX Starbase, TX, USA"
-  },
-  {
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Avio S.p.A",
-   "location": "Guiana Space Centre, French Guiana"
   }
  ]
 }
