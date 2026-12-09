@@ -1,8 +1,8 @@
 {
  "e929a4cfbe46dedf": {
   "first_kept": "2026-12-09T00:44:27+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-09T02:00:03+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-09T02:14:25+00:00",
   "item": {
    "title": "AP위성, 천리안위성 5호 전력 공급·발사장 지원장비 개발 계약",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83d2JVX1VPQkhpNjNJSTBMdzdSQlRINndyc29rVUtHZjd1LUx5MnRLY2ZmdEt4RlVyZHVfQl9nakFLeVRBTDh0emFDYVBSRUplZDgxSXhReUhiR1ZF?oc=5",
@@ -11,20 +11,6 @@
    "source": "뉴스핌 (via Google News)",
    "needs_original_url": true,
    "id": "e929a4cfbe46dedf"
-  }
- },
- "3a050e9364bdd179": {
-  "first_kept": "2026-12-09T01:18:35+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-09T02:00:03+00:00",
-  "item": {
-   "title": "Zelensky and Stubb meet with ICEYE and Nokia executives",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOWRud0RzMnNsUkdGaFFWcElJc1RpaHM3V2pjaDREM2ZKVGRQYlFUZ3ZybWVFYzlWQzlKcXMwY3NjTkhtNGItSnBEdDV0UFdFMzl6YWNzZUpXVmd2TFByMFRUc0IyN1RZSmV6bG9LOVVZOUxtVENPVUVBNExtdDZJdTVyOA?oc=5",
-   "summary": "",
-   "published": "2026-12-08T21:10+00:00",
-   "source": "Mezha.net (via Google News)",
-   "needs_original_url": true,
-   "id": "3a050e9364bdd179"
   }
  }
 }
