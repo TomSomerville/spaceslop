@@ -1,8 +1,8 @@
 {
  "f8b1c86125609b40": {
   "first_kept": "2026-12-09T00:14:47+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-09T00:44:27+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-09T00:59:05+00:00",
   "item": {
    "title": "KENTECH, 월면 주행에 최적화한 '초소형 4륜 달 탐사 로버' 개발",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PT1BhZWJIMGo1UzF1aF9ydE9HMjhac0ExaGJvaU1Gc1ZyS1hyUU9YSzBZX2ljdmRRd1VmMXFSdE1IRlZGeVRVTDBucXNpZw?oc=5",
@@ -13,38 +13,10 @@
    "id": "f8b1c86125609b40"
   }
  },
- "9aeeb718d4d147e7": {
-  "first_kept": "2026-12-09T00:14:47+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-09T00:44:27+00:00",
-  "item": {
-   "title": "Arizona AG Kris Mayes presses SpaceX on Cochise County data center electricity, water and wildlife",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQXdXVHRsNWQwQzBFcVNHZmlGLWJ1Q2pXODQ5VkpjOFhaWXEweGNGWXViaDlleFZ2eEJleENXLUM1Mi1SemRnWEJlSUFyV0JlOHlXdF9GZE1ybERhOE9VclpSaFJENlRVREVOYWpFY2lhVFV4dUtFTWR3M0NmMnZkUml3eFNYWjBqTW1tQWQ5MXg5Ylh5LUFuX1BXdDBERGVxUFdTeEhGVTZXVTh1OFNUSXBMQTBLUVR1dEdlMGM5OEh2MEQ5Tk5NNF9tZjBOVVZ4?oc=5",
-   "summary": "",
-   "published": "2026-12-08T23:46+00:00",
-   "source": "KGUN 9 (via Google News)",
-   "needs_original_url": true,
-   "id": "9aeeb718d4d147e7"
-  }
- },
- "4b9772e1a21eaca9": {
-  "first_kept": "2026-12-09T00:30:34+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-09T00:44:27+00:00",
-  "item": {
-   "title": "켄텍, 2㎏ 초소형 달 탐사 로버 ‘다롱이’... 독자적 월면 탐사 기술 확보 나선다",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsa0tIdEpXSUN2RUVuWnc5aVFqcFhqajVQZm1iXzNwWF95ZU9MbTFlSnVOYnU4cVVoSUQ5OEZ0T1EtU0FSSVMybmhzaHVsREN1Mkt2MklodEQzSFFkWWRjVVFHS25TQkI1dEhvMmctNGrSAXRBVV95cUxPZ0RIRUx4Zl9WcDVzWlVuemZVdHBERGRrOWVIcFNKa2RnNWk3dzBQUzNtTUlja3I1RV9jd2dPU082T0dfb2lsX1QzZzhEXy01d3pULWNOVE9yTWxoeHFta25oNVUybmt5TndCMVgxaVloREM2eg?oc=5",
-   "summary": "",
-   "published": "2026-12-09T00:03+00:00",
-   "source": "뉴스워커 (via Google News)",
-   "needs_original_url": true,
-   "id": "4b9772e1a21eaca9"
-  }
- },
  "e929a4cfbe46dedf": {
   "first_kept": "2026-12-09T00:44:27+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-09T00:44:27+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-09T00:59:05+00:00",
   "item": {
    "title": "AP위성, 천리안위성 5호 전력 공급·발사장 지원장비 개발 계약",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83d2JVX1VPQkhpNjNJSTBMdzdSQlRINndyc29rVUtHZjd1LUx5MnRLY2ZmdEt4RlVyZHVfQl9nakFLeVRBTDh0emFDYVBSRUplZDgxSXhReUhiR1ZF?oc=5",
@@ -53,6 +25,20 @@
    "source": "뉴스핌 (via Google News)",
    "needs_original_url": true,
    "id": "e929a4cfbe46dedf"
+  }
+ },
+ "bdd5353b426d3a77": {
+  "first_kept": "2026-12-09T00:59:05+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-09T00:59:05+00:00",
+  "item": {
+   "title": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjlRUDNILUNHMjd3eWg5VFU2Q2kyNHE4TEpUS3ZqZmRUTldLbW04QnNZLWktam1WS2NkZHd0ODJQMU0tMHBmV0tQcXd3Znkxamp4WGVhVVdxZkFOV1RTdmZUdU85aVMwV3dablJodUVvbmZWNVNId2R1WDVndUJEMVdDVEtUT1hXWE9ybjM3YlV1UE1fTF9NWDdwRGd6dGJvMElWS0YxcVJxSGxlRGFhenhEQTBPVC1MSmlpa0hKSnhGb2pBTVRN?oc=5",
+   "summary": "",
+   "published": "2026-12-08T22:42+00:00",
+   "source": "TIKR.com (via Google News)",
+   "needs_original_url": true,
+   "id": "bdd5353b426d3a77"
   }
  }
 }
