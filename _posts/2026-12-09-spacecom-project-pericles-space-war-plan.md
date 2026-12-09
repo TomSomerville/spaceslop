@@ -4,6 +4,12 @@ date: 2026-12-09 18:20:00 +0000
 summary: "US Space Command chief Gen. Stephen Whiting says a year-long effort has produced Project Pericles, an operational plan for conflict in space that includes using on-orbit space control weapons."
 category: policy
 story_key: spacecom-project-pericles
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/a/aa/United_States_Space_Command_emblem.gif
+  alt: "Emblem of United States Space Command (archive graphic, not from the event)"
+  credit: "U.S. Army Institute of Heraldry / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:United_States_Space_Command_emblem.gif
 sources:
   - name: Breaking Defense
     title: "SPACECOM reveals 'Project Pericles,' its orbital warfighting plan"
