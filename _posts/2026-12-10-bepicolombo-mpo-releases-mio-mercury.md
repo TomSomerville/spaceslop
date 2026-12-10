@@ -8,6 +8,12 @@ sources:
   - name: ESA
     title: "Latest updates: BepiColombo's arrival at Mercury"
     url: https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BepiColombo_spacecraft_model.png/1280px-BepiColombo_spacecraft_model.png
+  alt: "Artist's rendering of the BepiColombo spacecraft in cruise configuration: the Mercury Planetary Orbiter, the Mercury Magnetospheric Orbiter and the sunshade"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png
 ---
 
 The joint European-Japanese BepiColombo mission split into its two spacecraft overnight, with ESA's Mercury Planetary Orbiter (MPO) releasing JAXA's Mio orbiter into its own path around Mercury. ESA's live updates say both craft were heard from within a few hours, though the agency had not yet declared the separation a success when this was written.
