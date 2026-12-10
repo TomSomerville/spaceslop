@@ -4,7 +4,7 @@
   "attempts": 5,
   "last_tried": "2026-12-10T15:10:32+00:00",
   "item": {
-   "title": "Norway takes over planning for Andøya spaceport expansion",
+   "title": "Norway takes over planning for And\u00f8ya spaceport expansion",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWZZRGxTUjlOc1NpVU5VZ1FoYnprck9MdlJoMURJY0pMZFBfWFhMVTNZbkktWUZqNnlucmpSV3dtMVlacmdiZ3N4TGI2eS1HbmpZaURrMlFYRUxzN3ZZZE9HMmpMR0hOYVlZQXhzZjJKcjlaVVBOdFcyVVlLdE9IY0tRcWlZSEljaGdYbDI2ejI?oc=5",
    "summary": "",
    "published": "2026-12-10T10:57+00:00",
@@ -13,18 +13,45 @@
    "id": "c7f480084a154d5a"
   }
  },
- "d008305c13a75a03": {
-  "first_kept": "2026-12-10T14:11:20+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-10T15:10:32+00:00",
+ "d9bba0438e309d40": {
+  "first_kept": "2026-12-10T15:19:43+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-10T15:19:43+00:00",
   "item": {
-   "title": "Italy is against 'selling off' its firms, Meloni says about Iceye-Avio deal",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU1F0aURkbzd2WXVob1BmZFN4RE0xeVljal9GSVY1Nk5TNXFXX19walI2XzR4TG4xelgtbU4zSzVKZHh1Y2RRR2dnSjB4RzFFOWZ3eURzN2Y1VUtlNjZjSVlwaTctVzlhRWNzMUY1Vl8zT3RFdGxza0xsaWI1SUx6SFQwRmJCaWVnelF5eENSQTVTQjZYYnczM1ZoYXZzNWpTVVBXYl9rYTRuQTd5d2RkekVkVlNCZ0piOW54b0RYMFV1M3loSXVaMlB6SdIB0AFBVV95cUxPaDcyYzFHa0NOOHQ2bHhmX0cxQ0J0ODc1NzBrN0Q0RVJobWFENUpOMDRKNW1PbmF2S0NJaW90VXBremI1NWt6R2hZcU9XN3hmMEhrLXQyNzJlNXBQWC16QnpYM2tmS2xRN0p6ZWtrVnpsamVOQXpFVkd4RTloZTRsUmYzQjA1TGxxVkZkY1FCVE9WZzAtX3RvQm8tSVZJYzhKRGlVWjc0eUtFb2JlZ0JsVk5oZTZrcHZmV3BHVjVwaFVqM3FjN0U1N25GanFvcDFV?oc=5",
+   "title": "Karman Space & Defense Signs $300 Million Missile Nozzle Deal With L3Harris",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXp2NGYxQTBJbkotNmxZWFd5N2RHTFRCU3lCZ21iMnhQcFVpTlpDejZmcDF0aUdWM0pFbG8tNTg2N05JVHppZWJOaEJjTDZHczViWVJrVVM1eFFDYnkwV2tlX21uSmFsZHB2Y0RZNmNyM05POUV1b2RHc3Vzc0hzcF9ULTNraGxPZlE?oc=5",
    "summary": "",
-   "published": "2026-12-10T12:17+00:00",
-   "source": "Devdiscourse (via Google News)",
+   "published": "2026-12-10T15:07+00:00",
+   "source": "Wisevoter (via Google News)",
    "needs_original_url": true,
-   "id": "d008305c13a75a03"
+   "id": "d9bba0438e309d40"
+  }
+ },
+ "c114494f380267fa": {
+  "first_kept": "2026-12-10T15:19:43+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-10T15:19:43+00:00",
+  "item": {
+   "title": "A new test for Space Force acquisition",
+   "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+   "summary": "In this episode, SpaceNews\u2019 Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done [\u2026] The post A new test for Space Force acquisition appeared first on SpaceNews.",
+   "published": "2026-12-10T15:03+00:00",
+   "source": "SpaceNews (via SNAPI)",
+   "id": "c114494f380267fa"
+  }
+ },
+ "9d2c9315e04878ad": {
+  "first_kept": "2026-12-10T15:19:43+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-10T15:19:43+00:00",
+  "item": {
+   "title": "New KSC director ready to play rocket \u2018traffic cop\u2019 with busy 2027 on tap",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2prZmVSQXhNR3N1MXNyWEstcFFuQy1La2xLTkl6TUtOWE4ySXhoN1VVakJoREQzN1o2THAxQ2lBU2g5eFJ4cVlqX21PNHJEOGxJWHNmaDZOeFpLM0ZaUEloMGJJcnZtd0huRFBKOGNSNXJ6UnBfMkN0SDVfTXFnZ08xQTlpZG5GTUFDT0N4a1VybkxtZ2dxblcyQkhtanU5Qk9qd05zVkJXY19DaDNuZDg0anZqUQ?oc=5",
+   "summary": "",
+   "published": "2026-12-10T14:35+00:00",
+   "source": "Orlando Sentinel (via Google News)",
+   "needs_original_url": true,
+   "id": "9d2c9315e04878ad"
   }
  }
 }
