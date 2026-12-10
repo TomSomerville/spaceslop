@@ -11,6 +11,12 @@ sources:
   - name: TeslaNorth
     title: "SpaceX Sets Friday Retry After NROL-53 Launch Is Scrubbed"
     url: https://teslanorth.com/2026/12/10/spacex-sets-friday-retry-after-nrol-53-launch-is-scrubbed/
+image:
+  path: https://images-assets.nasa.gov/image/AFRC2025-0170-05/AFRC2025-0170-05~large.jpg
+  alt: "Archive photo: a Falcon 9 first stage lands at Landing Zone 4 at Vandenberg after the Sentinel-6B launch in November 2025"
+  credit: "NASA/Carla Thomas"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/AFRC2025-0170-05
 ---
 
 SpaceX did not launch the classified NROL-53 mission for the National Reconnaissance Office on Thursday. The Falcon 9 countdown was aborted in its final minute at Vandenberg Space Force Base in California, and the company has moved the next attempt to Friday, Dec. 11.
