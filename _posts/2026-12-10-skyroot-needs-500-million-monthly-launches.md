@@ -11,6 +11,12 @@ sources:
   - name: SplitAngle
     title: "Skyroot Aerospace Seeks $500 Million for Monthly Rocket Launches"
     url: https://splitangle.com/story/skyroot-aerospace-seeks-500-million-for-monthly-rocket-launches
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Vikram_rocket_family-resized.png/1280px-Vikram_rocket_family-resized.png
+  alt: "Illustration of the Vikram rocket family developed by Skyroot Aerospace"
+  credit: "Footy2000 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Vikram_rocket_family-resized.png
 ---
 
 Skyroot Aerospace, the Hyderabad-based company that calls itself India's first private rocket maker, says it needs roughly $500 million to move from occasional flights to a monthly launch cadence. Bloomberg reported on 10 December that the company's founder made the case at a Bloomberg subscribers' event in Mumbai, setting a target of one launch a month by the end of 2027.
