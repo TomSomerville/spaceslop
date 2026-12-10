@@ -8048,3 +8048,13 @@
 {"run": "2026-12-10T00:15Z", "id": "39c3e94686b01668", "title": "crash", "decision": "out-of-scope", "reason": "auto", "post": ""}
 {"run": "2026-12-10T00:15Z", "id": "2f857647b764ef35", "title": "quantum", "decision": "out-of-scope", "reason": "auto", "post": ""}
 {"run": "2026-12-10T00:15Z", "id": "7c8266e9d7eb51cd", "title": "Mars Odyssey anniversary", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "d74d69a1d0814b70", "title": "Intuitive Machines director sells shares", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "d39db1b7cb9e0570", "title": "Cochise SpaceX data center public", "decision": "retry", "reason": "no readable primary source for hearing outcome", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "7d1f5146b3772034", "title": "Nvidia 10-Q", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "e6d4147ae88e6d39", "title": "Landry defends SpaceX project", "decision": "duplicate", "reason": "only older Aug/Sept coverage found; no new info", "post": "2026-12-07-spacex-pays-20-million-vermilion-parish-louisiana.md"}
+{"run": "2026-12-10T00:40Z", "id": "213eb9750d050e4c", "title": "Cochise key vote", "decision": "retry", "reason": "outcome not readable", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "7438a4048bb5d0fa", "title": "mouse astronauts", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "3cfaa1d3e17a163c", "title": "Cochise packed meeting", "decision": "retry", "reason": "outcome not readable", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "64826c214b0d32cd", "title": "Marshall long duration moon stays", "decision": "retry", "reason": "original not found", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "dba452b9878d029b", "title": "Trump revokes California coastal funds", "decision": "retry", "reason": "paywalled", "post": ""}
+{"run": "2026-12-10T00:40Z", "id": "01c9e701565a4ce9", "title": "Loft Orbital BULL HORN", "decision": "covered", "reason": "same event", "post": "2026-12-09-loft-orbital-bull-horn-deorbit-device.md"}
