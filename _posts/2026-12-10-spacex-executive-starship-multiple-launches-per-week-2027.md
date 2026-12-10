@@ -4,6 +4,12 @@ date: 2026-12-10 14:45:00 +0000
 summary: "A SpaceX executive says Starship will launch multiple times a week by the end of next year as full reuse begins and new pads open, matching the cadence goals set in October."
 category: vehicles
 story_key: starship-launch-cadence-2027
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Starship_full_stack_with_Jeep.jpg/1280px-Starship_full_stack_with_Jeep.jpg
+  alt: "An archive photo of a fully stacked Starship and Super Heavy at Starbase, Texas"
+  credit: "Hotel Pika / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starship_full_stack_with_Jeep.jpg
 sources:
   - name: SpaceNews
     title: "SpaceX predicts rapid increase in Starship launches"
