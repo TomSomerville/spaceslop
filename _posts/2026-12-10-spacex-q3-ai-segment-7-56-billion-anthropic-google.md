@@ -4,6 +4,12 @@ date: 2026-12-10 22:05:00 +0000
 summary: "SpaceX's Q3 filings show its AI segment at $7.56 billion, mostly leased compute for Anthropic and Google, ahead of connectivity at $5.25 billion."
 category: industry
 story_key: spacex-q3-ai-segment-revenue
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/SpaceX_Falcon_9_Starlink_%287068160%29.jpg/1280px-SpaceX_Falcon_9_Starlink_%287068160%29.jpg
+  alt: "Archive photo: a SpaceX Falcon 9 lifts off from Vandenberg in February 2022"
+  credit: "U.S. Space Force photo by Airman 1st Class Rocio Romo / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_Starlink_(7068160).jpg
 sources:
   - name: Coinpaper
     title: "SpaceX's AI Revenue Surges 830% as Anthropic Commits Up to $120 Billion"
