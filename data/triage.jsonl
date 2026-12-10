@@ -8927,3 +8927,10 @@
 {"run": "2026-12-10T13:30Z", "id": "a594f06c6e4b9287", "title": "NASA's Mars Odyssey spacecraft ends historic 25-year mission — due to unsolvable technical malfunction", "decision": "covered", "reason": "Mars Odyssey", "post": "2026-12-10-nasa-ends-mars-odyssey-relay-network-shrinks.md"}
 {"run": "2026-12-10T13:30Z", "id": "1f381c5684e4838b", "title": "Firefly Park office building adds $35M to Frisco development pipeline", "decision": "out-of-scope", "reason": "real estate", "post": ""}
 {"run": "2026-12-10T13:30Z", "id": "a2570e2ffae9f90e", "title": "Exobiosphere selected for NATO DIANA's 2027 Accelerator Programme", "decision": "write", "reason": "new", "post": "2026-12-10-exobiosphere-nato-diana-2027-accelerator.md"}
+{"run": "2026-12-10T13:11:55Z", "id": "c7f480084a154d5a", "title": "Norway takes over planning for Andøya spaceport expansion", "decision": "retry", "reason": "Google link unreadable; regjeringen 403; budget story from Sept", "post": ""}
+{"run": "2026-12-10T13:11:55Z", "id": "91e42f793675f98e", "title": "MTC taps Q-KON for OneWeb satellite backhaul", "decision": "retry", "reason": "no readable source for MTC deal", "post": ""}
+{"run": "2026-12-10T13:11:55Z", "id": "e068bc91ef952d74", "title": "Intuitive Machines stock fairly valued", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-10T13:11:55Z", "id": "7b9f87bdb5049325", "title": "쿠키뉴스", "decision": "out-of-scope", "reason": "no usable title", "post": ""}
+{"run": "2026-12-10T13:11:55Z", "id": "33e90bfb95449fd3", "title": "Form 4 Intuitive Machines", "decision": "out-of-scope", "reason": "insider filing", "post": ""}
+{"run": "2026-12-10T13:11:55Z", "id": "e4f6b754a4d93bc5", "title": "고흥 제2우주센터", "decision": "covered", "reason": "same event as Korea second space center posts", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-10T13:11:55Z", "id": "a2570e2ffae9f90e", "title": "Exobiosphere NATO DIANA", "decision": "write", "reason": "primary source read", "post": "2026-12-10-exobiosphere-nato-diana-2027-accelerator.md"}
