@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:14:18+00:00",
+ "updated": "2026-12-10T14:39:46+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Yaogan 56-22 to 27",
@@ -32,7 +32,7 @@
   {
    "name": "Falcon 9 Block 5 | NROL-53",
    "net": "2026-12-11T14:00:00Z",
-   "status": "To Be Confirmed",
+   "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },
