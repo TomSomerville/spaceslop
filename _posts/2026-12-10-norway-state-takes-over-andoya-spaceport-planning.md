@@ -15,5 +15,3 @@ Norway's central government is taking over the planning of the Andøya Spaceport
 The funding context comes from European Spaceflight's October coverage of the 2027 budget proposal. It allocates NOK 323.3 million (about €30 million) to a second launch pad, with NOK 223.5 million from the Ministry of Defence and NOK 99.5 million from repurposed trade ministry funds. The total project is NOK 646 million, with the remainder expected in the 2028 budget.
 
 Under the proposed model the state would build and own the infrastructure, while Andøya Space, a majority state-owned company, would operate it and manage launch provider agreements, leasing the facilities from the state. The Armed Forces would take over security of the surrounding area. Norway is targeting 2028 for the second pad, though Parliament must still approve the 2027 funding and the division of responsibilities is not final.
-
-Andøya hosts Isar Aerospace's Spectrum launches, so the pace of expansion matters for European launch competition.
