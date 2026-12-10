@@ -4,6 +4,12 @@ date: 2026-12-10 06:30:00 +0000
 summary: "In an FCC filing, SpaceX rejected AT&T's suggestion that Grain was a front for its $8 billion 800 MHz purchase and accused AT&T of fishing for SpaceX's network plans."
 category: policy
 story_key: spacex-grain-800mhz-att-fcc
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/SpaceX_Falcon_9_Starlink_%287068160%29.jpg/1280px-SpaceX_Falcon_9_Starlink_%287068160%29.jpg
+  alt: "Archive photo: a SpaceX Falcon 9 lifts off from Vandenberg in February 2022"
+  credit: "U.S. Space Force photo by Airman 1st Class Rocio Romo / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_9_Starlink_(7068160).jpg
 sources:
   - name: Stocktwits
     title: "SpaceX Denies Using Grain To Buy T-Mobile's Airwaves — Calls AT&T's Claim A 'Laughable Conspiracy Theory'"
