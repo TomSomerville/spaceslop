@@ -4,6 +4,12 @@ date: 2026-12-10 10:20:00 +0000
 summary: "The Italian Space Agency has signed Thales Alenia Space to build two satellites for a national Very High Resolution Earth observation mission."
 category: industry
 story_key: asi-vhr-optical-thales-alenia
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Thales_Alenia_Space_sede_Roma.jpg/1280px-Thales_Alenia_Space_sede_Roma.jpg
+  alt: "Thales Alenia Space's satellite integration centre in Rome (archive photo)"
+  credit: "Carlo Dani / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Thales_Alenia_Space_sede_Roma.jpg
 sources:
   - name: SpaceWatch.Global
     title: "Italy Awards Thales Alenia Space Contract to Develop Two Very-High-Resolution Satellites"
