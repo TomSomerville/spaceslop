@@ -8,6 +8,12 @@ sources:
   - name: Cyprus Mail
     title: "Cyprus maritime firm becomes Amazon Leo distributor"
     url: https://cyprus-mail.com/2026/12/10/cyprus-maritime-firm-becomes-amazon-leo-distributor
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/KA-03_cropped.png/1280px-KA-03_cropped.png
+  alt: "An Atlas V launches the Kuiper 3 mission, an archive photo of the Amazon constellation program"
+  credit: "U.S. Space Force photo by Gwendolyn Kurzen / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KA-03_cropped.png
 ---
 
 Cyprus-based Tototheo Global has become an authorised distributor of Amazon Leo, adding the low-Earth-orbit broadband service to what it sells to maritime customers worldwide, the Cyprus Mail reported on 10 December.

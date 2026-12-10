@@ -11,6 +11,12 @@ sources:
   - name: Vast
     title: "Haven-1"
     url: https://www.vastspace.com/haven-1
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Haven-1-station-render-noearth.jpg/1280px-Haven-1-station-render-noearth.jpg
+  alt: "Render of the Vast Haven-1 station with a Crew Dragon docked"
+  credit: "Edits4019 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Haven-1-station-render-noearth.jpg
 ---
 
 Vast has laid out how its Haven-1 commercial station will keep itself pointed: six control moment gyroscopes (CMGs), designed, built and tested by the company itself. Interesting Engineering covered the explanation on 10 December, and Vast's own Haven-1 page says the station will fly with six of the units.
