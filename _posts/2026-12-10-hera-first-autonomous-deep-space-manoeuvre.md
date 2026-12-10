@@ -8,6 +8,12 @@ sources:
   - name: ESA
     title: "Deep space first: Hera asteroid mission learns to fly itself"
     url: https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hera_spacecraft_design.jpg/1280px-Hera_spacecraft_design.jpg
+  alt: "Diagram of the Hera spacecraft design showing the locations of its payload elements"
+  credit: "Patrick Michel et al. / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Hera_spacecraft_design.jpg
 ---
 
 ESA's Hera spacecraft has changed course using its thrusters without anyone on the ground supervising the burn, ESA said on Dec. 9. The spacecraft worked out the manoeuvre from its own camera images and executed it itself, which ESA describes as the first time a European deep-space mission has done so.
