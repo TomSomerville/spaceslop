@@ -8,6 +8,12 @@ sources:
   - name: Xinhua
     title: "China launches new remote sensing satellite group"
     url: https://english.news.cn/20261210/1a335567d5dc4bbfae53907b25303a03/c.html
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/1/1d/Long_March_4C_launch_20240511.png
+  alt: "Archive photo: a Long March 4C lifts off with Shiyan 23 in May 2024, a close relative of the 4B"
+  credit: "中国新闻社 / Wikimedia Commons"
+  license: "CC BY 3.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Long_March_4C_launch_20240511.png
 ---
 
 China launched six more Yaogan-56 satellites on Thursday, Dec. 10, lifting off at 7:27 a.m. Beijing time (23:27 UTC on Dec. 9) from the Jiuquan Satellite Launch Center in the northwest of the country. A Long March 4B carried the batch, which Xinhua numbers as satellites 22 to 27 of the Yaogan-56 group. The launch center said the spacecraft entered their planned orbit.
