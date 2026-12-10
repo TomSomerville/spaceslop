@@ -9006,3 +9006,29 @@
 {"run": "2026-12-10T14:35Z", "id": "2934af2be8fcb2ec", "title": "Lockheed QuadStar missile flight test", "decision": "out-of-scope", "reason": "missile, not space", "post": ""}
 {"run": "2026-12-10T14:35Z", "id": "81e6943a4f3df841", "title": "Lockheed Hanwha ONEX shipyards", "decision": "out-of-scope", "reason": "naval", "post": ""}
 {"run": "2026-12-10T14:35Z", "id": "0560f798212b3cdd", "title": "OroraTech Colorado DFPC Xcel", "decision": "write", "reason": "new satellite customer deal", "post": "2026-12-10-ororatech-colorado-dfpc-xcel-wildfire-satellites.md"}
+{"run": "2026-12-10T14:45Z", "id": "1d7b61790bb11910", "title": "Musk Mars timeline Times of India", "decision": "out-of-scope", "reason": "commentary/recap", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "b9cabeeba5e9dcf6", "title": "BFM orbital data centers", "decision": "duplicate", "reason": "orbital compute/FCC covered by existing posts", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "d008305c13a75a03", "title": "Meloni Iceye-Avio", "decision": "retry", "reason": "could not read source", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "ebb1c2b1f756b4f9", "title": "Meloni Iceye-Avio dup", "decision": "retry", "reason": "could not read source", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "7ed003427c2b4560", "title": "Pentagon space weapon 2027", "decision": "covered", "reason": "same event", "post": "2026-12-10-meink-space-based-interceptor-on-orbit-test-2027.md"}
+{"run": "2026-12-10T14:45Z", "id": "5066ab97597e99e9", "title": "FCC Dec 17 vote", "decision": "covered", "reason": "same reciprocity story", "post": "2026-12-08-fcc-weighs-reciprocal-satellite-market-access-india.md"}
+{"run": "2026-12-10T14:45Z", "id": "f3795b37f6c7bb40", "title": "Lockheed missile defense", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "bbbc7d57a42fa2bb", "title": "European Space Bond", "decision": "out-of-scope", "reason": "financial product", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "3b7da9adc02e3c20", "title": "Mars Odyssey", "decision": "covered", "reason": "same event", "post": "2026-12-10-nasa-ends-mars-odyssey-relay-network-shrinks.md"}
+{"run": "2026-12-10T14:45Z", "id": "c7f480084a154d5a", "title": "Andoya expansion", "decision": "retry", "reason": "could not read source", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "15a74accb135c892", "title": "Space Rider", "decision": "covered", "reason": "same event", "post": "2026-12-09-esa-space-rider-drop-test-preliminary-report.md"}
+{"run": "2026-12-10T14:45Z", "id": "6fe751df655bb770", "title": "MTG-I2 timelapse", "decision": "out-of-scope", "reason": "video recap", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "93293702a4fe904a", "title": "Geminids", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "d9bd98ad87a609b3", "title": "Iceye 3 radar sats", "decision": "covered", "reason": "launched Dec 4", "post": "2026-12-04-falcon-9-launches-mda-chorus-radar-satellites.md"}
+{"run": "2026-12-10T14:45Z", "id": "bd807fb4038160b9", "title": "Hanwha Lockheed Greek submarine", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "6709367e9e6d9b9f", "title": "Equatys", "decision": "covered", "reason": "same", "post": "2026-12-09-space42-viasat-incorporate-equatys.md"}
+{"run": "2026-12-10T14:45Z", "id": "0c9b3dd128f92fd9", "title": "Univity factory", "decision": "covered", "reason": "same", "post": "2026-12-07-univity-60-million-toulouse-satellite-factory.md"}
+{"run": "2026-12-10T14:45Z", "id": "462cdd7a9c711765", "title": "US space weapons tests", "decision": "covered", "reason": "same event", "post": "2026-12-10-meink-space-based-interceptor-on-orbit-test-2027.md"}
+{"run": "2026-12-10T14:45Z", "id": "0e0de0ecdfd7662f", "title": "Lockheed stock", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "ada3b947a7e5bcd1", "title": "Lockheed stock", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "be7bf92b0879e978", "title": "GTSC NOAA task order", "decision": "out-of-scope", "reason": "IT services", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "5b4af69dc8a970fd", "title": "Falcon 9 land vs sea", "decision": "out-of-scope", "reason": "explainer", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "5a395f387c6281e8", "title": "Exosens shares", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "d597f826f4d13c55", "title": "Lockheed OpenAI", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "2934af2be8fcb2ec", "title": "QuadStar missile", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-10T14:45Z", "id": "0560f798212b3cdd", "title": "OroraTech Colorado", "decision": "write", "reason": "published", "post": "2026-12-10-ororatech-colorado-wildfire-satellite-contract.md"}

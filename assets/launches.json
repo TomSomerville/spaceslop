@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:39:15+00:00",
+ "updated": "2026-12-10T14:10:00+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Yaogan 56-22 to 27",
@@ -7,13 +7,6 @@
    "status": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
-  {
-   "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T14:00:00Z",
-   "status": "Go for Launch",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Long March 4B | Unknown Payload",
@@ -35,6 +28,13 @@
    "status": "Go for Launch",
    "provider": "Rocket Lab",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "net": "2026-12-11T14:00:00Z",
+   "status": "To Be Confirmed",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-321",
