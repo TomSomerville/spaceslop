@@ -8874,3 +8874,11 @@
 {"run": "2026-12-10T11:50Z", "id": "b8d01732178b6448", "title": "NASA unveils Moon base design for humans to live on", "decision": "out-of-scope", "reason": "finance/AI filler, stock commentary, or already covered (Cochise, Italy habitat, Canadarm3, Odyssey)", "post": ""}
 {"run": "2026-12-10T11:50Z", "id": "ee1a7ff80a08c804", "title": "Can NASA's GDC Contract Expand Rocket Lab's Spacecraft Business?", "decision": "out-of-scope", "reason": "finance/AI filler, stock commentary, or already covered (Cochise, Italy habitat, Canadarm3, Odyssey)", "post": ""}
 {"run": "2026-12-10T11:50Z", "id": "eafe625408451129", "title": "Galileo Emergency Warning Satellite Service moves closer to operational launch", "decision": "write", "reason": "EWSS testing complete", "post": "2026-12-10-galileo-ewss-testing-complete.md"}
+{"run": "2026-12-10T12:10Z", "id": "50a7b1ad593d16ed", "title": "RASIM simulator", "decision": "covered", "reason": "covered by existing RASIM posts", "post": "2026-12-10-rasim-rashid-simulator-mbrsc-dff.md"}
+{"run": "2026-12-10T12:10Z", "id": "4c81ebf9833f53b8", "title": "Claude AI dwarf planet", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-10T12:10Z", "id": "91e42f793675f98e", "title": "MTC taps Q-KON for OneWeb backhaul", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-10T12:10Z", "id": "b4eebc146506e4c9", "title": "Goheung second space center", "decision": "covered", "reason": "already covered", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-10T12:10Z", "id": "539134b4cb518486", "title": "Intuitive Machines stock chart", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-10T12:10Z", "id": "611d56d58ef42f84", "title": "Goheung second space center", "decision": "covered", "reason": "already covered", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-10T12:10Z", "id": "970f87e47b131337", "title": "China aerospace feature", "decision": "out-of-scope", "reason": "feature, no event", "post": ""}
+{"run": "2026-12-10T12:10Z", "id": "4bef944679ffd699", "title": "Helix power pack upgrade", "decision": "out-of-scope", "reason": "ESA item dated May 2026, stale", "post": ""}
