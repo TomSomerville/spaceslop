@@ -733,6 +733,8 @@
   "rdw.com/newsroom/type/press-release",
   "rdw.com/newsroom/type/events",
   "rdw.com/newsroom/type/in-the-news",
+  "rdw.com/newsroom/from-the-u-s-marshals-to-redwire-jeff-tyler-on-why-federal-civilian-agencies-are-making-uas-an-essential-security-asset",
+  "rdw.com/newsroom/2026/12/10",
   "rdw.com/newsroom/redwire-provides-emergency-power-for-class-i-railroads-with-american-made-propane-fuel-cells",
   "rdw.com/newsroom/2026/12/09",
   "rdw.com/newsroom/engage-with-redwire-at-the-space-force-associations-spacepower-conference-2",
@@ -752,9 +754,9 @@
   "rdw.com/newsroom/redwire-appoints-defense-tech-cto-to-accelerate-innovation-in-autonomous-systems",
   "rdw.com/newsroom/honoring-service-shaping-futures-redwire-recognizes-the-u-s-veterans-on-our-mission-driven-team",
   "rdw.com/newsroom/2026/11/11",
-  "rdw.com/newsroom/redwire-secures-follow-on-order-from-u-s-army-avcoe-to-support-advanced-soldier-training-on-mission-ready-stalker-uas",
   "rdw.com/product-archive/octopus-isr-and-optics-payloads",
   "rdw.com/capabilities/rf-systems-and-satellite-payloads",
+  "rdw.com/newsroom/redwire-secures-follow-on-order-from-u-s-army-avcoe-to-support-advanced-soldier-training-on-mission-ready-stalker-uas",
   "rdw.com/newsroom/redwire-selected-for-40-million-contract-to-demonstrate-power-generation-for-nasa-moon-base-program-leveraging-its-innovative-roll-out-solar-array-technology",
   "rdw.com/newsroom/2026/11/10",
   "rdw.com/newsroom/nasa-awards-moon-base-transportation-technology-science-projects",
@@ -1126,9 +1128,7 @@
   "rdw.com/newsroom/redwire-selected-by-european-space-agency-to-design-concept-for-revolutionary-mars-spacecraft",
   "rdw.com/newsroom/redwire-prepares-for-a-major-european-satellite-delivery-in-the-fourth-quarter-as-international-customer-demand-increases",
   "rdw.com/newsroom/redwire-wins-nasa-contract-to-advance-new-in-space-manufacturing-capability-for-journeys-to-moon-mars-and-beyond",
-  "rdw.com/newsroom/redwire-awarded-contract-to-provide-onboard-computer-for-esas-comet-interceptor-mission-to-study-pristine-comet",
-  "rdw.com/newsroom/redwire-awarded-contract-to-provide-critical-avionics-technology-for-multinational-earth-observation-satellite-constellation",
-  "rdw.com/newsroom/redwire-honored-as-11th-luxembourg-american-business-award-recipient-for-contributions-to-multinational-space-missions"
+  "rdw.com/newsroom/redwire-awarded-contract-to-provide-onboard-computer-for-esas-comet-interceptor-mission-to-study-pristine-comet"
  ],
  "Astranis": [
   "astranis.com/blog/stc-group-advances-saudi-arabia-connectivity-with-dedicated-satellite",
@@ -8565,6 +8565,8 @@
   "nesdis.noaa.gov/news/noaa-deorbit-the-suomi-npp-satellite-after-more-15-years-service"
  ],
  "US Space Force": [
+  "spaceforce.mil/news/article-display/article/4672919/guardian-development-day-advances-guardian-ethos-warfighter-development",
+  "spaceforce.mil/news/article-display/article/4672880/connected-by-purpose-brings-guardian-spouses-together-for-inaugural-conference",
   "spaceforce.mil/news/article-display/article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes",
   "spaceforce.mil/news/article-display/article/4672197/dr-hernandez-baquero-highlights-acquisition-speed-budget-urgency-at-spacepower",
   "spaceforce.mil/news/article-display/article/4671791/mission-delta-3-tops-record-field-of-40-teams-to-win-guardian-arena-iv",
@@ -8575,7 +8577,6 @@
   "spaceforce.mil/news/article-display/article/4669600/guardian-week-kicks-off-by-welcoming-top-40-elite-space-force-teams-to-guardian",
   "spaceforce.mil/news/article-display/article/4668520/afas-offers-free-ged-program-for-spouses-children",
   "spaceforce.mil/news/article-display/article/4663100/space-force-releases-framework-for-senior-master-sergeants-chief-master-sergean",
-  "spaceforce.mil/news/article-display/article/4672880/connected-by-purpose-brings-guardian-spouses-together-for-inaugural-conference",
   "spaceforce.mil/news/article-display/article/4668169/guardians-international-allies-launch-inaugural-partner-to-win-wargame-at-ucf",
   "spaceforce.mil/news/article-display/article/4662764/space-force-fully-qualified-enlisted-promotion-system-takes-effect-in-january",
   "spaceforce.mil/news/article-display/article/4662059/daf-launches-modern-mobile-work-initiative",
