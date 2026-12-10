@@ -8290,3 +8290,7 @@
 {"run": "2026-12-10T03:45Z", "id": "bb22693ca91aba9a", "title": "Korean Startups Achieve Results in Space Optical Communication", "decision": "retry", "reason": "original not found", "post": ""}
 {"run": "2026-12-10T03:45Z", "id": "1e35736178aabaa6", "title": "Google Year in Search", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-10T03:45Z", "id": "9e9e40bf3bef3b90", "title": "Space Force Forms Sustained Maneuver Team", "decision": "covered", "reason": "same event", "post": "2026-12-08-schiess-sustained-space-maneuver-force-design.md"}
+{"run": "2026-12-10 03:56 UTC", "id": "0d5359aca367f6af", "title": "ISRO gets Karnataka HC approval for expansion in Devanahalli", "decision": "retry", "reason": "could not resolve original article or any readable source", "post": ""}
+{"run": "2026-12-10 03:56 UTC", "id": "37adfba4ead2a893", "title": "NASA contract for future lunar base cargo transport to Moon", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-09-nasa-ai-solutions-moon-base-transportation-engineering.md"}
+{"run": "2026-12-10 03:56 UTC", "id": "bb22693ca91aba9a", "title": "Korean Startups Achieve Results in Space Optical Communication", "decision": "retry", "reason": "could not find original Chosun article", "post": ""}
+{"run": "2026-12-10 03:56 UTC", "id": "9e9e40bf3bef3b90", "title": "Space Force Forms Sustained Maneuver Team", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-08-schiess-sustained-space-maneuver-force-design.md"}
