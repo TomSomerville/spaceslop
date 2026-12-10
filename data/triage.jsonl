@@ -8758,3 +8758,9 @@
 {"run": "2026-12-10 11:20", "id": "36db0da087650e81", "title": "Ariane 6 first flight fairing separation", "decision": "out-of-scope", "reason": "not space industry / filler", "post": ""}
 {"run": "2026-12-10 11:20", "id": "783af6d098b755ae", "title": "珠海航展反無人機裝置備受關注", "decision": "out-of-scope", "reason": "not space industry / filler", "post": ""}
 {"run": "2026-12-10 11:20", "id": "a3589dcea3bb8f0e", "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal", "decision": "retry", "reason": "source unreadable (403/not found), retry", "post": ""}
+{"run": "2026-12-10 10:44", "id": "e8f174fbf41beb0f", "title": "陸商業航天獨角獸企業銀河航天完成IPO輔導", "decision": "write", "reason": "Galaxy Space IPO tutoring", "post": "2026-12-10-galaxy-space-completes-ipo-tutoring.md"}
+{"run": "2026-12-10 10:44", "id": "f5c772497f1e7520", "title": "陸商業航天獨角獸企業銀河航天完成IPO輔導", "decision": "duplicate", "reason": "same event", "post": "2026-12-10-galaxy-space-completes-ipo-tutoring.md"}
+{"run": "2026-12-10 10:44", "id": "5f519a75ce3ea58a", "title": "MBRSC and Dubai Future Foundation unveil Rasim to advance UAE lunar missions", "decision": "write", "reason": "RASIM simulator", "post": "2026-12-10-rasim-rashid-simulator-mbrsc-dff.md"}
+{"run": "2026-12-10 10:44", "id": "f738d11e124667e7", "title": "MBRSC and HCT to develop UAE’s Ghaith-SAT environmental monitoring satellite", "decision": "write", "reason": "Ghaith-SAT", "post": "2026-12-10-ghaith-sat-mbrsc-hct-cubesat.md"}
+{"run": "2026-12-10 10:44", "id": "776e1f2f5246e282", "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury", "decision": "covered", "reason": "BepiColombo arrival", "post": "2026-12-10-bepicolombo-mpo-releases-mio-mercury.md"}
+{"run": "2026-12-10 10:44", "id": "f160862d8e22355d", "title": "Deutscher Roboter-Schwarm soll Leben auf dem Mars suchen", "decision": "out-of-scope", "reason": "university robot swarm research for Mars", "post": ""}
