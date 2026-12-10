@@ -4,6 +4,12 @@ date: 2026-12-10 11:20:00 +0000
 summary: "MBRSC and Dubai Future Labs unveiled RASIM at GITEX Global 2026, a simulator that recreates lunar terrain to test rover software and rehearse operations before they happen on the Moon."
 category: moon
 story_key: mbrsc-rasim-lunar-simulator
+image:
+  path: https://images-assets.nasa.gov/image/GRC-2022-C-04319/GRC-2022-C-04319~large.jpg
+  alt: "Archive photo: NASA's VIPER rover in the Simulated Lunar Operations Lab at Glenn Research Center, not a UAE vehicle"
+  credit: "NASA/GRC/Bridget Caswell"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/GRC-2022-C-04319
 sources:
   - name: Gulf News
     title: "UAE recreates Moon's surface virtually to test rovers and rehearse lunar missions"
