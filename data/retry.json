@@ -1,239 +1,113 @@
 {
-  "e54ef5bcc1564a15": {
-    "first_kept": "2026-12-10T06:46:50+00:00",
-    "attempts": 3,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "Marshall Space Flight Center team preparing for long duration moon stays in missions beyond Artemis III",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFdycU1CZ2U5NFN2cFNHbjluQXdaTThKdTFvRTZoVzUzQURvYUFvLXhhWTZ0TXlJZmNVNmVMQ2U5czMwRTdCb0tScjFyTFI5Z2FTUFhrNGIxbWlkaTRJT1F5bGZGUUVEcmV4dllqNGZmc08yYnBxb3Fyck1hbmt3LXdwSXpBZkNWczRNUFBHbFVNR3dGVC1hX2RfUlZmT3dtT2dhUUd1WEJHVWQwZGs3N19mLUF1anBlSUxrRGRRUmFhRWRMV1FXLVMzdkZoQkMxeUcyQ1d3QnIwYm9wNVpVZtIB4AFBVV95cUxQWFdycU1CZ2U5NFN2cFNHbjluQXdaTThKdTFvRTZoVzUzQURvYUFvLXhhWTZ0TXlJZmNVNmVMQ2U5czMwRTdCb0tScjFyTFI5Z2FTUFhrNGIxbWlkaTRJT1F5bGZGUUVEcmV4dllqNGZmc08yYnBxb3Fyck1hbmt3LXdwSXpBZkNWczRNUFBHbFVNR3dGVC1hX2RfUlZmT3dtT2dhUUd1WEJHVWQwZGs3N19mLUF1anBlSUxrRGRRUmFhRWRMV1FXLVMzdkZoQkMxeUcyQ1d3QnIwYm9wNVpVZg?oc=5",
-      "summary": "",
-      "published": "2026-12-09T17:33+00:00",
-      "source": "WHNT.com (via Google News)",
-      "needs_original_url": true,
-      "id": "e54ef5bcc1564a15"
-    }
-  },
-  "e3b8534adad536cf": {
-    "first_kept": "2026-12-10T07:25:13+00:00",
-    "attempts": 2,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "China's satellite supermarket upgrades to 2.0, eyes national space industry collaboration platform",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03bmxaV2RsN2pTV2JVNWIzaXVJZTFiVHpHTEVWRmc3ME9HZGVRWXlFQ3k0SGk1azFVaVNIZWpMVjJqNXMxUDJ6a21fTzloZi1vaWk3NDZzdGxtZWk4Y1FQQjlWUDRmcFRNNFBLVzRXNTRXeFpqdWV6UmlvaHg?oc=5",
-      "summary": "",
-      "published": "2026-12-10T06:55+00:00",
-      "source": "Xinhua (via Google News)",
-      "needs_original_url": true,
-      "id": "e3b8534adad536cf"
-    }
-  },
-  "a2a8af2482647be3": {
-    "first_kept": "2026-12-10T07:25:13+00:00",
-    "attempts": 2,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "China\u2019s SpaceX rival GalaxySpace advances towards IPO lift-off",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEd6c3JHdEhxS3RBSm0xTWZwUzZ1VWRnY2JxRTc2ajZzbnhpRFZrdUJBUWw5S1VBWWhnSFJVSlUwMHJYcFF1M1Q2LWt2aWZYZ0hPMzAySWVycGs1OUpybmx1VG1KcHlmeV9hS2pqVHRhNzRLQXpxLUVDM1R3QmoyTG9WS2RUOEpza2FTczR0T3hFd05NMWJyRHdmMnI2VXFpd2g1TTdKWEctY3pUTW5xNlVNazRDVUhGUWhyMEdhOA?oc=5",
-      "summary": "",
-      "published": "2026-12-10T06:30+00:00",
-      "source": "South China Morning Post (via Google News)",
-      "needs_original_url": true,
-      "id": "a2a8af2482647be3"
-    }
-  },
-  "f5c772497f1e7520": {
-    "first_kept": "2026-12-10T07:40:42+00:00",
-    "attempts": 2,
-    "last_tried": "2026-12-10T08:08:56+00:00",
-    "item": {
-      "title": "\u9678\u5546\u696d\u822a\u5929\u7368\u89d2\u7378\u4f01\u696d\u9280\u6cb3\u822a\u5929\u5b8c\u6210IPO\u8f14\u5c0e",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVVnTTNGWEhQcXN6SE50VFdzSHBYY3hoSGxSTHNyQ1VIeGNXYWR3S3lRazY2T25WVTJiSU9NRno5VER4Y2VJQkJOUGdNX2Viek1DMGFXUjJPaHprMWZXcThzZ1ZWb3ppWWZqeEdyWF8xbk42d25PTXJlZE1scVowYnBzT25YU2M3Ri1YSWZaeU5Rdw?oc=5",
-      "summary": "",
-      "published": "2026-12-10T06:48+00:00",
-      "source": "\u53f0\u8996\u5168\u7403\u8cc7\u8a0a\u7db2 (via Google News)",
-      "needs_original_url": true,
-      "id": "f5c772497f1e7520"
-    }
-  },
-  "42dd95df84ddb35e": {
-    "first_kept": "2026-12-10T08:08:56+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:08:56+00:00",
-    "item": {
-      "title": "Sumitomo Rubber to test rubber compounds in space",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGtrYnNXR3BXaDAxUTVnVG9fUGp4UHhSN3hHWG53UmNSMkNQVFAxYzl2UmN1U1hmTXJOVXJ4SDVlNjY1OTB6QUJ0QlVrTjNjZklhV1BDbUVGNVR1WTNMWDJqTG8wTV9BOTc3U0NEeHNHdkVndlpLZEZOYlhjcVhMbjZ5SGRKQ295VEZJSVpkYXVDNy1KcTR3SGlJa3JROXo4eXE3dlpZcTI?oc=5",
-      "summary": "",
-      "published": "2026-12-10T07:35+00:00",
-      "source": "European Rubber Journal (via Google News)",
-      "needs_original_url": true,
-      "id": "42dd95df84ddb35e"
-    }
-  },
-  "502b2556fa0913c0": {
-    "first_kept": "2026-12-10T08:14:32+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "Italy Awards Thales Alenia Space Contract to Develop Two Very-High-Resolution Satellites",
-      "url": "https://spacewatch.global/2026/12/italy-awards-thales-alenia-space-contract-to-develop-two-very-high-resolution-satellites/",
-      "summary": "The Italian Space Agency has signed a contract with Thales Alenia Space for the development of two satellites under its Very High Resolution Earth observation mission. The program will give Italy a national capability to acquire sub-meter optical imagery of the Earth's surface, expanding its ability to monitor territorial changes, critical infrastructure and environmental conditions, and support disaster response operations.",
-      "published": "2026-12-10T07:00+00:00",
-      "source": "SpaceWatch.Global",
-      "id": "502b2556fa0913c0"
-    }
-  },
-  "f793a2e47950a2ec": {
-    "first_kept": "2026-12-10T08:08:56+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:08:56+00:00",
-    "item": {
-      "title": "ISRO Land Acquisition: Karnataka HC Says Space Research Is a Matter of National Pride, Restores 81 Acres",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNlRobjFPbzlTY0NibjVwTDdlQkRnWkVJZUczSl94a2J5UTRVWDlEYXNXeDhXU2VPQUhPOXJFd3Z5NmRKUlkxYlFwcTMtLUwxZ2JzczN5bUpyWEZxaWJwZXFVa18tOXNzVjlBNUJFNFNXWXFiTUhZV05rUTk4Z3U0NmJodk1iR0dTeFRZdEhuQUJZUWF1bDUzTUZSLVJoTWVtY0stREU2czZzUzBXbTJTRjJReDhwcnU2S3JHYjYzQnJYVm4tMm1GbA?oc=5",
-      "summary": "",
-      "published": "2026-12-10T07:00+00:00",
-      "source": "Court Book (via Google News)",
-      "needs_original_url": true,
-      "id": "f793a2e47950a2ec"
-    }
-  },
-  "e8f174fbf41beb0f": {
-    "first_kept": "2026-12-10T08:08:56+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:08:56+00:00",
-    "item": {
-      "title": "\u9678\u5546\u696d\u822a\u5929\u7368\u89d2\u7378\u4f01\u696d\u9280\u6cb3\u822a\u5929\u5b8c\u6210IPO\u8f14\u5c0e",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNU0wRzZqRGN1R1gybFBqWkxMRFIyaGFOSXdEeFpRWVB2VUdtZTQ2WmVuSDFjWF9IclNnTG9ya2Z1eTRnVW5IWW52N01rRXdfNUVvbTRFY1NnZ0phRzJfZkw2am5BdjlfQVAzVjZfU3BpeEVKSUtxUTZqSW5QYWhTSVZfMWgwYUFDQ1FtUmREQktvZUxQSDFiamFQcFY?oc=5",
-      "summary": "",
-      "published": "2026-12-10T06:49+00:00",
-      "source": "\u53f0\u8996\u5168\u7403\u8cc7\u8a0a\u7db2 (via Google News)",
-      "needs_original_url": true,
-      "id": "e8f174fbf41beb0f"
-    }
-  },
-  "f7186e6ea74828c3": {
-    "first_kept": "2026-12-10T08:08:56+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:08:56+00:00",
-    "item": {
-      "title": "China\u2019s SpaceX rival GalaxySpace advances towards IPO lift-off",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORS1PYzVLNHdqZml4ZGJRekhWSTVhY3o5N0V4dHFlYkZ2ZkhpbTR6TzlhdEtpMXN0VkhZRWVMZU85c0NlNTQ3VmYwLXNFcm9sZ0JBOUh5ci1GRV9mSkFadkdLRGFOY3VfZVBsZHhQakhOUDVEMUlTZXJrS0FKeVpLWE9VWV9JdDJyQ3o5WVZoNHgwMzRYWnJ4UTd3RnBMSTV2eG5OMzdWUmNPN2xOSEFZSHE1dmZ3dkR6TmtrSHNxUdIBvwFBVV95cUxORS1PYzVLNHdqZml4ZGJRekhWSTVhY3o5N0V4dHFlYkZ2ZkhpbTR6TzlhdEtpMXN0VkhZRWVMZU85c0NlNTQ3VmYwLXNFcm9sZ0JBOUh5ci1GRV9mSkFadkdLRGFOY3VfZVBsZHhQakhOUDVEMUlTZXJrS0FKeVpLWE9VWV9JdDJyQ3o5WVZoNHgwMzRYWnJ4UTd3RnBMSTV2eG5OMzdWUmNPN2xOSEFZSHE1dmZ3dkR6TmtrSHNxUQ?oc=5",
-      "summary": "",
-      "published": "2026-12-10T06:30+00:00",
-      "source": "South China Morning Post (via Google News)",
-      "needs_original_url": true,
-      "id": "f7186e6ea74828c3"
-    }
-  },
-  "0dbe86c6481d9d29": {
-    "first_kept": "2026-12-10T08:08:56+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:08:56+00:00",
-    "item": {
-      "title": "Frontgrade Gaisler's GR716A Microcontroller Achieves TRL 9 Through OrbFIX In-Orbit Validation",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxONnJ3c3J6SjNNb3ROcGNlVTNWNHIzenplUnZ0MTkwdHhHMEVmUDJaU1dGV2gySXFyRjlwamxjV296bzhIbWZCdUNVQ3JBLTRhM2g2WWY4amFSLUJGOExVZl9HQ1oxWjlZMnhveGNhUzBiX3VtTTlNS1JuRGVxUkFDckItVjBJNkJFaGlYMVJzN1B2d3VEbVZjUTB6ZjVVSC1Rb3l0TV9TT2xwUTlxcDEtVDQ4UFlBWVhRNm9NTTRDTnpjcGlMd1F1a2JEbFIwa3RvUEpQWlFHNkk1WUt4RDFtQ3ZEU3lyNHFmMmsxdUxpRFI3TTlUaGtGV19HdmQxUmdpeW01Q0FZNlY0bXJCUFIxRkRpaU15aGYtYXJ6ci1fYW0wUUU?oc=5",
-      "summary": "",
-      "published": "2026-12-10T06:00+00:00",
-      "source": "Floyd County Times (via Google News)",
-      "needs_original_url": true,
-      "id": "0dbe86c6481d9d29"
-    }
-  },
-  "34bcd2945843208f": {
-    "first_kept": "2026-12-10T08:08:56+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:08:56+00:00",
-    "item": {
-      "title": "Land For ISRO's Scientific Research Is An Investment In India's Future: Karnataka High Court Upholds Land ...",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX3RtcTFPc0t0OHU5aDRZeWlONFhZdnRfTlcxMzhvb1k3NEREaU5lTk82cHJkSlhmZWY4SGI0aGNtYUlzZGc1T1JmZVRyaW5sMmVLX1JxYXZKUGMzV0FnU01EQlQ0em9nS19UX1R5RmFiNlc5TnNSamE1S2s3V3pQWlB0RmtOMmRaU25JVnhCMHRvOWZUUlVmUWgyNVU0amszSmwtWEFlWTdhbGpEeEpSUFZtUGJkdTVZc1Bhb2xza1FyZjNQX0dOR1AtZ203Sk9uTVBqWUlJR3JuWFI2TEZzMWZDNlRxZ1k3Mkx3R3NqbUVEakpT0gH0AUFVX3lxTE5fdG1xMU9zS3Q4dTloNFl5aU40WFl2dF9OVzEzOG9vWTc0RERpTmVOTzZwcmRKWGZlZjhIYjRoY21hSXNkZzVPUmZlVHJpbmwyZUtfUnFhdkpQYzNXQWdTTURCVDR6b2dLX1RfVHlGYWI2VzlOc1JqYTVLazdXelBaUHRGa04yZFpTbklWeEIwdG85ZlRSVWZRaDI1VTRqazNKbC1YQWVZN2FsakR4SlJQVm1QYmR1NVlzUGFvbHNrUXJmM1BfR05HUC1nbTdKT25NUGpZSUlHcm5YUjZMRnMxZkM2VHFnWTcyTHdHc2ptRURqSlM?oc=5",
-      "summary": "",
-      "published": "2026-12-10T05:50+00:00",
-      "source": "Live Law (via Google News)",
-      "needs_original_url": true,
-      "id": "34bcd2945843208f"
-    }
-  },
-  "42aaecddb7273063": {
-    "first_kept": "2026-12-10T08:14:32+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "SpaceX says Arizona county approves supercomputer campus",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
-      "summary": "",
-      "published": "2026-12-10T07:46+00:00",
-      "source": "Reuters (via Google News)",
-      "needs_original_url": true,
-      "id": "42aaecddb7273063"
-    }
-  },
-  "4ce1780c76753026": {
-    "first_kept": "2026-12-10T08:14:32+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "Elon Musk\u2019s SpaceX Unveils $164 Billion Supercomputer Expansion Plan, Promises 7,000 Jobs and Up to 40% L",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWJEaUIxeHAxLW12TmpDTW1KRDJleWVWZjdKbjJ0S1BZY1JvSDgzQmRSZ0pnUXNadWQ5VjQxeDI1N2NLOHRkVTJkRFZvMHlqejVjYkdqR2xJWnNnZlNFSl8zallITHFTR3JRVE1McUhvZm43UmltZEp2SW1aUUoyTnZZT3NJOEVBZ2JVZVpjSnd6NEx3amxpeFNzQWRfNk5KRThQc0FvcjRuYXZQcnRiSVpWYjBqMVFzZGt6SkFn?oc=5",
-      "summary": "",
-      "published": "2026-12-10T07:41+00:00",
-      "source": "Benzinga (via Google News)",
-      "needs_original_url": true,
-      "id": "4ce1780c76753026"
-    }
-  },
-  "cd4c458bb7d5d0eb": {
-    "first_kept": "2026-12-10T08:14:32+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "SpaceX says Arizona county approves supercomputer campus",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGUzZWtLbWZoazhiRnRuZGRhWTJnNVJ6U2pubE4zQllWQ3pvRjlsV2pxaUg3UmpBd1RnVk5DU0VLX3I0RG4yOUszX1VKWW9lQXhDNTk5djZqSmMzaGU5R1lpYVZEU3lFU250UTdWQ1dkS3JkNmhwcUI2YTBmdWtwN0VZSDcwWjRhRlpHZHNhaVhQeHVRMks4SVNweXNqZVhoQXhVT3ZZUzlGOUpqcUI1MElpRXVVdGZSOGw2OW55WEw5V1h0?oc=5",
-      "summary": "",
-      "published": "2026-12-10T07:38+00:00",
-      "source": "TradingView (via Google News)",
-      "needs_original_url": true,
-      "id": "cd4c458bb7d5d0eb"
-    }
-  },
-  "06896c397606ef7f": {
-    "first_kept": "2026-12-10T08:14:32+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamJmTzRjcFNIOHI5TENJOHN5NV8zVDVJZWVoRWEzOHZFNG1zTHEzV0xwaWZCSGpoU0tmNU1NblpUWXk5alVTNjBSS1o2V29nNFJDbTNqaGZtbjJ5Qm52RTRodndrdF91UFhvbkpzalRGem9ReWpkcHdXemFONXE2bi1WZUl4MTkwdVpEMXhIUERfT3BXaXM0YXNSLUtRMlpuVkdEYldqN0V4VVlvNmplQXBiQQ?oc=5",
-      "summary": "",
-      "published": "2026-12-10T07:34+00:00",
-      "source": "Bloomberg (via Google News)",
-      "needs_original_url": true,
-      "id": "06896c397606ef7f"
-    }
-  },
-  "8f8cd56e8b98034e": {
-    "first_kept": "2026-12-10T08:14:32+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "Spacex Says Cochise County Approved Special Use Authorization For Planned Campus In Arizona",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZ3JreWtTN015eThpd2sydUJTOFVWQXF0d0tWOXFXRUVGS1Z4Mlpfbk5lemgxN3FoRHlyQWx3TWY0WVlzWGNrZGdWN0hybmJKaGZWSWNvaGdRUG8wR1N5bUUtcTNzQmg5RVpXQ2VlUW95NWZrdmIzTEl1T1ZjbHgtZDNIeVdiU2xLdDdKaV9pTHJTaTNHdVo5NTFDTWJ5UnRjMC1wcWNKaGhTUjRZVDY0TE5zWks0dW1WYmthdHl0a00tM2gzLXR0eUJ3Q1J6aHF4c0VOYnBzZ1dndXA5eXAwdmtLWmNVeWZ1MDU5X0tUbkJ4X1k?oc=5",
-      "summary": "",
-      "published": "2026-12-10T07:33+00:00",
-      "source": "TradingView (via Google News)",
-      "needs_original_url": true,
-      "id": "8f8cd56e8b98034e"
-    }
-  },
-  "690f40ea70c928a4": {
-    "first_kept": "2026-12-10T08:14:32+00:00",
-    "attempts": 1,
-    "last_tried": "2026-12-10T08:14:32+00:00",
-    "item": {
-      "title": "Cochise County zoning commission approves SpaceX data center by 7-2 vote",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQklNYmtPa2JXMF9XcnVLSlZkZGxGdjFRMm9hQ3d6VUhqM2dHTnhLVlVDMVFMRzRlMHAzSllSUFZhTGJtM1hlcDlZdzBEN3ZJSlFUTUFGTTNSS1E0OGdZNVZUUnp4M19aWHZ0dXB3UVU3SlcyZU9fRDJGaThPMDZTT3BMUWE3X29Ddk1BckZONTB1N2t2VHc5VWp4ZE5VTTZ2V3RjclFmNjh0RWVwZVp4SFF6SVNMS1VaTDgxVWNaR3dZOWhBZ3FRSGtmb2pMTGJnMmVLVVAtWmc0a2ta?oc=5",
-      "summary": "",
-      "published": "2026-12-10T06:53+00:00",
-      "source": "Tucson Sentinel (via Google News)",
-      "needs_original_url": true,
-      "id": "690f40ea70c928a4"
-    }
+ "e54ef5bcc1564a15": {
+  "first_kept": "2026-12-10T06:46:50+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-10T08:42:19+00:00",
+  "item": {
+   "title": "Marshall Space Flight Center team preparing for long duration moon stays in missions beyond Artemis III",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFdycU1CZ2U5NFN2cFNHbjluQXdaTThKdTFvRTZoVzUzQURvYUFvLXhhWTZ0TXlJZmNVNmVMQ2U5czMwRTdCb0tScjFyTFI5Z2FTUFhrNGIxbWlkaTRJT1F5bGZGUUVEcmV4dllqNGZmc08yYnBxb3Fyck1hbmt3LXdwSXpBZkNWczRNUFBHbFVNR3dGVC1hX2RfUlZmT3dtT2dhUUd1WEJHVWQwZGs3N19mLUF1anBlSUxrRGRRUmFhRWRMV1FXLVMzdkZoQkMxeUcyQ1d3QnIwYm9wNVpVZtIB4AFBVV95cUxQWFdycU1CZ2U5NFN2cFNHbjluQXdaTThKdTFvRTZoVzUzQURvYUFvLXhhWTZ0TXlJZmNVNmVMQ2U5czMwRTdCb0tScjFyTFI5Z2FTUFhrNGIxbWlkaTRJT1F5bGZGUUVEcmV4dllqNGZmc08yYnBxb3Fyck1hbmt3LXdwSXpBZkNWczRNUFBHbFVNR3dGVC1hX2RfUlZmT3dtT2dhUUd1WEJHVWQwZGs3N19mLUF1anBlSUxrRGRRUmFhRWRMV1FXLVMzdkZoQkMxeUcyQ1d3QnIwYm9wNVpVZg?oc=5",
+   "summary": "",
+   "published": "2026-12-09T17:33+00:00",
+   "source": "WHNT.com (via Google News)",
+   "needs_original_url": true,
+   "id": "e54ef5bcc1564a15"
   }
+ },
+ "a2a8af2482647be3": {
+  "first_kept": "2026-12-10T07:25:13+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-10T08:42:19+00:00",
+  "item": {
+   "title": "China’s SpaceX rival GalaxySpace advances towards IPO lift-off",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEd6c3JHdEhxS3RBSm0xTWZwUzZ1VWRnY2JxRTc2ajZzbnhpRFZrdUJBUWw5S1VBWWhnSFJVSlUwMHJYcFF1M1Q2LWt2aWZYZ0hPMzAySWVycGs1OUpybmx1VG1KcHlmeV9hS2pqVHRhNzRLQXpxLUVDM1R3QmoyTG9WS2RUOEpza2FTczR0T3hFd05NMWJyRHdmMnI2VXFpd2g1TTdKWEctY3pUTW5xNlVNazRDVUhGUWhyMEdhOA?oc=5",
+   "summary": "",
+   "published": "2026-12-10T06:30+00:00",
+   "source": "South China Morning Post (via Google News)",
+   "needs_original_url": true,
+   "id": "a2a8af2482647be3"
+  }
+ },
+ "f5c772497f1e7520": {
+  "first_kept": "2026-12-10T07:40:42+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-10T08:42:19+00:00",
+  "item": {
+   "title": "陸商業航天獨角獸企業銀河航天完成IPO輔導",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVVnTTNGWEhQcXN6SE50VFdzSHBYY3hoSGxSTHNyQ1VIeGNXYWR3S3lRazY2T25WVTJiSU9NRno5VER4Y2VJQkJOUGdNX2Viek1DMGFXUjJPaHprMWZXcThzZ1ZWb3ppWWZqeEdyWF8xbk42d25PTXJlZE1scVowYnBzT25YU2M3Ri1YSWZaeU5Rdw?oc=5",
+   "summary": "",
+   "published": "2026-12-10T06:48+00:00",
+   "source": "台視全球資訊網 (via Google News)",
+   "needs_original_url": true,
+   "id": "f5c772497f1e7520"
+  }
+ },
+ "502b2556fa0913c0": {
+  "first_kept": "2026-12-10T08:14:32+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-10T08:42:19+00:00",
+  "item": {
+   "title": "Italy Awards Thales Alenia Space Contract to Develop Two Very-High-Resolution Satellites",
+   "url": "https://spacewatch.global/2026/12/italy-awards-thales-alenia-space-contract-to-develop-two-very-high-resolution-satellites/",
+   "summary": "The Italian Space Agency has signed a contract with Thales Alenia Space for the development of two satellites under its Very High Resolution Earth observation mission. The program will give Italy a national capability to acquire sub-meter optical imagery of the Earth's surface, expanding its ability to monitor territorial changes, critical infrastructure and environmental conditions, and support disaster response operations.",
+   "published": "2026-12-10T07:00+00:00",
+   "source": "SpaceWatch.Global",
+   "id": "502b2556fa0913c0"
+  }
+ },
+ "e8f174fbf41beb0f": {
+  "first_kept": "2026-12-10T08:08:56+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-10T08:42:19+00:00",
+  "item": {
+   "title": "陸商業航天獨角獸企業銀河航天完成IPO輔導",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNU0wRzZqRGN1R1gybFBqWkxMRFIyaGFOSXdEeFpRWVB2VUdtZTQ2WmVuSDFjWF9IclNnTG9ya2Z1eTRnVW5IWW52N01rRXdfNUVvbTRFY1NnZ0phRzJfZkw2am5BdjlfQVAzVjZfU3BpeEVKSUtxUTZqSW5QYWhTSVZfMWgwYUFDQ1FtUmREQktvZUxQSDFiamFQcFY?oc=5",
+   "summary": "",
+   "published": "2026-12-10T06:49+00:00",
+   "source": "台視全球資訊網 (via Google News)",
+   "needs_original_url": true,
+   "id": "e8f174fbf41beb0f"
+  }
+ },
+ "f7186e6ea74828c3": {
+  "first_kept": "2026-12-10T08:08:56+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-10T08:42:19+00:00",
+  "item": {
+   "title": "China’s SpaceX rival GalaxySpace advances towards IPO lift-off",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORS1PYzVLNHdqZml4ZGJRekhWSTVhY3o5N0V4dHFlYkZ2ZkhpbTR6TzlhdEtpMXN0VkhZRWVMZU85c0NlNTQ3VmYwLXNFcm9sZ0JBOUh5ci1GRV9mSkFadkdLRGFOY3VfZVBsZHhQakhOUDVEMUlTZXJrS0FKeVpLWE9VWV9JdDJyQ3o5WVZoNHgwMzRYWnJ4UTd3RnBMSTV2eG5OMzdWUmNPN2xOSEFZSHE1dmZ3dkR6TmtrSHNxUdIBvwFBVV95cUxORS1PYzVLNHdqZml4ZGJRekhWSTVhY3o5N0V4dHFlYkZ2ZkhpbTR6TzlhdEtpMXN0VkhZRWVMZU85c0NlNTQ3VmYwLXNFcm9sZ0JBOUh5ci1GRV9mSkFadkdLRGFOY3VfZVBsZHhQakhOUDVEMUlTZXJrS0FKeVpLWE9VWV9JdDJyQ3o5WVZoNHgwMzRYWnJ4UTd3RnBMSTV2eG5OMzdWUmNPN2xOSEFZSHE1dmZ3dkR6TmtrSHNxUQ?oc=5",
+   "summary": "",
+   "published": "2026-12-10T06:30+00:00",
+   "source": "South China Morning Post (via Google News)",
+   "needs_original_url": true,
+   "id": "f7186e6ea74828c3"
+  }
+ },
+ "42aaecddb7273063": {
+  "first_kept": "2026-12-10T08:14:32+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-10T08:14:32+00:00",
+  "item": {
+   "title": "SpaceX says Arizona county approves supercomputer campus",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
+   "summary": "",
+   "published": "2026-12-10T07:46+00:00",
+   "source": "Reuters (via Google News)",
+   "needs_original_url": true,
+   "id": "42aaecddb7273063"
+  }
+ },
+ "758fb967f42b9299": {
+  "first_kept": "2026-12-10T08:42:19+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-10T08:42:19+00:00",
+  "item": {
+   "title": "Philippines advances satellite and spaceport projects, eyes rocket test launch in 2027",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUExQeTZyTUpRUjlvYVhNLVlfbW83ZTZxTF9GekNqVS00X1didUNic3JrMjVhRV9KeU1WcW80Yl9yRkVpaHpMUVJIbUFHT0Q3Ri1tNHk2YlVxRVAyUWtvNVBqYVp2U0NhSFhmQUJUdWpveVlFdWFfaTF5YVRyVmFpZTZvZEhyUEc5SmR5eXVjS01XbDFweGF2enlFMkNBcVRSbDdxcFcxd0g3RGR4UFFfbDFCZzc?oc=5",
+   "summary": "",
+   "published": "2026-12-10T08:01+00:00",
+   "source": "thechronicle.com.ph (via Google News)",
+   "needs_original_url": true,
+   "id": "758fb967f42b9299"
+  }
+ }
 }
