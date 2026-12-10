@@ -9918,3 +9918,5 @@
 {"run": "2026-12-10T22:00Z", "id": "c2e7c2b2e80af3da", "title": "\u9673\u8302\u6ce2\u8f49\u62b5\u6210\u90fd\u8a2a\u554f \u8207\u56db\u5ddd\u7701\u5b98\u54e1\u6703\u9762\u4e26\u5230\u8a2a\u65b0\u80fd\u6e90\u6750\u6599\u4f01\u696d", "decision": "out-of-scope", "reason": "out of scope or stale", "post": ""}
 {"run": "2026-12-10T22:00Z", "id": "ae1f44ff459bc286", "title": "R\u00e9my Martin cognacs partner with artist Gao Ludi to celebrate 2027", "decision": "out-of-scope", "reason": "out of scope or stale", "post": ""}
 {"run": "2026-12-10T22:00Z", "id": "ef4f141f46d8b74d", "title": "Air Force, Space Force teaming critical to fight at machine speed", "decision": "out-of-scope", "reason": "out of scope or stale", "post": ""}
+{"run":"2026-12-10T22:00Z","id":"95e236dd70d538db","title":"SpaceX AI revenue","decision":"write","reason":"new Q3 numbers","post":"2026-12-10-spacex-q3-ai-segment-7-56-billion-anthropic-google.md"}
+{"run":"2026-12-10T22:00Z","id":"13a794453e86104b","title":"Space Force virtual training","decision":"write","reason":"new","post":"2026-12-10-space-force-synthetic-training-999000-losses.md"}
