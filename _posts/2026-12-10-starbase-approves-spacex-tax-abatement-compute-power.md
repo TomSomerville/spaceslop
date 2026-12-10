@@ -8,6 +8,12 @@ sources:
   - name: KRGV
     title: "Starbase commissioners approve tax break agreement with SpaceX, signal plan to eliminate city property taxes"
     url: https://www.krgv.com/news/starbase-commissioners-approve-tax-break-agreement-with-spacex-signal-plan-to-eliminate-city-property-taxes/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg/1280px-SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg
+  alt: "Starship's Super Heavy booster B7 on the orbital launch pad at Starbase in February 2023 (archive photo)"
+  credit: "Mobilus In Mobili / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped).jpg
 ---
 
 The Starbase city commission on Wednesday approved a tax abatement agreement and an economic development agreement with SpaceX, according to KRGV. The deals cover a gas-fired power plant and a super-compute facility planned for about 444 acres between Boca Chica Boulevard and the Port of Brownsville.
