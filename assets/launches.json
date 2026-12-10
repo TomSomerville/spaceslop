@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T23:57:50+00:00",
+ "updated": "2026-12-10T00:15:39+00:00",
  "upcoming": [
   {
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-09T23:25:00Z",
-   "status": "Go for Launch",
+   "name": "Long March 4B | Yaogan 56-22 to 27",
+   "net": "2026-12-09T23:27:00Z",
+   "status": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
   },

@@ -8031,3 +8031,20 @@
 {"run": "2026-12-09T23:59Z", "id": "131247311ef5ab8d", "title": "Do Periods \u201cSync Up\u201d? Busting One Of Menstruation's Most Believed Myths", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-09T23:59Z", "id": "d5f3b5fd1192401e", "title": "Virgin Galactica Names New Spaceship", "decision": "covered", "reason": "already on site or stale", "post": ""}
 {"run": "2026-12-09T23:59Z", "id": "bc13b7228e729ab1", "title": "Rocket-Lab", "decision": "covered", "reason": "already on site or stale", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "8dde536425405731", "title": "Meink SBI test 2027", "decision": "write", "reason": "auto", "post": "meink-space-based-interceptor-on-orbit-test-2027"}
+{"run": "2026-12-10T00:15Z", "id": "ed9138291be78a64", "title": "Hera autonomous", "decision": "write", "reason": "auto", "post": "hera-first-autonomous-deep-space-manoeuvre"}
+{"run": "2026-12-10T00:15Z", "id": "8b8e2934e669f45d", "title": "Starship to Florida", "decision": "covered", "reason": "auto", "post": "2026-12-08-musk-first-florida-starship-launch-next-month.md"}
+{"run": "2026-12-10T00:15Z", "id": "2da846657629ff24", "title": "NASA Moon base design", "decision": "covered", "reason": "auto", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-10T00:15Z", "id": "6107a8c3feda9791", "title": "NASA lunar-base partnership", "decision": "covered", "reason": "auto", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-10T00:15Z", "id": "d39db1b7cb9e0570", "title": "Cochise", "decision": "retry", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "213eb9750d050e4c", "title": "Cochise", "decision": "retry", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "3cfaa1d3e17a163c", "title": "Cochise", "decision": "retry", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "dba452b9878d029b", "title": "Coastal funds", "decision": "retry", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "850f143809157c4a", "title": "stock commentary", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "1b0cd25fabf27182", "title": "Tamaulipas beach", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "50ff1ed2f82cafb0", "title": "mice astronauts", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "28045d70cf3e92fb", "title": "dreidel", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "1f944d0817284fbd", "title": "Pakistan rover", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "39c3e94686b01668", "title": "crash", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "2f857647b764ef35", "title": "quantum", "decision": "out-of-scope", "reason": "auto", "post": ""}
+{"run": "2026-12-10T00:15Z", "id": "7c8266e9d7eb51cd", "title": "Mars Odyssey anniversary", "decision": "out-of-scope", "reason": "auto", "post": ""}
