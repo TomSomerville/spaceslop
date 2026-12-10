@@ -4,6 +4,12 @@ date: 2026-12-10 20:45:00 +0000
 summary: "At the Spacepower Conference, Space Force officials said Cape Canaveral is out of room and a third launch site is needed, while the Texas Space Commission pitched itself as host."
 category: policy
 story_key: space-force-third-launch-site
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Space_Launch_Complex_40_at_Cape_Canaveral_%28aerial%29.jpg/1280px-Space_Launch_Complex_40_at_Cape_Canaveral_%28aerial%29.jpg
+  alt: "Aerial archive view of Falcon 9 on the pad at Space Launch Complex 40, Cape Canaveral"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Space_Launch_Complex_40_at_Cape_Canaveral_(aerial).jpg
 sources:
   - name: SatNews
     title: "Running Out of Land at the Cape, Space Force Weighs a Third Launch Site as Texas Offers to “Quarterback” One"
