@@ -8187,3 +8187,20 @@
 {"run": "2026-12-10 02:02Z", "id": "812d0ac1db04f2c7", "title": "SpaceX’s Custom Chips Are Already in Orbit, Synopsys Says", "decision": "retry", "reason": "in scope but no source readable this run (503/paywall/unverifiable)", "post": ""}
 {"run": "2026-12-10 02:02Z", "id": "5264a842ce641ecc", "title": "One of the World's Rarest Birds Just Appeared in Arunachal Pradesh - Fewer Than 10 Left in India", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-10 02:02Z", "id": "25c5c7e6264a57d7", "title": "FLEX instrument meets its satellite", "decision": "out-of-scope", "reason": "EO science instrument", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "c02d3299eaa88459", "title": "Live coverage NROL-53", "decision": "covered", "reason": "NROL-53 preview exists; launch not yet occurred", "post": "2026-12-09-nrol-53-falcon-9-vandenberg-thursday.md"}
+{"run": "2026-12-10T02:55Z", "id": "2e008d3a793c0e8d", "title": "JAXA satellites feature", "decision": "out-of-scope", "reason": "feature", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "8e3891c33d8be212", "title": "LG Energy Solution", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "ec6fd9f54b54bd55", "title": "Korea reusable rockets", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "3aa89ec6f7de8358", "title": "BepiColombo arrival", "decision": "covered", "reason": "bepicolombo post", "post": "2026-12-10-bepicolombo-mpo-releases-mio-mercury.md"}
+{"run": "2026-12-10T02:55Z", "id": "6de2b0f4708c2d39", "title": "China remote sensing satellite group", "decision": "write", "reason": "", "post": "2026-12-10-long-march-4b-yaogan-56-22-27-jiuquan.md"}
+{"run": "2026-12-10T02:55Z", "id": "2d5649bfc4aa7226", "title": "SpaceX-built military networks", "decision": "retry", "reason": "SpaceNews not located", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "16671e804a3ac1c8", "title": "UN Water Conference", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "1a397c197dcddca9", "title": "And\u00f8ya planning", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "9634e61e754f41cc", "title": "IM director share sale", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "bd05acd01bcb6b3e", "title": "Mars Odyssey", "decision": "out-of-scope", "reason": "planetary mission anniversary", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "aa5f55f57c21fe3a", "title": "El Mundo Spain factory", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "4b17ee461f158c16", "title": "Roo-ver checkpoint", "decision": "retry", "reason": "source 503", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "174c1b2fc5964e99", "title": "Galileo satellites", "decision": "out-of-scope", "reason": "ESA item appears to be older L14 service entry, not new", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "72cf3d7f5f0baac5", "title": "prehistoric land use", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "812d0ac1db04f2c7", "title": "SpaceX chips Synopsys", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:55Z", "id": "ba8930edb141468e", "title": "Market report", "decision": "out-of-scope", "reason": "press-release market report", "post": ""}

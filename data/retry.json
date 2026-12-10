@@ -1,8 +1,8 @@
 {
  "1a397c197dcddca9": {
   "first_kept": "2026-12-10T00:45:05+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-10T02:02:06+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-10T02:22:25+00:00",
   "item": {
    "title": "Norway Will Take over Planning for Andøya Spaceport",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEZ4Y2hQbmIxQThmNHFraFdUdjJva2ktVnBfOVphUWh2d0dZQU54QkgySklKb1plMmNHS0tRVGZTUXVtUU8wRmdXOWZkOFdwY0ZvMGo0QUtJWXBLVXEtOUR3NUoxNXAtMHN6dWJ0eWdScFF0VjFPbFlfM01BdnA3LW1IWEt0UQ?oc=5",
@@ -15,8 +15,8 @@
  },
  "aa5f55f57c21fe3a": {
   "first_kept": "2026-12-10T00:45:05+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-10T02:02:06+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-10T02:22:25+00:00",
   "item": {
    "title": "El mayor rival espacial de Elon Musk junto a Amazon acelera en España con una fábrica de piezas en Cataluña y planes para crecer en Madrid",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUNaQU5HdHlfOFlpN2ZuUS1zYWZNQi0yOWxDcDNJZGxsRFNNMEhaU2xfX0lNeGVNY3JhZHpIOXJ3MnFsSXB2WUdTWk1tYmV5T1kwSHFJSVJZNWlQU2xxeFZDcHZNQVdoc0FuTmFJNnE4SVFQeFNiOUU1ajRRdTMxRG1ieHdKQjRm0gGIAUFVX3lxTE4tQ1pBTkd0eV84WWk3Zm5RLXNhZk1CLTI5bENwM0lkbGxEU00wSFpTbF9fSU14ZU1jcmFkekg5cncycWxJcHZZR1NaTW1iZXlPWTBIcUlJUlk1aVBTbHF4VkNwdk1BV2hzQW5OYUk2cThJUVB4U2I5RTVqNFF1MzFEbWJ4d0pCNGY?oc=5",
@@ -29,8 +29,8 @@
  },
  "4b17ee461f158c16": {
   "first_kept": "2026-12-10T00:58:45+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-10T02:02:06+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-10T02:22:25+00:00",
   "item": {
    "title": "Roo-ver reaches critical engineering checkpoint ahead of historic Moon mission",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR2JndUtsQ0ZiSHNNNEJ1M2lrRWNLaGlkbnVSNlRLaEtuaTM0RkFNd3ZPWGNNNkg2QmhvRnhuakRCd3RIeXZCalZ0bU5XN1RkSUZuaEtFSUc1WVYwZW02RFlOT28xblQxUXNvNjlGM21JNjVrYTFCREhFVElnd1VmX3lUN1ExMGVBNjVTQkRsR1lrc1pNZmhOdHBMUzNVbjY3amhZMDE0N0lVNGRLNE9Nd3VwVTVUVXdnT3BCZUZJeExCWklu?oc=5",
@@ -43,8 +43,8 @@
  },
  "2d5649bfc4aa7226": {
   "first_kept": "2026-12-10T01:29:53+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-10T02:02:06+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-10T02:22:25+00:00",
   "item": {
    "title": "SpaceX-built military satellite networks taking shape",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdFZXTzFmSy01RlFKcXlCN3ItMHdKQkJIZkppVFBsUGlteWZDSDVkUzFlQzlydEpETjBsRVRjMVY5TGlDZlZiMi05SlI3ODhBSVl4N3BPOF9PclNYdnYtRUhKS2NhdVptcG5rckV3aG5wOWxQMWZ1eVdMUE1lNXBhamV3?oc=5",
@@ -57,8 +57,8 @@
  },
  "812d0ac1db04f2c7": {
   "first_kept": "2026-12-10T02:02:06+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-10T02:02:06+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-10T02:22:25+00:00",
   "item": {
    "title": "SpaceX’s Custom Chips Are Already in Orbit, Synopsys Says",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qVHZxcXY3d3NTaUEtTll2UFNCeTZWMm1Pazk1bkZjbi04RFMwa0NLbHlLS0lOTzI5TmFKWjdhc3lGY2QtWjJwRzhOZW8xMmQzbGV4djNIUWR5aDRtZHFUNWljM0lidUNmWGw4enQyTXlJNlBnMEMyVUVBaXg?oc=5",
@@ -67,6 +67,20 @@
    "source": "TeslaNorth.com (via Google News)",
    "needs_original_url": true,
    "id": "812d0ac1db04f2c7"
+  }
+ },
+ "ec6fd9f54b54bd55": {
+  "first_kept": "2026-12-10T02:22:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-10T02:22:25+00:00",
+  "item": {
+   "title": "韓国、ロケット打ち上げを年1回から20回以上へ…再使用で衛星搭載費を10分の1に（KOREA WAVE）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45MUNpMWVPVHNmVU5LTGN1ek1GaFZxRW16aHlPTEt0Z3BjeHVGVWNidzFhOVZNcDAycWdWQlVCS1BqZE5MczF2aVdCMXpqb2pnMnJzSndpQkNBY2w3ekxYUHN4N19rSVdiOUk2YVBkZkJfZXJXSDRvczd6TXBPVE0?oc=5",
+   "summary": "",
+   "published": "2026-12-10T01:51+00:00",
+   "source": "Yahoo!ニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "ec6fd9f54b54bd55"
   }
  }
 }
