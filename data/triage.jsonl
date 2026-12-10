@@ -8227,3 +8227,10 @@
 {"run": "2026-12-10T03:10Z", "id": "4b17ee461f158c16", "title": "Roo-ver reaches critical engineering checkpoint", "decision": "retry", "reason": "space.gov.au sources 503; unreadable", "post": ""}
 {"run": "2026-12-10T03:10Z", "id": "0d5359aca367f6af", "title": "ISRO gets Karnataka HC approval for expansion in Devanahalli", "decision": "retry", "reason": "original article not found by search", "post": ""}
 {"run": "2026-12-10T03:10Z", "id": "bb22693ca91aba9a", "title": "Korean Startups Achieve Results in Space Optical Communication", "decision": "retry", "reason": "original Chosun article not found", "post": ""}
+{"run": "2026-12-10T03:10Z", "id": "0d5359aca367f6af", "title": "ISRO gets Karnataka HC approval for expansion in Devanahalli", "decision": "retry", "reason": "source unreadable (Google redirect, search conflicting)", "post": ""}
+{"run": "2026-12-10T03:10Z", "id": "4b17ee461f158c16", "title": "Roo-ver reaches critical engineering checkpoint", "decision": "retry", "reason": "official pages returned 503", "post": ""}
+{"run": "2026-12-10T03:10Z", "id": "99d18810cf013c91", "title": "Red sprites and blue jets", "decision": "out-of-scope", "reason": "atmospheric science", "post": ""}
+{"run": "2026-12-10T03:10Z", "id": "bb22693ca91aba9a", "title": "Korean Startups Achieve Results in Space Optical Communication", "decision": "retry", "reason": "could not locate original article", "post": ""}
+{"run": "2026-12-10T03:10Z", "id": "9e9e40bf3bef3b90", "title": "Space Force Forms Sustained Maneuver Team", "decision": "retry", "reason": "original not found", "post": ""}
+{"run": "2026-12-10T03:10Z", "id": "5545581100d70e09", "title": "Leonardo DRS stock news", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-10T03:10Z", "id": "7d667f4855fb299e", "title": "Nespoli in-flight call to Reiter on ISS", "decision": "out-of-scope", "reason": "historical trivia/entertainment", "post": ""}
