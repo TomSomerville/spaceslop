@@ -1,8 +1,8 @@
 {
  "0d5359aca367f6af": {
   "first_kept": "2026-12-10T02:35:45+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-10T04:11:11+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-10T04:28:21+00:00",
   "item": {
    "title": "ISRO gets Karnataka HC approval for expansion in Devanahalli",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFY2aTRRR042WVQtY0g0akt5OWxkLUdoMmJlSkMwN2p6MXRELUFCT1ozd20zRjB4YnlobWxkZzBhdkZtVURSTGMtUGVrZmlSeFlKUVQtMjJCTDhrZHRYdHJ0U3dfN0oyc3dXTWVPalpBYlNUeDN0NXZtSlpDdEtoR0o1LVNtZ3JrUlFEWDdIQTdYaTdodDBWZlF1bGNTZnRPdzE0R3ZZVDdWUzVuV3UxX1dfekQwOUNycFJndVJTZ9IBzAFBVV95cUxNZm1sVkNlVU9TRDBsd1Aza183WmF6ektIZEQteGU2U2hCbzVJYzNSTmU0NVA4eE1PVTF6UlUxTC1yLU91c3hTbl9xcS1FR1hLTHFIclM5d3M3WnRsemVzUXpFOHZsMHlmemFNWnM1ZjZ0bzM5WFhFaDhySGZ4eXV3ckUxTm4yQUhXdXViT0FBUFNKeXhQbmhtR1Z2ZGRMZFhaTFZVQmRJeFJEd0ttNHlEbE43NDZLOUthR3QzdGJjaVg5T1llSUZQRFBpZDQ?oc=5",
@@ -15,14 +15,14 @@
  },
  "bb22693ca91aba9a": {
   "first_kept": "2026-12-10T02:35:45+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-10T04:11:11+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-10T04:28:21+00:00",
   "item": {
    "title": "Korean Startups Achieve Results in Space Optical Communication",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGxvUms4RHYxekdKOWdsRVNab0xQeDRObURJbVBadmFRVnFnM1d3QVRaekdFZmxJcS1ic0lGdnRmOXFWdFhSNVhvcHB4aFRSQWpCcUtidGlKakhFM3FqVU9lNUZjNjVKZkRjUW5tYXFzdEhzcU5OOXQ5NFk1SDVzdGYyMUNkUlZP?oc=5",
    "summary": "",
    "published": "2026-12-09T15:39+00:00",
-   "source": "\uc870\uc120\uc77c\ubcf4 (via Google News)",
+   "source": "조선일보 (via Google News)",
    "needs_original_url": true,
    "id": "bb22693ca91aba9a"
   }
@@ -39,6 +39,20 @@
    "source": "FOX 9 Minneapolis-St. Paul (via Google News)",
    "needs_original_url": true,
    "id": "74800053fb93076d"
+  }
+ },
+ "e302c819a8996b91": {
+  "first_kept": "2026-12-10T04:28:21+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-10T04:28:21+00:00",
+  "item": {
+   "title": "Protesters gather outside Lafayette event over SpaceX spaceport project",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlpIczZ4UDM1QUFxWFZEejFzWFhGTlNQcl9zc3FOXzdpR1NWdk5WdFdWMV81WEtiOXlFMm4zZ21SV2pUaGxIcEJXMUplVGVZeWhvS0NHZGpFMEFZN0U4RXZvVmpFTUxjMWZsbWItYkw5US10Mk9tYXlYMWg0LWE1dEVNUVF2N0V1UnFoc1RWTXZlMmQwWk1OOE1jMW1MNjlPdVk2Z1pqLXBvYXR1RG81a3NwVGplUzdr?oc=5",
+   "summary": "",
+   "published": "2026-12-10T03:51+00:00",
+   "source": "KATC (via Google News)",
+   "needs_original_url": true,
+   "id": "e302c819a8996b91"
   }
  }
 }
