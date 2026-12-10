@@ -11,6 +11,12 @@ sources:
   - name: SatNews
     title: "SpaceX-Built SB-AMTI Constellation Begins Data Collection as Space Data Network Nears Activation"
     url: http://satnews.com/2026/12/10/spacex-built-sb-amti-constellation-begins-data-collection-as-space-data-network-nears-activation/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_%28181007-F-UP786-001%29.jpg/1280px-Vandenberg_launches_SpaceX_Falcon_9_%28181007-F-UP786-001%29.jpg
+  alt: "Archive photo of a SpaceX Falcon 9 launching from Vandenberg Air Force Base"
+  credit: "U.S. Air Force photo by Tech. Sgt. Jim Araos / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg
 ---
 
 The US Space Force is starting to use two constellations built by SpaceX, SpaceNews reported on 9 December from Orlando. SatNews's follow-up says the Space-Based Airborne Moving Target Indicator system, SB-AMTI, has reached initial operational data collection, and the Space Data Network (SDN) backbone is due to enter operational use within days.
