@@ -8204,3 +8204,23 @@
 {"run": "2026-12-10T02:55Z", "id": "72cf3d7f5f0baac5", "title": "prehistoric land use", "decision": "out-of-scope", "reason": "", "post": ""}
 {"run": "2026-12-10T02:55Z", "id": "812d0ac1db04f2c7", "title": "SpaceX chips Synopsys", "decision": "retry", "reason": "no readable source", "post": ""}
 {"run": "2026-12-10T02:55Z", "id": "ba8930edb141468e", "title": "Market report", "decision": "out-of-scope", "reason": "press-release market report", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "056dd06cf775b92b", "title": "Bisbee hearing", "decision": "covered", "reason": "Cochise data center covered; outcome unfound", "post": "2026-12-05-spacex-cochise-rezone-600-more-acres.md"}
+{"run": "2026-12-10T02:40Z", "id": "5121197501a1e19e", "title": "NRO launch live", "decision": "covered", "reason": "NROL-53 preview exists, launch not yet", "post": "2026-12-09-nrol-53-falcon-9-vandenberg-thursday.md"}
+{"run": "2026-12-10T02:40Z", "id": "0d5359aca367f6af", "title": "ISRO Devanahalli", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "45e0a5765717962b", "title": "Dec 16 SpaceX stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "84c62d477689c1f4", "title": "Tesla SpaceX merger CBC", "decision": "covered", "reason": "", "post": "2026-12-09-tesla-spacex-merger-talks-called-off.md"}
+{"run": "2026-12-10T02:40Z", "id": "7539e81a2f194d4a", "title": "Goheung second space center", "decision": "covered", "reason": "", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-10T02:40Z", "id": "ec6fd9f54b54bd55", "title": "Korea launch cadence", "decision": "duplicate", "reason": "same Korea policy story; no readable source", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "bb7fccf0e617be83", "title": "LAT coastal commission", "decision": "covered", "reason": "", "post": "2026-12-09-noaa-coastal-commission-spacex-review-rebuttal.md"}
+{"run": "2026-12-10T02:40Z", "id": "272c7a056c1c6b36", "title": "SpaceX turbines", "decision": "out-of-scope", "reason": "investing commentary", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "2d5649bfc4aa7226", "title": "SpaceX military networks", "decision": "covered", "reason": "", "post": "2026-11-23-space-force-sdn-backbone-three-launches.md"}
+{"run": "2026-12-10T02:40Z", "id": "668f5f7f1c783ff9", "title": "Interceptor test", "decision": "covered", "reason": "", "post": "2026-12-10-meink-space-based-interceptor-on-orbit-test-2027.md"}
+{"run": "2026-12-10T02:40Z", "id": "1a397c197dcddca9", "title": "Andoya planning", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "77655c5e1dd3e0ee", "title": "KASA 2034", "decision": "covered", "reason": "", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-10T02:40Z", "id": "aa5f55f57c21fe3a", "title": "El Mundo rival factory Catalonia", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "4b17ee461f158c16", "title": "Roo-ver", "decision": "retry", "reason": "source 503", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "c45027e74c67c407", "title": "Tower companies", "decision": "out-of-scope", "reason": "routine Starlink/telecom", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "812d0ac1db04f2c7", "title": "SpaceX chips", "decision": "covered", "reason": "", "post": "2026-11-20-spacex-lenders-chips-orbit-safeguards.md"}
+{"run": "2026-12-10T02:40Z", "id": "bb22693ca91aba9a", "title": "Korean optical comms startups", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-10T02:40Z", "id": "81f46c1e15e84124", "title": "Goheung KASA", "decision": "covered", "reason": "", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
+{"run": "2026-12-10T02:40Z", "id": "5ab87c16460a57af", "title": "CASC Yaogan 56", "decision": "covered", "reason": "", "post": "2026-12-10-long-march-4b-yaogan-56-22-27-jiuquan.md"}
