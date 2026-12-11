@@ -11,6 +11,12 @@ sources:
   - name: CNBC
     title: "SpaceX wins FCC approval to deploy 1 million orbital data center satellites"
     url: https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/6/63/Blue_Origin_New_Glenn_flight_2.jpg
+  alt: "A New Glenn rocket launches from Space Launch Complex 36 at Cape Canaveral in an archive photo"
+  credit: "U.S. Space Force photo by Senior Airman Samuel Becker / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Blue_Origin_New_Glenn_flight_2.jpg
 ---
 
 SpaceX will not be the only company licensed to put data centers in orbit, if FCC Chair Brendan Carr is to be believed. Speaking at an American Enterprise Institute event on Wednesday, Carr said the commission is weighing several other orbital data center proposals and plans to act on them soon.
