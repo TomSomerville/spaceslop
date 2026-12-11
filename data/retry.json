@@ -1,8 +1,8 @@
 {
  "be804b2b8d39abcd": {
   "first_kept": "2026-12-11T12:17:03+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-11T12:45:51+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-11T12:59:16+00:00",
   "item": {
    "title": "Astroscale's interim loss widens to ¥6.1bn as currency and bond costs offset 41% revenue growth",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDBELVVsakFZNkZDekZQZ2tJRFRQaUVUM2g2QUQwMzBPb3NQajAyaTlnZ3FtWkZuYmpBYUZobUxsNU44M1V0d2VkNTV6SEV6RTFhTjFrS3RrRWJtbVFqYmhnc1VzaHlKU21MMmplck12azJxRmE5YloxRUhLeDQ4MHZqdU9IcjBfa1pWdkliNGcwVzlkRV9JY0pPR24?oc=5",
@@ -11,20 +11,6 @@
    "source": "Tokyo Brief (via Google News)",
    "needs_original_url": true,
    "id": "be804b2b8d39abcd"
-  }
- },
- "75237ded00a3b55e": {
-  "first_kept": "2026-12-11T12:45:51+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-11T12:45:51+00:00",
-  "item": {
-   "title": "PierSight Pursues Satellite-Data Market, Expands into Defence",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWllT084T2YyQ1RVVVl1Wm0yS0RmUzI5ZUFnSElubFNxd1BraXBDMmhLME5oa3o5TjBPQUpjdENQY2dpaFRiSDRoeUF3UEtkLUprYXNnUHd1T2p6aFRYbGRTeWkxMEpoREhaRDRpb3JNWXFPUHFMaUQ0YjNNRWd2STdueUwxVzFzNzdsZmtjTDh3b2M?oc=5",
-   "summary": "",
-   "published": "2026-12-11T12:30+00:00",
-   "source": "Raksha Anirveda (via Google News)",
-   "needs_original_url": true,
-   "id": "75237ded00a3b55e"
   }
  }
 }
