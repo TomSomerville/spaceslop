@@ -4,6 +4,12 @@ date: 2026-12-11 04:45:00 +0000
 summary: "Astroscale said ADRAS-J reentered on 8 December after closing to 15 metres of a derelict rocket stage; the capture follow-up, ADRAS-J2, is slated for fiscal 2027 on Isar's Spectrum."
 category: industry
 story_key: astroscale-adras-j-reentry
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/ADRAS-J_Phase_I.png/1280px-ADRAS-J_Phase_I.png
+  alt: "Astroscale illustration of ADRAS-J, Phase I of the CRD2 debris demonstration"
+  credit: "Astroscale / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:ADRAS-J_Phase_I.png
 sources:
   - name: Astroscale
     title: "Astroscale's ADRAS-J Reenters Earth's Atmosphere, Completing Historic Debris Inspection Mission"
