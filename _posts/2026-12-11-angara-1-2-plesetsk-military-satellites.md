@@ -21,8 +21,6 @@ The ministry said the launch went normally and that the rocket and its payload r
 
 The Moscow Times noted that the launch followed reports that Western intelligence agencies believe Russia is preparing to put a nuclear-armed satellite into orbit before the end of the year. The Kremlin dismissed those reports as a "propaganda campaign" and said its space programme is peaceful and lawful. U.S. officials have alleged that Russia has spent years developing a nuclear weapon meant to destroy satellite networks such as Starlink, which Ukrainian forces use for battlefield communications, according to the same outlet. Nothing in the ministry's statement links this launch to those claims, and the Moscow Times did not independently verify the intelligence reports. The payload remains unidentified.
 
-## The rocket
+## What's known
 
-Angara 1.2 is the smaller of the Angara family's light-class variants and flies almost exclusively from Plesetsk on military missions. Russia has kept its launch cadence from the northern cosmodrome steady in recent weeks; earlier this month a Soyuz from Plesetsk orbited another batch of Rassvet communications satellites.
-
-Independent trackers will typically identify the objects and their orbits in the days after a launch like this. Until then, what was launched, and why, is known only to the ministry.
+The ministry named the vehicle and the site and nothing else. Earlier this month a Soyuz launched from Plesetsk with another batch of Rassvet communications satellites, as we reported. Until independent trackers identify the objects and their orbits, what was launched, and why, is known only to the ministry.
