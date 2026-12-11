@@ -4,6 +4,12 @@ date: 2026-12-11 04:25:00 +0000
 summary: "In a December filing, Rocket Lab asked the FCC to approve its Iridium acquisition, pledging to share technical data with rival operators; close is targeted for mid-2027."
 category: industry
 story_key: rocket-lab-iridium-fcc
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20240521-PH-RKL01_0001/KSC-20240521-PH-RKL01_0001~large.jpg
+  alt: "Archive image: NASA PREFIRE CubeSats encapsulated in an Electron payload fairing in New Zealand, May 2024"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20240521-PH-RKL01_0001
 sources:
   - name: Stocktwits
     title: "Rocket Lab lands Lockheed Martin missile defense mission"
