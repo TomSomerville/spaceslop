@@ -8,6 +8,12 @@ sources:
   - name: SpaceNews
     title: "Space Force targets budget and procurement rules in next phase of reforms"
     url: https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Headquarters_Space_Force_Patch_%2820028%29.jpg/1280px-Headquarters_Space_Force_Patch_%2820028%29.jpg
+  alt: "Headquarters Space Force patch (archive image)"
+  credit: "U.S. Space Force USSFCFC by Amber Whittington / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Headquarters_Space_Force_Patch_(20028).jpg
 ---
 
 The Space Force is moving its acquisition overhaul from reorganization to rules, with budget structure and requirements-setting next in line, SpaceNews reported on 10 December. Chief of Space Operations Gen. Douglas Schiess and acquisition chief Erich Hernandez-Baquero laid out the plans on 9 December at the Space Force Association's Spacepower Conference in Orlando.
