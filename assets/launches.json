@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T03:28:49+00:00",
+ "updated": "2026-12-11T03:42:46+00:00",
  "upcoming": [
   {
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-11T03:10:00Z",
-   "status": "Go for Launch",
+   "name": "Long March 4B | Gaofen 7-02",
+   "net": "2026-12-11T03:11:00Z",
+   "status": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Taiyuan Satellite Launch Center, People's Republic of China"
   },
