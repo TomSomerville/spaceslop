@@ -8,6 +8,12 @@ sources:
   - name: PR TIMES (Star Signal Solutions press release)
     title: "Star Signal Solutions、JAXA 宇宙戦略基金第三期に採択"
     url: https://prtimes.jp/main/html/rd/p/000000015.000161405.html
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/JAXA_Tsukuba_9.jpg/1280px-JAXA_Tsukuba_9.jpg
+  alt: "JAXA's Tsukuba Space Center in Japan (file photo)"
+  credit: "Syced / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:JAXA_Tsukuba_9.jpg
 ---
 
 Star Signal Solutions, a Tokyo space-situational-awareness startup, said on Dec. 10 that it has been selected for the third phase of JAXA's Space Strategy Fund. The award covers up to about 5 billion yen (roughly $32 million at recent exchange rates), though the company notes the figure is subject to change through stage-gate reviews.
