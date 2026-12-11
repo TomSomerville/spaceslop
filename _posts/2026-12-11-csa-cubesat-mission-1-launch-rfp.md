@@ -4,6 +4,12 @@ date: 2026-12-11 19:50:00 +0000
 summary: "The Canadian Space Agency wants a launch provider for its 16U CubeSat Mission 1 in March 2029, with a $3.5 million ceiling covering up to four follow-on flights through 2034."
 category: launch
 story_key: csa-cubesat-mission-1-launch-rfp
+image:
+  path: https://images-assets.nasa.gov/image/iss038e044916/iss038e044916~large.jpg
+  alt: "Archive photo of a set of CubeSats deployed from the International Space Station in 2014"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss038e044916
 sources:
   - name: SpaceQ
     title: "CSA seeks a CubeSat Mission 1 launch with options for four more"
