@@ -1,8 +1,8 @@
 {
  "401f46915ee7d293": {
   "first_kept": "2026-12-10T23:15:56+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-10T23:59:50+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-11T00:17:18+00:00",
   "item": {
    "title": "FCC Considers Approving Space Data Centres for Google and Blue Origin",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOblpVanZRMV8tODVnZW8tbG5ZZklWd203cWNuSTJ1TlN4WTZXcXR3dlhwellZWWpfRmxCLV9NYllmOTF3eXQ4bHc4RkhxU2hXNVNybDR0VzFneGhzQkxZM2tzcENoM3dEMmxGZFZTMG1UWjVTNTdDOFZReFk0Q2d5UTJTS0g0WFQzamtnaWQ2NXhjV0VEVEhKTUxNX0FKSlBIMW1mTg?oc=5",
@@ -11,20 +11,6 @@
    "source": "upday News (via Google News)",
    "needs_original_url": true,
    "id": "401f46915ee7d293"
-  }
- },
- "d7f8cc1d9183da79": {
-  "first_kept": "2026-12-10T23:59:50+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-10T23:59:50+00:00",
-  "item": {
-   "title": "Voyager Technologies Inks 141K-SF Industrial Lease in Centennial, CO",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjRWNkswaUxkLVVyV1ZKMEdWd2FvQlFqTWRSRTNYWGtfdHYyaFRWTjZJaTY5bWRNNU1zMXpfV0ZSbEFaYUpOZmp3VEl6bFdRamJvell1UDZGM01iNmZrTXgwUV9kN2lIdXN3MDU5MkZGVW5vTlotMUtYZ3FRRzJPeHhBRVVoUXMxWGgycU5JQklPbk9tTVg3c1VIYXZpeUpnY3ZVOEln?oc=5",
-   "summary": "",
-   "published": "2026-12-10T22:25+00:00",
-   "source": "Connect CRE (via Google News)",
-   "needs_original_url": true,
-   "id": "d7f8cc1d9183da79"
   }
  }
 }
