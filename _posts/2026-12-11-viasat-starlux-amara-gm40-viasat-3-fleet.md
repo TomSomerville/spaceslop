@@ -8,6 +8,12 @@ sources:
   - name: Via Satellite
     title: "Viasat Boosts Asian Airline's IFC Capabilities"
     url: https://www.satellitetoday.com/connectivity/2026/12/11/viasat-boosts-asian-airlines-ifc-capabilities/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Falcon_Heavy_VIASAT_3_1_Launch_%287775402%29.jpg/1280px-Falcon_Heavy_VIASAT_3_1_Launch_%287775402%29.jpg
+  alt: "Archive photo: a Falcon Heavy launches the first ViaSat-3 satellite from Kennedy Space Center in April 2023"
+  credit: "U.S. Space Force photo by Joshua Conti / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Falcon_Heavy_VIASAT_3_1_Launch_(7775402).jpg
 ---
 
 Viasat said on December 10 that Taipei-based luxury carrier STARLUX will move its whole fleet onto Viasat's next-generation in-flight connectivity system, AMARA, with each aircraft fitted with the company's multi-orbit-ready GM-40 terminal.
