@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:28:36+00:00",
+ "updated": "2026-12-11T15:43:37+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Gaofen 7-02",
@@ -18,7 +18,7 @@
   {
    "name": "Falcon 9 Block 5 | NROL-53",
    "net": "2026-12-11T14:00:00Z",
-   "status": "Launch in Flight",
+   "status": "Launch Successful",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },
