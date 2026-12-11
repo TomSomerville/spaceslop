@@ -10662,3 +10662,18 @@
 {"run": "2026-12-11T08:50Z", "id": "08728ae8c46bae3e", "title": "ISRO Robotics Challenge - URSC (IRoC-U) 2026 Inspires Young Innovators to Shape India's Future in Space Exploration", "decision": "out-of-scope", "reason": "not space industry / events, outreach, astronaut profile, filler", "post": ""}
 {"run": "2026-12-11T08:50Z", "id": "fa1730b4d9d6af0d", "title": "BRICS Heads of Space Agencies 2026 Conclude Meeting in Bengaluru, Advancing Discussions on Remote Sensing Satellite Constellation and Space Sustainability", "decision": "out-of-scope", "reason": "not space industry / events, outreach, astronaut profile, filler", "post": ""}
 {"run": "2026-12-11T08:50Z", "id": "6f0e7334eac323c2", "title": "ISRO and IIG Jointly Launch Space Weather Summer School 2026 to Nurture Future Space Scientists", "decision": "out-of-scope", "reason": "not space industry / events, outreach, astronaut profile, filler", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "9e3f88f21d8100ec", "title": "Orbit Fab & AAC Clyde Space ESA funding", "decision": "covered", "reason": "same event as Dec 3 post", "post": "2026-12-03-orbit-fab-esa-phi-lab-grasp-refuelling.md"}
+{"run": "2026-12-11T09:00Z", "id": "cba1f827c3a47dba", "title": "Hanwha Qcells space solar team", "decision": "write", "reason": "new", "post": "2026-12-11-hanwha-qcells-space-solar-team-tandem-cells.md"}
+{"run": "2026-12-11T09:00Z", "id": "c4222524681de93f", "title": "LEAP Seagate Space MOU", "decision": "retry", "reason": "paywalled, single source", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "3bda4999561bfa6f", "title": "Defense One Space Command nominee SpaceX", "decision": "covered", "reason": "Miller hearing", "post": "2026-12-10-miller-space-command-hearing-spacex-starshield-control.md"}
+{"run": "2026-12-11T09:00Z", "id": "08684ebd59c3d0fd", "title": "Skyroot $500M", "decision": "covered", "reason": "", "post": "2026-12-10-skyroot-needs-500-million-monthly-launches.md"}
+{"run": "2026-12-11T09:00Z", "id": "edc8a1459d0b46dd", "title": "CZ-2F reentry", "decision": "covered", "reason": "", "post": "2026-12-11-cz-2f-shenzhou-24-stage-reentry-portugal-spain.md"}
+{"run": "2026-12-11T09:00Z", "id": "638c5175ed3646de", "title": "Pontevedra debris", "decision": "covered", "reason": "", "post": "2026-12-11-cz-2f-shenzhou-24-stage-reentry-portugal-spain.md"}
+{"run": "2026-12-11T09:00Z", "id": "15d5099714a45cb6", "title": "ASTS stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "e03c34a8633a1c19", "title": "Duan SpaceX stock", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "2c3625abe9ec208c", "title": "Rocket Lab S&P stock", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "2ac03eff7ef4475d", "title": "music", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "b1a0b6de47263137", "title": "Chongqing machines", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "1c87eacf86e68dd3", "title": "Benton Satellite", "decision": "out-of-scope", "reason": "digest", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "c33a35b07400cec2", "title": "Goheung space center jobs", "decision": "out-of-scope", "reason": "local opinion", "post": ""}
+{"run": "2026-12-11T09:00Z", "id": "79fe71ac3f5faae2", "title": "iQPS event", "decision": "out-of-scope", "reason": "event notice", "post": ""}
