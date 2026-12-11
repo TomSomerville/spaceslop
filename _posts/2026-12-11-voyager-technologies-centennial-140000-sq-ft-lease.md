@@ -5,9 +5,6 @@ summary: "Voyager has taken an entire new industrial building in Centennial, Col
 category: industry
 story_key: voyager-centennial-lease
 sources:
-  - name: ColoradoBiz
-    title: "Voyager Technologies expands Colorado operations with 140,761-square-foot lease in Centennial"
-    url: https://news.google.com/rss/articles/CBMihgFBVV95cUxPSTlRbm9lbkh4bjhtTDlsNE5aZ0tTNnUtb0lxZ
   - name: Wisevoter
     title: "Voyager Technologies Leases 140,761-Square-Foot Centennial Industrial Building"
     url: https://wisevoter.com/world/us/co/centennial/2026/12/10/voyager-technologies-leases-centennial-industrial-building
