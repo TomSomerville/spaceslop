@@ -4,6 +4,12 @@ date: 2026-12-11 04:50:00 +0000
 summary: "The administration wants $2 billion more for Artemis, reportedly for an added launch and a Moon base, but Congress has not approved it and NASA's current funding runs out Dec. 11."
 category: policy
 story_key: artemis-2-billion-increase-stopgap
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Artemis_Base_Camp.png/1280px-Artemis_Base_Camp.png
+  alt: "NASA illustration of an Artemis Base Camp on the lunar surface"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Artemis_Base_Camp.png
 sources:
   - name: Aviation Week
     title: "Debrief: Another $2 Billion For Artemis?"
