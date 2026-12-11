@@ -1,8 +1,8 @@
 {
  "31606e3d57d00fee": {
   "first_kept": "2026-12-11T02:05:43+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-11T02:05:43+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-11T02:16:16+00:00",
   "item": {
    "title": "Startup Conclave 2026: Spacetech, defence startups bag ₹65.5cr",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWNUYnJtM2RPSUUxYXZyUHdnbjJiZW1WMHBZTW9RSklQZTdhM3luenYzMjJTMlEwME9EdjdqdTEyRHNwQzVzSTBGUjlTUkwwWmhKdlU1ZGZCdnNqSlBDU0xfVHdVQ3V0QWxZdktfVTFfRXRnbTFIcmhJc0VveGVBVjVCdC1FSEpsZkRMMURQV0ljQ01HMzBwSXIxdVFtdGRsVWlpRHBCQkxxaXlBQ2o0b1JVWGVNUl9FZlBvTGM4MHJXTU1Bd1dma1gtWmhNWVAwZ0c3bGllY9IB1wFBVV95cUxOLWNUYnJtM2RPSUUxYXZyUHdnbjJiZW1WMHBZTW9RSklQZTdhM3luenYzMjJTMlEwME9EdjdqdTEyRHNwQzVzSTBGUjlTUkwwWmhKdlU1ZGZCdnNqSlBDU0xfVHdVQ3V0QWxZdktfVTFfRXRnbTFIcmhJc0VveGVBVjVCdC1FSEpsZkRMMURQV0ljQ01HMzBwSXIxdVFtdGRsVWlpRHBCQkxxaXlBQ2o0b1JVWGVNUl9FZlBvTGM4MHJXTU1Bd1dma1gtWmhNWVAwZ0c3bGllYw?oc=5",
@@ -13,18 +13,32 @@
    "id": "31606e3d57d00fee"
   }
  },
- "2b85ca1f3d18df5e": {
-  "first_kept": "2026-12-11T02:05:43+00:00",
+ "3bd7814f2bfd864d": {
+  "first_kept": "2026-12-11T02:16:16+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-11T02:05:43+00:00",
+  "last_tried": "2026-12-11T02:16:16+00:00",
   "item": {
-   "title": "BLUE ORIGIN LAUNCHES 2",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLUR0WXZZeGtsdDFDd3NCZzVfNmZmUWpHWU41WlFTTU1XbGxPU3p5RHhZXzlhQk0zRkdlSlNHQzVKNDJhbDlWNkdQWmNpbl9MZFY5UmZ6elNvc28xSGJtOUdnU0xEMjdDMGNhTk9ZNEt0WG5QSjl5Mi16MDBXMElZWVpDQUR2Rm1BWEZzcnhrMFg5R2FYYnRXZldQc2k4WmF2MjF0N25FYk5FbFhkWUE?oc=5",
+   "title": "長崎でロケット発射実験 神奈川大など計画 地場企業の部品供給網参入を模索（長崎新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xN2hpSjk2SkJDRnJoMFN2TUpTRW5ZcmRxWHNXemMwb0FxVlR4eFl4cFZJY1otSFRDdzNBUVl2UnJYMV9jdHp3cnJxeW1ZUzl6ZFdSQXdhZXR1S1ZtT2hueHV4SEJwSERKeENvS2JRbzVJWXk5SUJmQnBQZkQ4Sm8?oc=5",
    "summary": "",
-   "published": "2026-12-10T20:47+00:00",
-   "source": "The Virgin Islands Daily News (via Google News)",
+   "published": "2026-12-11T01:30+00:00",
+   "source": "Yahoo!ニュース (via Google News)",
    "needs_original_url": true,
-   "id": "2b85ca1f3d18df5e"
+   "id": "3bd7814f2bfd864d"
+  }
+ },
+ "cc861789dbaad5ad": {
+  "first_kept": "2026-12-11T02:16:16+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-11T02:16:16+00:00",
+  "item": {
+   "title": "Star Signal Solutions、JAXA 宇宙戦略基金第三期に採択",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FRlg1eExMVTY3TGxEU2hZMFRjQ1M0YWhKYnluQ1ktT0tYY1JfakRla0Rwd2MtQU52TllrZzBiM0llTkhEbE5ocExTZ0dnbWRvTDZOVEJPRFBzek5SbkJmR2R6YXRIdTZnbThoQk5uVG5pd3JGdVE?oc=5",
+   "summary": "",
+   "published": "2026-12-10T04:30+00:00",
+   "source": "ニコニコニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "cc861789dbaad5ad"
   }
  }
 }
