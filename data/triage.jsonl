@@ -11973,3 +11973,20 @@
 {"run": "2026-12-11T23:16:39Z", "id": "3c4fed7d0b2330eb", "title": "Boryung, Konkuk University Partner to Expand Space Life Sciences Research", "decision": "out-of-scope", "reason": "stock/investor commentary, non-space, or non-industry filler", "post": ""}
 {"run": "2026-12-11T23:16:39Z", "id": "0fc047c152318436", "title": "Skyroot CEO Recalls Modi's Call for Weekly Launches", "decision": "out-of-scope", "reason": "stock/investor commentary, non-space, or non-industry filler", "post": ""}
 {"run": "2026-12-11T23:16:39Z", "id": "19caf1127e158a25", "title": "CSO calls for Space Force to arm, grow Guardian force", "decision": "retry", "reason": "source blocked (403/paywall); no readable source", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "bac4257c27c372db", "title": "kanagawa rocket test", "decision": "covered", "reason": "same Kanagawa Nagasaki test", "post": "2026-12-07-kanagawa-university-hybrid-rocket-30km-nagasaki.md"}
+{"run": "2026-12-11T23:29Z", "id": "b7a0ecfed091bf91", "title": "kanagawa dup", "decision": "duplicate", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "09093db6bf061466", "title": "HK school exchange", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "10a07a562024e7ad", "title": "LUNR tank", "decision": "write", "reason": "", "post": "2026-12-11-lunr-aerospace-lox-run-tank-anchor-1-engine-0.md"}
+{"run": "2026-12-11T23:29Z", "id": "592b9f426f6c5d6b", "title": "30 days on Moon", "decision": "out-of-scope", "reason": "vague", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "d06cf56a6973e5cd", "title": "MGEO", "decision": "write", "reason": "", "post": "2026-12-11-space-force-mgeo-satcom-idiq-forecast-900-million.md"}
+{"run": "2026-12-11T23:29Z", "id": "94c204e181efb8d7", "title": "Boca Chica", "decision": "covered", "reason": "", "post": "2026-12-04-boca-chica-park-sale-dec-11-special-meeting.md"}
+{"run": "2026-12-11T23:29Z", "id": "61e38c4e0090d569", "title": "xenon", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "570de5c4fd07560c", "title": "stock commentary", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "af3c9f43422e2e48", "title": "options", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "6f2014066b508a91", "title": "Ariane infographic", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "a6c2801b0f3ef365", "title": "basketball", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "6777b4aafa781d0e", "title": "Crew-4 archive video", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "9c28b378169b81de", "title": "AST AT&T", "decision": "covered", "reason": "", "post": "2026-12-11-att-ast-spacemobile-native-volte-satellite-handoff.md"}
+{"run": "2026-12-11T23:29Z", "id": "f6b60fb90b51752b", "title": "stock commentary", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "d6b434aad346c883", "title": "Space Force super intelligence", "decision": "retry", "reason": "source 403", "post": ""}
+{"run": "2026-12-11T23:29Z", "id": "19caf1127e158a25", "title": "CSO arm grow", "decision": "retry", "reason": "source 403", "post": ""}
