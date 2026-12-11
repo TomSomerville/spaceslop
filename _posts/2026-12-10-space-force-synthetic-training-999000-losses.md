@@ -8,6 +8,12 @@ sources:
   - name: SatNews
     title: "\"Fight the First 100,000 Wars in Space Virtually\": Space Force Builds Training for a War No One Has Fought"
     url: http://satnews.com/2026/12/10/fight-the-first-100000-wars-in-space-virtually-space-force-builds-training-for-a-war-no-one-has-fought/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Headquarters_Space_Force_Patch_%2820028%29.jpg/1280px-Headquarters_Space_Force_Patch_%2820028%29.jpg
+  alt: "Headquarters Space Force patch (archive image)"
+  credit: "U.S. Space Force USSFCFC by Amber Whittington / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Headquarters_Space_Force_Patch_(20028).jpg
 ---
 
 The U.S. Space Force is building synthetic training environments in which operators can fight simulated space wars over and over, according to the colonel now running the service's infrastructure acquisition portfolio. Col. Richard Beckman, the portfolio acquisition executive for infrastructure, described the effort to reporters at the Spacepower Conference in Orlando on Dec. 9, as reported by SatNews.
