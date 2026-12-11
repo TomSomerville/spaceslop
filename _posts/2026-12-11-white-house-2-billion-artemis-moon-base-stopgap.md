@@ -20,6 +20,12 @@ sources:
   - name: Newsweek
     title: "NASA Could Get $2 Billion to Boost Moon Race With China"
     url: https://www.newsweek.com/nasa-could-get-2-billion-to-boost-moon-race-with-china-12767230
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/97/Artemis_program_-_Commercial_landers_carry_NASA-provided_science_and_technology_payloads_to_the_lunar_surface.jpg
+  alt: "NASA graphic of Artemis program commercial landers carrying payloads to the lunar surface"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Artemis_program_-_Commercial_landers_carry_NASA-provided_science_and_technology_payloads_to_the_lunar_surface.jpg
 ---
 
 The Trump administration is pushing to add $2 billion to NASA's Artemis program as part of a short-term funding extension meant to prevent a shutdown, with the deadline arriving today. Aviation Week reported the request on Nov. 25; local coverage this week put it back in focus.
