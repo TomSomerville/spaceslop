@@ -1,8 +1,8 @@
 {
  "19caf1127e158a25": {
   "first_kept": "2026-12-11T22:16:22+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-11T22:16:22+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-11T22:28:56+00:00",
   "item": {
    "title": "CSO calls for Space Force to arm, grow Guardian force",
    "url": "https://www.spaceforce.mil/News/Article-Display/Article/4674278/cso-calls-for-space-force-to-arm-grow-guardian-force/",
@@ -11,6 +11,20 @@
    "source": "US Space Force newsroom",
    "company": "US Space Force",
    "id": "19caf1127e158a25"
+  }
+ },
+ "d06cf56a6973e5cd": {
+  "first_kept": "2026-12-11T22:28:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-11T22:28:56+00:00",
+  "item": {
+   "title": "Space Force Eyes Up to $900M MGEO SATCOM Services Contract",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS3BreXpBNTlrbkFfN2tQOFBIZDZRUjhxa3c5aWw5YUY2VlJjQXJVUFU2NzcwWGZOckIwNFRod09nRDhOcEZyNVhhblVpSktVNVRsTjd4emQxYlE0NUNDTkxnTEZVWWh5TGpUVWFyUlBGeU5SMTNYTGVPNGdsU0huWEFqU05Idw?oc=5",
+   "summary": "",
+   "published": "2026-12-11T22:17+00:00",
+   "source": "ExecutiveGov (via Google News)",
+   "needs_original_url": true,
+   "id": "d06cf56a6973e5cd"
   }
  }
 }
