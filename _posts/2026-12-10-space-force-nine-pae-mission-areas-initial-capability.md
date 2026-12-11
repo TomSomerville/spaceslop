@@ -8,6 +8,12 @@ sources:
   - name: Wisevoter
     title: "U.S. Space Force Reaches Initial Operational Capability Across All Nine Portfolio Acquisition Executive Mission Areas"
     url: https://wisevoter.com/world/us/2026/12/10/space-force-nine-pae-mission-areas-initial-capability
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Headquarters_Space_Force_Patch_%2820028%29.jpg/1280px-Headquarters_Space_Force_Patch_%2820028%29.jpg
+  alt: "Headquarters Space Force patch (archive image)"
+  credit: "U.S. Space Force USSFCFC by Amber Whittington / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Headquarters_Space_Force_Patch_(20028).jpg
 ---
 
 The Department of the Air Force has declared initial operating capability (IOC) for all nine Portfolio Acquisition Executive, or PAE, mission areas in the Space Force, effective December 7, according to a December 10 report that draws on the department's announcement. Full operating capability is targeted for November 2027. The department's own release and a trade-press write-up returned access errors when we tried to read them, so this account rests on that single secondary report and search-result summaries.
