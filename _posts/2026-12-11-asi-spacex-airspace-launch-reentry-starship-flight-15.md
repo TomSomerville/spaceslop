@@ -8,6 +8,12 @@ sources:
   - name: ASI press release (via SignalNews)
     title: "ASI and SpaceX Combine Efforts to Enable a New Era of Space Transportation"
     url: https://signalnewsbinghamton.com/press-releases/163484/asi-and-spacex-combine-efforts-to-enable-a-new-era-of-space-transportation/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive view of the Starship flight 6 plume from the space station, November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 ASI, a Boston-based AI company that supplies air traffic software, and SpaceX announced on December 10 a collaboration to fold launches and reentries into the everyday management of the U.S. National Airspace System.
