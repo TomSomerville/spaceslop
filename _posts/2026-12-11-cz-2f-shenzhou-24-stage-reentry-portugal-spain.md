@@ -4,6 +4,12 @@ date: 2026-12-11 08:40:00 +0000
 summary: "Portugal's Air Force says a Long March 2F stage from the Shenzhou 24 launch re-entered on Thursday night, streaking over Portugal and Galicia; no damage has been reported."
 category: policy
 story_key: cz-2f-shenzhou-24-stage-reentry
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/8/8e/CZ-2F_rendering.jpg
+  alt: "Illustration of a Long March 2F rocket (file image, not the re-entry)"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:CZ-2F_rendering.jpg
 sources:
   - name: Euro Weekly News
     title: "Chinese rocket debris lights up Spain and Portugal"
