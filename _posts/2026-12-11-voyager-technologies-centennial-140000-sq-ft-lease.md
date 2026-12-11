@@ -8,6 +8,12 @@ sources:
   - name: Wisevoter
     title: "Voyager Technologies Leases 140,761-Square-Foot Centennial Industrial Building"
     url: https://wisevoter.com/world/us/co/centennial/2026/12/10/voyager-technologies-leases-centennial-industrial-building
+image:
+  path: https://images-assets.nasa.gov/image/iss073e0815288/iss073e0815288~large.jpg
+  alt: "NASA astronaut Mike Fincke shows the Voyager Flytrap debris-capture demonstration aboard the ISS (archive photo, not the new facility)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss073e0815288
 ---
 
 Voyager Technologies, the Denver-based space and defense company, has leased a 140,761-square-foot industrial building at 11550 E. Easter Ave. in Centennial, Colorado, taking the whole structure. The facility will support its work in propulsion, advanced electronics and space systems, according to a report by Wisevoter that credits ColoradoBiz.
