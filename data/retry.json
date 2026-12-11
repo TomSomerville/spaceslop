@@ -1,16 +1,15 @@
 {
- "36796aae6829301e": {
-  "first_kept": "2026-12-11T06:53:06+00:00",
+ "c4222524681de93f": {
+  "first_kept": "2026-12-11T07:16:54+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-11T06:53:06+00:00",
+  "last_tried": "2026-12-11T07:16:54+00:00",
   "item": {
-   "title": "The unlikely French revival of Dominic Cummings’ satellite empire",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGZCNkdYcUhaTTBERzRLRFQtN0Q0OXFETURNNHA3amF1UVdfa2k1aWpkbEMyMDdPYTRYY3BQdUliRmh5V2FqT0tYcXJMeVhLdVU2WDdHdGJKM3JmR1JIZzFCZGhlVVpQY2pNSXdnUkJtWkVpeUNzMXF4MWVqbVBWYkRoNXBHcHE4d3FSVlZ6UW1LbVZld0VlcFJETzNRbHU4WExmYUhwZWxBUQ?oc=5",
-   "summary": "",
-   "published": "2026-12-11T06:30+00:00",
-   "source": "The Telegraph (via Google News)",
-   "needs_original_url": true,
-   "id": "36796aae6829301e"
+   "title": "LEAP Partners with Seagate Space to Launch Bighorn from Mobile Offshore Platforms",
+   "url": "https://spacewatch.global/2026/12/leap-partners-with-seagate-space-to-launch-bighorn-from-mobile-offshore-platforms/",
+   "summary": "LEAP has signed a memorandum of understanding with Seagate Space to support the use of its Bighorn launch vehicle from mobile offshore platforms for hypersonic testing and point-to-point transportation missions.",
+   "published": "2026-12-11T07:00+00:00",
+   "source": "SpaceWatch.Global",
+   "id": "c4222524681de93f"
   }
  }
 }
