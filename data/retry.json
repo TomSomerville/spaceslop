@@ -1,1 +1,16 @@
-{}
+{
+ "19caf1127e158a25": {
+  "first_kept": "2026-12-11T22:16:22+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-11T22:16:22+00:00",
+  "item": {
+   "title": "CSO calls for Space Force to arm, grow Guardian force",
+   "url": "https://www.spaceforce.mil/News/Article-Display/Article/4674278/cso-calls-for-space-force-to-arm-grow-guardian-force/",
+   "summary": "New post on US Space Force's official news page (Military space service).",
+   "published": null,
+   "source": "US Space Force newsroom",
+   "company": "US Space Force",
+   "id": "19caf1127e158a25"
+  }
+ }
+}
