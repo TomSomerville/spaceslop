@@ -1,1 +1,30 @@
-{}
+{
+ "d8d4e96631965b71": {
+  "first_kept": "2026-12-11T11:59:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-11T11:59:31+00:00",
+  "item": {
+   "title": "Amazon.com stock secures Blue Origin capacity for Leo expansion - ad-hoc-news.de",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcjVVakh1T0k1UGdBejFmZTBVeE5JY3lteVRNM3lMMUV2LTZtTjVNek5mT3VrODUyYjdTY2RMcXNoczgyS1pTVWVER0VVbVlad3lrOWNGTkJodzN2d3AzSWRKUldDMkxJczZTSWNWdnF4bTU2c2RiWVg0SGtXRzA4R28tSzlKY0NEb0NXazBvcEx3MzFTc3VRZ285V0xldWx4WER1dXR2emQxWWk3UklvQUl0R1dvMFFYczhwcjh2TlpWN2o3?oc=5",
+   "summary": "",
+   "published": "2026-12-11T11:43+00:00",
+   "source": "ad-hoc-news.de (via Google News)",
+   "needs_original_url": true,
+   "id": "d8d4e96631965b71"
+  }
+ },
+ "bce40a6302af2378": {
+  "first_kept": "2026-12-11T11:59:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-11T11:59:31+00:00",
+  "item": {
+   "title": "Martha Peterson Appointed Senior Vice President, Total Rewards at Axiom",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNnZnSVNWV2g2Rm9rcEs2NGhLQ25DXzRvdXhkN0E1RWhMZGJfdkc4R0txbjZta2lWV3F5WENYekYyREYweVo5OFh1YTctNTdhRm1SU0NjV1VJbTRlVlM0Y0VSb2Q3d0FGMHBqbWQ2eEpkTHdsdnZRNU44ZzRMelB0X1lUWS01dWxtRWFvQVRfSl9Fd25X?oc=5",
+   "summary": "",
+   "published": "2026-12-11T11:43+00:00",
+   "source": "https://hrtoday.in/ (via Google News)",
+   "needs_original_url": true,
+   "id": "bce40a6302af2378"
+  }
+ }
+}
