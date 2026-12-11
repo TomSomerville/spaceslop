@@ -1,8 +1,8 @@
 {
  "f8e27e0ff113b7e4": {
   "first_kept": "2026-12-11T13:59:44+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-11T14:18:18+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-11T14:29:20+00:00",
   "item": {
    "title": "Portugal inaugurates satellite factory and prepares for rocket launches in the Azores",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1lrM2JJUC1wVE5vUGwtTktWcjBiNEVQZXltM0dNYXROM0sxQUpYdnRUN3pXMEZha0FyNEhYeXh1VGQ5RUNzcW1Db2tZVGE0cTBEQTlMX1p2NmxlTFBZcEY0bklNSDA4akR4UUxPb2ZSdEZFM2wtMkpnU1U3OXhhbFBicGdnMWJCRWlCMGVzSnQtWnZiR2lNQlpkeXBNQkk0ODF5U00zWFB1NkR2NDNIeDJuQ3dhNFdJTm5ic1N5d3UybzB0akFENmRjWkVweUVLcnZMN2JhOHo?oc=5",
@@ -13,60 +13,18 @@
    "id": "f8e27e0ff113b7e4"
   }
  },
- "774a14e1bc445ce4": {
-  "first_kept": "2026-12-11T14:18:18+00:00",
+ "15c74a98bcb4af1a": {
+  "first_kept": "2026-12-11T14:29:20+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-11T14:18:18+00:00",
+  "last_tried": "2026-12-11T14:29:20+00:00",
   "item": {
-   "title": "FLEX BOARD OF DIRECTORS APPROVES SPIN-OFF OF AXIOM",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdng3NVZlSzFmZEJqbjEtTjhNaGhEMXYxTnhTUEplTmx0b2djY1Y1UWpyclN0cnNpNWJtQ1Fab3lYZ2FYWWw1Zk5rdlVUQkZEQlhMUDNYX3VDdVZPWXRtdXhoOGpzbVRWNWJYNW9hLS0zelYtbUx1b0x1QVZJRGZTcjVwMVVLNUd0UHM2bXZlaHl0Vk93UHBGNkN2RjY1NVNvU2J1ZGowZ2FpUQ?oc=5",
+   "title": "Portugal inaugura una fábrica de satélites y se prepara para el lanzamiento de cohetes en las Azores",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQLV9PVmFYZ2hvSEt2OWNZNGthRGdQblhpY184a1RnZlZWd1pCeGlOeUtJYVdjTVpkNDBBUDdLUDdSS2xiTW1waEJlVWZpQ0c1TFd3SUZrVkxoRDlhZzJ2OThuUmxIc3Vzb002aXBMLUNneUhSTllCbWJNQnozakRpN0V0OXBFNVpBc25rc01SU21yWEVmOTZXbktGR0NTRDhUbHBZSjZhSTJyUXdvcE1DRkNLUHdudWhrbW9RRUZ6bmhNX19KMWxleVhzcWtqSzJ4dTZUMUZpZmlJOWRuaXI1NF9yZFBrNVFYQVR0Tmt1Qng2amdMNEE?oc=5",
    "summary": "",
-   "published": "2026-12-11T14:05+00:00",
-   "source": "PR Newswire (via Google News)",
-   "needs_original_url": true,
-   "id": "774a14e1bc445ce4"
-  }
- },
- "aa9dd078a7fff4f6": {
-  "first_kept": "2026-12-11T14:18:18+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-11T14:18:18+00:00",
-  "item": {
-   "title": "UAE Space Agency unveils first imagery from Arab Satellite 813",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd21JUGdna3lwWGt4dHUtcUVCdm1kQzRnS2lXcERfOXhEei1WSERjNWVfXzlIcGZVVFpvVThCMU5aWlNBeHRrdi1HclpVQlRyX2ZNQjFzR3lHMlE4UGJXbVY1WTl0S3I0bzZlREZOQlZUeXZiR3BPSHAyWHlDX2pvclNWN0c4V0MxQ1pNa1hCYnAxQ2Z2NG5rTUVJNFV0WU1rc1dDLUp3?oc=5",
-   "summary": "",
-   "published": "2026-12-11T13:28+00:00",
-   "source": "Dubai Eye 103.8 (via Google News)",
-   "needs_original_url": true,
-   "id": "aa9dd078a7fff4f6"
-  }
- },
- "eb054577dc7b9564": {
-  "first_kept": "2026-12-11T14:18:18+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-11T14:18:18+00:00",
-  "item": {
-   "title": "Ariane 6 launches Metop-SGB1: VA272 livestream & launch kit",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEtuaEpIRkM1YlZ2UV9xX2dwS2ZiMmRLNm84c2hRS3pMLUgxa3JjQ0RNV1p1c1BXSnVIUk9jYlBWcklhd3kzNEh2QkhFNF9sX2NBbXlRVE1GMFpRZDF3czVEbzBMV0FSRW5IRHBBazJGUWNpaTlhdHRybzczamVLNm5PclExUlhBbzBUNEVTNkZreWpYWldSMUV3?oc=5",
-   "summary": "",
-   "published": "2026-12-11T12:46+00:00",
-   "source": "ArianeGroup (via Google News)",
-   "needs_original_url": true,
-   "id": "eb054577dc7b9564"
-  }
- },
- "54dad2187c022efa": {
-  "first_kept": "2026-12-11T14:18:18+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-11T14:18:18+00:00",
-  "item": {
-   "title": "China has launched new spaceship",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDNyS2hZdnFyTnRNR3VxY3lLZ3RQOTI4QjdJLWlPbnhrRnpackRNeXdoLTZLS3lKZHdrSEo1UHBTMnhoMTFaRHJQRnJPcHcyazVzRjZKNl9PUXF1QzBYaXlHRENYeW8xUUdIUUpzZjMwNVh6WjRXZ3o4SUxrVzhpdUNWQ3FTMWJTVlNxSFRLME9aQQ?oc=5",
-   "summary": "",
-   "published": "2026-12-11T00:32+00:00",
+   "published": "2026-12-11T14:11+00:00",
    "source": "The Portugal News (via Google News)",
    "needs_original_url": true,
-   "id": "54dad2187c022efa"
+   "id": "15c74a98bcb4af1a"
   }
  }
 }
