@@ -4,6 +4,12 @@ date: 2026-12-11 20:55:00 +0000
 summary: "The Texas Parks and Wildlife Commission went ahead with its Dec. 11 session on SpaceX's offer for about 1,300 acres around Boca Chica State Park, despite the governor-elect's request to wait."
 category: policy
 story_key: boca-chica-state-park-spacex-sale
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive image: the plume of Starship's sixth flight test from Starbase, Boca Chica, Texas, seen from the ISS in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: WUSF
     title: "Texas to decide on SpaceX land purchase request"
