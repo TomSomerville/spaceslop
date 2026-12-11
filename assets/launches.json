@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:58:24+00:00",
+ "updated": "2026-12-11T16:16:10+00:00",
  "upcoming": [
   {
    "name": "Long March 4B | Gaofen 7-02",
@@ -10,8 +10,8 @@
   },
   {
    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-   "net": "2026-12-11T06:00:00Z",
-   "status": "Go for Launch",
+   "net": "2026-12-11T13:30:00Z",
+   "status": "Launch Successful",
    "provider": "Russian Space Forces",
    "location": "Plesetsk Cosmodrome, Russian Federation"
   },
