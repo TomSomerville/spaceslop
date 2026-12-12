@@ -12210,3 +12210,12 @@
 {"run": "2026-12-12T03:50Z", "id": "f619c0a7b1327d13", "title": "\u6cb3\u5317\u822a\u4fe1\u4e2d\u6a19\u4fdd\u5b9a\u9280\u884c\u6a02\u4f01\u806f\u7528\u5e73\u53f0\u9805\u76ee", "decision": "out-of-scope", "reason": "not space industry news / not relevant", "post": ""}
 {"run": "2026-12-12T03:50Z", "id": "04b734b7ac6b0128", "title": "\uae00\ub85c\ubc8c VC, K-\uc2a4\ud0c0\ud2b8\uc5c5\uc5d0 \ub208\ub3c5\u2026\ud22c\uc790 \ud611\uc758 \ubb3c\uaf2c", "decision": "out-of-scope", "reason": "not space industry news / not relevant", "post": ""}
 {"run": "2026-12-12T03:50Z", "id": "179c423e414ff5e3", "title": "Space Force leaders, spouses discuss what \u2018Guardian First\u2019 means for families", "decision": "out-of-scope", "reason": "not space industry news / not relevant", "post": ""}
+{"run": "2026-12-12T04:10Z", "id": "be20164641818a48", "title": "Musk Tesla-SpaceX merger joke", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-12T04:10Z", "id": "1095e1d51477a5d3", "title": "Next Isro chief plate full", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-12T04:10Z", "id": "00f03962410a4743", "title": "Next Isro chief plate full (dup)", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-12T04:10Z", "id": "259fd5dba3c06a7c", "title": "AT&T AST LTE handover", "decision": "covered", "reason": "same event", "post": "2026-12-11-att-ast-spacemobile-native-volte-satellite-handoff.md"}
+{"run": "2026-12-12T04:10Z", "id": "38e463a8c02b39bd", "title": "SpaceX real time launch data air travel", "decision": "covered", "reason": "same event", "post": "2026-12-11-asi-spacex-airspace-launch-reentry-starship-flight-15.md"}
+{"run": "2026-12-12T04:10Z", "id": "d5fa05ee63acc5e7", "title": "condo bathroom", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-12T04:10Z", "id": "34bda4e5c2ecd474", "title": "HK air show youth", "decision": "out-of-scope", "reason": "not industry news", "post": ""}
+{"run": "2026-12-12T04:10Z", "id": "133b40956b7eaab5", "title": "CZ-2F reentry Portugal", "decision": "covered", "reason": "same event", "post": "2026-12-11-cz-2f-shenzhou-24-stage-reentry-portugal-spain.md"}
+{"run": "2026-12-12T04:10Z", "id": "3c9041dd2ec3060c", "title": "Velo3D stock quote", "decision": "out-of-scope", "reason": "stock-price page", "post": ""}
