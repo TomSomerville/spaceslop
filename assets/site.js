@@ -91,15 +91,23 @@
 
   $$("time[data-ago]").forEach((t) => { t.textContent = ago(new Date(t.getAttribute("datetime"))); });
 
-  // Section filter on the home page (uses the URL hash, so links like /#launch work).
+  // Section tabs: each section has its own page; the archive filters in place.
+  const tabs = $$(".tab[data-filter]");
+  const isArchive = !!document.querySelector(".archive");
+  const hash = (location.hash || "").slice(1);
+  const hashTab = hash && document.querySelector(`.tab[data-filter="${CSS.escape(hash)}"]`);
+  // Old links like /#moon now have their own page: /section/moon/.
+  if (!isArchive && hashTab && hash !== "all" && /\/(index\.html)?$/.test(location.pathname)) {
+    location.replace(hashTab.href);
+    return;
+  }
+  // The archive filters in place, so links like /archive/#launch work.
   const items = $$("[data-cat]");
   const empty = document.querySelector(".empty");
-  const tabs = $$(".tab[data-filter]");
-  const isHome = items.length > 0;
   function applyFilter() {
+    if (!isArchive) return;
     const f = (location.hash || "#all").slice(1) || "all";
-    tabs.forEach((t) => t.classList.toggle("active", t.dataset.filter === f));
-    if (!isHome) return;
+    tabs.forEach((t) => t.classList.toggle("active", f !== "all" && t.dataset.filter === f));
     let shown = 0;
     items.forEach((el) => {
       const ok = f === "all" || el.dataset.cat === f;
@@ -109,7 +117,7 @@
     $$(".day").forEach((g) => { g.hidden = !g.querySelector("[data-cat]:not([hidden])"); });
     if (empty) empty.hidden = shown > 0;
   }
-  if (isHome) {
+  if (isArchive) {
     tabs.forEach((t) => t.addEventListener("click", (e) => {
       e.preventDefault();
       const f = t.dataset.filter;

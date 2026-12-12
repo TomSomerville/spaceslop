@@ -28,8 +28,8 @@
       <div class="sub hud">Olympus News Relay · <b>Jezero Station</b> · Rockets · Stations · Moon · Industry</div>
     </div>
     <nav class="tabs hud" aria-label="Sections">
-      <a class="tab" href="{{ '/' | relative_url }}" data-filter="all">All</a>
-      {% for s in site.sections %}<a class="tab" href="{{ '/' | relative_url }}#{{ s[0] }}" data-filter="{{ s[0] }}">{{ s[1] }}</a>
+      <a class="tab{% if page.url == '/' %} active{% endif %}" href="{{ '/' | relative_url }}" data-filter="all">All</a>
+      {% for s in site.sections %}<a class="tab{% if page.section == s[0] %} active{% endif %}" href="{{ '/section/' | append: s[0] | append: '/' | relative_url }}" data-filter="{{ s[0] }}">{{ s[1] }}</a>
       {% endfor %}
       <a class="tab{% if page.url == '/archive/' %} active{% endif %}" href="{{ '/archive/' | relative_url }}">Archive</a>
     </nav>

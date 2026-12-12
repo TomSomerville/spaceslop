@@ -4,7 +4,7 @@ layout: default
 <article class="panel article">
   <div class="meta hud">
     <span class="flag">▲ Transmission TX-{{ page.date | date: "%y%m%d-%H%M" }}</span>
-    {% if page.category %}<a class="chip c-{{ page.category }}" href="{{ '/' | relative_url }}#{{ page.category }}">{{ site.sections[page.category] | default: page.category }}</a>{% endif %}
+    {% if page.category %}<a class="chip c-{{ page.category }}" href="{{ '/section/' | append: page.category | append: '/' | relative_url }}">{{ site.sections[page.category] | default: page.category }}</a>{% endif %}
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y · %H:%M UTC" }}</time>
   </div>
   <h1>{{ page.title }}</h1>

@@ -1,0 +1,4 @@
+{% assign all = site.posts | where: "category", page.section %}
+{% assign posts = all %}
+{% include cards.html posts=posts %}
+{% if all.size > 0 %}<a class="back more hud" href="{{ '/archive/' | relative_url }}#{{ page.section }}">{{ all.size }} {{ site.sections[page.section] }} transmissions · compact list in the archive →</a>{% endif %}
