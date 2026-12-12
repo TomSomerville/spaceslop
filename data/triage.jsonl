@@ -12504,3 +12504,14 @@
 {"run": "2026-12-12T10:05Z", "id": "87585f4e64982720", "title": "Airbus y Viettel colaboran para mejorar las capacidades aeroespaciales de Vietnam.", "decision": "retry", "reason": "original source not found", "post": ""}
 {"run": "2026-12-12T10:05Z", "id": "44b4cf6113894617", "title": "El vuelo 16 de Starship sigue sin fecha oficial, pero el 17 ya ha empezado su mudanza a Florida", "decision": "covered", "reason": "2026-12-08-starship-booster-leaves-texas-lc-39a-ready.md", "post": ""}
 {"run": "2026-12-12T10:05Z", "id": "80c9686dc5d72f0e", "title": "MrBeast y TVU: 32 mochilas RPS One en sus Juegos del Hambre", "decision": "out-of-scope", "reason": "not space industry / astronomy / entertainment / stock", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "14bc6495f8f0b172", "title": "ALE Christmas market Kumamoto", "decision": "out-of-scope", "reason": "promo event, no industry news", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "871489c171299d18", "title": "Exodus game date", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "f4105c16034fce58", "title": "Evonik plant", "decision": "covered", "reason": "same event", "post": "2026-12-11-evonik-ammonium-perchlorate-plant-germany.md"}
+{"run": "2026-12-12T10:45Z", "id": "01c3ffe437fbdf40", "title": "Nagasaki rocket launch", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T10:45Z", "id": "2b21e1175a601251", "title": "Weltraumgesetz draft", "decision": "retry", "reason": "law firm explainer; no readable current source", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "1799303a5cfd3991", "title": "India space sovereignty PIB", "decision": "retry", "reason": "Google link unresolved", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "b684f5076c09d76b", "title": "Axiom CMO", "decision": "retry", "reason": "could not confirm via search", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "87585f4e64982720", "title": "Airbus Viettel", "decision": "retry", "reason": "could not confirm via search", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "419bad69e1c3cea7", "title": "Stock research note", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "67445f9ad3da9a2c", "title": "Meisa IPO", "decision": "retry", "reason": "could not confirm via search", "post": ""}
+{"run": "2026-12-12T10:45Z", "id": "launch-yaogan-56-22-27", "title": "Yaogan 56-22 to 27", "decision": "write", "reason": "launch not on site", "post": "2026-12-12-long-march-4b-yaogan-56-six-satellites-jiuquan.md"}
