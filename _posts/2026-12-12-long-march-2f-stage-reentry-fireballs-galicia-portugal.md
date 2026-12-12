@@ -8,6 +8,12 @@ sources:
   - name: El Correo Gallego
     title: "La reentrada de los restos de un cohete chino frente a Galicia fueron los que iluminaron los cielos de Santiago"
     url: https://www.elcorreogallego.es/santiago/2026/12/11/reentrada-cohete-chino-galicia-portugal-137385155.html
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/a/a4/Shenzhou_22_CZ-2F_Y22_launch_11.png
+  alt: "A Long March 2F rocket lifts off with Shenzhou 22 (archive photo of an earlier launch)"
+  credit: "中国新闻社 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Shenzhou_22_CZ-2F_Y22_launch_11.png
 ---
 
 The spent stage of a Chinese rocket broke up in the atmosphere over the Atlantic off Galicia on the night of Thursday, 10 December, producing a slow procession of fireballs that was visible across northwest Spain and northern Portugal.
