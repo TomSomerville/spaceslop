@@ -11,6 +11,12 @@ sources:
   - name: CJME
     title: "U of S to design atmospheric sensor for miniature satellites"
     url: https://www.cjme.com/2026/12/12/u-of-s-to-design-atmospheric-sensor-for-miniature-satellites/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nanoracks_Cubesat_Deployer_Installation_%28iss069e025742%29.jpg/1280px-Nanoracks_Cubesat_Deployer_Installation_%28iss069e025742%29.jpg
+  alt: "Archive photo: an astronaut handles CubeSats ahead of deployment from the space station"
+  credit: "NASA Johnson Space Center / Frank Rubio / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Nanoracks_Cubesat_Deployer_Installation_(iss069e025742).jpg
 ---
 
 The Canadian Space Agency will pay the University of Saskatchewan $2.6 million to design and build an atmospheric sensor for CubeSat Mission 1, a small-satellite project scheduled to launch in 2029.
