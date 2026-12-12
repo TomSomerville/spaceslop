@@ -12102,3 +12102,19 @@
 {"run": "2026-12-12T02:00Z", "id": "484a964bdba70b8c", "title": "", "decision": "retry", "reason": "Planet Q3 results; press release PDF not machine-readable, no other source", "post": ""}
 {"run": "2026-12-12T02:00Z", "id": "a06d91f5818aff18", "title": "", "decision": "covered", "reason": "Goheung second space center already covered", "post": "2026-12-09-korea-confirms-goheung-second-space-center.md"}
 {"run": "2026-12-12T02:00Z", "id": "12e6b66e80b1068b", "title": "", "decision": "duplicate", "reason": "Vast LDA standard announced April 2026; no new info", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "774f8264472f599d", "title": "Who is building India’s rockets?", "decision": "out-of-scope", "reason": "explainer, no new event", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "6006472efcba0b21", "title": "pg2-2", "decision": "out-of-scope", "reason": "no content", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "857c58a0f4e61634", "title": "Tech This Week: Blue Origin’s $10 Bn Raise…", "decision": "covered", "reason": "roundup of covered raise", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2026-12-12T02:10Z", "id": "fd9294dda4fa37aa", "title": "AST SpaceMobile shares fall", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "4790ff48272aaca2", "title": "SpaceX Has Cooled Off Since June", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "e6cc56ca0a9a819b", "title": "What comes next for the Space Development Agency", "decision": "duplicate", "reason": "SDA future already covered, no readable source", "post": "2026-12-10-ndaa-text-dissolves-sda-space-rco.md"}
+{"run": "2026-12-12T02:10Z", "id": "e615f79af9873840", "title": "WALL Wakayama two new investors", "decision": "covered", "reason": "same event", "post": "2026-12-12-wall-wakayama-satellite-startup-two-new-investors.md"}
+{"run": "2026-12-12T02:10Z", "id": "ea644a6e7502056a", "title": "China launches 3D Earth-mapping satellite", "decision": "covered", "reason": "Gaofen 7-02 launch", "post": "2026-12-11-long-march-4b-gaofen-7-02-taiyuan.md"}
+{"run": "2026-12-12T02:10Z", "id": "732ccbd08b41e2b2", "title": "Miller Senate hearing", "decision": "covered", "reason": "same hearing", "post": "2026-12-10-miller-space-command-hearing-spacex-starshield-control.md"}
+{"run": "2026-12-12T02:10Z", "id": "3a687177f71dc7a0", "title": "EBAD hardware Artemis II", "decision": "out-of-scope", "reason": "promotional PR", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "2c579e82ac10ca27", "title": "RFA One in Saxavord Spaceport", "decision": "out-of-scope", "reason": "March ESA image, no new event", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "53cea2990167b6c7", "title": "Jacquie Brennan", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "c8e0b30fd945369b", "title": "AST SpaceMobile down 28%", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-12T02:10Z", "id": "484a964bdba70b8c", "title": "Planet Labs Q3", "decision": "covered", "reason": "same results", "post": "2026-12-10-planet-q3-fy27-revenue-107-million-450-million-contract.md"}
+{"run": "2026-12-12T02:10Z", "id": "e6cc64c0d126990c", "title": "AST/AT&T handoff", "decision": "covered", "reason": "same event", "post": "2026-12-11-att-ast-spacemobile-native-volte-satellite-handoff.md"}
+{"run": "2026-12-12T02:10Z", "id": "4609f249703d0775", "title": "AST/AT&T handoff", "decision": "covered", "reason": "same event", "post": "2026-12-11-att-ast-spacemobile-native-volte-satellite-handoff.md"}
