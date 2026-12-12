@@ -11,6 +11,12 @@ sources:
   - name: The Space Coast Rocket
     title: "SpaceX Ships First Super Heavy Booster to Florida for Starship"
     url: https://thespacecoastrocket.com/starship-florida-first-super-heavy-booster/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/SpaceX_workers_looking_at_Super_Heavy_booster.jpg/1280px-SpaceX_workers_looking_at_Super_Heavy_booster.jpg
+  alt: "Archive photo of workers inspecting a Super Heavy booster at SpaceX"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_workers_looking_at_Super_Heavy_booster.jpg
 ---
 
 The first Super Heavy booster destined for Starship launches from Florida has reached the Space Coast. According to TeslaNorth, citing NASASpaceflight, Booster 24 arrived at Port Canaveral on Saturday, December 12, after sailing from Texas on the barge *You'll Thank Me Later*.
