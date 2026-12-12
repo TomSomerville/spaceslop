@@ -1,8 +1,8 @@
 {
  "7db9ef9d90f83c03": {
   "first_kept": "2026-12-12T05:29:39+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-12T06:45:08+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-12T06:58:45+00:00",
   "item": {
    "title": "December 14, 2026 Press Releases Virgin Galactic and Abu Dhabi Investment Office to Jointly Explore the Feasibility of Spaceflight Operations in Abu Dhabi",
    "url": "https://www.virgingalactic.com/news/virgin-galactic-and-abu-dhabi-investment-office-to-jointly-explore-the-feasibility-of-spaceflight-operations-in-abu-dhabi",
@@ -15,8 +15,8 @@
  },
  "61b870bd8c566d36": {
   "first_kept": "2026-12-12T06:16:30+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-12T06:45:08+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-12T06:58:45+00:00",
   "item": {
    "title": "[우주항공 룩업] 메이사, 방산 본계약 시동…1300억 몸값 입증할까",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CblpuWV9BOHZhV2IwVEdRMVNyWk1VWmFyQUp0cjdzbFZjdDlZT1pLOGhDRGdieTJMWGJIOFNUSGtOZmRYOVZMU0lmMlRreE9TeEJFV003all1TEg0amYyUGY0MGlFWUpSQWc0cdIBbEFVX3lxTE5CblpuWV9BOHZhV2IwVEdRMVNyWk1VWmFyQUp0cjdzbFZjdDlZT1pLOGhDRGdieTJMWGJIOFNUSGtOZmRYOVZMU0lmMlRreE9TeEJFV003all1TEg0amYyUGY0MGlFWUpSQWc0cQ?oc=5",
@@ -27,18 +27,18 @@
    "id": "61b870bd8c566d36"
   }
  },
- "76858761788b1d40": {
-  "first_kept": "2026-12-12T06:16:30+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-12T06:45:08+00:00",
+ "e54b7f0f89ac6c99": {
+  "first_kept": "2026-12-12T06:58:45+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-12T06:58:45+00:00",
   "item": {
-   "title": "보령, 건국대와 우주 생명과학 연구 협력…지상 검증부터 궤도 실증까지",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SazFxajU3SmlfSEcteDR3MVQ4bURDQjQ1ZVpYYWFKTzl6WFNLTnowUGhrUldISHhadGFEM0xsUE0yWWpEbzd4Y1hPbHYwNE5RNjZWWnhCcURlZlZweDlwRTctNVFYRzJ4eVlReA?oc=5",
+   "title": "Texas takes first step toward selling Boca Chica State Park to SpaceX",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjZYVS1jYkp1SGhOd0l6UXNXR1BRTDh6c3VPRWtSMTFoQmtLX01acUlhaHVuUmoyc2czMGg2b0RWQ3RSbzQ3clR4ZmpuQ0J1SUVlVGlvTzdISmpHZDhpb3FSRDFvT213ZkxNZm1YSnRxWGR6ZTZCNVdEYlhqYnlRLVJNb3JPOTNpMFgw?oc=5",
    "summary": "",
-   "published": "2026-12-11T05:51+00:00",
-   "source": "메디컬투데이 (via Google News)",
+   "published": "2026-12-12T00:59+00:00",
+   "source": "Yahoo (via Google News)",
    "needs_original_url": true,
-   "id": "76858761788b1d40"
+   "id": "e54b7f0f89ac6c99"
   }
  }
 }
