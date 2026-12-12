@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:15:50+00:00",
+ "updated": "2026-12-12T05:28:20+00:00",
  "upcoming": [
   {
    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
@@ -51,9 +51,9 @@
    "location": "Haiyang Oriental Spaceport"
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+   "name": "Falcon 9 Block 5 | USSF-491",
    "net": "2026-12-17T02:21:00Z",
-   "status": "To Be Confirmed",
+   "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },
