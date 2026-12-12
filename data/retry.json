@@ -1,8 +1,8 @@
 {
  "00f03962410a4743": {
   "first_kept": "2026-12-12T03:48:50+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-12T04:16:32+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-12T04:31:03+00:00",
   "item": {
    "title": "Gaganyaan, space station, private sector boom: Next Isro chief will have his plate full",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMTBEVHB6VXAtTXJnX1ZVN202SDYxb3pfT21TTGFZVWR6ZldtZlN6aUxOekV4OEFkRmNCUFpPRElMQUJDRlpLTzlHUnBXVk1felloWW9ORVRWb0JoSE5ZS3RGbkM3Qi0tRklWQlUwemhCWlFKRFRHRGVhOWltcmJDb1RCbUkxaWJNNzhseko5bmRPWU1QdldHaEJHUkVvRVFOZWROV3JQcy1Eb0ZGUzRsVEJmLXh2eU5vbmcwYTRkM1JwZlZ0dkdFTzBTYXhHRGtHZUt4Y05yaUFBMUdvamtNa2gwTGlYU3NBUmYta2dn0gHuAUFVX3lxTFAxMERUcHpVcC1NcmdfVlU3bTZINjFvel9PbVNMYVlVZHpmV21mU3ppTE56RXg4QWRGY0JQWk9ESUxBQkNGWktPOUdScFdWTV96WWhZb05FVFZvQmhITllLdEZuQzdCLS1GSVZCVTB6aEJaUUpEVEdEZWE5aW1yYkNvVEJtSTFpYk03OGx6SjluZE9ZTVB2V0doQkdSRW9FUU5lZE5XclBzLURvRkZTNGxUQmYteHZ5Tm9uZzBhNGQzUnBmVnR2R0VPMFNheEdEa0dlS3hjTnJpQUExR29qa01raDBMaVhTc0FSZi1rZ2c?oc=5",
@@ -15,8 +15,8 @@
  },
  "1095e1d51477a5d3": {
   "first_kept": "2026-12-12T03:59:08+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-12T04:16:32+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-12T04:31:03+00:00",
   "item": {
    "title": "Gaganyaan, space station, private sector boom: Next Isro chief will have his plate full",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVjNzWnFDUHZwR0F6YTZvOHZTT05Xbl9tRmczd2VIemdjS3RWTUdwMWFYZTU4OE5XbGJjTEcwaHlfTXg0WG9nZ2pCWFBfbzZQaDd2ZzlnRlBLWno2TUE1ekpwVGF1a2ZlQTFuUG14RWg1WFMzTS1MWW1mS3FLaG5nOTlSTmxVUzRWMUJJLUZaMExsaHVJa2lSZ00xX1NzN2Mxekd6WV9RUGtvSjBVY2k1aHZZRFZuSWVhUFJDNVNFMHM0OU1DZ25kb3VJVHh6WWw2YlNfTDZKZ2hVZlBvLV8xVERlLW9DSHRo0gHuAUFVX3lxTFAxMERUcHpVcC1NcmdfVlU3bTZINjFvel9PbVNMYVlVZHpmV21mU3ppTE56RXg4QWRGY0JQWk9ESUxBQkNGWktPOUdScFdWTV96WWhZb05FVFZvQmhITllLdEZuQzdCLS1GSVZCVTB6aEJaUUpEVEdEZWE5aW1yYkNvVEJtSTFpYk03OGx6SjluZE9ZTVB2V0doQkdSRW9FUU5lZE5XclBzLURvRkZTNGxUQmYteHZ5Tm9uZzBhNGQzUnBmVnR2R0VPMFNheEdEa0dlS3hjTnJpQUExR29qa01raDBMaVhTc0FSZi1rZ2c?oc=5",
@@ -25,6 +25,20 @@
    "source": "India Today (via Google News)",
    "needs_original_url": true,
    "id": "1095e1d51477a5d3"
+  }
+ },
+ "ab62e3f0d82dc726": {
+  "first_kept": "2026-12-12T04:31:03+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-12T04:31:03+00:00",
+  "item": {
+   "title": "Remarks by CSO Gen. Douglas Schiess at the Space Force Association’s Spacepower Conference 2026",
+   "url": "https://www.spaceforce.mil/News/Article-Display/Article/4674431/remarks-by-cso-gen-douglas-schiess-at-the-space-force-associations-spacepower-c/",
+   "summary": "New post on US Space Force's official news page (Military space service).",
+   "published": null,
+   "source": "US Space Force newsroom",
+   "company": "US Space Force",
+   "id": "ab62e3f0d82dc726"
   }
  }
 }
