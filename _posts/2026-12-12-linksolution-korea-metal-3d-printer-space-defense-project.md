@@ -4,6 +4,12 @@ date: 2026-12-12 06:10:00 +0000
 summary: "South Korea's Linksolution will lead an 11.2 billion won project to build a large, faster metal 3D printer and domestic IN718 powder for space and defense parts, with launch firm Unastella as a partner."
 category: manufacturing
 story_key: linksolution-600mm-metal-am-space-defense
+image:
+  path: https://images-assets.nasa.gov/image/1400313/1400313~large.jpg
+  alt: "Archive photo: technicians prepare a 3D-printed rocket injector for a NASA hot-fire test in 2014"
+  credit: "Emmett Given / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/1400313
 sources:
   - name: Etoday
     title: "링크솔루션, 112억 우주·방산 3D프린팅 국책과제 총괄…600mm급 장비 개발"
