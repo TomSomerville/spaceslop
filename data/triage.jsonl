@@ -12475,3 +12475,16 @@
 {"run": "2026-12-12T09:50Z", "id": "4dcd7963e02b2e96", "title": "Pontevedra reactions to Chinese rocket", "decision": "duplicate", "reason": "same event as Galicia article", "post": "2026-12-12-long-march-2f-stage-reentry-fireballs-galicia-portugal.md"}
 {"run": "2026-12-12T09:50Z", "id": "b684f5076c09d76b", "title": "Axiom CMO", "decision": "retry", "reason": "no readable source; could not confirm", "post": ""}
 {"run": "2026-12-12T09:50Z", "id": "9f44a72ffd5ddd6c", "title": "Italy lunar base habitat", "decision": "covered", "reason": "", "post": "2026-12-04-nasa-italy-moon-base-update-italian-space-day.md"}
+{"run": "2026-12-12T10:05Z", "id": "b409c04085334a83", "title": "Startup controversies 2026", "decision": "out-of-scope", "reason": "listicle/recap", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "33c9e81d81f70b48", "title": "MBRSC GITEX", "decision": "out-of-scope", "reason": "trade show showcase, no news", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "64471071b00a0c4c", "title": "Roman telescope L2", "decision": "out-of-scope", "reason": "astronomy mission ops", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "15c1e660fe9148ff", "title": "Energy stories", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "15bd273a5ccd188d", "title": "Kanagawa hybrid rocket", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T10:05Z", "id": "88161c207f6535ec", "title": "NASA research rocket White Sands", "decision": "out-of-scope", "reason": "student outreach, sounding rocket science", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "a8b8926d65b4b3d9", "title": "Zhuhai airshow space zone", "decision": "out-of-scope", "reason": "airshow feature", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "1cb84f9842ffbfbc", "title": "Boryung Konkuk", "decision": "covered", "reason": "same event", "post": "2026-12-12-boryung-konkuk-space-organoid-orbital-mou.md"}
+{"run": "2026-12-12T10:05Z", "id": "93e0deae58acdab8", "title": "Zhuhai robot wolf", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "6489cca41958b4a1", "title": "Cochise SpaceX permit", "decision": "covered", "reason": "same event", "post": "2026-12-11-spacex-cochise-approval-164-billion-campus-commitments.md"}
+{"run": "2026-12-12T10:05Z", "id": "994b40532424991a", "title": "China commercial space procurement platform", "decision": "out-of-scope", "reason": "thin trend feature", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "b684f5076c09d76b", "title": "Axiom CMO", "decision": "retry", "reason": "no readable source; search could not confirm", "post": ""}
+{"run": "2026-12-12T10:05Z", "id": "e6246dad3bc6b8b4", "title": "ESA regenerative fuel cell", "decision": "out-of-scope", "reason": "old project feature (completed 2022), no new event", "post": ""}
