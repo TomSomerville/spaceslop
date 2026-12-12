@@ -12139,3 +12139,16 @@
 {"run": "2026-12-12T02:40Z", "id": "2f5441c08be5ea90", "title": "NM students gather for NASA launch at White Sands", "decision": "out-of-scope", "reason": "sounding rocket science launch, local interest", "post": ""}
 {"run": "2026-12-12T02:40Z", "id": "e1957409462c18f5", "title": "NASA sounding rocket launches at White Sands", "decision": "out-of-scope", "reason": "suborbital science sounding rocket", "post": ""}
 {"run": "2026-12-12T02:40Z", "id": "530b1e0d3e76fe59", "title": "Vega-C blueprint", "decision": "out-of-scope", "reason": "ESA feature/graphic, no news event", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "8e21a23dc5d18496", "title": "SpaceX targeting launch of U.S. Space Force mission Sunday from Vandenberg SFB", "decision": "write", "reason": "USSF-321 preview", "post": "2026-12-12-ussf-321-falcon-9-vandenberg-sunday-night.md"}
+{"run": "2026-12-12T02:44:40Z", "id": "7dd63b3fb0d9a072", "title": "Not Alone video", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "40edf4b9cb0f2980", "title": "Tesla Autopilot lawsuit / SpaceX merger collapse stock", "decision": "covered", "reason": "stock commentary; merger end covered", "post": "2026-12-09-tesla-spacex-merger-talks-called-off.md"}
+{"run": "2026-12-12T02:44:40Z", "id": "caf0f62ff71969f0", "title": "Voyager 1 resumes sending data", "decision": "out-of-scope", "reason": "planetary/deep-space science, not industry", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "0bcc95418e04879a", "title": "Qian Xuesen EV prediction", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "bfea9c9e525dd6d2", "title": "High school basketball", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "3863bbf7d61082d7", "title": "Texas takes step toward sale of state park land to SpaceX", "decision": "covered", "reason": "same event", "post": "2026-12-11-texas-parks-commission-meets-boca-chica-spacex-no-vote.md"}
+{"run": "2026-12-12T02:44:40Z", "id": "9b2289b55a980a71", "title": "Berenberg raises Rocket Lab target", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "1085a2135a3aef30", "title": "Relativity reveals $565 million launch pad, Amazon deal", "decision": "covered", "reason": "same event", "post": "2026-12-11-relativity-second-terran-r-pad-lc-16-kennedy-factory.md"}
+{"run": "2026-12-12T02:44:40Z", "id": "c70e5d16123c8e14", "title": "SmallGEO AG1 completes integration", "decision": "out-of-scope", "reason": "2015 archive item", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "990a8c089b8084fe", "title": "J-8IIM to J-35A retrospective", "decision": "out-of-scope", "reason": "aviation", "post": ""}
+{"run": "2026-12-12T02:44:40Z", "id": "406271e5558c2772", "title": "Amazon orders 28+ Relativity launches", "decision": "covered", "reason": "same event", "post": "2026-12-10-amazon-leo-relativity-terran-r-70-launches.md"}
+{"run": "2026-12-12T02:44:40Z", "id": "d14a60784c9038bb", "title": "Tamil Nadu curriculum reforms", "decision": "out-of-scope", "reason": "education", "post": ""}
