@@ -12467,3 +12467,11 @@
 {"run": "2026-12-12T09:30Z", "id": "5675019aaddc16e7", "title": "Korea satellite on SpaceX", "decision": "out-of-scope", "reason": "search shows old 2025 launch; no verifiable new event", "post": ""}
 {"run": "2026-12-12T09:30Z", "id": "6740cecb8652dba6", "title": "NASA Space Apps students", "decision": "out-of-scope", "reason": "student contest", "post": ""}
 {"run": "2026-12-12T09:30Z", "id": "76377cefd6d3562d", "title": "Gyeonggi reorganization", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T09:50Z", "id": "8fdb20ef5405e870", "title": "Ark ETF adds SpaceX shares", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-12T09:50Z", "id": "0211d452ffa458a1", "title": "Rocket Lab Lockheed mission shares", "decision": "covered", "reason": "same event as Lockheed kill vehicle test", "post": "2026-12-10-lockheed-kill-vehicle-rocket-lab-wallops-february-test.md"}
+{"run": "2026-12-12T09:50Z", "id": "1dc3be4e4778e446", "title": "Rocket Lab shares fall 51%", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-12T09:50Z", "id": "c5ab960db413f298", "title": "Kanagawa hybrid rocket", "decision": "covered", "reason": "", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T09:50Z", "id": "de39e7998b6ba10d", "title": "Chinese rocket Galicia", "decision": "write", "reason": "", "post": "2026-12-12-long-march-2f-stage-reentry-fireballs-galicia-portugal.md"}
+{"run": "2026-12-12T09:50Z", "id": "4dcd7963e02b2e96", "title": "Pontevedra reactions to Chinese rocket", "decision": "duplicate", "reason": "same event as Galicia article", "post": "2026-12-12-long-march-2f-stage-reentry-fireballs-galicia-portugal.md"}
+{"run": "2026-12-12T09:50Z", "id": "b684f5076c09d76b", "title": "Axiom CMO", "decision": "retry", "reason": "no readable source; could not confirm", "post": ""}
+{"run": "2026-12-12T09:50Z", "id": "9f44a72ffd5ddd6c", "title": "Italy lunar base habitat", "decision": "covered", "reason": "", "post": "2026-12-04-nasa-italy-moon-base-update-italian-space-day.md"}
