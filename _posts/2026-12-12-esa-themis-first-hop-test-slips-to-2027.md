@@ -8,6 +8,12 @@ sources:
   - name: European Spaceflight
     title: "ESA Confirms First Themis Flight Test Will Not Take Place in 2026"
     url: https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Th%C3%A9mis_on_stand_1.jpg/1280px-Th%C3%A9mis_on_stand_1.jpg
+  alt: "The Themis reusable-rocket demonstrator on a test stand (ESA archive photo)"
+  credit: "ESA / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Th%C3%A9mis_on_stand_1.jpg
 ---
 
 The first hop test of Themis, Europe's reusable-booster demonstrator, will not happen in 2026. An ESA spokesperson told European Spaceflight on 9 December that the flight of the vehicle designated T1H would not take place this year. No revised date was offered.
