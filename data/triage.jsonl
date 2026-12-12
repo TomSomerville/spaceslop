@@ -12219,3 +12219,18 @@
 {"run": "2026-12-12T04:10Z", "id": "34bda4e5c2ecd474", "title": "HK air show youth", "decision": "out-of-scope", "reason": "not industry news", "post": ""}
 {"run": "2026-12-12T04:10Z", "id": "133b40956b7eaab5", "title": "CZ-2F reentry Portugal", "decision": "covered", "reason": "same event", "post": "2026-12-11-cz-2f-shenzhou-24-stage-reentry-portugal-spain.md"}
 {"run": "2026-12-12T04:10Z", "id": "3c9041dd2ec3060c", "title": "Velo3D stock quote", "decision": "out-of-scope", "reason": "stock-price page", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "bf8f3a8e57a4", "title": "Les satellites éclipsent peu à peu le ciel étoilé", "decision": "out-of-scope", "reason": "skywatching/astronomy", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "507adc7eeb22", "title": "NASA research rocket launch at White Sands", "decision": "out-of-scope", "reason": "student outreach sounding rocket", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "21fe5297d3b6", "title": "NASA research rocket launch at White Sands (dup)", "decision": "duplicate", "reason": "same event", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "13b860b85543", "title": "Shutdown Averted as Senate Approves CR", "decision": "write", "reason": "new event: Senate passage", "post": "2026-12-12-senate-passes-cr-march-19-nasa-gateway-funds.md"}
+{"run": "2026-12-12T04:30Z", "id": "1e28c8a4dc34", "title": "Blue spiral lights up Hawaii sky", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "d20d8d881e34", "title": "50,000 students multiplication tables", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "1095e1d51477", "title": "Next Isro chief plate full", "decision": "retry", "reason": "original unreadable", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "899a0d31e76e", "title": "Modi meets Indian community Toronto", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "00f03962410a", "title": "Next Isro chief plate full (dup)", "decision": "retry", "reason": "original unreadable", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "adeb16ca3805", "title": "港澳青年走進航展", "decision": "out-of-scope", "reason": "airshow youth visit", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "06f0a57ef246", "title": "NASA Italian villa on the Moon", "decision": "covered", "reason": "NASA-ASI habitat", "post": "2026-12-08-nasa-asi-sign-moon-base-habitat-agreement.md"}
+{"run": "2026-12-12T04:30Z", "id": "880d1060a0ec", "title": "我國成功發射高分七號02星", "decision": "covered", "reason": "Gaofen 7-02 launch", "post": "2026-12-11-long-march-4b-gaofen-7-02-taiyuan.md"}
+{"run": "2026-12-12T04:30Z", "id": "5bed983be27d", "title": "Polaris Dawn crew on-orbit event", "decision": "out-of-scope", "reason": "old mission recap", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "831ef86f49f2", "title": "XReal Aura smart glasses", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T04:30Z", "id": "ec1de91cf1fc", "title": "World's largest Moon and Mars simulated surfaces", "decision": "out-of-scope", "reason": "could not identify a readable source; facility/science feature", "post": ""}
