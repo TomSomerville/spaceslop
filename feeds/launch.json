@@ -1,0 +1,6 @@
+---
+layout: null
+section: launch
+permalink: /feeds/launch.json
+---
+{% assign posts = site.posts | where: "category", page.section %}{% include feed.json posts=posts %}

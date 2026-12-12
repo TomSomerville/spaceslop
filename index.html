@@ -1,6 +1,5 @@
 ---
 layout: default
 ---
-{% assign posts = site.posts %}
-{% include cards.html posts=posts %}
+{% include cards.html posts=site.posts feed="/feeds/all.json" %}
 {% if site.posts.size > 0 %}<a class="back more hud" href="{{ '/archive/' | relative_url }}">{{ site.posts.size }} transmissions · compact list in the archive →</a>{% endif %}

@@ -1,0 +1,6 @@
+---
+layout: null
+section: industry
+permalink: /feeds/industry.json
+---
+{% assign posts = site.posts | where: "category", page.section %}{% include feed.json posts=posts %}

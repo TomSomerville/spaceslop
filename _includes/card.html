@@ -1,0 +1,10 @@
+{% assign card_post = include.post %}<a class="panel card" href="{{ card_post.url | relative_url }}" data-cat="{{ card_post.category }}">
+  {% include cover.html post=card_post size="card" %}
+  <div class="meta hud">
+    {% if card_post.category %}<span class="chip c-{{ card_post.category }}">{{ site.sections[card_post.category] | default: card_post.category }}</span>{% endif %}
+    <time datetime="{{ card_post.date | date_to_xmlschema }}" data-ago>{{ card_post.date | date: "%b %-d" }}</time>
+  </div>
+  <h3>{{ card_post.title }}</h3>
+  {% if card_post.summary %}<p>{{ card_post.summary }}</p>{% endif %}
+  <div class="id hud">TX-{{ card_post.date | date: "%y%m%d-%H%M" }} · {{ card_post.date | date: "%Y-%m-%d %H:%M UTC" }}</div>
+</a>

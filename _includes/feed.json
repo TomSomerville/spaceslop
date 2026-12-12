@@ -1,0 +1,1 @@
+{% assign rest = include.posts | slice: 30, include.posts.size %}[{% for post in rest %}{% capture c %}{% include card.html post=post %}{% endcapture %}{{ c | strip | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]

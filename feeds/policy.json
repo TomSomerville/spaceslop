@@ -1,0 +1,6 @@
+---
+layout: null
+section: policy
+permalink: /feeds/policy.json
+---
+{% assign posts = site.posts | where: "category", page.section %}{% include feed.json posts=posts %}

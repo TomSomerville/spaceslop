@@ -91,6 +91,47 @@
 
   $$("time[data-ago]").forEach((t) => { t.textContent = ago(new Date(t.getAttribute("datetime"))); });
 
+  // Infinite scroll: each page shows its newest 30; the rest come 30 at a time from
+  // /feeds/<section>.json (pre-rendered cards) as the reader nears the bottom.
+  const grid = document.querySelector(".cards[data-feed]");
+  const more = document.querySelector("[data-loadmore]");
+  if (grid && more) {
+    const seen = new Set([...document.querySelectorAll(".main-col a.panel[href]")].map((a) => a.getAttribute("href")));
+    let queue = null, busy = false;
+    const nearBottom = () => more.isConnected && more.getBoundingClientRect().top < window.innerHeight + 800;
+    async function loadMore() {
+      if (busy || !more.isConnected) return;
+      busy = true;
+      try {
+        if (!queue) queue = await getJSON(grid.dataset.feed);
+        let added = 0;
+        while (queue.length && added < 30) {
+          const tpl = document.createElement("template");
+          tpl.innerHTML = String(queue.shift()).trim();
+          const card = tpl.content.firstElementChild;
+          const href = card && card.getAttribute("href");
+          if (!card || seen.has(href)) continue;
+          seen.add(href);
+          card.querySelectorAll("time[data-ago]").forEach((t) => { t.textContent = ago(new Date(t.getAttribute("datetime"))); });
+          grid.appendChild(card);
+          added++;
+        }
+        if (!queue.length) { observer.disconnect(); more.remove(); }
+        else more.textContent = "Loading more transmissions…";
+      } catch (e) {
+        more.textContent = "Couldn't load more transmissions · tap to retry";
+      } finally {
+        busy = false;
+      }
+      if (queue && nearBottom()) loadMore();
+    }
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) loadMore();
+    }, { rootMargin: "0px 0px 800px 0px" });
+    observer.observe(more);
+    more.addEventListener("click", loadMore);
+  }
+
   // Section tabs: each section has its own page; the archive filters in place.
   const tabs = $$(".tab[data-filter]");
   const isArchive = !!document.querySelector(".archive");

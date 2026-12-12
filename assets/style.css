@@ -164,3 +164,4 @@ a { color: inherit; text-decoration: none; }
 .arc a:hover { color: var(--ember); }
 .more { margin-top: 22px; }
 @media (max-width: 600px) { .arc li { flex-wrap: wrap; } .arc a { flex-basis: 100%; } }
+.loadmore { text-align: center; color: var(--muted); padding: 26px 0 6px; cursor: pointer; }

@@ -15,18 +15,10 @@
     {% if lead.summary %}<p>{{ lead.summary }}</p>{% endif %}
     </div>
   </a>
-  <div class="cards">
-    {% for post in posts offset: 1 %}
-    <a class="panel card" href="{{ post.url | relative_url }}" data-cat="{{ post.category }}">
-      {% include cover.html post=post size="card" %}
-      <div class="meta hud">
-        {% if post.category %}<span class="chip c-{{ post.category }}">{{ site.sections[post.category] | default: post.category }}</span>{% endif %}
-        <time datetime="{{ post.date | date_to_xmlschema }}" data-ago>{{ post.date | date: "%b %-d" }}</time>
-      </div>
-      <h3>{{ post.title }}</h3>
-      {% if post.summary %}<p>{{ post.summary }}</p>{% endif %}
-      <div class="id hud">TX-{{ post.date | date: "%y%m%d-%H%M" }} · {{ post.date | date: "%Y-%m-%d %H:%M UTC" }}</div>
-    </a>
+  <div class="cards"{% if include.feed and posts.size > 30 %} data-feed="{{ include.feed | relative_url }}?v={{ site.time | date: '%s' }}"{% endif %}>
+    {% for post in posts offset: 1 limit: 29 %}
+    {% include card.html post=post %}
     {% endfor %}
   </div>
+  {% if include.feed and posts.size > 30 %}<div class="loadmore hud" data-loadmore>Loading more transmissions…</div>{% endif %}
 {% endif %}
