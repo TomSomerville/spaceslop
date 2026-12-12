@@ -4,6 +4,12 @@ date: 2026-12-12 14:25:00 +0000
 summary: "The Tokyo-listed debris-removal company reported a ¥6.06 billion net loss for the six months to October 31, against ¥2.66 billion a year earlier, as financing costs rose."
 category: industry
 story_key: astroscale-interim-results-oct-2026
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/ADRAS-J_Phase_I.png/1280px-ADRAS-J_Phase_I.png
+  alt: "Illustration of Astroscale's ADRAS-J spacecraft approaching a debris object"
+  credit: "Astroscale / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:ADRAS-J_Phase_I.png
 sources:
   - name: TipRanks
     title: "Astroscale Reports Six-Month Revenue Growth and Wider Net Loss"
