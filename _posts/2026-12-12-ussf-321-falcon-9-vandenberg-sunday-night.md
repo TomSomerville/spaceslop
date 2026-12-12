@@ -8,6 +8,12 @@ sources:
   - name: Space Launch Schedule
     title: "Falcon 9 Block 5 | USSF-321"
     url: https://www.spacelaunchschedule.com/launch/falcon-9-block-5-ussf-321
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202111230010/NHQ202111230010~large.jpg
+  alt: "Archive photo of a Falcon 9 at Space Launch Complex 4E, Vandenberg, before the 2021 DART launch"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202111230010
 ---
 
 SpaceX is lined up to fly USSF-321, a classified U.S. Space Force mission, from Space Launch Complex 4E at Vandenberg Space Force Base in California. A launch tracking page lists the target as 00:11 UTC on Monday, Dec. 14, which is Sunday evening, Dec. 13, on the Pacific coast. The mission is shown as "Go For Launch" after its most recent update moved the liftoff time.
