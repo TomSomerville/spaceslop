@@ -1,8 +1,8 @@
 {
  "3c1d551e0e29eadc": {
   "first_kept": "2026-12-11T23:59:34+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-12T00:28:47+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-12T00:44:17+00:00",
   "item": {
    "title": "Blue Origin executive says satellite internet is nearly saturated as orbital data centers take off",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlRnblRTOExiUF9rWWdZcWlVLUdmVW1lMlJWdmdrX2Q4VjdQR0szRlRpVE4zenNuUzNhcVFwNDFMOU1xZ3VtZFlnUFpoT2l6VHl2S2xrSlNvaTl5WDVpOElOWWYwYVkyVDJ2ai1GZjZZZHhXTDFLY0plcUtTNDBESkxqdTFacVdiMHBuV2g5WHc4VDNQRlFqMFdIUlQyRG9wbGJZTA?oc=5",
@@ -11,6 +11,20 @@
    "source": "The Business Journals (via Google News)",
    "needs_original_url": true,
    "id": "3c1d551e0e29eadc"
+  }
+ },
+ "16a2bde096a68bc5": {
+  "first_kept": "2026-12-12T00:44:17+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-12T00:44:17+00:00",
+  "item": {
+   "title": "人工衛星製造にはずみ 和歌山の企業、続々と宇宙産業に 新たに2社が「WALL」参画",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFB6OVUyNDRJcmlUbi1IMTNPbWNXazRRRWVQSFNkVmxIME1EZDNQa3J4Zmt6ZDNYMW9zOW4ybTRIUXhoT05PNm9Dd1ZvaS10RGwzREY1QUYwVk95RnQ1TEl5R1lTSDdPX0dJM1pZUFlCYnBDVW56LXBlNV9xRHpuUjQ5QUo3S2U1ek1N0gGQAUFVX3lxTE9JbG5vYkN0bk0xVUV1WFhXdWVoSVdBQVFHWElvVEZDbmMxNGxRY0NDWm1pcVlNdm5PYlpmOEJ2MmFJd1FtbVdIdlZsSDFndUt6bDlZc2FxbkxhbnhyNWVCQUdBOTFTTEtEUVhXdlpzVlNPcEQtdHg5Z0hKR3JYZWgzeEVtZDhNNGM1dF84S2lLbw?oc=5",
+   "summary": "",
+   "published": "2026-12-12T00:30+00:00",
+   "source": "Infoseek (via Google News)",
+   "needs_original_url": true,
+   "id": "16a2bde096a68bc5"
   }
  }
 }
