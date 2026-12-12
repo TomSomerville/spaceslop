@@ -11,6 +11,12 @@ sources:
   - name: Tampa Free Press
     title: "Donalds and Avila tap statewide leaders to shape incoming Florida administration"
     url: https://www.tampafp.com/donalds-and-avila-tap-statewide-leaders-to-shape-incoming-florida-administration/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/NASA%27s_Kennedy_Space_Center_with_Artemis_II_on_the_Launch_Pad_%28iss074e0150190%29.jpg/1280px-NASA%27s_Kennedy_Space_Center_with_Artemis_II_on_the_Launch_Pad_%28iss074e0150190%29.jpg
+  alt: "Archive photo of Kennedy Space Center in Florida seen from the International Space Station"
+  credit: "NASA Johnson Space Center / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:NASA%27s_Kennedy_Space_Center_with_Artemis_II_on_the_Launch_Pad_(iss074e0150190).jpg
 ---
 
 Florida Governor-elect Byron Donalds has put people from the two biggest launch companies on the Space Coast at the head of his transition team's space group.
