@@ -106,6 +106,7 @@
       el.hidden = !ok;
       if (ok) shown++;
     });
+    $$(".day").forEach((g) => { g.hidden = !g.querySelector("[data-cat]:not([hidden])"); });
     if (empty) empty.hidden = shown > 0;
   }
   if (isHome) {

@@ -1,0 +1,29 @@
+---
+layout: default
+title: Archive
+permalink: /archive/
+---
+<div class="panel archive">
+  <div class="meta hud">
+    <span class="flag">▲ Full transmission log</span>
+    <span>{{ site.posts.size }} transmissions</span>
+  </div>
+  <h1>Archive</h1>
+  <p class="dek">Every SpaceSlop article, newest first. The section tabs above filter this list.</p>
+  {% assign days = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m-%d'" %}
+  {% for day in days %}
+  <section class="day">
+    <h2 class="hud">{{ day.items.first.date | date: "%a %b %-d, %Y" }} <span>· {{ day.size }}</span></h2>
+    <ul class="arc">
+      {% for post in day.items %}
+      <li data-cat="{{ post.category }}">
+        <time class="hud" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%H:%M" }}</time>
+        {% if post.category %}<span class="chip hud c-{{ post.category }}">{{ site.sections[post.category] | default: post.category }}</span>{% endif %}
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+  <p class="empty hud" hidden>No transmissions in this channel yet.</p>
+</div>

@@ -15,6 +15,7 @@ plugins:
 
 feed:
   path: feed.xml
+  posts_limit: 100
 
 defaults:
   - scope:
