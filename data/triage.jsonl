@@ -12368,3 +12368,18 @@
 {"run": "2026-12-12T07:22Z", "id": "d6d7e17960", "title": "Texas first step selling Boca Chica", "decision": "write", "reason": "new vote report", "post": "2026-12-12-boca-chica-park-sale-commission-vote-begins-process.md"}
 {"run": "2026-12-12T07:22Z", "id": "bce168ad6d", "title": "Anduril Palantir SpaceX AVO", "decision": "write", "reason": "new contract award", "post": "2026-12-12-pentagon-avo-challenge-anduril-palantir-spacex.md"}
 {"run": "2026-12-12T07:22Z", "id": "9a7a53348b", "title": "Boryung organoid", "decision": "write", "reason": "new partnership", "post": "2026-12-12-boryung-konkuk-space-organoid-orbital-mou.md"}
+{"run": "2026-12-12T07:55Z", "id": "cd2db4b7adb2f61c", "title": "CAS Space Lihong-2 Robotphoenix", "decision": "retry", "reason": "Pandaily original unreadable (404 guess); no other source for payload detail", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "2690d6198ba1ba5b", "title": "Kanagawa Univ rocket", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T07:55Z", "id": "e3536825f4c42e31", "title": "Kanagawa Univ rocket", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T07:55Z", "id": "6b660d673000036b", "title": "Kanagawa Univ rocket", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T07:55Z", "id": "6a01d8a2daf4dd51", "title": "Zhuhai airshow robot wolf", "decision": "out-of-scope", "reason": "military ground robots", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "94ecdcc05ac4fcb6", "title": "Zhuhai airshow robot wolf", "decision": "out-of-scope", "reason": "military ground robots", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "d19ee7eda25cf186", "title": "US budget passes", "decision": "covered", "reason": "same event", "post": "2026-12-12-senate-passes-cr-march-19-nasa-gateway-funds.md"}
+{"run": "2026-12-12T07:55Z", "id": "3087cd309a1866fb", "title": "China commercial space procurement platform", "decision": "out-of-scope", "reason": "vague trend piece, no new event", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "47c9f5cdedb33a57", "title": "ESA MTG-I2 weather trio", "decision": "duplicate", "reason": "MTG-I2 launched Aug 27; stale release", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "dbeb3032a2e71360", "title": "Airshow China space showcase", "decision": "out-of-scope", "reason": "generic airshow roundup", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "8c43459e8f25e389", "title": "Sunita Williams parade", "decision": "out-of-scope", "reason": "entertainment/honour", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "4b0cfff2a239b7a4", "title": "Ariane 6 P160C record", "decision": "duplicate", "reason": "June 2026 flight, stale", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "3a42b13d06500ed4", "title": "ESA robotic arm", "decision": "out-of-scope", "reason": "research feature, no industry event", "post": ""}
+{"run": "2026-12-12T07:55Z", "id": "d3cd6e105e44c726", "title": "Italy Moon house", "decision": "covered", "reason": "same story", "post": "2026-12-04-nasa-italy-moon-base-update-italian-space-day.md"}
+{"run": "2026-12-12T07:55Z", "id": "2ca0a70c24deb95b", "title": "COSMOS-HEART", "decision": "covered", "reason": "same ARPA-H COSMOS program story", "post": "2026-12-12-arpa-h-cosmos-spacex-starfall-human-tissue-aging.md"}
