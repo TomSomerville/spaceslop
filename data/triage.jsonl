@@ -12083,3 +12083,13 @@
 {"run": "2026-12-12T01:40Z", "id": "6e98f60a753f6064", "title": "One robotic arm to rule them all", "decision": "out-of-scope", "reason": "not space industry / stock trade / science / minor", "post": ""}
 {"run": "2026-12-12T01:40Z", "id": "1e4ab51019bdada2", "title": "Rocket Lab Plans HASTE Launch for Lockheed Martin", "decision": "covered", "reason": "lockheed-kill-vehicle-rocket-lab-wallops-february-test", "post": ""}
 {"run": "2026-12-12T01:40Z", "id": "12e6b66e80b1068b", "title": "Large Docking Adapter", "decision": "retry", "reason": "Vast page unreadable", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "965c0458f2d32299", "title": "", "decision": "covered", "reason": "starship booster move already covered 2026-12-08 post; arrival unconfirmed", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "e1df38e02e6072a9", "title": "", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "7f8183682d40debc", "title": "", "decision": "out-of-scope", "reason": "podcast interview, no news", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "8f4baa492ca37965", "title": "", "decision": "out-of-scope", "reason": "soap opera", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "8e44d482fd358f1d", "title": "", "decision": "out-of-scope", "reason": "year-end roundup, Tiangong foreign astronauts already covered", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "3c1d551e0e29eadc", "title": "", "decision": "retry", "reason": "original article unreadable", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "f5c43d0d4d847e75", "title": "", "decision": "covered", "reason": "Blue Origin $10B round covered 2026-12-07", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "65d0c236fae877d2", "title": "", "decision": "write", "reason": "MBRSC startups", "post": "2026-12-12-mbrsc-sponsors-seven-startups-gitex-rta-mou.md"}
+{"run": "2026-12-12T02:00Z", "id": "d3526526b2b30a15", "title": "", "decision": "out-of-scope", "reason": "local promo feature", "post": ""}
+{"run": "2026-12-12T02:00Z", "id": "12e6b66e80b1068b", "title": "", "decision": "retry", "reason": "Vast page unreadable", "post": ""}

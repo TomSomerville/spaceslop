@@ -1,8 +1,8 @@
 {
  "3c1d551e0e29eadc": {
   "first_kept": "2026-12-11T23:59:34+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-12T01:16:56+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-12T01:29:14+00:00",
   "item": {
    "title": "Blue Origin executive says satellite internet is nearly saturated as orbital data centers take off",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlRnblRTOExiUF9rWWdZcWlVLUdmVW1lMlJWdmdrX2Q4VjdQR0szRlRpVE4zenNuUzNhcVFwNDFMOU1xZ3VtZFlnUFpoT2l6VHl2S2xrSlNvaTl5WDVpOElOWWYwYVkyVDJ2ai1GZjZZZHhXTDFLY0plcUtTNDBESkxqdTFacVdiMHBuV2g5WHc4VDNQRlFqMFdIUlQyRG9wbGJZTA?oc=5",
@@ -13,24 +13,10 @@
    "id": "3c1d551e0e29eadc"
   }
  },
- "65d0c236fae877d2": {
-  "first_kept": "2026-12-12T01:03:46+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-12T01:16:56+00:00",
-  "item": {
-   "title": "MBRSC supports seven startups to boost UAE space economy growth",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXZJODY2a1F1WlJOeGVhY21RcVpVZDlVcHAxYWNscF9HX2c5Uk9ORm1oZ3F0YVo2SnVhLVRCY2ZHSThQLVI5aEdfX1pBUnA1YlFocUtDZ2Nld19LNEQ5ZF9JQ1ZoUVpGYmUyU0hxTHpwS2RMRFM1R3psRjg5d2E2Y3JONC01RjF4WFZ6R1k2Mk9sR2k3d0xwM09VYnE4eWdBUVY5dW5PTFlnSGFYdEE?oc=5",
-   "summary": "",
-   "published": "2026-12-11T18:35+00:00",
-   "source": "Big News Network.com (via Google News)",
-   "needs_original_url": true,
-   "id": "65d0c236fae877d2"
-  }
- },
  "12e6b66e80b1068b": {
   "first_kept": "2026-12-12T01:16:56+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-12T01:16:56+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-12T01:29:14+00:00",
   "item": {
    "title": "Large Docking Adapter",
    "url": "https://www.vastspace.com/large-docking-adapter-standard",
