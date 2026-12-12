@@ -12337,3 +12337,12 @@
 {"run": "2026-12-12T06:45:00Z", "id": "61b870bd8c566d36", "title": "[우주항공 룩업] 메이사, 방산 본계약 시동…1300억 몸값 입증할까", "decision": "retry", "reason": "Korean source not resolved", "post": ""}
 {"run": "2026-12-12T06:45:00Z", "id": "76858761788b1d40", "title": "보령, 건국대와 우주 생명과학 연구 협력…지상 검증부터 궤도 실증까지", "decision": "retry", "reason": "Korean source not resolved", "post": ""}
 {"run": "2026-12-12T06:45:00Z", "id": "7db9ef9d90f83c03", "title": "December 14, 2026 Press Releases Virgin Galactic and Abu Dhabi Investment Office to Jointl", "decision": "retry", "reason": "official page unreadable, no secondary source", "post": ""}
+{"run": "2026-12-12T06:55Z", "id": "b5fd00f5136ae912", "title": "Clean Water WHO report", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T06:55Z", "id": "067d0fede5b7d990", "title": "DIGITIMES Starship upper-stage catch", "decision": "covered", "reason": "analysis of Flight 15 catch already covered; no new info", "post": "retry-none"}
+{"run": "2026-12-12T06:55Z", "id": "dfc3f712b44bcf25", "title": "SpaceX sound barrier data center", "decision": "covered", "reason": "same event", "post": "2026-12-11-spacex-64-foot-wall-southaven-colossus-power-plant.md"}
+{"run": "2026-12-12T06:55Z", "id": "dbd012800e6e82b0", "title": "Europe's Spaceport in French Guiana", "decision": "out-of-scope", "reason": "evergreen explainer", "post": ""}
+{"run": "2026-12-12T06:55Z", "id": "221201add3751f2e", "title": "Science center school trip", "decision": "out-of-scope", "reason": "not industry", "post": ""}
+{"run": "2026-12-12T06:55Z", "id": "0dd1f06e85baca55", "title": "India 450 space startups", "decision": "covered", "reason": "same event", "post": "2026-12-11-shukla-india-450-space-startups-assocham.md"}
+{"run": "2026-12-12T06:55Z", "id": "61b870bd8c566d36", "title": "Maisa defense contract", "decision": "retry", "reason": "original unreadable", "post": ""}
+{"run": "2026-12-12T06:55Z", "id": "76858761788b1d40", "title": "Boryung Konkuk space life science", "decision": "retry", "reason": "original unreadable", "post": ""}
+{"run": "2026-12-12T06:55Z", "id": "7db9ef9d90f83c03", "title": "Virgin Galactic Abu Dhabi", "decision": "retry", "reason": "newsroom page 404, no corroboration", "post": ""}
