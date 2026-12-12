@@ -12311,3 +12311,17 @@
 {"run": "2026-12-12T06:05:00Z", "id": "ddbc1a847593d97e", "title": "2026 in Numbers: 12 Statistics That Define the Year in Science", "decision": "out-of-scope", "reason": "not space industry or astronomy/filler", "post": ""}
 {"run": "2026-12-12T06:05:00Z", "id": "86b2175a8e67fbab", "title": "KB\uad6d\ubbfc\uc740\ud589, \u2018KB\uc720\ub2c8\ucf58\ud074\ub7fd\u2019 6\uae30 \uc131\uacfc\uacf5\uc720\ud68c \uac1c\ucd5c", "decision": "out-of-scope", "reason": "not space industry or astronomy/filler", "post": ""}
 {"run": "2026-12-12T06:05:00Z", "id": "7db9ef9d90f83c03", "title": "December 14, 2026 Press Releases Virgin Galactic and Abu Dhabi Investment Office to Jointly Explore ", "decision": "retry", "reason": "official page unreadable, no other source found", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "ec1ec60321f7f330", "title": "JWST planets flare", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "744b4d06a60aea13", "title": "10,000 Starship launches per year", "decision": "retry", "reason": "original article not found; only secondary May coverage", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "2a9f36416d287c7c", "title": "Voyager 1 sending data again", "decision": "out-of-scope", "reason": "planetary/science mission ops", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "39639dd622d1db45", "title": "ESA Themis", "decision": "write", "reason": "new: no 2026 hop", "post": "2026-12-12-esa-themis-first-hop-test-slips-to-2027.md"}
+{"run": "2026-12-12T06:35:00Z", "id": "e56037786553bdcc", "title": "ESA Themis (GN)", "decision": "duplicate", "reason": "same event", "post": "2026-12-12-esa-themis-first-hop-test-slips-to-2027.md"}
+{"run": "2026-12-12T06:35:00Z", "id": "827754aec86a87ce", "title": "Falcon 9 LF-04", "decision": "covered", "reason": "same event", "post": "2026-12-11-amazon-leo-lf-04-falcon-9-december-19.md"}
+{"run": "2026-12-12T06:35:00Z", "id": "94acf39833b7fcba", "title": "Samsung AI glasses", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "781d735ab74f3270", "title": "Guinness sugar packets", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "bb110644e179e101", "title": "Cold Moon Geminids", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "c44a53cc86f51a6a", "title": "Basketball", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "328d3c0e579f912a", "title": "ADRAS-J reentry", "decision": "covered", "reason": "same event", "post": "2026-12-11-astroscale-adras-j-reenters-mission-complete.md"}
+{"run": "2026-12-12T06:35:00Z", "id": "61b870bd8c566d36", "title": "Meisa defense contract", "decision": "retry", "reason": "Korean source not resolved this run", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "76858761788b1d40", "title": "Boryung Konkuk space life science", "decision": "retry", "reason": "not resolved this run", "post": ""}
+{"run": "2026-12-12T06:35:00Z", "id": "7db9ef9d90f83c03", "title": "Virgin Galactic ADIO", "decision": "retry", "reason": "official page unreadable", "post": ""}
