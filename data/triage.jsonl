@@ -12820,3 +12820,18 @@
 {"run": "2026-12-12T15:47:15Z", "id": "9c81ca65269cde5f", "title": "Malaysian astronaut to work on ESA experiments", "decision": "out-of-scope", "reason": "no source found/science experiments", "post": ""}
 {"run": "2026-12-12T15:47:15Z", "id": "efcf6b1b83ad4485", "title": "Final steps before launch", "decision": "out-of-scope", "reason": "unidentifiable, ESA video page from 2013", "post": ""}
 {"run": "2026-12-12T15:47:15Z", "id": "4b5995ca8e7a571a", "title": "When debris disaster strikes", "decision": "out-of-scope", "reason": "ESA explainer, no news event", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "aea6bc8cbe3d152e", "title": "Elon Musk debunks Tesla-SpaceX merger rumors", "decision": "write", "reason": "new Musk statement on premium report", "post": "2026-12-12-musk-fake-news-tesla-spacex-premium-report.md"}
+{"run": "2026-12-12T16:25Z", "id": "c3f29406fdd2aa3d", "title": "Former Isro chief on private sector role", "decision": "out-of-scope", "reason": "opinion interview, no new event", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "d341a9410ee86848", "title": "Flex's Axiom spin-off dates", "decision": "out-of-scope", "reason": "Axiom Solutions is AI data-center power company, not Axiom Space", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "473f530c65ae43e0", "title": "history today", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "6f71460b83debbe3", "title": "MLB rumors", "decision": "out-of-scope", "reason": "sports", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "029996aee5cbc89f", "title": "Simmons Celtics", "decision": "out-of-scope", "reason": "sports", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "9ba1134beb3fe1ca", "title": "Pakistani astronaut Tiangong prep", "decision": "duplicate", "reason": "Shenzhou-24 flew Nov 25; stale", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "6aa55d434c695710", "title": "Space Launch Deficit", "decision": "retry", "reason": "no readable original source found", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "03cce3cb4458db65", "title": "Raytheon Ursa Major Avio USA", "decision": "duplicate", "reason": "announced Nov 18; stale", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "2cb28ffa220a5f54", "title": "La Poste honours Ariane 6", "decision": "out-of-scope", "reason": "commemorative stamp, minor", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "4054e5eae461faee", "title": "BV Land", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "a2157ec78af9f316", "title": "Rachael Ray", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "b07ca4f3b4978a35", "title": "Maserati", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "cecc2a75f315a683", "title": "Stan Getz", "decision": "out-of-scope", "reason": "music", "post": ""}
+{"run": "2026-12-12T16:25Z", "id": "0a11b18d44d84fa8", "title": "Katy Perry", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
