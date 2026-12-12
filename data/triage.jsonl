@@ -12416,3 +12416,10 @@
 {"run": "2026-12-12T08:16:32Z", "id": "d18f04c4fa97427c", "title": "ASTS 261211 18.00P (ASTS261211P18000) Stock Options Chain | Quotes & News", "decision": "out-of-scope", "reason": "not space industry / opinion / stock / science", "post": ""}
 {"run": "2026-12-12T08:16:32Z", "id": "1a32a25acd396425", "title": "ASTS 261211 30.50P (ASTS261211P30500) Stock Options Chain | Quotes & News", "decision": "out-of-scope", "reason": "not space industry / opinion / stock / science", "post": ""}
 {"run": "2026-12-12T08:16:32Z", "id": "eee26af2f67e8b89", "title": "With AXIOM, Damien Hernandez Creates His Own SEO Tools", "decision": "out-of-scope", "reason": "not space industry / opinion / stock / science", "post": ""}
+{"run": "2026-12-12T08:35:00Z", "id": "4a46adb5314b2dfb", "title": "Key facts: PL Cuts Outlook", "decision": "covered", "reason": "stock commentary; Planet results already covered", "post": "2026-12-10-planet-q3-fy27-revenue-107-million-450-million-contract.md"}
+{"run": "2026-12-12T08:35:00Z", "id": "8157a3b41b3f9ae0", "title": "Kanagawa rocket Nagasaki", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T08:35:00Z", "id": "cd2db4b7adb2f61c", "title": "CAS Space Lihong-2 2027 Robotphoenix", "decision": "retry", "reason": "original Pandaily article not found/readable", "post": ""}
+{"run": "2026-12-12T08:35:00Z", "id": "6854a54206684758", "title": "Tour of Columbus", "decision": "out-of-scope", "reason": "ESA video tour, no news", "post": ""}
+{"run": "2026-12-12T08:35:00Z", "id": "99d5cf3deae65489", "title": "Korea deep-tech unicorns", "decision": "out-of-scope", "reason": "general deep-tech policy, not space", "post": ""}
+{"run": "2026-12-12T08:35:00Z", "id": "1e1326847ffae958", "title": "Gyeonggi Taiwan startups", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T08:35:00Z", "id": "05acbadd0840e7da", "title": "\uc2a4\ud0c0\ud2b8\uc5c5", "decision": "out-of-scope", "reason": "generic", "post": ""}
