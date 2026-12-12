@@ -1,30 +1,30 @@
 {
- "3c1d551e0e29eadc": {
-  "first_kept": "2026-12-11T23:59:34+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-12T01:29:14+00:00",
+ "ea644a6e7502056a": {
+  "first_kept": "2026-12-12T01:45:38+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-12T01:45:38+00:00",
   "item": {
-   "title": "Blue Origin executive says satellite internet is nearly saturated as orbital data centers take off",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlRnblRTOExiUF9rWWdZcWlVLUdmVW1lMlJWdmdrX2Q4VjdQR0szRlRpVE4zenNuUzNhcVFwNDFMOU1xZ3VtZFlnUFpoT2l6VHl2S2xrSlNvaTl5WDVpOElOWWYwYVkyVDJ2ai1GZjZZZHhXTDFLY0plcUtTNDBESkxqdTFacVdiMHBuV2g5WHc4VDNQRlFqMFdIUlQyRG9wbGJZTA?oc=5",
+   "title": "China launches 3D Earth-mapping satellite into space",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVpNNHdlU0FPMWh5dVg0RHhOR3ctajREYzRvaUV5SVpUdTI1em5HVzdTZm0wUlpoWmdCaWlFd3FJWEQ5N2NNdDJTbS1kZTNlMzFqTHd2ZURFa3BabWNxTGFzbkRfRk5tRDJfSV9TaFJuWWVfaUpLM2JyUTgzUnB3NWhGOGJHSmMtdFhIWmhxONIBjwFBVV95cUxNbVpNNHdlU0FPMWh5dVg0RHhOR3ctajREYzRvaUV5SVpUdTI1em5HVzdTZm0wUlpoWmdCaWlFd3FJWEQ5N2NNdDJTbS1kZTNlMzFqTHd2ZURFa3BabWNxTGFzbkRfRk5tRDJfSV9TaFJuWWVfaUpLM2JyUTgzUnB3NWhGOGJHSmMtdFhIWmhxOA?oc=5",
    "summary": "",
-   "published": "2026-12-11T22:04+00:00",
-   "source": "The Business Journals (via Google News)",
+   "published": "2026-12-12T00:37+00:00",
+   "source": "Qazinform (via Google News)",
    "needs_original_url": true,
-   "id": "3c1d551e0e29eadc"
+   "id": "ea644a6e7502056a"
   }
  },
- "12e6b66e80b1068b": {
-  "first_kept": "2026-12-12T01:16:56+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-12T01:29:14+00:00",
+ "484a964bdba70b8c": {
+  "first_kept": "2026-12-12T01:45:38+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-12T01:45:38+00:00",
   "item": {
-   "title": "Large Docking Adapter",
-   "url": "https://www.vastspace.com/large-docking-adapter-standard",
-   "summary": "New post on Vast's official news page (Commercial space stations (Haven-1, Haven-2)).",
-   "published": null,
-   "source": "Vast newsroom",
-   "company": "Vast",
-   "id": "12e6b66e80b1068b"
+   "title": "Planet Labs PBC Releases Q3 2027 Financial Results",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFVhamx0dlZNYV9feVVBclotSVlnSHEySUN2YzBNRzdidHFGOUN0bGFpX2t1NDU3Tjdra0E5R2ptcnh0dWktY2ZFbTBFbFVWdzU0aEhlMm1HZnI4NUVOYnJjejhTM2pqR0FhQmlSMFlKWU1YMzUxVFc5ZldDQWJsZ2xMbExyLXfSAYwBQVVfeXFMUGVHekFRV1pEWkpHclowTkMxejZDbDhUOTRxRzUtSjFZNkZ0ZTUtSkNsR0lxZlM4Mk1NcUtvQ3lxM2tqWnJhQkx5SE5TX1ZFUVN5VklWNHhiWjBZX2l5R25yXzh4NWlVRGdJTllZRzlOdUpYY0ZFUlJGWmFTSUdYVTdKZHpMdXVNWVZEdDI?oc=5",
+   "summary": "",
+   "published": "2026-12-11T18:17+00:00",
+   "source": "AlphaStreet (via Google News)",
+   "needs_original_url": true,
+   "id": "484a964bdba70b8c"
   }
  }
 }
