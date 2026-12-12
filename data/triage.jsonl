@@ -12364,3 +12364,7 @@
 {"run": "2026-12-12T07:00Z", "id": "53d612cabc717297", "title": "경기도, 외투기업과 ‘투자ㆍ성장ㆍ재투자’ 선순환 비전 선포", "decision": "out-of-scope", "reason": "astronomy/stock/unrelated/science/regional", "post": ""}
 {"run": "2026-12-12T07:00Z", "id": "f676d6dc83172ab5", "title": "박완수 지사, 경남 미래 50년 청사진 제시", "decision": "out-of-scope", "reason": "astronomy/stock/unrelated/science/regional", "post": ""}
 {"run": "2026-12-12T07:00Z", "id": "7db9ef9d90f83c03", "title": "December 14, 2026 Press Releases Virgin Galactic and Abu Dhabi Investment Office to Jointly Explore the Feasibility of Spaceflight Operations in Abu Dhabi", "decision": "retry", "reason": "Virgin Galactic page 404", "post": ""}
+{"run": "2026-12-12T07:22Z", "id": "cd2db4b7adb2f61c", "title": "CAS Space Lihong-2 2027", "decision": "retry", "reason": "Pandaily unreadable; schedule already public since Sept", "post": ""}
+{"run": "2026-12-12T07:22Z", "id": "d6d7e17960", "title": "Texas first step selling Boca Chica", "decision": "write", "reason": "new vote report", "post": "2026-12-12-boca-chica-park-sale-commission-vote-begins-process.md"}
+{"run": "2026-12-12T07:22Z", "id": "bce168ad6d", "title": "Anduril Palantir SpaceX AVO", "decision": "write", "reason": "new contract award", "post": "2026-12-12-pentagon-avo-challenge-anduril-palantir-spacex.md"}
+{"run": "2026-12-12T07:22Z", "id": "9a7a53348b", "title": "Boryung organoid", "decision": "write", "reason": "new partnership", "post": "2026-12-12-boryung-konkuk-space-organoid-orbital-mou.md"}
