@@ -12451,3 +12451,19 @@
 {"run": "2026-12-12T09:10Z", "id": "b684f5076c09d76b", "title": "Shelley Gretlein Erickson Joins Axiom as CMO", "decision": "retry", "reason": "Axiom CMO hire; no readable source found in search", "post": ""}
 {"run": "2026-12-12T09:10Z", "id": "b46609d1ddf5562f", "title": "Nuclear Applications in Space: Emerging Challenges to the Nonproliferation Regime and Multilateral Governance", "decision": "out-of-scope", "reason": "academic paper, not news", "post": ""}
 {"run": "2026-12-12T09:10Z", "id": "533438a92655640b", "title": "\ub300\ub9cc \uc5b8\ub860, \ud55c\uad6d \ubc29\uc0b0 '\ub610 \ub2e4\ub978 \ud55c\ub958' \ubd80\uc0c1 \ubcf4\ub3c4", "decision": "out-of-scope", "reason": "Korean entertainment/non-space", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "196acf939d0bb802", "title": "Starship Florida/Flight 16 preview", "decision": "covered", "reason": "speculative preview; Florida Starship already covered", "post": "2026-12-08-musk-first-florida-starship-launch-next-month.md"}
+{"run": "2026-12-12T09:30Z", "id": "418124e9f29ea953", "title": "IRIS2 explainer", "decision": "out-of-scope", "reason": "explainer, no new event", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "7f92e09e916798bf", "title": "India 450 startups", "decision": "covered", "reason": "same event", "post": "2026-12-11-shukla-india-450-space-startups-assocham.md"}
+{"run": "2026-12-12T09:30Z", "id": "80723e0abb4cc351", "title": "Tianwen-2 sampling", "decision": "covered", "reason": "same event", "post": "2026-12-05-tianwen-2-first-asteroid-sampling-kamooalewa.md"}
+{"run": "2026-12-12T09:30Z", "id": "34df3cfbe2250c2d", "title": "ICEYE Nokia", "decision": "covered", "reason": "same event", "post": "2026-12-11-iceye-nokia-space-communications-2028-european-spacex-alternative.md"}
+{"run": "2026-12-12T09:30Z", "id": "4e1262a4c81a3641", "title": "Nagasaki hybrid rocket", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-12T09:30Z", "id": "591501a3a32a78a9", "title": "student robot", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "dcc0b74b54e58530", "title": "White Sands student sounding rocket", "decision": "out-of-scope", "reason": "educational outreach, no industry news", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "e711320d10fde165", "title": "White Sands student sounding rocket", "decision": "out-of-scope", "reason": "duplicate of above", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "6fc689ca8733acb2", "title": "ESA NEEMO", "decision": "out-of-scope", "reason": "analog training item, no source detail", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "41b8016527703469", "title": "German president visits ESOC", "decision": "out-of-scope", "reason": "ceremonial visit", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "85f9ece31d70b2d2", "title": "Musk European effort", "decision": "covered", "reason": "ICEYE/Nokia coverage", "post": "2026-12-11-iceye-nokia-space-communications-2028-european-spacex-alternative.md"}
+{"run": "2026-12-12T09:30Z", "id": "fb180de039a7bb41", "title": "ESA cleanrooms", "decision": "covered", "reason": "same event", "post": "2026-12-11-alverca-space-hub-satellite-clean-rooms-inauguration-iceye.md"}
+{"run": "2026-12-12T09:30Z", "id": "5675019aaddc16e7", "title": "Korea satellite on SpaceX", "decision": "out-of-scope", "reason": "search shows old 2025 launch; no verifiable new event", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "6740cecb8652dba6", "title": "NASA Space Apps students", "decision": "out-of-scope", "reason": "student contest", "post": ""}
+{"run": "2026-12-12T09:30Z", "id": "76377cefd6d3562d", "title": "Gyeonggi reorganization", "decision": "out-of-scope", "reason": "not space", "post": ""}
