@@ -4,6 +4,12 @@ date: 2026-12-12 11:20:00 +0000
 summary: "A South Korean city panel proposed a municipal 16U micro-satellite, HwaseongSat, at about 5 billion won, alongside an eVTOL and AI-drone push built on local auto-parts makers."
 category: industry
 story_key: hwaseong-city-hwaseongsat-proposal
+image:
+  path: https://images-assets.nasa.gov/image/iss072e352255/iss072e352255~large.jpg
+  alt: "Archive photo: a CubeSat ejected from a small satellite deployer at the International Space Station in December 2024"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e352255
 sources:
   - name: Asia Economy
     title: "화성시, 자체 위성 '화성샛' 쏘고 하늘 나는 전기차 산업 키운다"
