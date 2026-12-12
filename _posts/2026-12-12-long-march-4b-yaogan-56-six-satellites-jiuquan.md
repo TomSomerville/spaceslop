@@ -11,6 +11,12 @@ sources:
   - name: The Defense News
     title: "China Launches Six New Remote Sensing Satellites into Orbit to Expand Earth Observation Network"
     url: https://www.thedefensenews.com/China-Launches-Six-New-Remote-Sensing-Satellites-into-Orbit-to-Expand-Earth-Observation-Network/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/2/29/Maquette-Longue-Marche-4B-DSC_0002.jpg
+  alt: "Scale model of a Long March 4B rocket displayed at the 2015 Paris Air Show"
+  credit: "Pline / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Maquette-Longue-Marche-4B-DSC_0002.jpg
 ---
 
 China added six more satellites to its Yaogan-56 group on Thursday, launching them on a Long March 4B from the Jiuquan Satellite Launch Center. According to CGTN, liftoff came at 7:27 a.m. Beijing time on 10 December, and the satellites "have entered their preset orbits." Launch trackers list the batch as Yaogan-56 satellites 22 to 27.
