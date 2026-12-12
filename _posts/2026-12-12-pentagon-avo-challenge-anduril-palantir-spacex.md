@@ -11,6 +11,12 @@ sources:
   - name: Independent Space News
     title: "Department of War Announces Autonomous Vehicle Orchestrator Challenge Results"
     url: https://independentspacenews.com/article/department-of-war-announces-autonomous-vehicle-orchestrator-challenge-results-2026-12-11-akirc8
+image:
+  path: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped%29.jpg/1280px-The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped%29.jpg"
+  alt: "Aerial view of the Pentagon, headquarters of the US Department of Defense"
+  credit: "Touch Of Light / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:The_Pentagon,_Headquarters_of_the_US_Department_of_Defense_(cropped).jpg"
 ---
 
 The U.S. Department of War has named Anduril Industries, Palantir Technologies and SpaceX the winners of its Autonomous Vehicle Orchestrator (AVO) prize challenge, announced Dec. 11. The aim is software that lets a single operator direct a mixed group of unmanned vehicles across air, sea and ground domains.
