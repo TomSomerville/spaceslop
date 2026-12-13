@@ -13888,3 +13888,9 @@
 {"run": "2026-12-13T17:45Z", "id": "7d0e700de474747b", "title": "Hellenic Fire System satellites launched", "decision": "out-of-scope", "reason": "launch was May 2026, stale", "post": ""}
 {"run": "2026-12-13T17:45Z", "id": "7238c8cba5ef2b98", "title": "Falcon 9 launches NROL-53", "decision": "covered", "reason": "same event", "post": "2026-12-11-nrol-53-falcon-9-launches-vandenberg-retrograde-orbit.md"}
 {"run": "2026-12-13T17:45Z", "id": "22cda79dc63f719b", "title": "Inaugural Guardian Week", "decision": "retry", "reason": "source 403 on fetch, no other source", "post": ""}
+{"run": "2026-12-13T17:50Z", "id": "759cc12e3bb44a80", "title": "SpaceX Starship Flight Tracker: Every Test Flight | Tesla North", "decision": "out-of-scope", "reason": "aggregator flight tracker, no new event", "post": ""}
+{"run": "2026-12-13T17:50Z", "id": "3786aa1b86b8b5d8", "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year", "decision": "covered", "reason": "same event", "post": "2026-12-13-kazakhstan-joins-artemis-accords-79th-signatory.md"}
+{"run": "2026-12-13T17:50Z", "id": "3106c0c020b8069c", "title": "Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027", "decision": "out-of-scope", "reason": "stock/merger speculation opinion", "post": ""}
+{"run": "2026-12-13T17:50Z", "id": "e91ce8be28ab5745", "title": "Seed & Spirit elevates the tasting-room concept in ex-Funkwerks space", "decision": "out-of-scope", "reason": "brewery", "post": ""}
+{"run": "2026-12-13T17:50Z", "id": "ae69328b07efd689", "title": "A Satellite That Sees Through Clouds and Darkness? Meet the New Space-Based Radar - i-HLS", "decision": "out-of-scope", "reason": "vague explainer, no event", "post": ""}
+{"run": "2026-12-13T17:50Z", "id": "a1d20cf9bf0e01a3", "title": "AI: The Coming AI-Tech/Telecom Deal Era, AI\u2019s 3-D Chess. AI-RTZ #1299", "decision": "out-of-scope", "reason": "AI newsletter", "post": ""}
