@@ -8,6 +8,12 @@ sources:
   - name: Nation Press
     title: "Modi sets Skyroot a launch-a-week goal, says Piyush Goyal"
     url: https://www.nationpress.com/all/modi-sets-skyroot-a-launch-a-week-goal
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Vikram_rocket_family-resized.png/1280px-Vikram_rocket_family-resized.png
+  alt: "Illustration of Skyroot Aerospace's Vikram rocket family"
+  credit: "Footy2000 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Vikram_rocket_family-resized.png
 ---
 
 India's Commerce and Industry Minister Piyush Goyal said on Saturday that Prime Minister Narendra Modi has set Hyderabad-based Skyroot Aerospace a target of one launch every week. Goyal made the remark to reporters in Ottawa, where he was discussing Canadian payloads after Modi's talks with Canadian Prime Minister Mark Carney. "That's the target Prime Minister Modi gave Pawan when he last met him a few weeks ago," Goyal said, referring to Skyroot co-founder and CEO Pawan Kumar Chandana.
