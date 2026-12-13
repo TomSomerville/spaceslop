@@ -13877,3 +13877,14 @@
 {"run": "2026-12-13T17:09Z", "id": "21292d3bfce9e8d9", "title": "\"\uc6b0\uc8fc\ud56d\uacf5\uc0b0\uc5c5 \uc131\uc7a5 \uae30\ubc18 \ub2e4\uc838\u2026 \uacbd\uc81c \ud65c\uc131\ud654\ub85c \uc5f0\uacb0\"", "decision": "out-of-scope", "reason": "local industry quote, no event", "post": ""}
 {"run": "2026-12-13T17:09Z", "id": "0a572a07933b9fd9", "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-13T17:09Z", "id": "22cda79dc63f719b", "title": "Inaugural Guardian Week strengthens ties across a growing Space Force", "decision": "retry", "reason": "Space Force newsroom 403, could not read", "post": ""}
+{"run": "2026-12-13T17:45Z", "id": "b8693a38da838dd4", "title": "SES Aktie: Laser-Test im All", "decision": "covered", "reason": "same event as Kepler/SES link demo", "post": "2026-12-10-kepler-ses-multi-vendor-optical-link-demo.md"}
+{"run": "2026-12-13T17:45Z", "id": "779df8904cf0437d", "title": "Rocket Lab balances NASA craft, Lockheed interceptor, Iridium", "decision": "covered", "reason": "all items covered", "post": "2026-12-11-rocket-lab-tells-fcc-iridium-deal-no-opposition.md"}
+{"run": "2026-12-13T17:45Z", "id": "f83726aba97b3fc2", "title": "What's Happening in Space Policy Dec 13-19", "decision": "out-of-scope", "reason": "weekly preview, no event", "post": ""}
+{"run": "2026-12-13T17:45Z", "id": "4a2dda54b8b0d66d", "title": "Pentagon $15.3B contracts jets radios tanks", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T17:45Z", "id": "609bc0177fd1c01f", "title": "Prediction: Tesla and SpaceX restart merger talks", "decision": "out-of-scope", "reason": "opinion/stock commentary", "post": ""}
+{"run": "2026-12-13T17:45Z", "id": "9a224fc78921f0f0", "title": "Starship Super Heavy rolls to Gigabay", "decision": "covered", "reason": "same event", "post": "2026-12-13-booster-24-rolls-off-barge-kennedy-gigabay.md"}
+{"run": "2026-12-13T17:45Z", "id": "46648ffd738553a9", "title": "空间站中巴合作绿色微型工厂", "decision": "out-of-scope", "reason": "unreadable/unresolvable Google link; dropped after retry", "post": ""}
+{"run": "2026-12-13T17:45Z", "id": "31856c5684f40fc8", "title": "Lockheed OpenAI F-35", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T17:45Z", "id": "7d0e700de474747b", "title": "Hellenic Fire System satellites launched", "decision": "out-of-scope", "reason": "launch was May 2026, stale", "post": ""}
+{"run": "2026-12-13T17:45Z", "id": "7238c8cba5ef2b98", "title": "Falcon 9 launches NROL-53", "decision": "covered", "reason": "same event", "post": "2026-12-11-nrol-53-falcon-9-launches-vandenberg-retrograde-orbit.md"}
+{"run": "2026-12-13T17:45Z", "id": "22cda79dc63f719b", "title": "Inaugural Guardian Week", "decision": "retry", "reason": "source 403 on fetch, no other source", "post": ""}
