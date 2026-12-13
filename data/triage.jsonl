@@ -13116,3 +13116,10 @@
 {"run": "2026-12-13T00:50Z", "id": "954d185b7febb242", "title": "Rocket Lab HASTE missile defense mission", "decision": "covered", "reason": "Lockheed HASTE Feb 2027 test already covered", "post": "2026-12-10-lockheed-kill-vehicle-rocket-lab-wallops-february-test.md"}
 {"run": "2026-12-13T00:50Z", "id": "2728c9698cc2d8a7", "title": "Zhuhai airshow HK role", "decision": "out-of-scope", "reason": "Commentary, not space industry event", "post": ""}
 {"run": "2026-12-13T00:50Z", "id": "5e2592e858d6faff", "title": "Qian Xuesen EV advice", "decision": "out-of-scope", "reason": "Not space industry", "post": ""}
+{"run": "2026-12-13T01:10Z", "id": "79f671f615a6d770", "title": "SpaceX targets Sunday for Falcon 9 launch from VSFB", "decision": "covered", "reason": "USSF-321 post exists", "post": "2026-12-12-ussf-321-falcon-9-vandenberg-sunday-night.md"}
+{"run": "2026-12-13T01:10Z", "id": "ece03e552b16d1ab", "title": "South Dakota Mines aerospace master's", "decision": "out-of-scope", "reason": "University degree program, not industry", "post": ""}
+{"run": "2026-12-13T01:10Z", "id": "cd3fc44f86d36b94", "title": "Planet 450M euro contract", "decision": "covered", "reason": "Same event", "post": "2026-12-10-planet-q3-fy27-revenue-107-million-450-million-contract.md"}
+{"run": "2026-12-13T01:10Z", "id": "6895173b10b1bb40", "title": "GSLV-F18/NVS-03 Mission", "decision": "covered", "reason": "Already covered", "post": "2026-11-22-gslv-f18-nvs-03-navic.md"}
+{"run": "2026-12-13T01:10Z", "id": "a55b6e85f640bc7a", "title": "Bangladesh comsat and CubeSat", "decision": "out-of-scope", "reason": "Retrospective feature, no new event", "post": ""}
+{"run": "2026-12-13T01:10Z", "id": "4ba6668056778d47", "title": "Planet price target cut", "decision": "out-of-scope", "reason": "Stock-price commentary", "post": ""}
+{"run": "2026-12-13T01:10Z", "id": "33ab71278edb3650", "title": "BepiColombo separation", "decision": "covered", "reason": "Already covered", "post": "2026-12-10-bepicolombo-mpo-releases-mio-mercury.md"}
