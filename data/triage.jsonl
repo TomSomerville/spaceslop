@@ -13148,3 +13148,9 @@
 {"run": "2026-12-13T02:10Z", "id": "7fc12e83bee98ac4", "title": "", "decision": "covered", "reason": "Amazon-Relativity launches", "post": "2026-12-10-amazon-leo-relativity-terran-r-70-launches.md"}
 {"run": "2026-12-13T02:10Z", "id": "3a1fe3a20bdc1d72", "title": "", "decision": "out-of-scope", "reason": "explainer", "post": ""}
 {"run": "2026-12-13T02:10Z", "id": "f8fadcab03ced119", "title": "", "decision": "covered", "reason": "AT&T AST handoff", "post": "2026-12-11-att-ast-spacemobile-native-volte-satellite-handoff.md"}
+{"run": "2026-12-13T02:15:37Z", "id": "e450d93ed0f7ee9b", "title": "Musk Says SpaceX Will Probably Land a Starship on Mars Within Five or Six Years", "decision": "covered", "reason": "same statement already reported", "post": "2026-12-07-musk-starship-mars-landing-five-to-six-years.md"}
+{"run": "2026-12-13T02:15:37Z", "id": "acc3dee2fb5315f1", "title": "India, Canada to deepen human spaceflight ties", "decision": "write", "reason": "CSA-ISRO letter of intent", "post": "2026-12-13-canada-india-csa-isro-letter-of-intent-human-spaceflight.md"}
+{"run": "2026-12-13T02:15:37Z", "id": "66687412a4e0e3ec", "title": "Zhuhai airshow military", "decision": "out-of-scope", "reason": "defence airshow commentary", "post": ""}
+{"run": "2026-12-13T02:15:37Z", "id": "d71b84bf6d6967b7", "title": "headlines page", "decision": "out-of-scope", "reason": "no space story", "post": ""}
+{"run": "2026-12-13T02:15:37Z", "id": "1cd84dc237800384", "title": "Lockheed Martin Tests Weapons Against AI Models", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T02:15:37Z", "id": "af090dcfc662e62c", "title": "Greece HAI anti-drone", "decision": "out-of-scope", "reason": "not space", "post": ""}
