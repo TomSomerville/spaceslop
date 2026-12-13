@@ -11,6 +11,12 @@ sources:
   - name: Archyde
     title: "Umbra Sells Turnkey Space-Radar Systems to Foreign Nations"
     url: https://www.archyde.com/umbra-sells-turnkey-space-radar-systems-to-foreign-nations/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jiuquan_Satellite_Launch_Center%2C_China_%282023-10-19-03-29-40_UMBRA-04%29.tiff/lossy-page1-1280px-Jiuquan_Satellite_Launch_Center%2C_China_%282023-10-19-03-29-40_UMBRA-04%29.tiff.jpg
+  alt: "Archive radar image of the Jiuquan Satellite Launch Center captured by an Umbra SAR satellite in 2023"
+  credit: "Umbra Lab, Inc. / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Jiuquan_Satellite_Launch_Center,_China_(2023-10-19-03-29-40_UMBRA-04).tiff
 ---
 
 Umbra, the US operator of commercial synthetic aperture radar (SAR) satellites, is now selling complete radar satellite systems to foreign governments rather than only imagery. The move was first reported by Ars Technica; this article relies on summaries of that report, since the original could not be read for this piece.
