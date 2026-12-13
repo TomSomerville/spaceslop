@@ -13163,3 +13163,12 @@
 {"run": "2026-12-13T02:30Z", "id": "f786e1f66d5ab149", "title": "Australian-made rocket to take Australian-made satellite into orbit in 2023", "decision": "out-of-scope", "reason": "old 2023 article", "post": ""}
 {"run": "2026-12-13T02:30Z", "id": "c171a3b69e6a7f4d", "title": "Accident on A6 causes 9km traffic jam and delays of over an hour", "decision": "out-of-scope", "reason": "traffic accident, unrelated", "post": ""}
 {"run": "2026-12-13T02:30Z", "id": "e15de76570a9cc4c", "title": "Vandenberg Supports 82nd Launch of 2026 [Image 3 of 3]", "decision": "covered", "reason": "Vandenberg launch image page, NROL-53", "post": "2026-12-13-nrol-53-falcon-9-vandenberg-retrograde-orbit.md"}
+{"run": "2026-12-13T02:50Z", "id": "b720f2716a84678e", "title": "Primer: QPS (464A JP) - Dec 2026", "decision": "retry", "reason": "paywalled Smartkarma primer; no readable source", "post": ""}
+{"run": "2026-12-13T02:50Z", "id": "2b4918c20f5cb397", "title": "India, Canada to deepen human spaceflight ties", "decision": "covered", "reason": "same event", "post": "2026-12-13-canada-india-csa-isro-letter-of-intent-human-spaceflight.md"}
+{"run": "2026-12-13T02:50Z", "id": "e43675b6ee1ad798", "title": "SpaceX Starship Super Heavy Rocket arrives in Florida", "decision": "covered", "reason": "same event: booster 24 arrival", "post": "2026-12-12-starship-booster-24-arrives-port-canaveral.md"}
+{"run": "2026-12-13T02:50Z", "id": "6f42be9320b87778", "title": "SpaceX Starship Super Heavy Rocket arrives in Florida", "decision": "duplicate", "reason": "duplicate of e43675b6", "post": ""}
+{"run": "2026-12-13T02:50Z", "id": "c46c4c0da268d9e8", "title": "India SIM-binding rule WhatsApp", "decision": "out-of-scope", "reason": "telecom, not space", "post": ""}
+{"run": "2026-12-13T02:50Z", "id": "0094021da67eb78e", "title": "Data centre in space feature (HK)", "decision": "out-of-scope", "reason": "general feature piece, no discrete event", "post": ""}
+{"run": "2026-12-13T02:50Z", "id": "7910e4554917ef22", "title": "Pope Leo XIV call with Sheinbaum", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T02:50Z", "id": "6017b6977b5c906c", "title": "Karman raises $320M to cool AI data centers", "decision": "out-of-scope", "reason": "terrestrial data-center cooling", "post": ""}
+{"run": "2026-12-13T02:50Z", "id": "6eca310d95b32558", "title": "Texas Workforce Commission cyber incident", "decision": "out-of-scope", "reason": "not space", "post": ""}
