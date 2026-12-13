@@ -13412,3 +13412,24 @@
 {"run": "2026-12-13 08:43", "id": "ec9ad69307966973", "title": "中国支援の鉄道一部開業 マレーシア、着工から9年", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-13 08:43", "id": "7c65f8b97a7892aa", "title": "減胎手術、初の実態調査 産科婦人科学会、全国生殖施設に", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-13 08:43", "id": "5fc6e73687fdfd1f", "title": "【速報】長崎ヴェルカ 滋賀レイクスに92-88で勝利《長崎》", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "9c58a91f9b20b448", "title": "Europa plant Mondprogramm: Esa will 10 Milliarden für autonome Raumfahrt", "decision": "duplicate", "reason": "same ESA IMM26 story already covered; no new info readable", "post": "2026-12-04-esa-260m-euro-exploration-funds-redirect-crew-launch.md"}
+{"run": "2026-12-13T09:10Z", "id": "fdaabc771f4b079f", "title": "南京大屠殺倖存者後代駁斥日本否認歷史- 神州", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "a2c2c9f748bcf4d6", "title": "孫東指黎家盈不排除明年返港 微電子研發院中試線正式啟動", "decision": "out-of-scope", "reason": "Hong Kong microelectronics pilot line", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "9e84e9229055e2cb", "title": "진주시, 위성 개발부터 기업 육성까지…우주산업 생태계 구축 본격화", "decision": "retry", "reason": "Jinju space ecosystem; original unreadable", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "0b71cfb1f3ef126f", "title": "孫東：不排除黎家盈明年返港特區政府積極配合國家安排- 港聞", "decision": "duplicate", "reason": "same HK event as d52360ed0551f91e", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "d3048932578fcb4e", "title": "More space missions for HKers in future: tech chief", "decision": "retry", "reason": "HK space missions; sources blocked/unreadable", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "6dc335cbafc87053", "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++", "decision": "out-of-scope", "reason": "newsletter roundup", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "d0b15e94d868a526", "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "d52360ed0551f91e", "title": "講清講楚｜孫東：黎家盈完成神二十三任務正接受隔離醫學檢查 可能明年返港", "decision": "retry", "reason": "HK astronaut Lai return; same story as RTHK, source unreadable", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "bf7f00a125466d76", "title": "No Tie, Just Love! Manish Malhotras Emotional Tribute To Late Mother At TIME100 Next India Gala", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "4a6346e09585be13", "title": "狭山で埼玉宇宙アカデミー初の講演会 「プラスチックで宇宙へ」に約70人（みんなの経済新聞ネットワーク）", "decision": "out-of-scope", "reason": "local lecture", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "e6f165834e673396", "title": "火星衛星探査機「MMX」のカメラ「OROCHI」がファーストライト すばるや天王星などを撮影（sorae 宇宙へのポータルサイト）", "decision": "out-of-scope", "reason": "MMX camera first light, science", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "62f0be1213c3ef8b", "title": "사우디, K방산 현지 투자 유치 나섰다…한화·기아 등 5곳 면담", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "5673ec9d8511d882", "title": "犯罪や事故防止に備えた特別警戒態勢の出発式 「冬の交通安全県民運動」がスタート", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "64ffec4d143f2c9f", "title": "飲酒の機会が増えるこの季節に警察が県下一斉飲酒運転取り締まり 逮捕者も", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "81a19c6f00d35851", "title": "渤海初の埋蔵量1000億立方メートル級ガス田、第2期の全プラットフォーム設置が完了―中国", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "64849d335b26ca3e", "title": "SpaceX to launch Falcon 9 on secret Space Force mission at Vandenberg", "decision": "covered", "reason": "USSF-321 launch preview", "post": "2026-12-12-ussf-321-falcon-9-vandenberg-sunday-night.md"}
+{"run": "2026-12-13T09:10Z", "id": "16f00c8dea719c2b", "title": "Geminiden-Peak am 13./14. Dezember: Bis zu 150 Meteore pro Stunde sehen", "decision": "out-of-scope", "reason": "meteor shower", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "52d9dd0f10a7aa05", "title": "Superpower AI Capital Ledger", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-13T09:10Z", "id": "0bbab513ed6bfb2a", "title": "印度太空新創突破450家 聚焦火箭衛星與數據三大領域", "decision": "covered", "reason": "India 450 startups", "post": "2026-12-12-goenka-india-450-space-companies-more-unicorns.md"}
+{"run": "2026-12-13T09:10Z", "id": "1c14b5df4a0dfc4b", "title": "Congressional authorizers shield MQ-9 Reaper from cuts amid MMA advancement", "decision": "out-of-scope", "reason": "MQ-9 not space", "post": ""}
