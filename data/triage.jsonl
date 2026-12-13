@@ -13199,3 +13199,8 @@
 {"run": "2026-12-13T03:28:40Z", "id": "587c682d0f20de4b", "title": "公司問答丨經緯恒潤：在低空經濟和商業航天領域公司子公司潤科通用已與多家行業領先客户建立了正式合作關係", "decision": "out-of-scope", "reason": "Chinese supplier Q&A, not space news", "post": ""}
 {"run": "2026-12-13T03:28:40Z", "id": "9bacd564795ae2bf", "title": "Firefly Aerospace Inc. (FLY) Stock Price, News, Quote & History", "decision": "out-of-scope", "reason": "stock quote page", "post": ""}
 {"run": "2026-12-13T03:28:40Z", "id": "b8e816f7be536cce", "title": "AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take to Get ASTS Stock Back to $30?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13T03:50Z", "id": "5c2cda079598869f", "title": "\u00c9xodo en Carrefour, Hait\u00ed", "decision": "out-of-scope", "reason": "Haiti news, not space", "post": ""}
+{"run": "2026-12-13T03:50Z", "id": "33d8283c4e2d798e", "title": "India and Canada Expand Space Cooperation", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-13-canada-india-csa-isro-letter-of-intent-human-spaceflight.md"}
+{"run": "2026-12-13T03:50Z", "id": "e2f934fc21b36a14", "title": "Cash to keep at home during a 'Black Sky' event", "decision": "out-of-scope", "reason": "personal finance filler", "post": ""}
+{"run": "2026-12-13T03:50Z", "id": "e1bbf7208af0535a", "title": "Nokia and ICEYE independent satellite network", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-11-iceye-nokia-space-communications-2028-european-spacex-alternative.md"}
+{"run": "2026-12-13T03:50Z", "id": "f431c57c97a4a25f", "title": "BAVA+ Wholesale inauguration", "decision": "out-of-scope", "reason": "retail store, not space", "post": ""}
