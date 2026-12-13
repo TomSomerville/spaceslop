@@ -11,6 +11,12 @@ sources:
   - name: SpaceQ
     title: "Canada–India space deals stay small ahead of Modi visit"
     url: https://spaceq.ca/canada-india-space-trade-mission-csa-isro/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/4/45/HLVM3_rocket_of_ISRO_for_Gaganyaan_mission.png
+  alt: "Illustration of ISRO's HLVM3 rocket for the Gaganyaan crewed mission (archive graphic)"
+  credit: "Hawkeye190305 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:HLVM3_rocket_of_ISRO_for_Gaganyaan_mission.png
 ---
 
 The Canadian Space Agency (CSA) and the Indian Space Research Organisation (ISRO) signed a letter of intent on Dec. 12 during Prime Minister Narendra Modi's visit to Ottawa, according to the Canadian prime minister's office. The document is meant to expand cooperation in atmospheric science, satellite-based Earth monitoring, space exploration, human spaceflight and quantum technologies.
