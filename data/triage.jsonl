@@ -14084,3 +14084,9 @@
 {"run": "2026-12-13 23:16", "id": "fab48a9486b24c95", "title": "Las acciones de SpaceX enfrentan el principal riesgo de IPO mientras llega el primer propulsor Starship de Elon Musk a Florida", "decision": "covered", "reason": "booster 24 arrival", "post": "2026-12-13-booster-24-rolls-off-barge-kennedy-gigabay.md"}
 {"run": "2026-12-13 23:16", "id": "13272e2e98cb5ba4", "title": "空間站中巴合作 “綠色微型工廠” 項目實驗推進", "decision": "duplicate", "reason": "Pakistan cyanobacteria samples already reported earlier; no new info", "post": ""}
 {"run": "2026-12-13 23:16", "id": "c0d72a58d79495e0", "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700", "decision": "out-of-scope", "reason": "not space industry / astronomy / report summary only", "post": ""}
+{"run": "2026-12-13 23:35", "id": "7425283255e1acb3", "title": "Perezoso Posa con Policías que lo Rescataron", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13 23:35", "id": "ac98666f8832d3eb", "title": "Briefcase: Business snippets from defence manufacturing", "decision": "out-of-scope", "reason": "general business", "post": ""}
+{"run": "2026-12-13 23:35", "id": "981620178108cdcc", "title": "Active shooter reported at College Mall", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13 23:35", "id": "4ac54745555fb6b0", "title": "American Tower Believes SpaceX and AI...", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13 23:35", "id": "a1815794d89e5497", "title": "메이사, KAI와 위성 운영 소프트웨어 개발", "decision": "retry", "reason": "original article not found via search; Google link unresolvable", "post": ""}
+{"run": "2026-12-13 23:35", "id": "6095d664a708c82e", "title": "Artemis II astronaut takes new job at NASA lab", "decision": "out-of-scope", "reason": "personnel item, local-news piece, no industry news", "post": ""}
