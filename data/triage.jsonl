@@ -13123,3 +13123,7 @@
 {"run": "2026-12-13T01:10Z", "id": "a55b6e85f640bc7a", "title": "Bangladesh comsat and CubeSat", "decision": "out-of-scope", "reason": "Retrospective feature, no new event", "post": ""}
 {"run": "2026-12-13T01:10Z", "id": "4ba6668056778d47", "title": "Planet price target cut", "decision": "out-of-scope", "reason": "Stock-price commentary", "post": ""}
 {"run": "2026-12-13T01:10Z", "id": "33ab71278edb3650", "title": "BepiColombo separation", "decision": "covered", "reason": "Already covered", "post": "2026-12-10-bepicolombo-mpo-releases-mio-mercury.md"}
+{"run": "2026-12-13T01:30Z", "id": "5ae9659c5301774e", "title": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13T01:30Z", "id": "1c2119c50d5f009a", "title": "[이번주글로벌] 블루오리진 첫 외부 투자", "decision": "covered", "reason": "weekly roundup of Blue Origin $10B round", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2026-12-13T01:30Z", "id": "265b81149a2fe217", "title": "$SpaceX (SPCX.US)$ ...", "decision": "out-of-scope", "reason": "stock chatter, no readable content", "post": ""}
+{"run": "2026-12-13T01:30Z", "id": "dced772f0406d3de", "title": "CMSSF highlights Guardian integration at Spacepower 2026", "decision": "out-of-scope", "reason": "conference panel recap, official page 403, little news", "post": ""}
