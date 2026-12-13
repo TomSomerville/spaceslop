@@ -4,6 +4,12 @@ date: 2026-12-13 08:50:00 +0000
 summary: "ULA began stacking the Atlas V for Boeing's uncrewed Starliner-1 on Dec. 12, but its mission page still lists the launch date as to be announced."
 category: vehicles
 story_key: starliner-1-atlas-v-stacking
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20191218-PH-FMX01_0084/KSC-20191218-PH-FMX01_0084~large.jpg
+  alt: "Archive photo: an Atlas V topped by Starliner on the pad at Space Launch Complex 41 before the 2019 Orbital Flight Test"
+  credit: "NASA/Frank Michaux"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20191218-PH-FMX01_0084
 sources:
   - name: Digg (aggregating ULA, NASASpaceflight, Space Atlas)
     title: "ULA starts stacking Starliner-1's ride, with liftoff still TBA"
