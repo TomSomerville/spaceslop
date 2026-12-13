@@ -13573,3 +13573,12 @@
 {"run": "2026-12-13T11:40:00Z", "id": "29ab073384a0d489", "title": "Lai Ka-ying return", "decision": "covered", "reason": "same event", "post": "2026-12-13-hong-kong-lai-ka-ying-medical-quarantine-return-next-year.md"}
 {"run": "2026-12-13T11:40:00Z", "id": "fb04c1c4862cbec3", "title": "Stocktwits wrap", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-13T11:40:00Z", "id": "a9f9d72218878680", "title": "ASTS stock/commercial chief", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "442e2fbe79664efb", "title": "Rocket Lab Neutron stock price prediction", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "d3a8d0860820f894", "title": "ESA to redirect \u20ac263M crew launches", "decision": "covered", "reason": "same event", "post": "2026-12-13-esa-redirects-263-million-crew-transport-lunar-lander.md"}
+{"run": "2026-12-13T11:55Z", "id": "c468be22915a8a42", "title": "Zhuhai airshow Hong Kong strength", "decision": "out-of-scope", "reason": "Hong Kong airshow feature, not industry news", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "773a741bffad8522", "title": "Japan small plane crash search", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "c91b0762e1689b72", "title": "Axiom Trade invite code", "decision": "out-of-scope", "reason": "spam, not space", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "c0861481bbd78e0e", "title": "Street piano Shimanto", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "4806f61747b6bb4c", "title": "Canarias sea platform rocket launches", "decision": "retry", "reason": "El Dia source not readable; no original found", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "1c1071e95317e103", "title": "Axiom Sustainable Financial Bds", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T11:55Z", "id": "7666bf0dcea19124", "title": "NewsBreak local news", "decision": "out-of-scope", "reason": "not space", "post": ""}
