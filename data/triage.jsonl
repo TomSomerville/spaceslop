@@ -13966,3 +13966,9 @@
 {"run": "2026-12-13T19:40Z", "id": "d255a7fc27d37529", "title": "Number of employees of Nara Space Technology, Inc. \u2013 KRX:478340", "decision": "out-of-scope", "reason": "employee count data page", "post": ""}
 {"run": "2026-12-13T19:40Z", "id": "a708d1a3cbe0f886", "title": "Musk\u2019s SpaceX launches threaten global flight chaos", "decision": "covered", "reason": "airspace disruption already covered", "post": "2026-12-11-asi-spacex-airspace-launch-reentry-starship-flight-15.md"}
 {"run": "2026-12-13T19:40Z", "id": "23d03cd5700ad357", "title": "NASA Astronaut Jessica Meir Spins a Dreidel in Microgravity to Celebrate Hanukkah on the ISS", "decision": "out-of-scope", "reason": "ISS holiday filler", "post": ""}
+{"run": "2026-12-13T19:55Z", "id": "435188fe00736e76", "title": "En 5 a\u00f1os, el primer cohete reutilizable...", "decision": "retry", "reason": "source unreadable; no original found via search", "post": ""}
+{"run": "2026-12-13T19:55Z", "id": "654e6a93fe35cc42", "title": "Form 144 Intuitive Machines", "decision": "out-of-scope", "reason": "insider stock filing", "post": ""}
+{"run": "2026-12-13T19:55Z", "id": "942e33cbe4a58a1f", "title": "LatentWorlds Raises $31M Seed", "decision": "out-of-scope", "reason": "physical AI data, not space", "post": ""}
+{"run": "2026-12-13T19:55Z", "id": "57fea09a87240b88", "title": "Satellite connectivity market $70B by 2040", "decision": "covered", "reason": "already covered", "post": "2026-12-13-space42-d2d-market-30-70-billion-2040-equatys.md"}
+{"run": "2026-12-13T19:55Z", "id": "f62745fdfab17646", "title": "Bezos private jet tracker", "decision": "out-of-scope", "reason": "celebrity jet tracker", "post": ""}
+{"run": "2026-12-13T19:55Z", "id": "45016d71cad96338", "title": "Moon Phase Today", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
