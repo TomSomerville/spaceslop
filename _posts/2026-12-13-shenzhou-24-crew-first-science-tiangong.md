@@ -8,6 +8,12 @@ sources:
   - name: China in Space
     title: "Shenzhou-24 Taikonauts Begin Science Supporting Work Aboard Tiangong"
     url: https://www.china-in-space.com/p/shenzhou-24-taikonauts-begin-science
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Launch_of_Shenzhou_13.jpg/1280px-Launch_of_Shenzhou_13.jpg
+  alt: "Archive photo: a Long March 2F rocket launching Shenzhou 13 from Jiuquan"
+  credit: "Created by Forrest XYC , photoshopped by Ib / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Launch_of_Shenzhou_13.jpg
 ---
 
 The Shenzhou-24 crew has moved from handover into a regular working rhythm aboard China's Tiangong space station, according to a December 13 write-up by China in Space of a Tiangong TV episode.
