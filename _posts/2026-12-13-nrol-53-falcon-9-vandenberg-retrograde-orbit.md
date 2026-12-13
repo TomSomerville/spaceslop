@@ -4,6 +4,12 @@ date: 2026-12-13 02:30:00 +0000
 summary: "SpaceX flew the NRO's eighth and final mission of 2026 from Vandenberg on Dec. 11, a day late, and landed the booster at Landing Zone 4."
 category: launch
 story_key: nrol-53-falcon-9
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_%28181007-F-UP786-001%29.jpg/1280px-Vandenberg_launches_SpaceX_Falcon_9_%28181007-F-UP786-001%29.jpg
+  alt: "Archive photo: a Falcon 9 launches from Vandenberg and returns to Landing Zone 4 on a 2018 mission"
+  credit: "U.S. Air Force photo by Tech. Sgt. Jim Araos / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg
 sources:
   - name: Spaceflight Now
     title: "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office"
