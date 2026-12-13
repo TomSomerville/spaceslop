@@ -4,6 +4,12 @@ date: 2026-12-13 23:55:00 +0000
 summary: "Korean spatial-AI firm Meissa has signed a contract to supply KAI with ground software spanning satellite commanding through finished imagery, a step in KAI's push to build satellites in-house."
 category: industry
 story_key: meissa-kai-satellite-ground-software
+image:
+  path: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Korea_Aerospace_Industries_KSIS-K_%28Korea_Small_Imaging_Satellite_System-KAI%29_%28scale_model%29_in_KAI_booth_of_JA2024_at_Tokyo_Big_Sight_October_19%2C_2024_02.jpg/1280px-Korea_Aerospace_Industries_KSIS-K_%28Korea_Small_Imaging_Satellite_System-KAI%29_%28scale_model%29_in_KAI_booth_of_JA2024_at_Tokyo_Big_Sight_October_19%2C_2024_02.jpg"
+  alt: "A one-third scale model of KAI's KSIS-K small imaging satellite on display at a 2024 trade show in Tokyo (archive photo)"
+  credit: "Hunini / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: "https://commons.wikimedia.org/wiki/File:Korea_Aerospace_Industries_KSIS-K_(Korea_Small_Imaging_Satellite_System-KAI)_(scale_model)_in_KAI_booth_of_JA2024_at_Tokyo_Big_Sight_October_19,_2024_02.jpg"
 sources:
   - name: Newswire (Korea)
     title: "메이사, KAI와 위성 운영 소프트웨어 개발… 우주 협력 확대"
