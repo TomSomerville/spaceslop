@@ -14090,3 +14090,15 @@
 {"run": "2026-12-13 23:35", "id": "4ac54745555fb6b0", "title": "American Tower Believes SpaceX and AI...", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-13 23:35", "id": "a1815794d89e5497", "title": "메이사, KAI와 위성 운영 소프트웨어 개발", "decision": "retry", "reason": "original article not found via search; Google link unresolvable", "post": ""}
 {"run": "2026-12-13 23:35", "id": "6095d664a708c82e", "title": "Artemis II astronaut takes new job at NASA lab", "decision": "out-of-scope", "reason": "personnel item, local-news piece, no industry news", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "8356ab5ff3b4381f", "title": "10 Best Non-English-Language Sci-Fi Shows, Ranked", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "2a15e19e58226777", "title": "메이사, KAI와 위성 관제·전처리 소프트웨어 개발 계약 체결", "decision": "write", "reason": "KAI satellite ground software contract", "post": "2026-12-13-meissa-kai-satellite-control-preprocessing-software.md"}
+{"run": "2026-12-13T23:50Z", "id": "a1815794d89e5497", "title": "메이사, KAI와 위성 운영 소프트웨어 개발… 우주 협력 확대", "decision": "write", "reason": "same story, read via Newswire", "post": "2026-12-13-meissa-kai-satellite-control-preprocessing-software.md"}
+{"run": "2026-12-13T23:50Z", "id": "13e3842226654260", "title": "Karoon Energy", "decision": "out-of-scope", "reason": "oil company", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "68dba9607cb80892", "title": "Woodside Energy Group", "decision": "out-of-scope", "reason": "oil company", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "7932dea2bde9cd6f", "title": "Report: China fired at missile with satellite weapon", "decision": "covered", "reason": "old Dec 1-6 Reuters story, no new info; not industry", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "b0a3f6d20bac1f8b", "title": "空間站中巴合作 綠色微型工廠", "decision": "out-of-scope", "reason": "station science experiment, no source read; skipped", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "1e89e70e9301e70c", "title": "MERRY CHRISTMAS FROM SPACE Cas A", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "018bc15df36c46d6", "title": "GA Design Corinthia Rome", "decision": "out-of-scope", "reason": "hotel architecture", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "53e3d99959c26e5d", "title": "Fantasy baseball", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "05e56891e87500ca", "title": "Tesla stock after failed SpaceX merger", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13T23:50Z", "id": "bd2ea60ae2e84363", "title": "Tototheo Amazon Leo", "decision": "covered", "reason": "already published", "post": "2026-12-10-tototheo-global-amazon-leo-maritime-distributor.md"}
