@@ -13449,3 +13449,18 @@
 {"run": "2026-12-13T09:30Z", "id": "4ecfee9600aea276", "title": "おたる水族館で冬期営業 ジェンツーペンギンが元気いっぱい雪中さんぽ 北海道小樽市", "decision": "out-of-scope", "reason": "aquarium", "post": ""}
 {"run": "2026-12-13T09:30Z", "id": "07cec34fa2f3687e", "title": "次世代ハイブリッドロケット発射実験実施 成層圏到達が目標 長崎市の海岸に多くの見物客", "decision": "covered", "reason": "Nagasaki hybrid rocket launches", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki"}
 {"run": "2026-12-13T09:30Z", "id": "6da3fb11d6fb2269", "title": "Vega to launch ESA’s wind mission", "decision": "retry", "reason": "Vega ESA wind mission; could not read ESA source", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "0e6521116c4f0ee4", "title": "泰國低空經濟官方代表團首訪香港 葛珮帆：泰港攜手 共拓低空經濟新機遇", "decision": "out-of-scope", "reason": "low-altitude economy, not space", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "0222f29e21089f03", "title": "Six Starlink Satellites Set to Reenter", "decision": "out-of-scope", "reason": "routine Starlink reentry", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "38852ed2d80f1ed9", "title": "Canarias sueña con lanzar cohetes al espacio desde una plataforma en el mar", "decision": "retry", "reason": "source unreadable this run", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "9e84e9229055e2cb", "title": "진주시, 위성 개발부터 기업 육성까지…우주산업 생태계 구축 본격화", "decision": "retry", "reason": "source unreadable this run", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "1d4e274ae1fccf6e", "title": "More space missions for HKers in future: tech chief", "decision": "retry", "reason": "source unreadable this run", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "d3048932578fcb4e", "title": "More space missions for HKers in future: tech chief", "decision": "retry", "reason": "source unreadable this run", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "5950659ba52f593d", "title": "Europe’s Starlink Ambition Has a Missing Piece: Mobile-Capable Satellites", "decision": "retry", "reason": "source unreadable this run", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "32963eede9871158", "title": "SpaceX Aktie: AMD braucht für Tool nur etwa eine Woche", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "a19cacabf8dc4a75", "title": "公司問答丨華菱線纜：公司與藍箭航天、中國火箭及相關間接配套單位主要對接的產品是可重複回收點火線纜", "decision": "out-of-scope", "reason": "stock Q&A cable supplier", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "18171920ca47bb2c", "title": "バカリズム脚本、新作ドラマ「ノンレムの窓2026・冬」放送 染谷将太主演「部品」＆金沢知樹脚本・伊藤淳史主演「そりゃないよ」", "decision": "out-of-scope", "reason": "TV drama", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "25f12db159d6b160", "title": "バカリズム新作『ノンレムの窓』第9弾今夜放送 染谷将太ら参戦「朝ドラとの同時進行がヘビーでした…」【過去作一覧あり】", "decision": "out-of-scope", "reason": "TV drama", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "28836d146bfc0662", "title": "NOW Stock Rises Overnight: Trump’s ServiceNow Stake Fuels Retail Buzz Around SAAS Comeback", "decision": "out-of-scope", "reason": "stock, not space", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "fec496ac6c033c56", "title": "次世代ハイブリッドロケット発射実験実施 成層圏到達が目標 長崎市の海岸に多くの見物客", "decision": "covered", "reason": "covered by Nagasaki hybrid rocket post", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-13T09:45Z", "id": "a66b97832862d2aa", "title": "理系分野に興味や関心を 女子中高生対象のワークショップ", "decision": "out-of-scope", "reason": "workshop, not industry", "post": ""}
+{"run": "2026-12-13T09:45Z", "id": "6da3fb11d6fb2269", "title": "Vega to launch ESA’s wind mission", "decision": "retry", "reason": "source unreadable this run", "post": ""}
