@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T12:29:20+00:00",
+ "updated": "2026-12-13T12:46:11+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
-   "net": "2026-12-14T00:11:00Z",
+   "net": "2026-12-14T02:10:58Z",
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
@@ -14,6 +14,13 @@
    "status": "Go for Launch",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
+   "name": "Electron | BlackSky Gen-3 6",
+   "net": "2026-12-14T12:00:00Z",
+   "status": "Go for Launch",
+   "provider": "Rocket Lab",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
   {
    "name": "HASTE | Blizzard",
@@ -28,13 +35,6 @@
    "status": "Go for Launch",
    "provider": "CAS Space",
    "location": "Haiyang Oriental Spaceport"
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-15T12:00:00Z",
-   "status": "Go for Launch",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-491",
