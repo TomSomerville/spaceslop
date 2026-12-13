@@ -8,6 +8,12 @@ sources:
   - name: K-EnterTech Hub
     title: "Nevada Lawmakers Bring Industry to the Table on Space and Defense"
     url: https://www.kentertechhub.com/nevada-space-council-en/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Nevada_State_Capitol_Building_-_Carson_City.jpg/1280px-Nevada_State_Capitol_Building_-_Carson_City.jpg
+  alt: "The Nevada State Capitol building in Carson City"
+  credit: "Quintin Soloviev / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Nevada_State_Capitol_Building_-_Carson_City.jpg
 ---
 
 Nevada has a new bipartisan Space Council. State Sen. Fabian Doñate (D, Las Vegas) and Assemblyman Blayne Osborn (R, Gardnerville) launched it as co-chairs on December 11, 2026, to give legislators technical input on aerospace, deep tech, defense and the state economy.
