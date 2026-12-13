@@ -13940,3 +13940,14 @@
 {"run": "2026-12-13T18:45Z", "id": "207db1dfcd74cb2e", "title": "\u30bb\u30eb\u30d3\u30a2\u306e\u7206\u85ac\u5de5\u5834\u304c\u7206\u767a\u300111\u4eba\u304c\u6b7b\u4ea1\u30011600\u4eba\u4ee5\u4e0a\u304c\u8ca0\u50b7", "decision": "out-of-scope", "reason": "non-space", "post": ""}
 {"run": "2026-12-13T18:45Z", "id": "b30ca5f54849fc3d", "title": "Moon Phase Today: Thin Crescent Grows Toward First Quarter Thursday", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
 {"run": "2026-12-13T18:45Z", "id": "f2f621cba556114f", "title": "The Space Launch Deficit Is Getting Bad, and Satellite Customers Are Getting Desperate", "decision": "out-of-scope", "reason": "opinion/aggregator repost", "post": ""}
+{"run": "2026-12-13T18:59:06Z", "id": "5d924e88b9a471af", "title": "Frankfurter Rundschau telescopes", "decision": "out-of-scope", "reason": "consumer telescopes", "post": ""}
+{"run": "2026-12-13T18:59:06Z", "id": "96a0bc080f5eb003", "title": "Space Discovery exhibition", "decision": "out-of-scope", "reason": "exhibition", "post": ""}
+{"run": "2026-12-13T18:59:06Z", "id": "b5f461d0ba892f7e", "title": "MLB rumors", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-13T18:59:06Z", "id": "181eb942988e69a3", "title": "BlackSky stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-13T18:59:06Z", "id": "bf4ce52f4dc9ad5d", "title": "Ukraine space gadgets", "decision": "out-of-scope", "reason": "opinion/ not industry news", "post": ""}
+{"run": "2026-12-13T18:59:06Z", "id": "2fbf663452238a9d", "title": "China-Pakistan green micro factory", "decision": "covered", "reason": "same Shenzhou-24 science", "post": "2026-12-13-shenzhou-24-crew-first-science-tiangong.md"}
+{"run": "2026-12-13T18:59:06Z", "id": "26841333d9e2bd32", "title": "Samara engine", "decision": "write", "reason": "", "post": "2026-12-13-samara-university-27-gram-hydrogen-oxygen-engine.md"}
+{"run": "2026-12-13T18:59:06Z", "id": "4bcf1dedd432dc25", "title": "SpaceX launches 32 OneWeb", "decision": "covered", "reason": "same launch", "post": "2026-12-07-falcon-9-launches-first-32-oneweb-renewal-satellites.md"}
+{"run": "2026-12-13T18:59:06Z", "id": "ab31d95dafb28083", "title": "Europe 10bn space autonomy", "decision": "covered", "reason": "ESA ministerial covered", "post": "2026-11-29-esa-rome-vote-first-european-human-spaceflight-programme.md"}
+{"run": "2026-12-13T18:59:06Z", "id": "10aaa33db10ba813", "title": "Reuters science summary", "decision": "out-of-scope", "reason": "roundup", "post": ""}
+{"run": "2026-12-13T18:59:06Z", "id": "5b55d42cda6aff7e", "title": "SK Group memory chips", "decision": "out-of-scope", "reason": "not space", "post": ""}
