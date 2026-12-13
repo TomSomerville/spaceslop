@@ -4,6 +4,12 @@ date: 2026-12-13 03:45:00 +0000
 summary: "Taiwan's digital ministry says Amazon Leo should reach the island around Q2 2027, with 2,205 government sites planned, after what the minister called a cold response from Starlink."
 category: industry
 story_key: taiwan-amazon-leo-government-network
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/KA-03_cropped.png/1280px-KA-03_cropped.png
+  alt: "Archive photo of an Atlas V launching the Kuiper 3 mission, an earlier Amazon Leo satellite batch"
+  credit: "U.S. Space Force photo by Gwendolyn Kurzen / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KA-03_cropped.png
 sources:
   - name: Liberty Times (自由時報)
     title: "立委追問低軌衛星開放進度 數發部：Amazon Leo明年第2季可望在台收訊"
