@@ -1,8 +1,8 @@
 {
  "74104efb263e8217": {
   "first_kept": "2026-12-14T11:44:23+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-14T13:00:58+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-14T13:27:52+00:00",
   "item": {
    "title": "Texas Space Commission approves up to $485 million in new grant opportunities",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2FHN0FlYTZ2eHRFM1NaalJhNC01Q2dDVVFEVFJyWVVFOGlHTnBLY0M0TWtMSEY1UGF2TW0tMWdXRUgxOE9VSDdXVlVvYWtKU2kybWhCUTZWRmRMOXJMUEhPX3lTZzZZUU5CU3p6NGlPSzRTNnJwVVpEblBHRnd4Q1lOakQ2ei1hMmNVT0lOZXI5NTFpOS15XzRzTVFNVVJBRlFjQm5B?oc=5",
@@ -13,18 +13,17 @@
    "id": "74104efb263e8217"
   }
  },
- "6465bee5a0b6616b": {
-  "first_kept": "2026-12-14T12:30:04+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-14T13:00:58+00:00",
+ "ae24b7cefd9c8c56": {
+  "first_kept": "2026-12-14T13:27:52+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T13:27:52+00:00",
   "item": {
-   "title": "Exclusive | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGFfTVNIcXotYzQwVmJzRjR6eHdTYWJLTFhxN2ZkQjVIUWNibnZIRDFsTFJZNkJUWHBLV0k1cWtFWXpVZ3cwQ3pKRTU4akNQdzNtTVdDTHNFU2pkelpqTHp4XzJOWHZlcjctRlZQaVU2cnNMdkd0MUNDRHV4WWRLbndVeVN5T3E3R3dYWjhmZlRSbG5ZUE9Jb3ppMWNGUzBLbG9Ycm1nRGJ6SDI2WkVsTUhvYklGSEthdTc3MmY4Z0xvME9C?oc=5",
-   "summary": "",
-   "published": "2026-12-14T12:00+00:00",
-   "source": "WSJ (via Google News)",
-   "needs_original_url": true,
-   "id": "6465bee5a0b6616b"
+   "title": "UN Lunar Conference – 100+ Payloads, No Coordination: Dr. Tanja Masson-Zwaan on Lunar Governance",
+   "url": "https://spacewatch.global/2026/12/un-lunar-conference-100-payloads-no-coordination-dr-tanja-masson-zwaan-on-lunar-governance/",
+   "summary": "From the UN Conference on Lunar Activities in Vienna, Professor Tanja Masson-Zwaan of Leiden University joins Judith Delany to explain why coordinating 100-plus lunar payloads is urgent, why Article 11 of the Outer Space Treaty needs operationalising, and why lawyers and engineers must learn each other's language.",
+   "published": "2026-12-14T13:00+00:00",
+   "source": "SpaceWatch.Global",
+   "id": "ae24b7cefd9c8c56"
   }
  }
 }
