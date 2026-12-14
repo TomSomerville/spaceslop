@@ -1,22 +1,8 @@
 {
- "9abbe56041127aff": {
-  "first_kept": "2026-12-14T13:59:40+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-14T15:29:01+00:00",
-  "item": {
-   "title": "Exclusive | The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41cFBVeHB4cWZ0UXQ2Yk9hZE41YXFjdm1sZmJnZGJwQVFLd25FOENCS0Z5UVBnV3U2X2FodElwb2V2UjRBWUstZXBvTDZ6dy1zcUF2LTJUSWJOcjNSX25vZWRrNlhsUTV2bFp0dFZMTlp4WVZfNkJOY1ZiV1UxUQ?oc=5",
-   "summary": "",
-   "published": "2026-12-14T12:00+00:00",
-   "source": "WSJ (via Google News)",
-   "needs_original_url": true,
-   "id": "9abbe56041127aff"
-  }
- },
  "509a1fb3d00ebf89": {
   "first_kept": "2026-12-14T15:21:07+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-14T15:29:01+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-14T15:44:45+00:00",
   "item": {
    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
    "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
@@ -24,6 +10,34 @@
    "published": "2026-12-14T14:59+00:00",
    "source": "Ars Technica Space",
    "id": "509a1fb3d00ebf89"
+  }
+ },
+ "0330700baa984c54": {
+  "first_kept": "2026-12-14T15:44:45+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T15:44:45+00:00",
+  "item": {
+   "title": "Brazilian Federal Police Renews & Expands Multi-Year Contract with Planet to Provide High-Frequency Satellite Monitoring Across Brazil",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWUNiZzhCZEJvejYxVnhVYXQ1TnJ2bF9DTktBUXFtVW15M29YcDZPZkhBRjE2ZEZwLVVVS3lEbHh4RnM0Sjl2cE1McjFsd3RQTEUtMUl0ZjhFLVFkVWpzVmZPMDJwQnJSNloyNGxxcDd2S2tIWXJTT1FhUDEtWDZfMEcxejkyV1BRaDVlTjVzbFdFVUxXVXQ5MHlpc3hmMGpvSHNWQmVVYld0SXRzQjl5Y0RaZmtUSXNYQnV3Z2I4cHFoRVZEWkgzd09VU1RnQUdXT3dqLWR1eDk5ZHhyZHZSR3EzNTc0NjR2WTNVTWV0WmdDMHdkVlE?oc=5",
+   "summary": "",
+   "published": "2026-12-14T15:29+00:00",
+   "source": "Finviz (via Google News)",
+   "needs_original_url": true,
+   "id": "0330700baa984c54"
+  }
+ },
+ "487bc8da69faf099": {
+  "first_kept": "2026-12-14T15:44:45+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T15:44:45+00:00",
+  "item": {
+   "title": "神奈川大学などが長崎市でロケット打ち上げ実験成功 目標の高度30キロ到達は不明《長崎》 (長崎国際テレビ)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0lvejEydmtYSE1HVGNRbzZPZEpySk9HOGJFcjlUa2FuamZEMWVlZVhQZnQ3U04wN0dZZUJRTEY5dF9HZkhscHVxb3htajhjSmhTZHA5YzBtRzU4WFR0OW54UDQwZzdOQ2Z1cXJOZWxoRWNOdTMtU2czY3lzbFB1N1BVUjcyMHRubmxGMVJ3?oc=5",
+   "summary": "",
+   "published": "2026-12-14T10:20+00:00",
+   "source": "Yahoo!ニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "487bc8da69faf099"
   }
  }
 }
