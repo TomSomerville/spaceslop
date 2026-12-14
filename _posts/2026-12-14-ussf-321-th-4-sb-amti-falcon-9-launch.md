@@ -8,6 +8,12 @@ sources:
   - name: Spaceflight Now
     title: "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets"
     url: https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Vandenberg_launches_SpaceX_Falcon_9_%28181007-F-UP786-001%29.jpg/1280px-Vandenberg_launches_SpaceX_Falcon_9_%28181007-F-UP786-001%29.jpg
+  alt: "Archive photo: a Falcon 9 launches from Vandenberg Air Force Base in 2018"
+  credit: "U.S. Air Force photo by Tech. Sgt. Jim Araos / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg
 ---
 
 SpaceX is set to launch USSF-321 from Space Launch Complex 4 East at Vandenberg Space Force Base at 0210 UTC on Dec. 14 (6:10 p.m. Pacific on Dec. 13), according to Spaceflight Now. That is a later slot than the 00:11 UTC target in [our earlier preview]({% post_url 2026-12-12-ussf-321-falcon-9-vandenberg-sunday-night %}). At the time of writing the outcome has not been reported.
