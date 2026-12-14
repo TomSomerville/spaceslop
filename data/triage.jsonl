@@ -14310,3 +14310,14 @@
 {"run": "2026-12-14T04:50Z", "id": "f76f1ebfdf9ea925", "title": "", "decision": "out-of-scope", "reason": "crime story, not industry", "post": ""}
 {"run": "2026-12-14T04:50Z", "id": "fedcf1d77ecdef11", "title": "", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-14T04:50Z", "id": "6129bb9d05d8d064", "title": "", "decision": "out-of-scope", "reason": "weather market", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "dde7c2b4c19f4d42", "title": "우주 강국 꿈꾸는 르완다… 한국 우주·AI 기업 에너지라이프, 기술력 선보여", "decision": "out-of-scope", "reason": "Korean company at Rwanda event, thin", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "6272f66eb9c27c8f", "title": "한-인도, 실질적 우주협력 이행방안 마련", "decision": "covered", "reason": "2026-12-14-korea-india-space-joint-working-group-bengaluru.md", "post": "2026-12-14-korea-india-space-joint-working-group-bengaluru.md"}
+{"run": "2026-12-14T04:58Z", "id": "b41d2c028afbb485", "title": "Las empresas hacen caja con el espacio: la industria aeroespacial moverá más de 1,5 billones de euros en 2035", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "06eda9544367c5c0", "title": "CBS Sports Predicts Cubs To Re-Sign Veteran Outfielder", "decision": "out-of-scope", "reason": "baseball", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "20457fcfa2771bbd", "title": "대한민국 엔지니어상에 대학원생 첫 선정…초소형 렌즈 설계", "decision": "out-of-scope", "reason": "lens design award", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "112df0642e17cd37", "title": "SpaceX Falcon 9 USSF-321 Clears T-20 Countdown Milestone at Vandenberg", "decision": "covered", "reason": "2026-12-14-ussf-321-th-4-sb-amti-falcon-9-launch.md", "post": "2026-12-14-ussf-321-th-4-sb-amti-falcon-9-launch.md"}
+{"run": "2026-12-14T04:58Z", "id": "db3510036ceabc4f", "title": "OASIS on Argonaut", "decision": "retry", "reason": "ESA OASIS Argonaut, no source readable", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "4507584d756a887b", "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma", "decision": "retry", "reason": "BBC article not found", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "4bfc505e363e312e", "title": "空間站中巴合作 “綠色微型工廠” 項目實驗推進", "decision": "covered", "reason": "China-Pakistan experiments, covered by Shenzhou 24 posts", "post": "China-Pakistan experiments, covered by Shenzhou 24 posts"}
+{"run": "2026-12-14T04:58Z", "id": "7965ae1b2961d3cd", "title": "사우디, K방산 현지 투자 유치 나섰다…한화·기아 등 5곳 면담", "decision": "out-of-scope", "reason": "Saudi defense investment", "post": ""}
+{"run": "2026-12-14T04:58Z", "id": "811c30634c9ca3e5", "title": "Planet Labs Reports Strong Fiscal Third-Quarter Revenue Growth", "decision": "duplicate", "reason": "2026-12-10-planet-q3-fy27-revenue-107-million-450-million-contract.md", "post": "2026-12-10-planet-q3-fy27-revenue-107-million-450-million-contract.md"}
