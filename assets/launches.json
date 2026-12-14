@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:28:23+00:00",
+ "updated": "2026-12-14T07:43:54+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -11,7 +11,7 @@
   {
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "net": "2026-12-14T07:25:00Z",
-   "status": "Go for Launch",
+   "status": "Launch in Flight",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
   },
@@ -49,6 +49,13 @@
    "status": "Go for Launch",
    "provider": "Arianespace",
    "location": "Guiana Space Centre, French Guiana"
+  },
+  {
+   "name": "Long March 6A | Unknown Payload",
+   "net": "2026-12-18T17:10:00Z",
+   "status": "Go for Launch",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China"
   },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -98,13 +105,6 @@
    "status": "To Be Determined",
    "provider": "SpaceX",
    "location": "SpaceX Starbase, TX, USA"
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   }
  ]
 }
