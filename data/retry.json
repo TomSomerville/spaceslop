@@ -1,8 +1,8 @@
 {
  "b7291bbd1ab7f9f1": {
   "first_kept": "2026-12-14T16:59:39+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-14T18:16:03+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-14T18:30:05+00:00",
   "item": {
    "title": "Space Force to take a fresh look at missile-warning satellite acquisitions",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGpEb0RfakN5T3lWZnlxbVo2cWFrdmNLemoxeEx0Y29zd2xtQzZVXzJZRFdrYldHM1M3b2pDcVBZbUd6VEQyT3VIMHVTdkFXVGEtV3RLVDlUZ2xzeWVhZTBHMldGR0QxcGprWXk2TEc0VWJPbmR4c1JZWDJZc1JRZ3ZwdG4yLUd3VWFPSzZveHBHWWlrRjNJa1JiNHpOUQ?oc=5",
@@ -13,24 +13,10 @@
    "id": "b7291bbd1ab7f9f1"
   }
  },
- "abfad73df9dbeb10": {
-  "first_kept": "2026-12-14T18:16:03+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-14T18:16:03+00:00",
-  "item": {
-   "title": "House Panel to Review NOAA’s Next-Generation Weather Satellites",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEaDJ1SUZid0RjVWVIVGVXbVFoOEdpM0QzMm9FejBSZjZGWmV5U1hFaVgtdnlzRXlmb1AwajVwMlUtcnYtSnY2djdBeHgzY3lUMzF0V0d2VUx4R19VamNzREE4QlpuVTU0VHpncVN2R0w1amJqU1lhNDdFMHc?oc=5",
-   "summary": "",
-   "published": "2026-12-14T17:43+00:00",
-   "source": "Legis1 (via Google News)",
-   "needs_original_url": true,
-   "id": "abfad73df9dbeb10"
-  }
- },
  "94f4c2dc1ec7ae3f": {
   "first_kept": "2026-12-14T18:16:03+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-14T18:16:03+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-14T18:30:05+00:00",
   "item": {
    "title": "Russian Satellite Stalking Puts Weather Industry on Edge",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0ZVNmhSem04RTQ0MTNPS1hsM29TYWd0Ui0xS1ZIZFFjeXNCT0FaZGxvZmxLSk1lbEFmcDVTNDBnSDU3RTFHb0dTWW82M2wwRUl1dXRKangtYS03MWZOSnVVdm1ZbC02Y1V2NzZZUEpPanBzejg4NEI0R1ZvdUw1T0x4V0V3VktubnNCSW1EWmhTV0ZjaUlZRWx1dnlsWDQ5SzhtSXBuaGZkTEUzRS1LY1NuU1RwMGQwcF8wcWp4aWF1SHVFenc?oc=5",
@@ -39,20 +25,6 @@
    "source": "Bloomberg (via Google News)",
    "needs_original_url": true,
    "id": "94f4c2dc1ec7ae3f"
-  }
- },
- "6fcf17b7dfcc1d9b": {
-  "first_kept": "2026-12-14T18:16:03+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-14T18:16:03+00:00",
-  "item": {
-   "title": "小型衛星ブームが商業宇宙ペイロード市場を押し上げ、年平均成長率9%で2030年には491.1億ドルへ",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CSk04TzhZazROVnlGc2N1Qng2dGNDaGx1VmRxVjBFcTlhck1TZWN0UGxNZ2piT3o1MnFpb0lHd2Q4SDdtbFRBYmxXdTA0MnU0SnRoWA?oc=5",
-   "summary": "",
-   "published": "2026-12-14T01:09+00:00",
-   "source": "ニコニコニュース (via Google News)",
-   "needs_original_url": true,
-   "id": "6fcf17b7dfcc1d9b"
   }
  }
 }
