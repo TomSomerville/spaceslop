@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:58:18+00:00",
+ "updated": "2026-12-14T07:16:12+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -17,7 +17,7 @@
   },
   {
    "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-14T12:00:00Z",
+   "net": "2026-12-14T12:15:00Z",
    "status": "Go for Launch",
    "provider": "Rocket Lab",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
@@ -80,8 +80,8 @@
   },
   {
    "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-23T00:00:00Z",
-   "status": "To Be Determined",
+   "net": "2026-12-23T09:44:00Z",
+   "status": "To Be Confirmed",
    "provider": "Avio S.p.A",
    "location": "Guiana Space Centre, French Guiana"
   },
