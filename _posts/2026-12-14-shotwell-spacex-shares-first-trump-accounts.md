@@ -4,6 +4,12 @@ date: 2026-12-14 14:55:00 +0000
 summary: "Treasury says the first SpaceX stock has been deposited into roughly two million children's accounts, a gift from Gwynne and Robert Shotwell separate from the company and Musk pledges."
 category: industry
 story_key: spacex-shares-trump-accounts
+image:
+  path: https://images-assets.nasa.gov/image/201311130004HQ/201311130004HQ~large.jpg
+  alt: "Gwynne Shotwell receiving a NASA award at NASA Headquarters in 2013 (archive photo)"
+  credit: "NASA/Jay Westcott"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/201311130004HQ
 sources:
   - name: Investing.com
     title: "SpaceX shares donated to 2 million Trump accounts"
