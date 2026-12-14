@@ -4,6 +4,12 @@ date: 2026-12-14 14:20:00 +0000
 summary: "A Reuters review finds Musk's companies drew nearly $1.9 billion in Texas tax breaks and grants; incoming officials say they will look at them, along with SpaceX's Starbase beach-closure authority."
 category: policy
 story_key: texas-musk-incentives-review
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test from Starbase, seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: Reuters (via KFGO)
     title: "Texas gave Musk's companies $1.9 billion. Democrats have questions"
