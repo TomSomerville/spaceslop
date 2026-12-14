@@ -15200,3 +15200,16 @@
 {"run": "2026-12-14T10:37Z", "id": "30d03f4c5fb3de04", "title": "The physics behind hyperspectral imaging", "decision": "covered", "reason": "old newsroom backfill, not new", "post": ""}
 {"run": "2026-12-14T10:37Z", "id": "40d3ee21ec28ad69", "title": "Understanding hyperspectral data", "decision": "covered", "reason": "old newsroom backfill, not new", "post": ""}
 {"run": "2026-12-14T10:37Z", "id": "01369ee3a3981053", "title": "What is hyperspectral imaging", "decision": "covered", "reason": "old newsroom backfill, not new", "post": ""}
+{"run": "2026-12-14T11:00:14Z", "id": "991d1924d8191f49", "title": "ICEYE US leadership hires", "decision": "retry", "reason": "GovCon Wire 403, no other source", "post": ""}
+{"run": "2026-12-14T11:00:14Z", "id": "e2c6799579312231", "title": "Stevenage Mars hardware", "decision": "retry", "reason": "original not found", "post": ""}
+{"run": "2026-12-14T11:00:14Z", "id": "495dc0ce11ea7736", "title": "USAF MEO MUOS-like", "decision": "retry", "reason": "Defence Blog 403", "post": ""}
+{"run": "2026-12-14T11:00:14Z", "id": "7185c1aa62086e83", "title": "Terma acquires Space Inventor", "decision": "write", "reason": "", "post": "2026-12-14-terma-acquires-space-inventor-satellite-platforms.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "cb777fd1285bfcc1", "title": "Skykraft-1 reentry", "decision": "write", "reason": "", "post": "2026-12-14-skykraft-1-carrier-reentry-watch.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "540966cc47178e21", "title": "Paragon Redwire", "decision": "write", "reason": "", "post": "2026-12-14-paragon-redwire-life-support-mou.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "4bd3a0cc25007499", "title": "Kanagawa rocket", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "4dc37c65cc7e3ec9", "title": "Themis legs test", "decision": "out-of-scope", "reason": "2023 archive video", "post": ""}
+{"run": "2026-12-14T11:00:14Z", "id": "eb37868ea7416f8f", "title": "SpaceX wall Colossus", "decision": "covered", "reason": "same event", "post": "2026-12-11-spacex-64-foot-wall-southaven-colossus-power-plant.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "111def55c222ac7b", "title": "FCC 1M satellites", "decision": "covered", "reason": "same event", "post": "2026-11-25-fcc-authorizes-spacex-starmind-million-satellites.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "0f450ae2d5c81fd7", "title": "ESA Rome crewed", "decision": "covered", "reason": "same event", "post": "2026-11-29-esa-rome-vote-first-european-human-spaceflight-programme.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "3624cc376e802f15", "title": "Tototheo Amazon Leo", "decision": "covered", "reason": "same event", "post": "2026-12-10-tototheo-global-amazon-leo-maritime-distributor.md"}
+{"run": "2026-12-14T11:00:14Z", "id": "013885967d0a0343", "title": "India Canada", "decision": "covered", "reason": "same event", "post": "2026-12-13-canada-india-csa-isro-letter-of-intent-human-spaceflight.md"}
