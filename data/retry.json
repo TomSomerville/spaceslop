@@ -1,8 +1,8 @@
 {
  "495dc0ce11ea7736": {
   "first_kept": "2026-12-14T10:28:40+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-14T11:29:46+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-14T11:44:23+00:00",
   "item": {
    "title": "U.S. Air Force wants MEO satellite to test MUOS-like phone service",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWRtcEJDejh1a0FjRnZBb2N4LUVTQ3Uxdm9FZk5PSU1ublhFVlRFUURzZmZ1aFFWTGtiVFdUdm43SHZjUnU4NXRwcXA2N2lpSEJ4eHZIVEx6MWVfRjN2SzloMmFfa3hwcUNRd2xhM0dMZnlIenMtRnh4d3NDQTlXMFgwMTlKY1B3MDdSdFRnMzhXNi16THfSAZsBQVVfeXFMTnJhYTI1V1h6bTVjYnN6OEdRMElUVnVWeUowME5XZUdVTkxCWnZUYkJvcktYSG91ZFREcVpTZUJIcEt1TTdrOVpFX3F1NUpFNmRjUEdFSkZyWmozWHlva0JqeXJLYzR4aVpCZlY3RlpPamNXMkYwUUd3ZUJGV0cyS2JGVE9fZUJkOEtQczFzZEIzRUV4QmtOeThmVjA?oc=5",
@@ -15,8 +15,8 @@
  },
  "991d1924d8191f49": {
   "first_kept": "2026-12-14T11:00:14+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-14T11:29:46+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-14T11:44:23+00:00",
   "item": {
    "title": "ICEYE US Fills CFO, CTO and Growth Posts in Leadership Buildout",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2NER5SUNGcElwXy1LcEtCZXdCNWIxX0Y1TkJ6V3l5VDFNQm1iaUlDeXNmNC1EdTRIYUFDelFrRmU5RW5XTkNyZE1uaEFPb3NyMEw2VWZpSnBNQ0o4YnVQdElnVU15UHp5VlhUcVVqUGNwTTZwamRnU0xaRQ?oc=5",
@@ -25,6 +25,33 @@
    "source": "GovCon Wire (via Google News)",
    "needs_original_url": true,
    "id": "991d1924d8191f49"
+  }
+ },
+ "74104efb263e8217": {
+  "first_kept": "2026-12-14T11:44:23+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T11:44:23+00:00",
+  "item": {
+   "title": "Texas Space Commission approves up to $485 million in new grant opportunities",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2FHN0FlYTZ2eHRFM1NaalJhNC01Q2dDVVFEVFJyWVVFOGlHTnBLY0M0TWtMSEY1UGF2TW0tMWdXRUgxOE9VSDdXVlVvYWtKU2kybWhCUTZWRmRMOXJMUEhPX3lTZzZZUU5CU3p6NGlPSzRTNnJwVVpEblBHRnd4Q1lOakQ2ei1hMmNVT0lOZXI5NTFpOS15XzRzTVFNVVJBRlFjQm5B?oc=5",
+   "summary": "",
+   "published": "2026-12-14T11:00+00:00",
+   "source": "The Business Journals (via Google News)",
+   "needs_original_url": true,
+   "id": "74104efb263e8217"
+  }
+ },
+ "5f203197fd57888a": {
+  "first_kept": "2026-12-14T11:44:23+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T11:44:23+00:00",
+  "item": {
+   "title": "China's Mega-Constellations Mega-Article",
+   "url": "https://www.china-in-space.com/p/chinas-mega-constellations-mega-article",
+   "summary": "Tracking China's six mega-constellation efforts in low Earth orbit.",
+   "published": "2026-12-14T01:29+00:00",
+   "source": "China in Space",
+   "id": "5f203197fd57888a"
   }
  }
 }
