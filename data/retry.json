@@ -1,1 +1,30 @@
-{}
+{
+ "1b10edeeb692be12": {
+  "first_kept": "2026-12-14T02:43:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T02:43:26+00:00",
+  "item": {
+   "title": "Europas Raumfahrt-Unabhängigkeit: Mars-Modul steht ungenutzt",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2hvWnI0MElxaVVVTnJMR0RvV1V1WW5jQUxfLV9sZm1GVzJSWXhsSmR2WDVna2xBQ3g2YTg0cm80TDFXWm1CN1JFdjRfSkJycnZIZWpneExlRkRSZUJqOE1YZ2FPQ2ZLUzVvUGRNZy1mdjI1OUdFWWxOU01IYnN6MXZWdEswWEU5WUY5a1AzcHd2aWh3NnpwTzg1SG5seTZLcEczT1IzcEpmQ21OX1BR?oc=5",
+   "summary": "",
+   "published": "2026-12-14T02:01+00:00",
+   "source": "Around Prague (via Google News)",
+   "needs_original_url": true,
+   "id": "1b10edeeb692be12"
+  }
+ },
+ "64de773fa4f3617a": {
+  "first_kept": "2026-12-14T02:43:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T02:43:26+00:00",
+  "item": {
+   "title": "Nara Space Enters Private Equity, Establishes Universe Investment",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XNzQ4VmJKbUN0NFRKWlFYZ2E0RU1QMHRxRE1CUXFGbzRXbE5zd3EtcGxHbTYtUUluTTdPdXpGZDBXY0JVTmxVTjhvWkdtQWhIOERwN2taeHVJUHpmVWc?oc=5",
+   "summary": "",
+   "published": "2026-12-13T21:00+00:00",
+   "source": "뉴스톱 (via Google News)",
+   "needs_original_url": true,
+   "id": "64de773fa4f3617a"
+  }
+ }
+}
