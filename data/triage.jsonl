@@ -16468,3 +16468,20 @@
 {"run": "2026-12-14T22:40Z", "id": "3179348cf904a4e3", "title": "L3Harris Completes Static-Fire Test of Extended-Range Rocket Motor", "decision": "covered", "reason": "same event already published", "post": "2026-12-14-l3harris-extended-range-solid-rocket-motor-static-fire.md"}
 {"run": "2026-12-14T22:40Z", "id": "4bbb5ea539081071", "title": "Planet Labs price target raised to $26 from $18 at Oppenheimer", "decision": "out-of-scope", "reason": "stock commentary/astronomy/other", "post": ""}
 {"run": "2026-12-14T22:40Z", "id": "b93b4c75436cb7e0", "title": "La NASA revel\u00f3 una nueva imagen del telescopio Roman: m\u00e1s de 10 millones de estrellas y una clave para medir el universo", "decision": "out-of-scope", "reason": "stock commentary/astronomy/other", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "933e78f853840db1", "title": "Firefly vs Intuitive Machines stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "833e15170ee0a879", "title": "SpaceX stock dilution", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "73a7951c31194cd3", "title": "Golden Dome 7,800 interceptors $33M each", "decision": "retry", "reason": "$33M figure not verifiable; CBO PDF 403", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "0bc3bcce5dee015d", "title": "Ski World Cup", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "9e8ef9eeda92d8f3", "title": "Rocket Lab shares climb", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "97309431bb8d8881", "title": "AST SpaceMobile stock falls", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "575935b36816e3a7", "title": "Starliner-1 January 2027", "decision": "covered", "reason": "already published", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "11c219d9d70d25db", "title": "Longmont Ursa Major rebates", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "ca73116350887b24", "title": "SLS modification for lunar landings", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "17f37efccf3411e9", "title": "Tokenized SpaceX stocks", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "6b0ff236cb31cb2a", "title": "SpaceX president Trump Accounts", "decision": "covered", "reason": "same event", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "56fb48dbbfd9bad4", "title": "SpaceX president Trump Accounts", "decision": "covered", "reason": "same event", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "74ce91f40ab55fe9", "title": "Texas Musk incentives", "decision": "covered", "reason": "same event", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "6c6fa23463abc9dd", "title": "Ex-Blue Origin exec Havoc CFO", "decision": "out-of-scope", "reason": "defense tech hire, not space company", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "0fff71bc3330ad5f", "title": "Vermilion Parish permit", "decision": "covered", "reason": "existing Vermilion post; no new info readable", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "aabd75602352aa37", "title": "G20 Biden Xi", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-14T23:00Z", "id": "aa14e6b3273329e7", "title": "STARCOM Guardian", "decision": "retry", "reason": "403 on source", "post": ""}
