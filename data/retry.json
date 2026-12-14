@@ -1,8 +1,8 @@
 {
  "c3d3728c0c2a76db": {
   "first_kept": "2026-12-14T20:28:14+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-14T21:17:08+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-14T21:28:44+00:00",
   "item": {
    "title": "The looming shortage of astronaut transportation is no longer theoretical",
    "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
@@ -14,8 +14,8 @@
  },
  "1d8bf3d07f24f0f5": {
   "first_kept": "2026-12-14T20:28:14+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-14T21:17:08+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-14T21:28:44+00:00",
   "item": {
    "title": "Two of NASA’s next three private astronaut missions have no ride to space",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEZpdV9GS1VJT1MwT0xoVUhjWk1yN0xZNDV3aTZHT0N5TUlUSUhScXdEMndNVU1VSmZzNmYzZllBaThKTTNveTZmLTN6M1BrYWlLTE8tWlprc3NLV29pZ19QQW53Q0ZqdXFFS0FDWk9kOWVfUGJxSk9hWVMyN2hHNHBIMUZoUW1TYjRVUlVmWUowbGpVV1p4NXp0ZFU4R3RON0VTaTA4MnFBQ3BWTHVjZg?oc=5",
@@ -24,20 +24,6 @@
    "source": "Ars Technica (via Google News)",
    "needs_original_url": true,
    "id": "1d8bf3d07f24f0f5"
-  }
- },
- "08ef177d2742777e": {
-  "first_kept": "2026-12-14T21:17:08+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-14T21:17:08+00:00",
-  "item": {
-   "title": "Europa acelera el vuelo espacial tripulado europeo: 10.000 millones y una década para lanzar astronautas",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ocXVsZ2VjQUNqeDBpVDdGelY5Z0RtaUhoc1UtdDVYa1VrSDBSQnc0aGJIbW5HRzN1akZ2aUM0UmZkTm85aGpIZWJyX2Q5Z3lkQ1RKeWpocERfSGFnYVpUN1h2VXU4QWNjbVpLS2xBVXphZXFDYURIbEJ5ZWNGQVU?oc=5",
-   "summary": "",
-   "published": "2026-12-14T21:04+00:00",
-   "source": "Merca2.es (via Google News)",
-   "needs_original_url": true,
-   "id": "08ef177d2742777e"
   }
  }
 }
