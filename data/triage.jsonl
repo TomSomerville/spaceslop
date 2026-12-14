@@ -16098,3 +16098,12 @@
 {"run": "2026-12-14T20:10Z", "id": "585cc028c716ce71", "title": "Gyeongnam aerospace forum", "decision": "out-of-scope", "reason": "local advocacy, no news event", "post": ""}
 {"run": "2026-12-14T20:10Z", "id": "65f22bc96af1cb50", "title": "Persistent satellite coverage opinion", "decision": "out-of-scope", "reason": "opinion", "post": ""}
 {"run": "2026-12-14T20:10Z", "id": "55fd82a1569740ca", "title": "Wells Fargo SpaceX target", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T20:05Z", "id": "2080a99dffd8f2b5", "title": "Who Pays for the First Fifty Buses to Learn", "decision": "out-of-scope", "reason": "unrelated filler", "post": ""}
+{"run": "2026-12-14T20:05Z", "id": "17ddf5f216c812b1", "title": "Intuitive Machines dropped 29%", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T20:05Z", "id": "635ac6171e4d8d54", "title": "Musk SpaceX 1.7T model / Morgan Stanley", "decision": "out-of-scope", "reason": "AI/stock commentary", "post": ""}
+{"run": "2026-12-14T20:05Z", "id": "5e86feb741505abe", "title": "UAE satellite project marine monitoring", "decision": "covered", "reason": "same event as Ghaith-Sat post", "post": "2026-12-14-mbrsc-hct-ghaith-sat-coastal-monitoring-cubesat.md"}
+{"run": "2026-12-14T20:05Z", "id": "7d7fa1e32ebf18c5", "title": "SpaceX raised baseline prices", "decision": "out-of-scope", "reason": "Starlink pricing", "post": ""}
+{"run": "2026-12-14T20:05Z", "id": "78cfc377eb4bb5c8", "title": "Free SpaceX share for kids", "decision": "covered", "reason": "same event as Trump accounts post", "post": "2026-12-14-shotwell-spacex-shares-first-trump-accounts.md"}
+{"run": "2026-12-14T20:05Z", "id": "bef4f8af6e2e25c9", "title": "Victor Gonzalez economic players", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-14T20:05Z", "id": "94f4c2dc1ec7ae3f", "title": "Russian satellite stalking weather industry (Bloomberg)", "decision": "retry", "reason": "paywalled, no readable source for weather angle", "post": ""}
+{"run": "2026-12-14T20:05Z", "id": "68e0387978d389bc", "title": "Mystery in Space No. 1", "decision": "out-of-scope", "reason": "comics", "post": ""}
