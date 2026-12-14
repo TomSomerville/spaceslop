@@ -14366,3 +14366,22 @@
 {"run": "2026-12-14T05:55Z", "id": "4507584d756a887b", "title": "BBC £100m rocket part Stevenage", "decision": "retry", "reason": "BBC unreadable; only secondary aggregators found", "post": ""}
 {"run": "2026-12-14T05:55Z", "id": "947c5ea5338a9d82", "title": "SpaceX LNG demand", "decision": "covered", "reason": "same as LNG supply-chain post", "post": "2026-12-13-launch-companies-lng-supply-chains-pipelines.md"}
 {"run": "2026-12-14T05:55Z", "id": "30c769453410ea05", "title": "snow brain", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "cdab5c962ae30234", "title": "Nara Space Universe Investment", "decision": "write", "reason": "new PE arm", "post": "2026-12-14-nara-space-universe-investment-private-equity-arm.md"}
+{"run": "2026-12-14T06:15Z", "id": "60df1f5ef5238b64", "title": "Kepler SES optical", "decision": "covered", "reason": "same demo", "post": "2026-12-10-kepler-ses-multi-vendor-optical-link-demo.md"}
+{"run": "2026-12-14T06:15Z", "id": "a6916997863bad4e", "title": "Wuxi manufacturing orbit", "decision": "out-of-scope", "reason": "regional feature", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "e2feb049d64c2229", "title": "Menon meteor photo", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "3053e3b0def5f100", "title": "Voyager 1 comms", "decision": "out-of-scope", "reason": "probe science ops", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "4505754b38be89c6", "title": "Musk 1M satellites opinion", "decision": "covered", "reason": "StarMind coverage", "post": "2026-12-07-opponents-challenge-fcc-spacex-starmind-million-satellites.md"}
+{"run": "2026-12-14T06:15Z", "id": "f91126c8d18ac1d4", "title": "Nvidia Huang Tesla-SpaceX", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "8a9b046fd5a05354", "title": "RKLB valuation", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "c2db900386b9c805", "title": "Record heat California", "decision": "out-of-scope", "reason": "earth science", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "ec92d310dfb55e18", "title": "USSF-321 launch", "decision": "covered", "reason": "", "post": "2026-12-14-ussf-321-th-4-sb-amti-falcon-9-launch.md"}
+{"run": "2026-12-14T06:15Z", "id": "88516b74efe8f960", "title": "stargazers ISRO", "decision": "out-of-scope", "reason": "filler", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "458020dd4f2e3292", "title": "Northrop Castor 30B", "decision": "covered", "reason": "", "post": "2026-12-12-nasa-northrop-castor-30b-artemis-kick-stage.md"}
+{"run": "2026-12-14T06:15Z", "id": "50f54debb25a796d", "title": "Lockheed interceptor test", "decision": "covered", "reason": "", "post": "2026-12-10-lockheed-kill-vehicle-rocket-lab-wallops-february-test.md"}
+{"run": "2026-12-14T06:15Z", "id": "f3ff00376d9208ee", "title": "Hawaii blue vortex", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "2bb6c43b2aef8a37", "title": "SpaceX stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "dfacd78787a015c8", "title": "NROL-53", "decision": "covered", "reason": "", "post": "2026-12-13-nrol-53-falcon-9-vandenberg-retrograde-orbit.md"}
+{"run": "2026-12-14T06:15Z", "id": "e264cd28dab842e8", "title": "Smile Vega-C image", "decision": "out-of-scope", "reason": "old launch image", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "4507584d756a887b", "title": "BBC Stevenage", "decision": "retry", "reason": "BBC unreadable", "post": ""}
+{"run": "2026-12-14T06:15Z", "id": "36c293834b22f055", "title": "AT&T satellite handoffs stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
