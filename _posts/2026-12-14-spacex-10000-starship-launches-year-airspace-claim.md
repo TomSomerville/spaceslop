@@ -11,6 +11,12 @@ sources:
   - name: Cosmic Herald
     title: "SpaceX Says 10,000 Starship Launches a Year Won't Choke US Airspace. Here's What That Claim Leaves Out"
     url: https://cosmicherald.com/article/spacex-10000-starship-launches-airspace-faa-december-2026
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg/1280px-SpaceX_Starship_Superheavy_Testing_February_2023_%28cropped%29.jpg
+  alt: "A Super Heavy booster under test at the orbital launch pad at Starbase, Texas (archive photo, February 2023)"
+  credit: "Mobilus In Mobili / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starship_Superheavy_Testing_February_2023_(cropped).jpg
 ---
 
 SpaceX has told the public and the FAA that flying Starship around 10,000 times a year, roughly Musk's goal of 30 a day by 2030, would still be a small fraction of US air traffic. Our figures come from two secondary reports, Xataka and Cosmic Herald, which in turn lean on Space.com's account of a SpaceX update published on 10 December. We could not read the original SpaceX post, so treat the details as reported rather than confirmed.
