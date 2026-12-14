@@ -14355,3 +14355,14 @@
 {"run": "2026-12-14T05:35:00Z", "id": "55b4c4141f36fe21", "title": "Volatus Aerospace Inc. (FLT.TO) stock price, news, quote and history", "decision": "out-of-scope", "reason": "not space industry / stock page / astronomy", "post": ""}
 {"run": "2026-12-14T05:35:00Z", "id": "e8c2adbb0e77e54f", "title": "Rocket Lab Stock Forecast: Neutron Slips to 2027 as RKLB Tests $55 Support and Iridium Raises the Stakes", "decision": "out-of-scope", "reason": "not space industry / stock page / astronomy", "post": ""}
 {"run": "2026-12-14T05:35:00Z", "id": "1bf4d4a7bf041333", "title": "Intuitive Machines, Inc. (LUNR) stock price, news, quote and history", "decision": "out-of-scope", "reason": "not space industry / stock page / astronomy", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "e9c35e562683d1af", "title": "SpaceX unloads Starship booster at Kennedy", "decision": "covered", "reason": "same event as Booster 24 offload", "post": "2026-12-13-booster-24-rolls-off-barge-kennedy-gigabay.md"}
+{"run": "2026-12-14T05:55Z", "id": "ed699866254e604c", "title": "DLR-Studie: Regionalflughäfen können mehr", "decision": "out-of-scope", "reason": "regional airports, not space", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "2a7185ec395a8d26", "title": "Is SpaceX a Millionaire-Maker Stock?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "d282ba2c5fef916f", "title": "Is SpaceX a Millionaire-Maker Stock?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "afc7d73f789834ab", "title": "APOD Seagull Nebula", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "de164b0515787a05", "title": "USAF Massed Modular Aircraft", "decision": "out-of-scope", "reason": "aircraft, not space", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "a743f7ba22679743", "title": "GE Aerospace 777X seal", "decision": "out-of-scope", "reason": "aviation", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "406401fd2ae7cda7", "title": "Korean Xinhua Airshow China", "decision": "out-of-scope", "reason": "airshow feature, no specific news", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "4507584d756a887b", "title": "BBC £100m rocket part Stevenage", "decision": "retry", "reason": "BBC unreadable; only secondary aggregators found", "post": ""}
+{"run": "2026-12-14T05:55Z", "id": "947c5ea5338a9d82", "title": "SpaceX LNG demand", "decision": "covered", "reason": "same as LNG supply-chain post", "post": "2026-12-13-launch-companies-lng-supply-chains-pipelines.md"}
+{"run": "2026-12-14T05:55Z", "id": "30c769453410ea05", "title": "snow brain", "decision": "out-of-scope", "reason": "not space", "post": ""}
