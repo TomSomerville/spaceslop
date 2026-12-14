@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:17:00+00:00",
+ "updated": "2026-12-14T12:29:00+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -9,9 +9,9 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "name": "Long March 12 | SatNet LEO Group 31",
    "net": "2026-12-14T07:25:00Z",
-   "status": "Launch in Flight",
+   "status": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
   },
