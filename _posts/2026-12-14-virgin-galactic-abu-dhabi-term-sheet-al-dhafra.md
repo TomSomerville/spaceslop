@@ -11,6 +11,12 @@ sources:
   - name: Abu Dhabi Media Office
     title: "Abu Dhabi Investment Office partners with Virgin Galactic to assess feasibility of spaceflight operations in the emirate"
     url: https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-investment-office-partners-with-virgin-galactic-to-assess-feasibility-of-spaceflight-operations-in-the-emirate/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/SS2_and_VMS_Eve.jpg/1280px-SS2_and_VMS_Eve.jpg
+  alt: "Archive photo: SpaceShipTwo under its White Knight Two mothership in a hangar in Mojave"
+  credit: "Virgin Galactic/Mark Greenberg / Wikimedia Commons"
+  license: "CC BY-SA 3.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SS2_and_VMS_Eve.jpg
 ---
 
 Virgin Galactic and the Abu Dhabi Investment Office (ADIO) signed a non-binding term sheet on 14 December to study whether the suborbital tourism company can operate flights from Abu Dhabi.
