@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:58:46+00:00",
+ "updated": "2026-12-14T14:15:21+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -16,9 +16,9 @@
    "location": "Wenchang Space Launch Site, People's Republic of China"
   },
   {
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-14T12:15:00Z",
-   "status": "Go for Launch",
+   "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+   "net": "2026-12-14T12:34:00Z",
+   "status": "Launch Successful",
    "provider": "Rocket Lab",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
