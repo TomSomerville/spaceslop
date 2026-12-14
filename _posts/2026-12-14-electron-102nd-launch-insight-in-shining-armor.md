@@ -4,6 +4,12 @@ date: 2026-12-14 14:45:00 +0000
 summary: "Rocket Lab launched 'Insight In Shining Armor' from New Zealand, putting one undisclosed customer's Earth-observation satellite in a 470 km orbit on its 23rd Electron flight of 2026."
 category: launch
 story_key: electron-insight-in-shining-armor
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20230507-PH-RLS01_0006/KSC-20230507-PH-RLS01_0006~large.jpg
+  alt: "Archive photo of an Electron lifting off with NASA's TROPICS satellites in 2023, not the December 2026 mission"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20230507-PH-RLS01_0006
 sources:
   - name: Rocket Lab (via Yahoo Finance)
     title: "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026"
