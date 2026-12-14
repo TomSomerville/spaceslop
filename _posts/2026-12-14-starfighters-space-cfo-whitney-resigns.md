@@ -4,6 +4,12 @@ date: 2026-12-14 22:29:00 +0000
 summary: "The Kennedy Space Center-based company disclosed in an 8-K that its CFO gave notice on December 3 and is leaving December 20, with no successor named yet."
 category: industry
 story_key: starfighters-space-cfo-resignation
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/f/f0/Lockheed_F-104_Starfighter_drag_chute_landing.jpg
+  alt: "An archive photo of a Lockheed F-104A Starfighter landing with its drag chute deployed"
+  credit: "Pakistan Air Force (PAF) / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Lockheed_F-104_Starfighter_drag_chute_landing.jpg
 sources:
   - name: StockTitan (SEC 8-K summary)
     title: "Starfighters Space CFO David Whitney to resign Dec. 20"
