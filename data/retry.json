@@ -1,8 +1,8 @@
 {
  "94f4c2dc1ec7ae3f": {
   "first_kept": "2026-12-14T18:16:03+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-14T19:29:08+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-14T19:51:54+00:00",
   "item": {
    "title": "Russian Satellite Stalking Puts Weather Industry on Edge",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0ZVNmhSem04RTQ0MTNPS1hsM29TYWd0Ui0xS1ZIZFFjeXNCT0FaZGxvZmxLSk1lbEFmcDVTNDBnSDU3RTFHb0dTWW82M2wwRUl1dXRKangtYS03MWZOSnVVdm1ZbC02Y1V2NzZZUEpPanBzejg4NEI0R1ZvdUw1T0x4V0V3VktubnNCSW1EWmhTV0ZjaUlZRWx1dnlsWDQ5SzhtSXBuaGZkTEUzRS1LY1NuU1RwMGQwcF8wcWp4aWF1SHVFenc?oc=5",
@@ -11,6 +11,20 @@
    "source": "Bloomberg (via Google News)",
    "needs_original_url": true,
    "id": "94f4c2dc1ec7ae3f"
+  }
+ },
+ "7d7fa1e32ebf18c5": {
+  "first_kept": "2026-12-14T19:51:54+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T19:51:54+00:00",
+  "item": {
+   "title": "SpaceX Raised Some Baseline Prices in Recent Months: Report",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFlGWUUzQ0ZjeWtiV0Q1VWJLWEN1YUh4TUp0dlRTR3FiamlrY3JSTzBTVm9fa0xKeHFFRFFJQ2FpSVNEUjAwQldwZGR5U2hYSk1uR3BEYnNLMDRhZTZNV2Y2Tm5EQW8zcTViSGozOWxsSUd6Q05OUUJvVm9lY2JfZHdRSk1pTHUxOXNCbHdyYWhRSnA5?oc=5",
+   "summary": "",
+   "published": "2026-12-14T19:39+00:00",
+   "source": "Broadband Breakfast (via Google News)",
+   "needs_original_url": true,
+   "id": "7d7fa1e32ebf18c5"
   }
  }
 }

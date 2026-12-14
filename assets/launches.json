@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:28:14+00:00",
+ "updated": "2026-12-14T19:51:36+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -23,18 +23,18 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
   {
-   "name": "HASTE | Blizzard",
-   "net": "2026-12-15T17:30:00Z",
-   "status": "Go for Launch",
-   "provider": "Rocket Lab",
-   "location": "Wallops Flight Facility, Virginia, USA"
-  },
-  {
    "name": "Kinetica 1 | Unknown Payload",
    "net": "2026-12-16T03:15:00Z",
    "status": "Go for Launch",
    "provider": "CAS Space",
    "location": "Haiyang Oriental Spaceport"
+  },
+  {
+   "name": "HASTE | Blizzard",
+   "net": "2026-12-16T17:30:00Z",
+   "status": "Go for Launch",
+   "provider": "Rocket Lab",
+   "location": "Wallops Flight Facility, Virginia, USA"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-491",
