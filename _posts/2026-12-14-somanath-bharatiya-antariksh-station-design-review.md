@@ -8,6 +8,12 @@ sources:
   - name: Business Today (via Khanlist syndication)
     title: "Forget about Nasa: Former Isro chief pitches for joining Indian space agency"
     url: https://khanlist.com/story/forget-about-nasa-former-isro-chief-pitches-for-joining-7ac230ca
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/9th_Bengaluru_Space_Expo_2026%2C_Bangalore_International_Exhibition_Centre_347.jpg/1280px-9th_Bengaluru_Space_Expo_2026%2C_Bangalore_International_Exhibition_Centre_347.jpg
+  alt: "Robotic manipulator for the Bharatiya Antariksh Station on show at the 9th Bengaluru Space Expo in September 2026"
+  credit: "Gpkp / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_347.jpg
 ---
 
 Former ISRO chairman S. Somanath says the design of India's planned space station is finished and has the government's blessing. He made the remarks at the 15th BT MindRush & Best CEOs Awards, according to a Business Today report syndicated on Khanlist.
