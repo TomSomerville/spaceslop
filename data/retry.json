@@ -2,7 +2,7 @@
  "74104efb263e8217": {
   "first_kept": "2026-12-14T11:44:23+00:00",
   "attempts": 7,
-  "last_tried": "2026-12-14T13:27:52+00:00",
+  "last_tried": "2026-12-14T13:29:46+00:00",
   "item": {
    "title": "Texas Space Commission approves up to $485 million in new grant opportunities",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2FHN0FlYTZ2eHRFM1NaalJhNC01Q2dDVVFEVFJyWVVFOGlHTnBLY0M0TWtMSEY1UGF2TW0tMWdXRUgxOE9VSDdXVlVvYWtKU2kybWhCUTZWRmRMOXJMUEhPX3lTZzZZUU5CU3p6NGlPSzRTNnJwVVpEblBHRnd4Q1lOakQ2ei1hMmNVT0lOZXI5NTFpOS15XzRzTVFNVVJBRlFjQm5B?oc=5",
@@ -11,19 +11,6 @@
    "source": "The Business Journals (via Google News)",
    "needs_original_url": true,
    "id": "74104efb263e8217"
-  }
- },
- "ae24b7cefd9c8c56": {
-  "first_kept": "2026-12-14T13:27:52+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-14T13:27:52+00:00",
-  "item": {
-   "title": "UN Lunar Conference – 100+ Payloads, No Coordination: Dr. Tanja Masson-Zwaan on Lunar Governance",
-   "url": "https://spacewatch.global/2026/12/un-lunar-conference-100-payloads-no-coordination-dr-tanja-masson-zwaan-on-lunar-governance/",
-   "summary": "From the UN Conference on Lunar Activities in Vienna, Professor Tanja Masson-Zwaan of Leiden University joins Judith Delany to explain why coordinating 100-plus lunar payloads is urgent, why Article 11 of the Outer Space Treaty needs operationalising, and why lawyers and engineers must learn each other's language.",
-   "published": "2026-12-14T13:00+00:00",
-   "source": "SpaceWatch.Global",
-   "id": "ae24b7cefd9c8c56"
   }
  }
 }
