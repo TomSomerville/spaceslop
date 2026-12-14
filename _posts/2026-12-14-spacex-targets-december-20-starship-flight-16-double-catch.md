@@ -17,6 +17,12 @@ sources:
   - name: MyRGV
     title: "SpaceX sets target date for planned launch at Boca Chica Beach"
     url: https://myrgv.com/local-news/2026/12/14/spacex-sets-target-date-for-planned-launch-at-boca-chica-beach/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the ISS in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX has put a date on Starship's 16th flight: Sunday, Dec. 20, from Starbase in South Texas. Local outlet KRGV reports the target is "pending regulatory approval," with a 75-minute launch window opening at 3 p.m. local time.
