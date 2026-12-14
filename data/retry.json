@@ -1,8 +1,8 @@
 {
  "11c219d9d70d25db": {
   "first_kept": "2026-12-14T22:16:26+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-14T22:16:26+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-14T22:29:08+00:00",
   "item": {
    "title": "Longmont City Council to consider up to $1 million in rebates for Ursa Major - Longmont Times-Call",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQckpPSW5SQ1dFZHBSYWc5YmNJaXM5c3hDbll1am1pLWp6cEM0N0dxNE15OExCWWQ3NDZaWTBIdUZhdFJvY0FaNjlYVE5ibEs2bjZFeTNNWG1wa2l0TVZ5SG0xSEk0QWw4cDRQbGwwcmZvTEFQYjZ2Yy1JaDd4STZGanVUek8?oc=5",
@@ -11,6 +11,20 @@
    "source": "Longmont Times-Call (via Google News)",
    "needs_original_url": true,
    "id": "11c219d9d70d25db"
+  }
+ },
+ "ca73116350887b24": {
+  "first_kept": "2026-12-14T22:29:08+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-14T22:29:08+00:00",
+  "item": {
+   "title": "NASA Mulls Another SLS Modification For Lunar Landings",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3J0NlJGU0h3LXRWSUFwd3pRaC0zZ19nMFhBSlFIdTlLM0pSYzRvc09SUkJXOXZvTkI4cF9hYUVsdERSV180a1BPWTBMMmpUd3kyZ0VYeWg1R01IS3A3X3RzaS1WSXhWZVg1Q3k3dWpock5lQXFpSXN5Tlp6dWlZY1BXS1Iyd1FtVkVtVWotVnNiQ09QSC01bkIwWjlEZzk0?oc=5",
+   "summary": "",
+   "published": "2026-12-14T22:02+00:00",
+   "source": "Aviation Week (via Google News)",
+   "needs_original_url": true,
+   "id": "ca73116350887b24"
   }
  }
 }
