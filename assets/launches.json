@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:14:58+00:00",
+ "updated": "2026-12-14T19:28:14+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -72,6 +72,13 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-20T21:00:00Z",
+   "status": "To Be Confirmed",
+   "provider": "SpaceX",
+   "location": "SpaceX Starbase, TX, USA"
+  },
+  {
    "name": "Long March 8A | SatNet LEO Group TBD?",
    "net": "2026-12-20T23:00:00Z",
    "status": "To Be Confirmed",
@@ -98,13 +105,6 @@
    "status": "To Be Determined",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA"
-  },
-  {
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "SpaceX Starbase, TX, USA"
   }
  ]
 }
