@@ -14626,3 +14626,16 @@
 {"run": "2026-12-14 10:20Z", "id": "e7f74d1604223ba8", "title": "討論牆 | NASA 與義大利簽署探月協議，打造「多用途棲居模組」支援太空人駐留 30 天", "decision": "covered", "reason": "same event already posted", "post": "2026-12-10-asi-nasa-moon-base-habitat-module.md"}
 {"run": "2026-12-14 10:20Z", "id": "20632cf0ad463263", "title": "Redwire Corporation (RDW) Options Chain - Yahoo Finance", "decision": "out-of-scope", "reason": "not space industry or marginal (stock/supplier/local forum)", "post": ""}
 {"run": "2026-12-14 10:20Z", "id": "eff7297c05001042", "title": "[release] Separation of the Mercury Magnetospheric Orbiter, Mio", "decision": "covered", "reason": "same event already posted", "post": "2026-12-10-bepicolombo-mpo-releases-mio-mercury.md"}
+{"run": "2026-12-14T10:28:40Z", "id": "5c8b9de5dea64f4c", "title": "SpaceWatch Man in the Moon", "decision": "out-of-scope", "reason": "opinion essay", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "e30b2fd5b6e3ce7f", "title": "AST SpaceMobile objectifs revus", "decision": "out-of-scope", "reason": "stock/analyst commentary", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "2af0be35f6a19d4a", "title": "SpaceX airport chaos", "decision": "covered", "reason": "same event as IATA airspace post", "post": "2026-12-14-iata-spacex-launch-airspace-closures-cleared-tool.md"}
+{"run": "2026-12-14T10:28:40Z", "id": "1db0dc7ee0671842", "title": "Vite flaw", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "e48639e9c09e86b5", "title": "QKD-GEO explained", "decision": "out-of-scope", "reason": "explainer of 2025 project, no new event", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "495dc0ce11ea7736", "title": "MEO MUOS-like", "decision": "retry", "reason": "defence-blog 403, only source", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "5b4374e27a30c9af", "title": "Ariane portrait", "decision": "out-of-scope", "reason": "art", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "fbae339dddaba13f", "title": "Kazakhstan NASA admin", "decision": "covered", "reason": "Artemis Accords post", "post": "2026-12-13-kazakhstan-joins-artemis-accords-79th-signatory.md"}
+{"run": "2026-12-14T10:28:40Z", "id": "294078f8b1363f2a", "title": "Telepix fellowship", "decision": "out-of-scope", "reason": "minor education program", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "c86e52bd6102ead1", "title": "Roman images", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "393d57099f840832", "title": "Vandenberg 84th launch", "decision": "covered", "reason": "USSF-321 post", "post": "2026-12-14-ussf-321-th-4-sb-amti-falcon-9-launch.md"}
+{"run": "2026-12-14T10:28:40Z", "id": "7ddb608edee3a5b1", "title": "QUBE II", "decision": "out-of-scope", "reason": "quantum comms science test", "post": ""}
+{"run": "2026-12-14T10:28:40Z", "id": "58ced80f50735025", "title": "FCC 1M SpaceX sats stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
