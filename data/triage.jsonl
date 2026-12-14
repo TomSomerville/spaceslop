@@ -14153,3 +14153,12 @@
 {"run": "2026-12-14T01:30Z", "id": "4dc5c106e47bca8f", "title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End", "decision": "out-of-scope", "reason": "stock/market commentary on already-covered merger end", "post": ""}
 {"run": "2026-12-14T01:30Z", "id": "9ec67a86658cfb80", "title": "HEAD Worldcup Rebels dominate women’s speed season opener with triple podium finish", "decision": "out-of-scope", "reason": "out of scope or not space industry filler", "post": ""}
 {"run": "2026-12-14T01:30Z", "id": "d3e2ae8a0aedbb6a", "title": "How digital twins can strengthen the resilience of position, navigation and timing capabilities", "decision": "out-of-scope", "reason": "out of scope or not space industry filler", "post": ""}
+{"run": "2026-12-14T01:45Z", "id": "46e3a76aa1", "title": "USSF-321 live coverage", "decision": "write", "reason": "new details vs preview", "post": "2026-12-14-ussf-321-th-4-sb-amti-falcon-9-launch.md"}
+{"run": "2026-12-14T01:45Z", "id": "070817bab4", "title": "USSF-321 (Google dup)", "decision": "duplicate", "reason": "same event", "post": "2026-12-14-ussf-321-th-4-sb-amti-falcon-9-launch.md"}
+{"run": "2026-12-14T01:45Z", "id": "747f74782b", "title": "Zhuhai airshow close", "decision": "covered", "reason": "airshow covered; agreements not space-specific", "post": ""}
+{"run": "2026-12-14T01:45Z", "id": "fcdfa20cd4", "title": "BBC Stevenage rocket part", "decision": "retry", "reason": "could not find readable source", "post": ""}
+{"run": "2026-12-14T01:45Z", "id": "f3b775fd80", "title": "Angara 1.2 launch", "decision": "covered", "reason": "", "post": "2026-12-11-angara-1-2-plesetsk-military-satellites.md"}
+{"run": "2026-12-14T01:45Z", "id": "e20c4ce5c7", "title": "SpaceX stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-14T01:45Z", "id": "5fb9660232", "title": "weather", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-14T01:45Z", "id": "8a364433b1", "title": "TV", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-14T01:45Z", "id": "021d2bdfe3", "title": "tours", "decision": "out-of-scope", "reason": "", "post": ""}
