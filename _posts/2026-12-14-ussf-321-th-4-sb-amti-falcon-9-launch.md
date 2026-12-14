@@ -14,12 +14,6 @@ image:
   credit: "U.S. Air Force photo by Tech. Sgt. Jim Araos / Wikimedia Commons"
   license: "Public domain"
   source_url: https://commons.wikimedia.org/wiki/File:Vandenberg_launches_SpaceX_Falcon_9_(181007-F-UP786-001).jpg
-image:
-  path: https://images-assets.nasa.gov/image/NHQ202111230019/NHQ202111230019~large.jpg
-  alt: "Archive photo of a Falcon 9 on the pad at Vandenberg's SLC-4E before the 2021 DART launch"
-  credit: "NASA/Bill Ingalls"
-  license: "Public domain (NASA)"
-  source_url: https://images.nasa.gov/details/NHQ202111230019
 ---
 
 SpaceX is set to launch USSF-321 from Space Launch Complex 4 East at Vandenberg Space Force Base at 0210 UTC on Dec. 14 (6:10 p.m. Pacific on Dec. 13), according to Spaceflight Now. That is a later slot than the 00:11 UTC target in [our earlier preview]({% post_url 2026-12-12-ussf-321-falcon-9-vandenberg-sunday-night %}). At the time of writing the outcome has not been reported.
