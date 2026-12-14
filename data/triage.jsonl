@@ -16485,3 +16485,23 @@
 {"run": "2026-12-14T23:00Z", "id": "0fff71bc3330ad5f", "title": "Vermilion Parish permit", "decision": "covered", "reason": "existing Vermilion post; no new info readable", "post": ""}
 {"run": "2026-12-14T23:00Z", "id": "aabd75602352aa37", "title": "G20 Biden Xi", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-14T23:00Z", "id": "aa14e6b3273329e7", "title": "STARCOM Guardian", "decision": "retry", "reason": "403 on source", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "40a07f12676c4ab2", "title": "RMFG lands $7M seed", "decision": "out-of-scope", "reason": "general manufacturing startup, no space link found; search showed $4.5M round", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "a8af37d002f1f3ca", "title": "Intuitive Machines shares down", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "7f4bb1ef1d60cc20", "title": "SpaceX mass litigation AI images", "decision": "out-of-scope", "reason": "xAI/Grok content litigation, not space industry", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "f45f65cae9160e9d", "title": "SpaceX mass litigation AI images", "decision": "out-of-scope", "reason": "duplicate of above", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "73a7951c31194cd3", "title": "Golden Dome interceptors $33M each", "decision": "retry", "reason": "CBO PDF 403, figure unverified", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "11c219d9d70d25db", "title": "Longmont rebates Ursa Major", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "ca73116350887b24", "title": "NASA Mulls Another SLS Modification", "decision": "retry", "reason": "Aviation Week paywalled/unfound", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "0f6e61a410807f35", "title": "SpaceX president Trump Accounts", "decision": "covered", "reason": "same event", "post": "2026-12-14-shotwell-spacex-shares-first-trump-accounts.md"}
+{"run": "2026-12-14T22:59Z", "id": "4d5448523d8193b0", "title": "SpaceX president Trump Accounts", "decision": "covered", "reason": "same event", "post": "2026-12-14-shotwell-spacex-shares-first-trump-accounts.md"}
+{"run": "2026-12-14T22:59Z", "id": "8640befa40c8fe3e", "title": "SpaceX president Trump Accounts", "decision": "covered", "reason": "same event", "post": "2026-12-14-shotwell-spacex-shares-first-trump-accounts.md"}
+{"run": "2026-12-14T22:59Z", "id": "7199256ac9b415cf", "title": "Super Heavy fires Flight 16", "decision": "covered", "reason": "same event", "post": "2026-12-13-booster-23-full-duration-static-fire-flight-16.md"}
+{"run": "2026-12-14T22:59Z", "id": "d1cbc29c61614d60", "title": "Abbott going away present to Musk", "decision": "covered", "reason": "Texas incentives", "post": "2026-12-14-texas-musk-incentives-review-starbase-beaches.md"}
+{"run": "2026-12-14T22:59Z", "id": "9caf919b3f959203", "title": "Ronald Garan", "decision": "out-of-scope", "reason": "profile page", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "af9a1fb9864ff5ac", "title": "ASELSAN Vietnam expo", "decision": "out-of-scope", "reason": "defence expo", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "c133a807f642662d", "title": "Public diplomacy digest", "decision": "out-of-scope", "reason": "filler", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "f7fc1755d12d0a68", "title": "Body and mind", "decision": "out-of-scope", "reason": "ESA life science", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "0dc494963765d1d4", "title": "Kutryk student call", "decision": "out-of-scope", "reason": "outreach event", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "50d69c5c393cd4b3", "title": "Geospatial spatiotemporal", "decision": "out-of-scope", "reason": "filler", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "f96deacb9e5fe59b", "title": "Mystery in Space", "decision": "out-of-scope", "reason": "comics", "post": ""}
+{"run": "2026-12-14T22:59Z", "id": "aa14e6b3273329e7", "title": "STARCOM Guardian", "decision": "retry", "reason": "spaceforce.mil 403; no readable source", "post": ""}
