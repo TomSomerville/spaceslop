@@ -14548,3 +14548,13 @@
 {"run": "2026-12-14 08:58 UTC", "id": "78f8946b85593bee", "title": "ESA astronaut Samantha Cristoforetti returning home", "decision": "out-of-scope", "reason": "not space industry / filler / aviation / regional event", "post": ""}
 {"run": "2026-12-14 08:58 UTC", "id": "4972bea445ffdc78", "title": "Va271 launch kit for the 10th ariane 6 launch", "decision": "covered", "reason": "same event already on site", "post": "2026-11-24-ariane-64-lifts-off-amazon-leo-le-04.md"}
 {"run": "2026-12-14 08:58 UTC", "id": "95debabb48e7a071", "title": "Va271 launch kit zum 10 start der ariane 6", "decision": "covered", "reason": "same event already on site", "post": "2026-11-24-ariane-64-lifts-off-amazon-leo-le-04.md"}
+{"run": "2026-12-14T09:20Z", "id": "5d2220d527fd2230", "title": "Italy PE weekly roundup", "decision": "out-of-scope", "reason": "aggregator roundup, no single event", "post": ""}
+{"run": "2026-12-14T09:20Z", "id": "9355048e53664c15", "title": "Iceye opens first satellite factory in Portugal", "decision": "covered", "reason": "same event", "post": "2026-12-11-portugal-alverca-space-hub-satellite-factory-opens.md"}
+{"run": "2026-12-14T09:20Z", "id": "c54c596c63e67099", "title": "AEGIS digital twin launch simulation", "decision": "covered", "reason": "same event", "post": "2026-12-14-aegis-digital-earth-rocket-launch-simulation.md"}
+{"run": "2026-12-14T09:20Z", "id": "88ec91e85a96135e", "title": "NHK camera for MMX feature", "decision": "out-of-scope", "reason": "feature interview, not industry news", "post": ""}
+{"run": "2026-12-14T09:20Z", "id": "1cb342e6d2ef9cc0", "title": "SpaceWatch opinion synthetic speech", "decision": "out-of-scope", "reason": "opinion", "post": ""}
+{"run": "2026-12-14T09:20Z", "id": "a79f04c1f223589d", "title": "Odisha students ISRO visit", "decision": "out-of-scope", "reason": "education filler", "post": ""}
+{"run": "2026-12-14T09:20Z", "id": "6eb2958a887d0a4d", "title": "Musk SpaceX 128 trillion", "decision": "out-of-scope", "reason": "valuation speculation", "post": ""}
+{"run": "2026-12-14T09:20Z", "id": "6e6fad815ef581a4", "title": "Korea-India working group", "decision": "covered", "reason": "same event", "post": "2026-12-14-korea-india-space-joint-working-group-bengaluru.md"}
+{"run": "2026-12-14T09:20Z", "id": "0e623a5bfcc6f6ed", "title": "BULL Loft Orbital partnership", "decision": "covered", "reason": "same event", "post": "2026-12-09-loft-orbital-bull-horn-deorbit-device.md"}
+{"run": "2026-12-14T09:20Z", "id": "a443e6608008ad6b", "title": "Europe champions opinion", "decision": "out-of-scope", "reason": "opinion", "post": ""}
