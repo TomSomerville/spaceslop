@@ -4,6 +4,12 @@ date: 2026-12-14 08:25:00 +0000
 summary: "Airlines' trade body says rising launch cadence is disrupting flights, while SpaceX says closures are shorter and has released a free launch-window tool for airlines."
 category: policy
 story_key: iata-spacex-airspace-cleared
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "Archive photo of a Falcon 9 standing vertical at Vandenberg Air Force Base"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 sources:
   - name: AVI-GO
     title: "SpaceX Offers Free 'Cleared' Launch-Planning Tool to Airlines as IATA Flags Airspace Disruptions"
