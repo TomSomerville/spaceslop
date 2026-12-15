@@ -11,6 +11,12 @@ sources:
   - name: CNES
     title: "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE"
     url: https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vega-C-_launching_Smile_into_space_ESA518186.png/1280px-Vega-C-_launching_Smile_into_space_ESA518186.png
+  alt: "ESA illustration of a Vega-C rocket lifting off; an archive graphic, not the December 23 mission"
+  credit: "European Space Agency / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Vega-C-_launching_Smile_into_space_ESA518186.png
 ---
 
 Avio has fixed the date for the next Vega-C: Wednesday, December 23, at 06:44 local time in Kourou (10:44 in Paris and Rome). Flight VV31 will carry six Nimbus SAR radar satellites for IRIDE, Italy's national Earth-observation programme.
