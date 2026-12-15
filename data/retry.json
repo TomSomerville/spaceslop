@@ -1,22 +1,8 @@
 {
- "2a34cfd59ea0e8f0": {
-  "first_kept": "2026-12-15T13:17:34+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-15T14:45:16+00:00",
-  "item": {
-   "title": "SpaceX contractor fined over fatal accident at Starbase - San Antonio Express-News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHphNDNvSkdCUnl1WUt0NEtlOFpYU1dfRW1KUzdmVlNNVWZHX2c2V0JyX2xham91eVZHdHFYV3JZOWZaM0hXZ1J2OUdPZEd0T0o1LXFETUVBRDY3aHVNaE40TXQ0c2gxUTFMTVpVVlhFTERKSXFaMzA4elRhdmtNd0o3OVo1VDhodUxsdklZcTAydTRaVGxNR2luTVZXbTgtOWlDWjJiRQ?oc=5",
-   "summary": "",
-   "published": "2026-12-15T13:09+00:00",
-   "source": "San Antonio Express-News (via Google News)",
-   "needs_original_url": true,
-   "id": "2a34cfd59ea0e8f0"
-  }
- },
  "7bb62e8790dd44ba": {
   "first_kept": "2026-12-15T14:16:46+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-15T14:45:16+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-15T14:58:44+00:00",
   "item": {
    "title": "Blue Origin Renamed Raven Spacecraft In Testing Prior To Launch",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWx0MHhHenBOZmVlTFJkeHZVcjJEaGc1WWVibjVPNmM5V2JLa3FFc3BGenpNb1NybEVva3F1Sm5vTElITnhXZG43N0FYZlZXVnNoc2tLb1Q4amtsOElLajdPVUQzSzZWOWxuREYwNm9VWlZfX1QwVjIybUFqSmRXWUdQUXRvZVRpNFpBY2N0RE9DUjExMGpvbzRqN2ZHaW56OUVXc0xyaC1VckpiMUVsVHl5MjVkQQ?oc=5",
@@ -25,20 +11,6 @@
    "source": "Aviation Week (via Google News)",
    "needs_original_url": true,
    "id": "7bb62e8790dd44ba"
-  }
- },
- "656f5b661e6296ca": {
-  "first_kept": "2026-12-15T14:45:16+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-15T14:45:16+00:00",
-  "item": {
-   "title": "December 15, 2026",
-   "url": "https://rdw.com/newsroom/2026/12/15/",
-   "summary": "New post on Redwire's official news page (Space infrastructure, components, in-space manufacturing).",
-   "published": null,
-   "source": "Redwire newsroom",
-   "company": "Redwire",
-   "id": "656f5b661e6296ca"
   }
  }
 }
