@@ -4,6 +4,12 @@ date: 2026-12-15 23:40:00 +0000
 summary: "The Starbase city commission voted Monday to annex five tracts totaling roughly 400 acres, most of them SpaceX-owned, and put off a sixth."
 category: industry
 story_key: starbase-annexation-dec-2026
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test from Starbase, seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: MyRGV
     title: "Starbase expands footprint with roughly 400 acres annexed"
