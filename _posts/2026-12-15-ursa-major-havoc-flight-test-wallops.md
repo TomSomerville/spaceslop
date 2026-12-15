@@ -8,6 +8,12 @@ sources:
   - name: Ursa Major
     title: "Ursa Major Completes High-Speed Flight Test, Advances HAVOC Missile System"
     url: https://ursamajor.com/media/press-release/ursa-major-advances-long-range-havoc-missile-sys
+image:
+  path: https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000915/GSFC_20171208_Archive_e000915~large.jpg
+  alt: "Archive aerial view of the Wallops Island launch facilities in Virginia"
+  credit: "NASA/Terry Zaperach"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/GSFC_20171208_Archive_e000915
 ---
 
 Ursa Major, the rocket-engine and solid-motor maker said it flew its HAVOC missile system on December 8 from NASA's Wallops Flight Facility on Virginia's Eastern Shore. The company announced the test on December 15.
