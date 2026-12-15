@@ -737,6 +737,8 @@
   "rdw.com/newsroom/type/press-release",
   "rdw.com/newsroom/type/events",
   "rdw.com/newsroom/type/in-the-news",
+  "rdw.com/newsroom/mission-report-defending-from-above-space-domain-awareness-capabilities-are-the-key-to-protecting-critical-space-assets",
+  "rdw.com/newsroom/2026/12/15",
   "rdw.com/newsroom/from-the-u-s-marshals-to-redwire-jeff-tyler-on-why-federal-civilian-agencies-are-making-uas-an-essential-security-asset",
   "rdw.com/newsroom/2026/12/10",
   "rdw.com/newsroom/redwire-provides-emergency-power-for-class-i-railroads-with-american-made-propane-fuel-cells",
@@ -756,11 +758,10 @@
   "rdw.com/newsroom/paragon-and-redwire-collaborate-to-deliver-integrated-life-support-systems-for-commercial-and-lunar-space-stations",
   "rdw.com/newsroom/2026/11/12",
   "rdw.com/newsroom/redwire-appoints-defense-tech-cto-to-accelerate-innovation-in-autonomous-systems",
-  "rdw.com/newsroom/honoring-service-shaping-futures-redwire-recognizes-the-u-s-veterans-on-our-mission-driven-team",
-  "rdw.com/newsroom/2026/11/11",
   "rdw.com/product-archive/octopus-isr-and-optics-payloads",
   "rdw.com/capabilities/rf-systems-and-satellite-payloads",
-  "rdw.com/newsroom/mission-report-defending-from-above-space-domain-awareness-capabilities-are-the-key-to-protecting-critical-space-assets",
+  "rdw.com/newsroom/honoring-service-shaping-futures-redwire-recognizes-the-u-s-veterans-on-our-mission-driven-team",
+  "rdw.com/newsroom/2026/11/11",
   "rdw.com/newsroom/redwire-secures-follow-on-order-from-u-s-army-avcoe-to-support-advanced-soldier-training-on-mission-ready-stalker-uas",
   "rdw.com/newsroom/redwire-selected-for-40-million-contract-to-demonstrate-power-generation-for-nasa-moon-base-program-leveraging-its-innovative-roll-out-solar-array-technology",
   "rdw.com/newsroom/redwire-rosa-wings-successfully-deployed-on-the-iss-completing-historic-power-modernization-for-research-and-operations",
@@ -1131,8 +1132,7 @@
   "rdw.com/newsroom/redwire-awarded-contract-to-provide-onboard-computer-for-esas-comet-interceptor-mission-to-study-pristine-comet",
   "rdw.com/newsroom/redwire-awarded-contract-to-provide-critical-avionics-technology-for-multinational-earth-observation-satellite-constellation",
   "rdw.com/newsroom/redwire-honored-as-11th-luxembourg-american-business-award-recipient-for-contributions-to-multinational-space-missions",
-  "rdw.com/newsroom/redwire-awarded-contract-to-lead-study-for-the-european-space-agencys-next-dark-matter-mission",
-  "rdw.com/newsroom/redwire-to-provide-roll-out-solar-arrays-for-thales-alenia-spaces-newest-telecommunications-satellite-product-line"
+  "rdw.com/newsroom/redwire-awarded-contract-to-lead-study-for-the-european-space-agencys-next-dark-matter-mission"
  ],
  "Astranis": [
   "astranis.com/blog/stc-group-advances-saudi-arabia-connectivity-with-dedicated-satellite",
@@ -4265,12 +4265,6 @@
   "isispace.nl/isispace-group-supplier-code-of-conduct"
  ],
  "Mynaric": [
-  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
-  "mynaric.com/blog/the-economics-of-constellations",
-  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
-  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
-  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
-  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond",
   "mynaric.com/news/mynarics-condor-optical-communications-terminal-achieves-bidirectional-space-to-ground-data-transfer-validating-the-companys-vision-for-scalable-optical-connectivity",
   "mynaric.com/news/mynaric-selected-for-esa-hydron-user-segment-demonstration-activities-under-element-3",
   "mynaric.com/news/mynaric-achieves-free-space-quantum-key-distribution-using-commercially-available-condor-mk3-terminals",
@@ -4399,7 +4393,13 @@
   "mynaric.com/news/mynaric-ag-announces-price-range-for-planned-ipo-and-publishes-securities-prospectus",
   "mynaric.com/news/mynaric-ag-specialist-in-laser-based-air-and-space-communication-networks-plans-ipo",
   "mynaric.com/news/mynaric-signs-design-and-manufacturing-services-agreement-with-airborne-wireless-network-inc",
-  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity"
+  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity",
+  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
+  "mynaric.com/blog/the-economics-of-constellations",
+  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
+  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
+  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
+  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond"
  ],
  "Andøya Space": [
   "andoyaspace.no/who-we-are/history/60-years-in-space",
