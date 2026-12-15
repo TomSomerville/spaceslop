@@ -4,6 +4,12 @@ date: 2026-12-15 12:20:00 +0000
 summary: "The FAA found no environmental objection to Stoke Space flying up to 10 Nova rockets a year from Cape Canaveral's SLC-14, a required step toward the company's launch license."
 category: launch
 story_key: stoke-nova-slc-14-faa-environmental
+image:
+  path: https://images-assets.nasa.gov/image/KSC-2014-1560/KSC-2014-1560~large.jpg
+  alt: "Archive photo of the blockhouse at Complex 14, Cape Canaveral, the Mercury-era pad Stoke now leases (2014)"
+  credit: "KSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-2014-1560
 sources:
   - name: Starlust
     title: "Stoke Space one step closer to 10 annual Nova rocket launches from historic NASA launch pad"
