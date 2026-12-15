@@ -8,6 +8,12 @@ sources:
   - name: StockTitan (Starfighters Space press release)
     title: "Starfighters Space Lands Four-Flight Nasdaq-100 Test Deal"
     url: https://www.stocktitan.net/news/FJET/starfighters-space-secures-four-flight-agreement-with-nasdaq-100-phpsjcu0ng7z.html
+image:
+  path: https://images-assets.nasa.gov/image/KSC-2012-1071/KSC-2012-1071~large.jpg
+  alt: "An F-104 Starfighter delivered to Starfighters Inc. at Kennedy Space Center in 2012 (archive photo)"
+  credit: "KSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-2012-1071
 ---
 
 Starfighters Space (NYSE American: FJET) has signed its first customer campaign for its "Wind Tunnel in the Sky" platform: four initial flights to test material samples for a reusable spacecraft, with flights planned to start before the end of 2026 and continue into 2027.
