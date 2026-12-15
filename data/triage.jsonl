@@ -16688,3 +16688,15 @@
 {"run": "2026-12-15 02:09Z", "id": "e148977ce8b05fec", "title": "Europe faces critical gaps in space launch capabilities after 2030, EU commissioner warns", "decision": "write", "reason": "Kubilius launch gaps", "post": "2026-12-15-kubilius-europe-launch-gaps-after-2030-spacex-reliance.md"}
 {"run": "2026-12-15 02:09Z", "id": "4bb95c3483330241", "title": "At least 62 killed, 88 injured in Gansu province 5.8-mag. earthquake", "decision": "out-of-scope", "reason": "earthquake", "post": ""}
 {"run": "2026-12-15 02:09Z", "id": "bd13c92122a68b15", "title": "한국·인도 우주개발 협력 본격화…위성항법·달 탐사 기술 공동 추진", "decision": "covered", "reason": "same event already on site", "post": "2026-12-14-korea-india-space-joint-working-group-bengaluru.md"}
+{"run": "2026-12-15T02:30Z", "id": "6867acb0980fc18b", "title": "\u30ab\u30a4\u30ed\u30b9\u30ed\u30b1\u30c3\u30c84\u53f7\u6a5f\u306e\u6253\u3061\u4e0a\u3052\u3092\u5fdc\u63f4", "decision": "out-of-scope", "reason": "hotel lobby rocket model display, not industry news; Kairos 4 already covered", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "7d5754e4dec1d49e", "title": "10 Things You Must Know About Jeff Bezos", "decision": "out-of-scope", "reason": "listicle", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "847ac6152cffeb60", "title": "Jordan Brand Space Jam 11", "decision": "out-of-scope", "reason": "sneakers", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "f7cbfb212767b918", "title": "Voyager Q3 earnings call", "decision": "covered", "reason": "same event as Voyager Q3 post", "post": "2026-11-02-voyager-q3-starlab-award-slips-2027.md"}
+{"run": "2026-12-15T02:30Z", "id": "c3902d6f5f37fcd2", "title": "Anthropic vs SpaceX IPO", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "30965ea1e0ac1ebf", "title": "KMI Space $34M contract", "decision": "covered", "reason": "same contract", "post": "2026-12-02-kmi-space-34m-stratfi-laelaps-debris.md"}
+{"run": "2026-12-15T02:30Z", "id": "3879aa2b48f33604", "title": "UAE satellite project marine monitoring", "decision": "covered", "reason": "same event", "post": "2026-12-11-uae-arab-satellite-813-first-images-water-security.md"}
+{"run": "2026-12-15T02:30Z", "id": "5228eb277e8f256f", "title": "Pakistan PM congratulates Shenzhou return", "decision": "out-of-scope", "reason": "congratulatory message only", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "29810a7bc4fbfbb1", "title": "Longmont rebates Ursa Major", "decision": "retry", "reason": "could not read Daily Camera source or find city action", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "8927f9515370e264", "title": "Quantum Space stock page", "decision": "out-of-scope", "reason": "stock quote page", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "a52aafcd4ba12dc2", "title": "Rocket Lab reveals 2027 launch plans", "decision": "retry", "reason": "advanced-television 403; only secondary summary", "post": ""}
+{"run": "2026-12-15T02:30Z", "id": "9cee5f1534d67991", "title": "Deep-sea submersible 1000th dive", "decision": "out-of-scope", "reason": "not space", "post": ""}
