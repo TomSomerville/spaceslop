@@ -8,6 +8,12 @@ sources:
   - name: Anadolu Agency (via US Muslims)
     title: "Europe faces critical gaps in space launch capabilities after 2030, EU commissioner warns"
     url: https://www.usmuslims.com/europe-faces-critical-gaps-in-space-launch-capabilities-after-2030-eu-commissioner-387159h.htm
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/b/b3/Ariane_6_ESA-CC.jpg
+  alt: "Ariane 6 at Europe's spaceport in French Guiana during a mobile gantry removal test (archive photo)"
+  credit: "ESA / M. Pedoussaut CC-BY SA 3.0 IGO / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Ariane_6_ESA-CC.jpg
 ---
 
 European Commissioner for Defence and Space Andrius Kubilius says Europe has a launch problem that gets worse after 2030, and that the continent's dependence on SpaceX is at the centre of it.
