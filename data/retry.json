@@ -1,8 +1,8 @@
 {
  "7bb62e8790dd44ba": {
   "first_kept": "2026-12-15T14:16:46+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-15T14:58:44+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-15T15:17:33+00:00",
   "item": {
    "title": "Blue Origin Renamed Raven Spacecraft In Testing Prior To Launch",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWx0MHhHenBOZmVlTFJkeHZVcjJEaGc1WWVibjVPNmM5V2JLa3FFc3BGenpNb1NybEVva3F1Sm5vTElITnhXZG43N0FYZlZXVnNoc2tLb1Q4amtsOElLajdPVUQzSzZWOWxuREYwNm9VWlZfX1QwVjIybUFqSmRXWUdQUXRvZVRpNFpBY2N0RE9DUjExMGpvbzRqN2ZHaW56OUVXc0xyaC1VckpiMUVsVHl5MjVkQQ?oc=5",
@@ -11,6 +11,47 @@
    "source": "Aviation Week (via Google News)",
    "needs_original_url": true,
    "id": "7bb62e8790dd44ba"
+  }
+ },
+ "6be12be54d06f649": {
+  "first_kept": "2026-12-15T15:17:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-15T15:17:33+00:00",
+  "item": {
+   "title": "The satellite launch market is broken—how might we fix it?",
+   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+   "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+   "published": "2026-12-15T14:55+00:00",
+   "source": "Ars Technica Space",
+   "id": "6be12be54d06f649"
+  }
+ },
+ "5b8479e15078fab1": {
+  "first_kept": "2026-12-15T15:17:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-15T15:17:33+00:00",
+  "item": {
+   "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWYzSmowM0toSDhhY0RYcUIxWE1SUTdiQk5TRkU2MWZVSVY5Uld6amtjVDZ4MmpySkdabF9aOHBjUndXZFlKS0MzTUR4NVpSeXFYWk5iNklCYnR3dm5vQ3hOanBtNVQzUmt5N2FsbEhNMTNFcnhvN0RLUUYxTnlXUGhhZkRpLVlXMFlURDBHV2FzbDFBdkE1cFVBelBkd1RGdndMVWdrVDI?oc=5",
+   "summary": "",
+   "published": "2026-12-15T14:55+00:00",
+   "source": "Ars Technica (via Google News)",
+   "needs_original_url": true,
+   "id": "5b8479e15078fab1"
+  }
+ },
+ "216415298fcf2a91": {
+  "first_kept": "2026-12-15T15:17:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-15T15:17:33+00:00",
+  "item": {
+   "title": "Hispasat pitches for D2D role as European telco quartet seek satellite partner",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdTNxZmJDOC1TY25yVk5sRktiLXpuVkRmOWlrdDhrV25fM2JnMTIxVjQ2LWFycXVGa0M4eS16eHNYcENWTUx4cWxDVTRPaGthYi1BdGV1Zk43WF9GZHlfVFo5ZHAydW1wTnpDem03bTRVUV9JbVNrZ0c4Y3h3WEhRdGYxa1p4S1dDQXk2NXJUbXEtakhlZkpJYWRpNzM5OGdzZXJOT0V0SW9DT0R0OWRiVjdOU204WGZoY3BGdVhhOWtYbUtGQTZrS2tRYw?oc=5",
+   "summary": "",
+   "published": "2026-12-15T14:42+00:00",
+   "source": "www.telcotitans.com (via Google News)",
+   "needs_original_url": true,
+   "id": "216415298fcf2a91"
   }
  }
 }
