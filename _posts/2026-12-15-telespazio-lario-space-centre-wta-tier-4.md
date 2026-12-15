@@ -8,6 +8,12 @@ sources:
   - name: SatNews
     title: "Telespazio Renews WTA Tier 4 Certification for Lario Space Centre"
     url: http://satnews.com/2026/12/14/telespazio-renews-wta-tier-4-certification-for-lario-space-centre/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Telespazio_del_Fucino_Aldo_Moro.jpg/1280px-Telespazio_del_Fucino_Aldo_Moro.jpg
+  alt: "Telespazio's Fucino Space Centre in Italy, an archive view of a Telespazio facility"
+  credit: "Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Telespazio_del_Fucino_Aldo_Moro.jpg
 ---
 
 Telespazio has renewed the World Teleport Association (WTA) Tier 4 certification for its Lario Space Centre in northern Italy, the company announced on December 14. Tier 4 is the top rung of the WTA's four-level teleport certification program.
