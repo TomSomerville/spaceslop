@@ -4,6 +4,12 @@ date: 2026-12-15 20:45:00 +0000
 summary: "Speaking at ESA's Rome ministerial, CSA president Alex MacDonald said Canadian industry could contribute to Europe's planned crewed programme ahead of the 2028 council."
 category: policy
 story_key: canada-csa-esa-human-spaceflight-imm26
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/STS-114_Steve_Robinson_on_Canadarm2.jpg/1280px-STS-114_Steve_Robinson_on_Canadarm2.jpg
+  alt: "Archive photo of an astronaut anchored to the Canadarm2 robotic arm during a 2005 spacewalk"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:STS-114_Steve_Robinson_on_Canadarm2.jpg
 sources:
   - name: SpaceQ
     title: "MacDonald signals Canadian interest in ESA human spaceflight"
