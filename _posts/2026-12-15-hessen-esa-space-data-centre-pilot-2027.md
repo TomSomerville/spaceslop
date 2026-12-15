@@ -24,4 +24,4 @@ The Greens in the state parliament complained that the agenda sets no binding ru
 
 ## Context
 
-Orbital computing has become a recurring pitch in the industry, with several companies and agencies arguing that solar power and radiative cooling make space attractive for compute. Hesse's plan is notable because a regional government is attaching public money-seeking effort and an ESA site to the idea. With no funding secured and no named launch provider or hardware, it remains an intention rather than a programme.
+Orbital computing has become a recurring pitch in the industry, with several companies and agencies arguing that solar power and radiative cooling make space attractive for compute. Hesse's plan is notable because a regional government is linking an ESA site to the idea. With no funding secured and no named launch provider or hardware, it remains an intention rather than a programme.
