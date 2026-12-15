@@ -1,8 +1,8 @@
 {
  "fc8c94782544618a": {
   "first_kept": "2026-12-15T12:44:36+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-15T13:01:17+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-15T13:17:34+00:00",
   "item": {
    "title": "NordSpace Appoints Tony LaMantia, Founding President/CEO of Waterloo EDC, as Sr. Vice President of Corporate Development",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0EyVkNzb2tMaUxBRm1rTnc5LVE2VWZicFBHbmNyc1Q5aFFqbk91OUJQZzBDWU01TklxQlJCbGZRMFc3MVFxSkFCY185UTFKSlg2MlZYLW52dGplbDVFZ1UzLThrYUxIT3UzMWFETW50N2syaEkzQVlfNXhDa0tqSktZTEdUa2JLUFBGN0tMcmNUSWxkQktrTWtpTk83Tk1vZFp3MXpxVWxWMkEzMUZDMnRqeWpkdzdoTi1VbmFjSnZwT25HMUtWTHVkYmk5QlRCOS1KVUVMYTJHSFZ1RkRMZDRJVnFCNnZEMnlsemY2YTdMUQ?oc=5",
@@ -15,8 +15,8 @@
  },
  "4e04daf846fed0c4": {
   "first_kept": "2026-12-15T13:01:17+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-15T13:01:17+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-15T13:17:34+00:00",
   "item": {
    "title": "ArianeGroup Names ArianeSpace CEO As New CEO Of MaiaSpace",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVGdEUGZMSjlGREY1Yjk4VWlyRHNFN3JCOXZiSmJjdkxyU3BnZjlMR0Y3LUZHcDJHRHJFUUU4Wm45eEdVcWtKXzBLaTU4cUVVdXNNdUZZVnJ0VkJUT0paNUNLT0JaX3FYUVRYcWpMa09DQ3dPVUFBYU44a2ZwMWVwZDZCS0ZpQl8tc1RuOG1yNy1kclE2SGlTQzJGWnlrUzFBdkhwb1JtSGppbXVpU2s2amxuUlp1amtzbWZ1clZKZnI0WXJOeWc?oc=5",
@@ -25,6 +25,48 @@
    "source": "TradingView (via Google News)",
    "needs_original_url": true,
    "id": "4e04daf846fed0c4"
+  }
+ },
+ "2a34cfd59ea0e8f0": {
+  "first_kept": "2026-12-15T13:17:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-15T13:17:34+00:00",
+  "item": {
+   "title": "SpaceX contractor fined over fatal accident at Starbase - San Antonio Express-News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHphNDNvSkdCUnl1WUt0NEtlOFpYU1dfRW1KUzdmVlNNVWZHX2c2V0JyX2xham91eVZHdHFYV3JZOWZaM0hXZ1J2OUdPZEd0T0o1LXFETUVBRDY3aHVNaE40TXQ0c2gxUTFMTVpVVlhFTERKSXFaMzA4elRhdmtNd0o3OVo1VDhodUxsdklZcTAydTRaVGxNR2luTVZXbTgtOWlDWjJiRQ?oc=5",
+   "summary": "",
+   "published": "2026-12-15T13:06+00:00",
+   "source": "San Antonio Express-News (via Google News)",
+   "needs_original_url": true,
+   "id": "2a34cfd59ea0e8f0"
+  }
+ },
+ "5ea515efa785bc72": {
+  "first_kept": "2026-12-15T13:17:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-15T13:17:34+00:00",
+  "item": {
+   "title": "Neue Weltraumstrategie – Millionen für Raumfahrt – Minister plant Kurswechsel",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNekxoWm1MMlBOXzVWdkVtSVNUMS1XZVBjWGZ6Ni00d2VmR0NJM1pob0ozU3o0ZkVHZE9WanpIRGt5M0dkdXlndlJHaldwVVZCZFFfbkZyNml0N1VDZXZRLVBPWTJCVUVlWmg2RE5QVXJFVU05aS1qaUJQRE52dmdMWWhtRllkWE9WSndmSg?oc=5",
+   "summary": "",
+   "published": "2026-12-15T12:53+00:00",
+   "source": "Heute (via Google News)",
+   "needs_original_url": true,
+   "id": "5ea515efa785bc72"
+  }
+ },
+ "2a6fd1edef749aff": {
+  "first_kept": "2026-12-15T13:17:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-15T13:17:34+00:00",
+  "item": {
+   "title": "火箭不再什麼都自己造？大陸商業航天迎來供應鏈大洗牌 | 大陸政經 | 兩岸",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44MEZjbWlGWjhpNktNQTAxQlg5RlZnbEEyTVdOSVJtTjNyRW1iWE9ycWZob2pFNEg5QjVXc0x5TGcwdDNIczhDcFUtdWxsSkVVUjhiNTgxWHdFRk5FTFNGVkVsS1l0a05veXVmTUVUVGV4clBmcjAzb1Y2T0k?oc=5",
+   "summary": "",
+   "published": "2026-12-14T15:53+00:00",
+   "source": "經濟日報 (via Google News)",
+   "needs_original_url": true,
+   "id": "2a6fd1edef749aff"
   }
  }
 }
