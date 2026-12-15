@@ -16598,3 +16598,5 @@
 {"run": "2026-12-15 00:43 UTC", "id": "e9422c4e2ac812b0", "title": "Lockheed Martin signs one of US' largest office leases at former American Airlines HQ", "decision": "out-of-scope", "reason": "not space-industry news", "post": ""}
 {"run": "2026-12-15 00:43 UTC", "id": "6adda5a8c6b00132", "title": "사이언스타임즈/사용자메뉴/과학기술/전체", "decision": "out-of-scope", "reason": "not space-industry news", "post": ""}
 {"run": "2026-12-15 00:43 UTC", "id": "e19ae51042077b0e", "title": "珠海航展閉幕 成交2980 億再創新高", "decision": "out-of-scope", "reason": "not space-industry news", "post": ""}
+{"run": "2026-12-15 01:20 UTC", "id": "3e9504fcb47fd5f5", "title": "Is there power for SpaceX's Cochise County data center?", "decision": "write", "reason": "new angle: expert on 6 GW power", "post": "2026-12-15-spacex-cochise-power-supply-expert-doubts-spare-capacity.md"}
+{"run": "2026-12-15 01:20 UTC", "id": "e970642bf134b539", "title": "Expert weighs in for power on SpaceX's Cochise County data center", "decision": "duplicate", "reason": "same event as above", "post": "2026-12-15-spacex-cochise-power-supply-expert-doubts-spare-capacity.md"}
