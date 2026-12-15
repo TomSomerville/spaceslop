@@ -1,22 +1,8 @@
 {
- "fc8c94782544618a": {
-  "first_kept": "2026-12-15T12:44:36+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-15T13:59:52+00:00",
-  "item": {
-   "title": "NordSpace Appoints Tony LaMantia, Founding President/CEO of Waterloo EDC, as Sr. Vice President of Corporate Development",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0EyVkNzb2tMaUxBRm1rTnc5LVE2VWZicFBHbmNyc1Q5aFFqbk91OUJQZzBDWU01TklxQlJCbGZRMFc3MVFxSkFCY185UTFKSlg2MlZYLW52dGplbDVFZ1UzLThrYUxIT3UzMWFETW50N2syaEkzQVlfNXhDa0tqSktZTEdUa2JLUFBGN0tMcmNUSWxkQktrTWtpTk83Tk1vZFp3MXpxVWxWMkEzMUZDMnRqeWpkdzdoTi1VbmFjSnZwT25HMUtWTHVkYmk5QlRCOS1KVUVMYTJHSFZ1RkRMZDRJVnFCNnZEMnlsemY2YTdMUQ?oc=5",
-   "summary": "",
-   "published": "2026-12-15T12:37+00:00",
-   "source": "EIN News (via Google News)",
-   "needs_original_url": true,
-   "id": "fc8c94782544618a"
-  }
- },
  "2a34cfd59ea0e8f0": {
   "first_kept": "2026-12-15T13:17:34+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-15T13:59:52+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-15T14:16:46+00:00",
   "item": {
    "title": "SpaceX contractor fined over fatal accident at Starbase - San Antonio Express-News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHphNDNvSkdCUnl1WUt0NEtlOFpYU1dfRW1KUzdmVlNNVWZHX2c2V0JyX2xham91eVZHdHFYV3JZOWZaM0hXZ1J2OUdPZEd0T0o1LXFETUVBRDY3aHVNaE40TXQ0c2gxUTFMTVpVVlhFTERKSXFaMzA4elRhdmtNd0o3OVo1VDhodUxsdklZcTAydTRaVGxNR2luTVZXbTgtOWlDWjJiRQ?oc=5",
@@ -27,18 +13,18 @@
    "id": "2a34cfd59ea0e8f0"
   }
  },
- "5ea515efa785bc72": {
-  "first_kept": "2026-12-15T13:17:34+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-15T13:59:52+00:00",
+ "7bb62e8790dd44ba": {
+  "first_kept": "2026-12-15T14:16:46+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-15T14:16:46+00:00",
   "item": {
-   "title": "Neue Weltraumstrategie – Millionen für Raumfahrt – Minister plant Kurswechsel",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNekxoWm1MMlBOXzVWdkVtSVNUMS1XZVBjWGZ6Ni00d2VmR0NJM1pob0ozU3o0ZkVHZE9WanpIRGt5M0dkdXlndlJHaldwVVZCZFFfbkZyNml0N1VDZXZRLVBPWTJCVUVlWmg2RE5QVXJFVU05aS1qaUJQRE52dmdMWWhtRllkWE9WSndmSg?oc=5",
+   "title": "Blue Origin Renamed Raven Spacecraft In Testing Prior To Launch",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWx0MHhHenBOZmVlTFJkeHZVcjJEaGc1WWVibjVPNmM5V2JLa3FFc3BGenpNb1NybEVva3F1Sm5vTElITnhXZG43N0FYZlZXVnNoc2tLb1Q4amtsOElLajdPVUQzSzZWOWxuREYwNm9VWlZfX1QwVjIybUFqSmRXWUdQUXRvZVRpNFpBY2N0RE9DUjExMGpvbzRqN2ZHaW56OUVXc0xyaC1VckpiMUVsVHl5MjVkQQ?oc=5",
    "summary": "",
-   "published": "2026-12-15T12:53+00:00",
-   "source": "Heute (via Google News)",
+   "published": "2026-12-15T14:04+00:00",
+   "source": "Aviation Week (via Google News)",
    "needs_original_url": true,
-   "id": "5ea515efa785bc72"
+   "id": "7bb62e8790dd44ba"
   }
  }
 }
