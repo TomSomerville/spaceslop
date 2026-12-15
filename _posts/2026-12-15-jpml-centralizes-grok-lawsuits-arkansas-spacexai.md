@@ -26,4 +26,4 @@ The only source read for this article is the plaintiffs' own press release, whic
 
 ## Why it matters to SpaceX
 
-The case adds to a list of legal and regulatory headaches attached to the company's AI operations, which already includes state-level suits over Grok's safety claims that we reported on earlier. A single MDL gives plaintiffs one venue and one schedule, and gives SpaceX one place to fight, but it also concentrates the discovery process on how Grok was designed, trained and safeguarded. For a company preparing to be judged as a public issuer, that is exposure investors will want sized up.
+The case adds to a list of legal and regulatory headaches attached to the company's AI operations, which already includes state-level suits over Grok's safety claims that we reported on earlier. A single MDL gives plaintiffs one venue and one schedule, and gives SpaceX one place to fight, but it also concentrates the discovery process on how Grok was designed, trained and safeguarded.
