@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:16:33+00:00",
+ "updated": "2026-12-15T13:43:37+00:00",
  "upcoming": [
   {
    "name": "Kinetica 1 | Unknown Payload",
@@ -73,7 +73,7 @@
   },
   {
    "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-23T09:44:00Z",
+   "net": "2026-12-23T09:44:25Z",
    "status": "Go for Launch",
    "provider": "Avio S.p.A",
    "location": "Guiana Space Centre, French Guiana"

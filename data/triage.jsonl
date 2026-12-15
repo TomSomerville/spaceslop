@@ -17392,3 +17392,15 @@
 {"run":"2026-12-15T13:55Z","id":"99df52f276247a29","title":"Taiki spaceport","decision":"retry","reason":"no readable source","post":""}
 {"run":"2026-12-15T13:55Z","id":"2a6fd1edef749aff","title":"China commercial space supply chain","decision":"retry","reason":"no readable source","post":""}
 {"run":"2026-12-15T13:55Z","id":"5ea515efa785bc72","title":"German space strategy","decision":"retry","reason":"no readable source","post":""}
+{"run": "2026-12-15T14:10Z", "id": "89378e2ac1127175", "title": "MaiaSpace leadership", "decision": "write", "reason": "published", "post": "2026-12-15-arianegroup-maiaspace-arianespace-ceo-changes.md"}
+{"run": "2026-12-15T14:10Z", "id": "4e04daf846fed0c4", "title": "MaiaSpace CEO", "decision": "covered", "reason": "same event", "post": "2026-12-15-arianegroup-maiaspace-arianespace-ceo-changes.md"}
+{"run": "2026-12-15T14:10Z", "id": "80ae13c355f79cc2", "title": "Rocket Lab $591M", "decision": "covered", "reason": "same event", "post": "2026-12-14-rocket-lab-viasat-equatys-160-flatellite-buses.md"}
+{"run": "2026-12-15T14:10Z", "id": "2a6fd1edef749aff", "title": "China supply chain", "decision": "covered", "reason": "same story", "post": "2026-12-14-china-commercial-rocket-makers-specialise-supply-chain.md"}
+{"run": "2026-12-15T14:10Z", "id": "b1ae98d087207d07", "title": "MetOp-SG B1", "decision": "covered", "reason": "same launch", "post": "2026-12-15-ariane-6-metop-sg-b1-launch-preview.md"}
+{"run": "2026-12-15T14:10Z", "id": "dddf784e6bdf6688", "title": "Syria Starlink", "decision": "out-of-scope", "reason": "routine Starlink availability", "post": ""}
+{"run": "2026-12-15T14:10Z", "id": "2a34cfd59ea0e8f0", "title": "Starbase contractor fined", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-15T14:10Z", "id": "3de436261f7f94a2", "title": "Starship double surprise", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-15T14:10Z", "id": "99df52f276247a29", "title": "Taiki spaceport", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-15T14:10Z", "id": "5ea515efa785bc72", "title": "German space strategy", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-15T14:10Z", "id": "fc8c94782544618a", "title": "NordSpace LaMantia", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-15T14:10Z", "id": "8c7654b51d004d28", "title": "Open Cosmos report", "decision": "retry", "reason": "not read this run", "post": ""}
