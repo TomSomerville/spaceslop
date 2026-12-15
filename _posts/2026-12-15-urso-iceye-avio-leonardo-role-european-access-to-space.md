@@ -8,6 +8,12 @@ sources:
   - name: Reuters via Global Banking & Finance Review
     title: "Iceye-Avio deal with stronger Leonardo role will boost Europe's space autonomy, Italy says"
     url: https://www.globalbankingandfinance.com/iceye-avio-deal-stronger-leonardo-role-boost-europes-space/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vega-C-_launching_Smile_into_space_ESA518186.png/1280px-Vega-C-_launching_Smile_into_space_ESA518186.png
+  alt: "ESA illustration of a Vega-C rocket launching a payload into space"
+  credit: "European Space Agency / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Vega-C-_launching_Smile_into_space_ESA518186.png
 ---
 
 Italy's industry minister has come out in favour of Iceye's takeover of rocket maker Avio, provided Leonardo ends up with a bigger role. Adolfo Urso said on Tuesday that the deal, with a stronger Leonardo shareholding, would help improve Europe's independent access to space, Reuters reported from Rome.
