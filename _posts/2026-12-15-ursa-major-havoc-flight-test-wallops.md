@@ -10,7 +10,7 @@ sources:
     url: https://ursamajor.com/media/press-release/ursa-major-advances-long-range-havoc-missile-sys
 ---
 
-Ursa Major, the rocket-engine and solid-motor maker better known to the space industry for its Draper and Hadley engines, said it flew its HAVOC missile system on December 8 from NASA's Wallops Flight Facility on Virginia's Eastern Shore. The company announced the test on December 15.
+Ursa Major, the rocket-engine and solid-motor maker said it flew its HAVOC missile system on December 8 from NASA's Wallops Flight Facility on Virginia's Eastern Shore. The company announced the test on December 15.
 
 According to the press release, the flight was a high-speed vehicle-integration test and was funded by Ursa Major itself. It followed two earlier HAVOC flight demonstrations this year, the most recent of which came roughly eight months before this one. Wallops supplied the launch and range infrastructure; no other partners were named.
 
