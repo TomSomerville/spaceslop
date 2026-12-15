@@ -17060,3 +17060,16 @@
 {"run": "2026-12-15T09:20Z", "id": "f6c8e48357c3425f", "title": "外交部:中巴聯飛屬中國航天國際合作新里程碑", "decision": "out-of-scope", "reason": "Foreign ministry remark on China-Pakistan flight; not sourced", "post": ""}
 {"run": "2026-12-15T09:20Z", "id": "c928e0aa0992a4f8", "title": "4f69719dabbe9bee", "decision": "out-of-scope", "reason": "Unreadable newsroom hash link", "post": ""}
 {"run": "2026-12-15T09:20Z", "id": "launch-lm12-satnet31", "title": "Long March 12 SatNet LEO Group 31", "decision": "covered", "reason": "", "post": "2026-12-14-long-march-12-satnet-launch-wenchang-december-14.md"}
+{"run": "2026-12-15T09:30Z", "id": "41376089ca032e36", "title": "SpaceWatch opinion on preservation beyond Earth", "decision": "out-of-scope", "reason": "opinion, heritage/astronomy-adjacent", "post": ""}
+{"run": "2026-12-15T09:30Z", "id": "8ece0a7893d0ea25", "title": "Vietnam precision rocket launcher", "decision": "out-of-scope", "reason": "military artillery, not space", "post": ""}
+{"run": "2026-12-15T09:30Z", "id": "d2ce13d596bf4091", "title": "Starship both stages recovery Dec 20", "decision": "covered", "reason": "same event", "post": "2026-12-14-spacex-targets-december-20-starship-flight-16-double-catch.md"}
+{"run": "2026-12-15T09:30Z", "id": "093e9f8ead42616d", "title": "Electron 102nd launch", "decision": "covered", "reason": "same launch", "post": "2026-12-14-electron-102nd-launch-insight-in-shining-armor.md"}
+{"run": "2026-12-15T09:30Z", "id": "de9232bac6ed2801", "title": "India-US trade deal space ecosystem", "decision": "out-of-scope", "reason": "trade commentary, no discrete space event", "post": ""}
+{"run": "2026-12-15T09:30Z", "id": "62d5196dc604e79f", "title": "Rocket Lab valuation", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-15T09:30Z", "id": "a4f2b9cde2a6f38d", "title": "Unseenlabs Sahar", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2026-12-15T09:30Z", "id": "906cccdb6e302ce6", "title": "European states Rome crewed spaceflight", "decision": "covered", "reason": "same event", "post": "2026-12-15-esa-rome-meeting-own-astronauts-2036.md"}
+{"run": "2026-12-15T09:30Z", "id": "5fb6544440c20844", "title": "Daejeon observatory", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-15T09:30Z", "id": "8b88dfcceb629c83", "title": "ISRO START-2027 training", "decision": "out-of-scope", "reason": "astronomy training programme", "post": ""}
+{"run": "2026-12-15T09:30Z", "id": "eeae297c3194c983", "title": "Shenzhou-24 stack to pad", "decision": "duplicate", "reason": "stale Nov 17 item; already launched", "post": "2026-11-25-shenzhou-24-launches-first-foreign-astronaut.md"}
+{"run": "2026-12-15T09:30Z", "id": "e9c978fe292bcc1b", "title": "Korea-India lunar lander cooperation", "decision": "covered", "reason": "same event", "post": "2026-12-14-korea-india-space-joint-working-group-bengaluru.md"}
+{"run": "2026-12-15T09:30Z", "id": "f57812ecdc237873", "title": "Flex CEO Axiom spin-off", "decision": "out-of-scope", "reason": "Axiom here is Flex's non-space cloud/power unit", "post": ""}
