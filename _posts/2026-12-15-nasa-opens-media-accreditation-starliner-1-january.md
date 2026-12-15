@@ -4,6 +4,12 @@ date: 2026-12-15 10:50:00 +0000
 summary: "NASA has opened press accreditation for Boeing's uncrewed Starliner-1 flight to the ISS, which it lists as launching no earlier than January 2027, with no firm date set."
 category: stations
 story_key: starliner-1-media-accreditation
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20191218-PH-FMX01_0084/KSC-20191218-PH-FMX01_0084~large.jpg
+  alt: "Archive photo: an Atlas V topped by Starliner on the pad at Space Launch Complex 41 before the 2019 Orbital Flight Test"
+  credit: "NASA/Frank Michaux"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20191218-PH-FMX01_0084
 sources:
   - name: Forth.News
     title: "NASA Opens Media Accreditation for Boeing Starliner-1 Launch, Targeting 2027"
