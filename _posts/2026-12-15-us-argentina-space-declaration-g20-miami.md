@@ -11,6 +11,12 @@ sources:
   - name: UPI
     title: "Argentina's Milei deepens alliance with Trump in key technology sectors"
     url: https://www.upi.com/Top_News/World-News/2026/12/15/latam-argentina-us-technology-agreement/8491797352463/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855707635092%29.jpg/1280px-Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855707635092%29.jpg
+  alt: "Secretary of State Marco Rubio at the G20 plenary session in Miami on December 14, 2026"
+  credit: "U.S. Department of State / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Attends_the_G20_Plenary_Session_(55707635092).jpg
 ---
 
 The United States and Argentina signed a joint declaration on space cooperation on Tuesday at the G20 leaders' summit in Miami, one day after a wider technology memorandum of understanding was concluded in Doral, Florida.
