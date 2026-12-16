@@ -4,6 +4,12 @@ date: 2026-12-16 21:45:00 +0000
 summary: "NASA says the first phase of rotor testing for SkyFall, three helicopters meant to be released during Mars atmospheric entry, is done, with a second round planned for 2027."
 category: moon
 story_key: skyfall-mars-helicopters-wind-tunnel
+image:
+  path: https://images-assets.nasa.gov/image/PIA24466/PIA24466~large.jpg
+  alt: "Illustration of NASA's Ingenuity helicopter flying on Mars (archive image; SkyFall is an Ingenuity-class design)"
+  credit: "NASA/JPL-Caltech"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/PIA24466
 sources:
   - name: NASA Science
     title: "NASA's SkyFall Mission Completes Initial Wind Tunnel Rotor Testing"
