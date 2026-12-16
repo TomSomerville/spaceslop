@@ -4,6 +4,12 @@ date: 2026-12-16 15:10:00 +0000
 summary: "The Indian Air Force airdropped the Gaganyaan crew module recovery parachute system from an IL-76 with ISRO and DRDO, calling it a milestone for India's human spaceflight programme."
 category: vehicles
 story_key: gaganyaan-iaf-recovery-parachute-airdrop
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Crew_module_infographic.jpg/1280px-Crew_module_infographic.jpg
+  alt: "Infographic of ISRO's Gaganyaan crew and service module (archive display from 2018)"
+  credit: "Dean Sumith / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Crew_module_infographic.jpg
 sources:
   - name: Nation Press
     title: "Gaganyaan parachute airdrop succeeds using IAF IL-76"
