@@ -1,1 +1,30 @@
-{}
+{
+ "6f4394e232ad651e": {
+  "first_kept": "2026-12-16T04:30:13+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T04:30:13+00:00",
+  "item": {
+   "title": "Astroforge prepares for historic private asteroid mining mission",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1F6emRVVFQ0dmZKaWdKQmo4a1E4QVJwbHZXYkdhRVY0RFljeXdmMkF4ei1sc1g4R0w5eVNrbkxiMTctdE9NV0lmcnVIZkxwVFp4RzRQeGNMYjMyWXJxWFpGNnZSalF5cGJqaGpCeDRCcTNIcXhMVFhyQTZTTkxnbndzYXVWUF9zSWFpMDcwUm1DWFF5ckhIU2paRjk1RU0zeGJmdkJobVMwd2RTanJCcFcwSUM1dms?oc=5",
+   "summary": "",
+   "published": "2026-12-16T03:27+00:00",
+   "source": "FOX One (via Google News)",
+   "needs_original_url": true,
+   "id": "6f4394e232ad651e"
+  }
+ },
+ "09505fcfc745fde0": {
+  "first_kept": "2026-12-16T04:30:13+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T04:30:13+00:00",
+  "item": {
+   "title": "\"우주서 의약품 제조\"…'생태계 DCP' 본연구 가동",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsdDdkYXJCZC15eHJGLXR1VUZwbUxFNzFvMjlWbVZqRF9zWWltZGVDVjhLdkJPVm9pV25xblhBSVlRY1V3SVRyVlVwa1IwbWRYS3gyN0FEZjN2VjllQUlZMXp1TGFkdTFvVXpoYUFZZTgwR0o3THlsadIBeEFVX3lxTFBsdDdkYXJCZC15eHJGLXR1VUZwbUxFNzFvMjlWbVZqRF9zWWltZGVDVjhLdkJPVm9pV25xblhBSVlRY1V3SVRyVlVwa1IwbWRYS3gyN0FEZjN2VjllQUlZMXp1TGFkdTFvVXpoYUFZZTgwR0o3THlsaQ?oc=5",
+   "summary": "",
+   "published": "2026-12-16T03:00+00:00",
+   "source": "뉴시스 (via Google News)",
+   "needs_original_url": true,
+   "id": "09505fcfc745fde0"
+  }
+ }
+}
