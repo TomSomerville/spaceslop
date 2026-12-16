@@ -1,8 +1,8 @@
 {
  "252867a24c6d5420": {
   "first_kept": "2026-12-16T13:30:17+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-16T13:45:21+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-16T13:59:30+00:00",
   "item": {
    "title": "SpaceX Veteran Shuns Defense Cash in Bet on Planetary Spacecraft",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjVZM0JEWExkTFNJOXpxNUZ1cVVMUzVzR28xV1AyVWlZWUVrT0ZmMVA1NGxMUnNsbGNBRjhYLUR5cktlbkpMWm45emM3cS1fZHRwZDRMc3M4d01TWGx5QVhFTHROS204U29wR09EUHp4c0lUTzFMRlpBV0dzTTJZa2FfdXZaOGpOd0hzT1VQSDhWNzg3OHhiQVJjLVlGdW55cGZVdFRaT2htT2M3Y0JreGwzVVdtdw?oc=5",
@@ -11,6 +11,20 @@
    "source": "Bloomberg.com (via Google News)",
    "needs_original_url": true,
    "id": "252867a24c6d5420"
+  }
+ },
+ "725a5fa9448d4016": {
+  "first_kept": "2026-12-16T13:59:30+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T13:59:30+00:00",
+  "item": {
+   "title": "[단독] 스페이스X 출신, 국방 자금 마다하고 화성 탐사 나선다｜Global Money Club",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15MjFvakhQeW01TEw1S2wwQ2tacUh4T2Q4U0kzZGVYUFdqLUtFYjFROTA2RUNGYTctX1lXT2RlempEMnlBQ3FVdzlaVnJ5ZDQ1VXJFWktKdWVoS0k?oc=5",
+   "summary": "",
+   "published": "2026-12-16T13:36+00:00",
+   "source": "중앙일보 (via Google News)",
+   "needs_original_url": true,
+   "id": "725a5fa9448d4016"
   }
  }
 }

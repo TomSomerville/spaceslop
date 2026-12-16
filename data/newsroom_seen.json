@@ -2605,8 +2605,8 @@
   "science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
   "science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life",
   "science.nasa.gov/svs/graphic-all-components-in-atp-discovered-in-asteroid-bennu-samples",
+  "science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
   "science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
-  "nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
   "nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
   "nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview",
   "nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon",
@@ -2628,6 +2628,7 @@
   "nasa.gov/nasa-news-release-archive",
   "nasa.gov/news/nasa-media-contacts",
   "nasa.gov/nasa-web-privacy-policy-and-important-notices",
+  "nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
   "science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
   "nasa.gov/learning-resources/nasa-knows-for-students",
   "nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
@@ -3561,6 +3562,7 @@
  ],
  "Sidus Space": [
   "sidusspace.com/mission-planning-and-operations",
+  "sidusspace.com/2026/12/16/how-is-the-gnc-doing-sidus-spaces-lizziesat-3-now-answers-operator-questions-from-orbit",
   "sidusspace.com/2026/11/30/sidus-space-receives-nasdaq-notice-regarding-late-filing-of-form-10-q",
   "sidusspace.com/2026/11/19/sidus-space-expands-aerospace-customer-base-with-argotec-order",
   "sidusspace.com/2026/11/12/sidus-space-appoints-patent-attorney-mark-r-malek-to-board-of-directors",
@@ -3568,7 +3570,6 @@
   "sidusspace.com/2026/10/14/sidus-space-secures-more-than-3-million-in-space-and-defense-manufacturing-awards-in-third-quarter",
   "sidusspace.com/2026/10/12/sidus-space-appoints-larry-g-swets-jr-cfa-to-board-of-directors-and-audit-committee-chair",
   "sidusspace.com/2026/10/09/sidus-space-to-present-at-the-thinkequity-conference",
-  "sidusspace.com/2026/09/28/sidus-space-to-launch-lizziesat-4-and-lizziesat-5-together-on-spacex-bandwagon-6",
   "investors.sidusspace.com/news-events/press-releases",
   "sidusspace.com/2025/07/11/in-her-orbit-podcast",
   "sidusspace.com/2023/04/14/venture-lounge-carol-craig-talks-sidus-space-overcoming-fear-the-space-coast-and-more",
@@ -3579,6 +3580,7 @@
   "sidusspace.com/2024/10/25/meet-lauren-lizziesat-2",
   "sidusspace.com/2025/03/14/meet-eileen-lizziesat-3",
   "sidusspace.com/privacy-and-data-security-policy",
+  "sidusspace.com/2026/09/28/sidus-space-to-launch-lizziesat-4-and-lizziesat-5-together-on-spacex-bandwagon-6",
   "sidusspace.com/2026/09/17/sidus-space-signs-memorandum-of-understanding-with-3gm-plus-to-support-development-of-slovenian-small-satellite-capability",
   "sidusspace.com/2026/08/14/sidus-space-reports-second-quarter-2026-financial-results"
  ],
@@ -6604,6 +6606,7 @@
   "avio.com/press-release/avio-successfully-launches-the-smile-satellite-with-vega-c-",
   "avio.com/press-release/avio-suspension-activities-launch-base-agreement-trade-unions-covid-19",
   "avio.com/press-release/avio-to-launch-copernicus-sentinel-3-c-and-flex-satellites-on-september-14th-2026-on-vega-c",
+  "avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c",
   "avio.com/press-release/avio-usa-and-acmi-properties-partner-design-new-solid-rocket-motor-production",
   "avio.com/press-release/avio-usa-and-rtxs-raytheon-expand-collaboration-accelerate-mk-104-rocket-motor",
   "avio.com/press-release/avio-usa-breaks-ground-in-virginia-on-first-u-s-solid-rocket-motor-facility-strengthening-defense-supply-chain-and-creating-over-1-000-jobs",
@@ -6762,8 +6765,7 @@
   "avio.com/press-release/press-realease/ariane-5-va231-successful-flight",
   "avio.com/press-release/press-realease/p120c-solid-rocket-motor-successfull-qualification-test",
   "avio.com/press-release/press-realease/successful-flight-ariane-5-va235",
-  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects",
-  "avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c"
+  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects"
  ],
  "Thales Alenia Space": [
   "thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first",
@@ -6863,7 +6865,8 @@
   "eutelsat.com/satellite-services/broadcast-video/video-innovation/hd-uhd-video-services",
   "eutelsat.com/satellite-services/broadcast-video/occasional-use/video-contribution-over-leo",
   "eutelsat.com/satellite-services/government/disaster-recovery-humanitarian-assistance",
-  "eutelsat.com/satellite-services/tv-internet-home/digital-terrestrial-tv-home-fransat",
+  "eutelsat.com/satellite-services/tv-internet-home-and-smes",
+  "eutelsat.com/satellite-services/tv-internet-home-and-smes/digital-terrestrial-tv-home-fransat",
   "eutelsat.com/satellite-services/tv-internet-home-and-smes/satellite-internet-home-business",
   "eutelsat.com/satellite-network/geo-leo-multi-orbit-satellite-network",
   "eutelsat.com/media-press/media-centre/news/eutelsat-successfully-launches-32-new-satellites-opening-a-new",
@@ -6879,6 +6882,7 @@
   "eutelsat.com/media-press/media-centre/news/eutelsats-oneweb-renewal-moves-toward-launch-first-new-satellites",
   "eutelsat.com/media-press/media-centre/news/eutelsat-expands-resilient-leo-connectivity-across-portugal",
   "eutelsat.com/site-use-terms-conditions",
+  "eutelsat.com/satellite-services/tv-internet-home/digital-terrestrial-tv-home-fransat",
   "eutelsat.com/media-press/media-centre/news/eutelsat-advances-connected-rail-successful-oneweb-leo-trial-poland",
   "eutelsat.com/media-press/media-centre/news/eutelsat-and-record-renew-long-standing-partnership-strengthen"
  ],
@@ -8685,6 +8689,7 @@
   "cmse.gov.cn/xwzx/202607/t20260720_57699.html"
  ],
  "EUMETSAT": [
+  "eumetsat.int/features/ice-clouds-ocean-winds-six-ways-metop-sgb1-will-help-complete-picture",
   "eumetsat.int/image-week-cyclones-bertrand-and-kaani",
   "eumetsat.int/features/metop-sgb1-shine-light-icy-inner-secrets-clouds",
   "eumetsat.int/video-carousel",
