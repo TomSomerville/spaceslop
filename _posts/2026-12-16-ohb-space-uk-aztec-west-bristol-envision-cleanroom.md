@@ -29,4 +29,4 @@ The expansion is a small-scale example of a pattern in European space: prime con
 
 Some details remain thin. The regional coverage we could read is partly paywalled, and neither source gives a firm date for when the Aztec West cleanroom will be ready, or how much of the 38,696 square feet will be controlled-environment space. The reported headcount target of more than 100 is a five-year ambition rather than a hiring commitment with a schedule.
 
-For OHB, the move also relocates the UK team from its current base at Emersons Green to a bigger site, per the search summary of the ESA material. Whether Envision remains the anchor for the Bristol site or other programmes follow is the question to watch.
+For OHB, the move also relocates the UK team from its current base at Emersons Green to a bigger site. Whether Envision remains the anchor for the Bristol site or other programmes follow is the question to watch.
