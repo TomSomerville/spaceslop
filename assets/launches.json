@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:16:25+00:00",
+ "updated": "2026-12-16T17:28:05+00:00",
  "upcoming": [
   {
    "name": "Kinetica 1 | 2 satellites",
@@ -11,7 +11,7 @@
   {
    "name": "HASTE | Blizzard",
    "net": "2026-12-16T17:30:00Z",
-   "status": "Go for Launch",
+   "status": "On Hold",
    "provider": "Rocket Lab",
    "location": "Wallops Flight Facility, Virginia, USA"
   },
