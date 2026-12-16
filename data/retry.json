@@ -1,1 +1,16 @@
-{}
+{
+ "8fd79923e678ef35": {
+  "first_kept": "2026-12-16T21:43:54+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T21:43:54+00:00",
+  "item": {
+   "title": "Space Force growth plan prioritizes selective talent and resilient infrastructure",
+   "url": "https://www.spaceforce.mil/News/Article-Display/Article/4679705/space-force-growth-plan-prioritizes-selective-talent-and-resilient-infrastructu/",
+   "summary": "New post on US Space Force's official news page (Military space service).",
+   "published": null,
+   "source": "US Space Force newsroom",
+   "company": "US Space Force",
+   "id": "8fd79923e678ef35"
+  }
+ }
+}
