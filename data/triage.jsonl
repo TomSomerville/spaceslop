@@ -18252,3 +18252,10 @@
 {"run": "2026-12-16T00:20Z", "id": "644c9fd96fa915de", "title": "Tesla stock after failed SpaceX merger", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-16T00:20Z", "id": "be4bcbcfbb0755e5", "title": "Artemis II explainer (Radio-Canada)", "decision": "out-of-scope", "reason": "explainer, no new event", "post": ""}
 {"run": "2026-12-16T00:20Z", "id": "ac8ee0fc9c7bd1e6", "title": "L3Harris completes static fire of extended-range rocket motor", "decision": "covered", "reason": "same event", "post": "2026-12-14-l3harris-extended-range-solid-rocket-motor-static-fire.md"}
+{"run": "2026-12-16T00:45Z", "id": "c8d201261d8de688", "title": "Kraken Expands Into 24/7 Stock Trading With Tesla, Nvidia and SpaceX", "decision": "out-of-scope", "reason": "stock trading", "post": ""}
+{"run": "2026-12-16T00:45Z", "id": "cdf37a3b796714b1", "title": "SpaceX 64-foot wall Mississippi AI data center", "decision": "out-of-scope", "reason": "AI data center noise, not space industry", "post": ""}
+{"run": "2026-12-16T00:45Z", "id": "d060a6c611b4c995", "title": "Historischer Tag: Europa will eigenst\u00e4ndig ins All fliegen", "decision": "covered", "reason": "same ESA Rome decision", "post": "2026-12-16-esa-ministers-adopt-boosting-european-space-exploration.md"}
+{"run": "2026-12-16T00:45Z", "id": "80e37284853fd880", "title": "Fantasy baseball", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-16T00:45Z", "id": "275fa753fbddadd8", "title": "AP KKTV", "decision": "out-of-scope", "reason": "not identifiable as space", "post": ""}
+{"run": "2026-12-16T00:45Z", "id": "ac8ee0fc9c7bd1e6", "title": "L3Harris completes static fire of extended-range rocket motor", "decision": "covered", "reason": "same event", "post": "2026-12-14-l3harris-extended-range-solid-rocket-motor-static-fire.md"}
+{"run": "2026-12-16T00:45Z", "id": "cf1319a7a636f399", "title": "ESA Member States make historic decision", "decision": "write", "reason": "outcome of Rome meeting", "post": "2026-12-16-esa-ministers-adopt-boosting-european-space-exploration.md"}
