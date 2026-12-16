@@ -8,6 +8,12 @@ sources:
   - name: Talk of Titusville
     title: "Stoke Space Completes First Nova Pathfinder Wet Dress Rehearsal"
     url: https://talkoftitusville.com/2026/12/15/stoke-space-passes-wet-dress-milestone-at-lc-14/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Stoke_Space%27s_FFSC_Engine_%28June_11th_2024_Hotfire%29.jpg/1280px-Stoke_Space%27s_FFSC_Engine_%28June_11th_2024_Hotfire%29.jpg
+  alt: "Archive photo of a Stoke Space engine hotfire in Kent, Washington, June 2024"
+  credit: "CarterFendley / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Stoke_Space%27s_FFSC_Engine_(June_11th_2024_Hotfire).jpg
 ---
 
 Stoke Space has finished an inert wet dress rehearsal of the Nova Pathfinder first stage at Launch Complex 14 (LC-14) at Cape Canaveral, according to local outlet Talk of Titusville. Stoke described the outcome on X as "a battery of tests produced nominal results."

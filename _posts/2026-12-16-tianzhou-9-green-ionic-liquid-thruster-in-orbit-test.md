@@ -8,6 +8,12 @@ sources:
   - name: China Manned Space Agency
     title: "今日太空实验室 | 新型离子液体推进技术完成首次在轨试验"
     url: https://www.cmse.gov.cn/xwzx/202612/t20261216_58003.html
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tianzhou_Rendering.png/1280px-Tianzhou_Rendering.png
+  alt: "Rendering of a Tianzhou cargo spacecraft"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Tianzhou_Rendering.png
 ---
 
 China's human spaceflight office has published results from what it calls the first in-orbit test of a new "green" ionic-liquid propulsion technology, flown on the Tianzhou-9 cargo spacecraft. The write-up appeared on the China Manned Space Engineering website on 16 December, but the burns themselves took place earlier: the ignition tests ran on 6 May 2026, during the cargo ship's time in orbit before it was deorbited.
