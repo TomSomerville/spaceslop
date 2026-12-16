@@ -25,4 +25,4 @@ The campus is valued at $50 billion and would include up to nine buildings drawi
 
 The zoning approval does not end the process. SpaceX still needs a development agreement with the supervisors, and the Arizona Corporation Commission must approve its power contract. Arizona Attorney General Kris Mayes, who sent SpaceX 42 questions, had asked the commission to delay its vote.
 
-The commissioners who voted yes were swayed by the economics; commissioner Pati Fickett called it "a once-in-a-lifetime" opportunity, while the county projects roughly $35 million a year in property taxes. An appeal would put the question in front of the elected supervisors, who have so far rejected the attorney general's request to delay. Whether a filed appeal slows the April 2027 start is not yet clear.
+Commissioner Pati Fickett called the project "a once-in-a-lifetime" opportunity, and the county projects roughly $35 million a year in property taxes. An appeal would put the question in front of the elected supervisors. Whether a filed appeal slows the April 2027 start is not yet clear.
