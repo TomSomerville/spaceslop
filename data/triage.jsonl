@@ -18939,3 +18939,9 @@
 {"run": "2026-12-16T10:58:58Z", "id": "8fb9229d18099715", "title": "Leonardo S.p.a. (LDO.MI) stock price, news, quote and history", "decision": "out-of-scope", "reason": "not space industry / stale / no new info", "post": ""}
 {"run": "2026-12-16T10:58:58Z", "id": "858c564463db778f", "title": "Pourquoi le d\u00e9clin du champ magn\u00e9tique terrestre pourrait poser un risque pour la s\u00e9curit\u00e9 spatiale ?", "decision": "out-of-scope", "reason": "not space industry / stale / no new info", "post": ""}
 {"run": "2026-12-16T10:58:58Z", "id": "a205e7e89936c081", "title": "Des plateformes de Rocket Lab sur la constellation d\u2019Equatys", "decision": "covered", "reason": "same event already on site", "post": "rocket-lab-viasat-equatys"}
+{"run": "2026-12-16T11:45Z", "id": "d71fbdad8f98a55e", "title": "", "decision": "covered", "reason": "same as castor-30b post", "post": "2026-12-12-nasa-northrop-castor-30b-artemis-kick-stage.md"}
+{"run": "2026-12-16T11:45Z", "id": "db052b5369f7622b", "title": "", "decision": "write", "reason": "EU sanctions", "post": "2026-12-16-eu-22nd-sanctions-package-rassvet-developers.md"}
+{"run": "2026-12-16T11:45Z", "id": "733e9026682dda48", "title": "", "decision": "covered", "reason": "standards covered", "post": "2026-12-07-china-reusable-rocket-standard-system-1-0.md"}
+{"run": "2026-12-16T11:45Z", "id": "db92cf03507cabfb", "title": "", "decision": "retry", "reason": "source unreadable (403)", "post": ""}
+{"run": "2026-12-16T11:45Z", "id": "edaefa2fc557dd95", "title": "", "decision": "duplicate", "reason": "old 2025 story, no new info", "post": ""}
+{"run": "2026-12-16T11:45Z", "id": "737b6ef0a62e207d", "title": "", "decision": "out-of-scope", "reason": "old microgravity science item", "post": ""}
