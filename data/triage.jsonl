@@ -18424,3 +18424,18 @@
 {"run": "2026-12-16T02:40Z", "id": "d9240a94f50dfbfe", "title": "\u6587\u660c\u4ee5\u300c\u822a\u5929+\u300d\u935b\u9020\u5dee\u7570\u5316\u958b\u653e\u540d\u7247- \u7279\u520a", "decision": "out-of-scope", "reason": "stock page/filing/promo/no new news", "post": ""}
 {"run": "2026-12-16T02:40Z", "id": "cdca0d968eb6c467", "title": "Quantum Space, Inc. Class A-1 Common Stock (QSPC) Historical Quotes", "decision": "out-of-scope", "reason": "stock page/filing/promo/no new news", "post": ""}
 {"run": "2026-12-16T02:40Z", "id": "c8e7b9fd92c656e5", "title": "Frontgrade's Processor Technology Enabling Science at Mercury", "decision": "out-of-scope", "reason": "stock page/filing/promo/no new news", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "e3b9ca1b028e9095", "title": "China's Lunar Exploration: Building a Shared Deep-space Community", "decision": "out-of-scope", "reason": "vague policy-promo feature, no new event", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "ce504f4165d9199a", "title": "Blue Origin's $140 Billion Strategic Question", "decision": "covered", "reason": "analysis of the Series A already reported", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2026-12-16T02:55Z", "id": "691404bc3a67d3ee", "title": "MMX Super Hi-Vision camera images", "decision": "out-of-scope", "reason": "planetary imagery", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "1031aa2f4497c61a", "title": "Fire spotted at SpaceX's Massey test site", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "75d4104658c7b6aa", "title": "SpaceX Fuel Spiral Hawaii", "decision": "covered", "reason": "same event", "post": "2026-12-12-falcon-9-fuel-dump-blue-spiral-hawaii.md"}
+{"run": "2026-12-16T02:55Z", "id": "d2cacd67036aefa9", "title": "A Million Orbiting Data Centers", "decision": "out-of-scope", "reason": "opinion column", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "5c3136a94103d21f", "title": "SpaceX and Tesla merger no more", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "3948bbb6fe580ba4", "title": "Musk Trump account shares update", "decision": "covered", "reason": "same event", "post": "2026-12-14-shotwell-spacex-shares-first-trump-accounts.md"}
+{"run": "2026-12-16T02:55Z", "id": "5464ee07a2210be8", "title": "Musk Trump account shares update (AOL)", "decision": "duplicate", "reason": "repost", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "51ffdc54b6c735ac", "title": "FCC Staff Approves Rocket Lab's Iridium Deal", "decision": "covered", "reason": "same event", "post": "2026-12-15-fcc-approves-rocket-lab-iridium-acquisition.md"}
+{"run": "2026-12-16T02:55Z", "id": "543960a1b2845be1", "title": "3 Dates in 2027 Rocket Lab stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "963bc610f94c7ac6", "title": "HK/Macau youth at airshow", "decision": "out-of-scope", "reason": "not industry news", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "8c89803b6a56029c", "title": "Rene Alcantara", "decision": "out-of-scope", "reason": "obituary", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "fc974344aee30128", "title": "NemesIIS Windows flaw", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-16T02:55Z", "id": "db1bc902b868d598", "title": "Sofia Goggia World Cup", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
