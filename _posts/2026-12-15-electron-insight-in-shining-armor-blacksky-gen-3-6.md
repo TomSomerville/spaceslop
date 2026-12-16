@@ -14,6 +14,12 @@ sources:
   - name: Matrix News
     title: "Rocket Lab launches Earth-imaging satellite for unnamed customer"
     url: https://web.matrixnews.in/news/hpvxwiwazdgne/rocket-lab-launches-earth-imaging-satellite-for-unnamed-customer
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20230507-PH-RLS01_0006/KSC-20230507-PH-RLS01_0006~large.jpg
+  alt: "An Electron rocket on the pad at Launch Complex 1 in Mahia, New Zealand, ahead of a 2023 launch (archive photo)"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20230507-PH-RLS01_0006
 ---
 
 Rocket Lab launched an Electron rocket from New Zealand on December 14, carrying a single Earth-imaging satellite for a customer it has not named. The mission, called "Insight In Shining Armor," lifted off at 12:34 UTC (1:34 a.m. on December 15 local time) from Launch Complex 1 on the Mahia Peninsula, according to launch trackers and press reports, and Rocket Lab declared mission success.
