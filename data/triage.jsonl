@@ -18439,3 +18439,18 @@
 {"run": "2026-12-16T02:55Z", "id": "8c89803b6a56029c", "title": "Rene Alcantara", "decision": "out-of-scope", "reason": "obituary", "post": ""}
 {"run": "2026-12-16T02:55Z", "id": "fc974344aee30128", "title": "NemesIIS Windows flaw", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
 {"run": "2026-12-16T02:55Z", "id": "db1bc902b868d598", "title": "Sofia Goggia World Cup", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "2c6887d846155746", "title": "Wells Fargo cuts SpaceX price target", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "b8ef66f7835e7984", "title": "Kanlaon volcanic plume satellite data", "decision": "out-of-scope", "reason": "not industry", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "976d6788a6bbe32e", "title": "India-US trade deal aerospace ISpA", "decision": "out-of-scope", "reason": "trade deal tangential; no space-specific detail", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "a543d869e6393b04", "title": "General sees US military protecting space commerce", "decision": "out-of-scope", "reason": "opinion/interview, no event", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "1031aa2f4497c61a", "title": "Fire spotted at SpaceX Massey test site", "decision": "retry", "reason": "Google redirect unresolved; no readable source found", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "e5ab5d5fd9a92377", "title": "Stoke first Nova Pathfinder WDR", "decision": "write", "reason": "new event", "post": "2026-12-16-stoke-nova-pathfinder-first-wet-dress-rehearsal-lc-14.md"}
+{"run": "2026-12-16T03:25Z", "id": "79ee59172a8abae9", "title": "ARK SpaceX AI scenarios", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "1ed94384b7d23970", "title": "accretion disks", "decision": "out-of-scope", "reason": "astrophysics", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "24043ba029597ef2", "title": "pulsars", "decision": "out-of-scope", "reason": "astrophysics", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "f28ba2fc134a1abc", "title": "Henon signs to launch with Plato", "decision": "covered", "reason": "ESA item is from July 2026; not new", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "2bc89b017fec8988", "title": "International Space Summit", "decision": "covered", "reason": "ESA ministerial coverage", "post": "2026-12-16-esa-ministers-adopt-boosting-european-space-exploration.md"}
+{"run": "2026-12-16T03:25Z", "id": "839f9f256bc93020", "title": "Neutron LIME stock forecast", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-16T03:25Z", "id": "68c636e58ccf0f91", "title": "Europe 260m step to independent space power", "decision": "covered", "reason": "same event as ESA ministers post", "post": "2026-12-16-esa-ministers-adopt-boosting-european-space-exploration.md"}
+{"run": "2026-12-16T03:25Z", "id": "2455c35bb2527a20", "title": "Trump space academy / Artemis II medals", "decision": "duplicate", "reason": "event dates from Aug 2026; academy covered", "post": "2026-12-05-texas-houston-us-space-academy-proposal.md"}
+{"run": "2026-12-16T03:25Z", "id": "e4bd81382618de31", "title": "Sacheon aerospace MICE", "decision": "out-of-scope", "reason": "local conference promo", "post": ""}
