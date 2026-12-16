@@ -31,6 +31,6 @@ In March 2026 the company signed a deal with a Tangshan firm for an engine devel
 
 ## Dreame's wider troubles
 
-Huxiu ties the report to pressure on the parent group: a 16.5 million yuan supplier lawsuit filed in November, new enforcement entries and equity freezes in December. Dreame said on December 12 that the freezes are litigation property-preservation measures that do not affect daily operations, and that it is contesting the cases. TechNode separately describes the group's car venture as being wound down, a claim not checked here.
+Huxiu ties the report to pressure on the parent group: a 16.5 million yuan supplier lawsuit filed in November, new enforcement entries and equity freezes in December. Dreame said on December 12 that the freezes are litigation property-preservation measures that do not affect daily operations, and that it is contesting the cases.
 
-China's commercial launch sector is crowded, and funding for heavy reusable rockets is being tested. Whether Xingsuo restarts or quietly winds down is not yet clear.
+Whether Xingsuo restarts or winds down is not yet clear.
