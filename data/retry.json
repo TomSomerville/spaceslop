@@ -1,1 +1,30 @@
-{}
+{
+ "3be22810d7a26e07": {
+  "first_kept": "2026-12-16T06:58:58+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T06:58:58+00:00",
+  "item": {
+   "title": "Rocket boosters are no longer discarded after single use! SpaceX's \"dual recovery\" attempt this weekend could become a new milestone.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnFKRm81LU9ac0dQTkJrd0xoR3BULW9kSWFPZlZzTTczYmhuSlUxb09XcEdPTWdSVnFSMk4yWEFpQWpsZ2xJV1g0ZUoxSVpNV3lSbU1qT1Jka2dVS0hOc1F0OFVCa1hvamliZ3c0QlU2ZFQtSFJmSmdwTWlJc1VhYjR4Wm1hNlpYN0QyelJMUzZPVVZCbl9MbTltdW5mWjBITlFaZ2sxNENhQQ?oc=5",
+   "summary": "",
+   "published": "2026-12-16T06:46+00:00",
+   "source": "富途牛牛 (via Google News)",
+   "needs_original_url": true,
+   "id": "3be22810d7a26e07"
+  }
+ },
+ "c2d3abe942287529": {
+  "first_kept": "2026-12-16T06:58:58+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T06:58:58+00:00",
+  "item": {
+   "title": "SDA 2026: Agency activates 24/7 readiness at Redstone, Grand Forks",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZXozZXpvb2JCdDR0UW1JN09ncFN3dmlya01GeEJnYndCdG8tSzRaemR6RW5kRHN0Q0J1THRpa0gyTjEtM3VDemlfNng3R0FQWXg2X3hhYnRwRTN5WFNBT2lEOEFCYlRuUnJFX3JQeVBzN0xOSWt6RlRnTm5VSGtDS1MzWENMV0FFNW1VX1Z4T1JhQXNEUjJBNl9FNXNQTTg?oc=5",
+   "summary": "",
+   "published": "2026-12-16T06:00+00:00",
+   "source": "The Redstone Rocket (via Google News)",
+   "needs_original_url": true,
+   "id": "c2d3abe942287529"
+  }
+ }
+}
