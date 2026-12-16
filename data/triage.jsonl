@@ -19325,3 +19325,7 @@
 {"run": "2026-12-16T15:30Z", "id": "4ea93e27764f1000", "title": "Historischer Schritt: Europa plant eigene Fl\u00fcge in den Weltraum - T-Online", "decision": "covered", "reason": "same event already posted", "post": "2026-12-16-esa-ministers-adopt-boosting-european-space-exploration.md"}
 {"run": "2026-12-16T15:30Z", "id": "f88953cbb40e27e2", "title": "Artesia teen wants to honor astronaut Edgar Mitchell with memorial", "decision": "out-of-scope", "reason": "not space industry / astronomy / stock commentary / filler", "post": ""}
 {"run": "2026-12-16T15:30Z", "id": "b7f59bec5712b49b", "title": "SB Co chosen by UK Space Agency to cut satellite launch costs by millions of dollars", "decision": "retry", "reason": "no source found", "post": ""}
+{"run": "2026-12-16T15:45Z", "id": "d991650be82473d6", "title": "L3Harris Anaheim", "decision": "out-of-scope", "reason": "submarine power conversion, not space", "post": ""}
+{"run": "2026-12-16T15:45Z", "id": "06e67580659709f5", "title": "Shenzhou 24 stack to launch area", "decision": "out-of-scope", "reason": "old Nov 17 news; mission launched Nov 25 and already covered", "post": "2026-11-25-shenzhou-24-launches-first-foreign-astronaut.md"}
+{"run": "2026-12-16T15:45Z", "id": "1174acbbe7ce0cce", "title": "Draper/Fincke Orbital Edge demo day", "decision": "out-of-scope", "reason": "event commentary, only an aggregator source", "post": ""}
+{"run": "2026-12-16T15:45Z", "id": "b7f59bec5712b49b", "title": "SB Co UK Space Agency", "decision": "retry", "reason": "no source found", "post": ""}
