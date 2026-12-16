@@ -4,6 +4,12 @@ date: 2026-12-16 03:40:00 +0000
 summary: "KASA's two-day conference on December 17-18 gathers about 500 experts, with Hanwha Aerospace, Hyundai Rotem and Perigee Aerospace presenting launch vehicle plans and Space-K BIG reporting reusable rocket results."
 category: policy
 story_key: korea-space-transportation-conference-dec-17
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/d/d8/Nuri_KSLV-II_TLV.jpg
+  alt: "Archive photo of South Korea's Nuri (KSLV-II) rocket"
+  credit: "Kiyoen569 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Nuri_KSLV-II_TLV.jpg
 sources:
   - name: DigitalToday
     title: "우주청, 대한민국 우주수송 컨퍼런스 개최…민간 발사 역량 강화 모색"
