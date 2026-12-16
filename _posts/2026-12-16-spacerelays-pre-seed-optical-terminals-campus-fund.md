@@ -8,6 +8,12 @@ sources:
   - name: Entrackr
     title: "SpaceRelays raises Rs 8.58 Cr in pre-seed round led by Campus Fund"
     url: https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mynaric_Condor_Mk3.1_Satellite_optical_communication_terminal.jpg/1280px-Mynaric_Condor_Mk3.1_Satellite_optical_communication_terminal.jpg
+  alt: "A satellite optical communication terminal (Mynaric Condor Mk3.1) on display, shown as an example of the technology"
+  credit: "Blervis / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Mynaric_Condor_Mk3.1_Satellite_optical_communication_terminal.jpg
 ---
 
 SpaceRelays, a young Indian spacetech startup working on laser links between satellites, has raised Rs 8.58 crore in a pre-seed round led by Campus Fund, according to Entrackr, which drew on a company press release. Dhruva Space and the co-founders of launch startup Skyroot Aerospace also took part.
