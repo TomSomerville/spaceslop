@@ -17,6 +17,12 @@ image:
   credit: "Lars Plougmann from United States / Wikimedia Commons"
   license: "CC BY-SA 2.0"
   source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starbase_launch_facility_(51438071556).jpg
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/SpaceX_Starbase_launch_facility_%2851438071556%29.jpg/1280px-SpaceX_Starbase_launch_facility_%2851438071556%29.jpg
+  alt: "Archive photo of SpaceX's Starbase launch facility in Texas"
+  credit: "Lars Plougmann from United States / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:SpaceX_Starbase_launch_facility_(51438071556).jpg
 ---
 
 SpaceX said a small fire broke out on Tuesday evening at its Massey test site, part of the Starbase complex in South Texas. According to Reuters, the company said the fire had nothing to do with the Starship vehicle or the test being run at the time. Nobody was injured, there was no danger to the public, and the fire has been put out.
