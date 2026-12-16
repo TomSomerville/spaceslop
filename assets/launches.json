@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T03:58:28+00:00",
+ "updated": "2026-12-16T04:15:17+00:00",
  "upcoming": [
   {
-   "name": "Kinetica 1 | Unknown Payload",
-   "net": "2026-12-16T03:15:00Z",
-   "status": "Go for Launch",
+   "name": "Kinetica 1 | 2 satellites",
+   "net": "2026-12-16T03:21:00Z",
+   "status": "Launch Successful",
    "provider": "CAS Space",
    "location": "Haiyang Oriental Spaceport"
   },
