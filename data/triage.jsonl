@@ -18243,3 +18243,12 @@
 {"run": "2026-12-15T23:47Z", "id": "d3fc947c05bb56af", "title": "LUNR rejected at resistance", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
 {"run": "2026-12-15T23:47Z", "id": "bfcb56bd511e33e4", "title": "Trump G20 Putin", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-15T23:47Z", "id": "118d83c37674504a", "title": "AP\uc704\uc131 lunar lander contract", "decision": "covered", "reason": "same event", "post": "2026-12-15-ap-satellite-kari-lunar-lander-computer-contract.md"}
+{"run": "2026-12-16T00:20Z", "id": "c8d201261d8de688", "title": "Kraken 24/7 stock trading incl. SpaceX", "decision": "out-of-scope", "reason": "stock trading product, not space industry", "post": ""}
+{"run": "2026-12-16T00:20Z", "id": "ea0a1a9597d3ee7f", "title": "Amazon Leo 24-satellite launch scheduled for Dec. 19", "decision": "covered", "reason": "same event", "post": "2026-12-11-amazon-leo-lf-04-falcon-9-december-19.md"}
+{"run": "2026-12-16T00:20Z", "id": "cdf37a3b796714b1", "title": "SpaceX 64-foot wall Mississippi AI data center", "decision": "out-of-scope", "reason": "AI data center noise, not space industry", "post": ""}
+{"run": "2026-12-16T00:20Z", "id": "29d37d78823999f9", "title": "FCC Approves Rocket Lab's Acquisition Of Iridium", "decision": "covered", "reason": "same event", "post": "2026-12-15-fcc-approves-rocket-lab-iridium-acquisition.md"}
+{"run": "2026-12-16T00:20Z", "id": "82234efbc4e52d94", "title": "FCC Staff Approves Rocket Lab's $8B Iridium Deal", "decision": "covered", "reason": "same event", "post": "2026-12-15-fcc-approves-rocket-lab-iridium-acquisition.md"}
+{"run": "2026-12-16T00:20Z", "id": "4180e9f6302390bb", "title": "Musk: Starship next flight will aim to catch both", "decision": "covered", "reason": "same event", "post": "2026-12-14-spacex-targets-december-20-starship-flight-16-double-catch.md"}
+{"run": "2026-12-16T00:20Z", "id": "644c9fd96fa915de", "title": "Tesla stock after failed SpaceX merger", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-16T00:20Z", "id": "be4bcbcfbb0755e5", "title": "Artemis II explainer (Radio-Canada)", "decision": "out-of-scope", "reason": "explainer, no new event", "post": ""}
+{"run": "2026-12-16T00:20Z", "id": "ac8ee0fc9c7bd1e6", "title": "L3Harris completes static fire of extended-range rocket motor", "decision": "covered", "reason": "same event", "post": "2026-12-14-l3harris-extended-range-solid-rocket-motor-static-fire.md"}
