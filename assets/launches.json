@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:58:02+00:00",
+ "updated": "2026-12-16T19:15:46+00:00",
  "upcoming": [
   {
    "name": "Kinetica 1 | 2 satellites",
@@ -17,7 +17,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T02:25:37Z",
+   "net": "2026-12-17T04:16:56Z",
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
