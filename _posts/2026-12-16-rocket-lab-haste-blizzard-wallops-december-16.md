@@ -11,6 +11,12 @@ sources:
   - name: Next Spaceflight
     title: "Blizzard | HASTE"
     url: https://nextspaceflight.com/launches/details/8484/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/NASA_Wallops_Supports_First_Rocket_Lab_HASTE_Launch_of_2026_%28pad-image-feb-2026%29.jpg/1280px-NASA_Wallops_Supports_First_Rocket_Lab_HASTE_Launch_of_2026_%28pad-image-feb-2026%29.jpg
+  alt: "A Rocket Lab HASTE rocket launching from Launch Complex 2 at Wallops in February 2026 (archive photo)"
+  credit: "NASA/Danielle Johnson / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:NASA_Wallops_Supports_First_Rocket_Lab_HASTE_Launch_of_2026_(pad-image-feb-2026).jpg
 ---
 
 Rocket Lab is lining up a suborbital launch called "Blizzard" from Wallops Island, Virginia, with the latest public listing putting liftoff at 17:30 UTC (12:30 p.m. Eastern) on Wednesday, December 16.
