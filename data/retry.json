@@ -1,8 +1,8 @@
 {
  "6f4394e232ad651e": {
   "first_kept": "2026-12-16T04:30:13+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-16T04:46:49+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-16T04:58:58+00:00",
   "item": {
    "title": "Astroforge prepares for historic private asteroid mining mission",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1F6emRVVFQ0dmZKaWdKQmo4a1E4QVJwbHZXYkdhRVY0RFljeXdmMkF4ei1sc1g4R0w5eVNrbkxiMTctdE9NV0lmcnVIZkxwVFp4RzRQeGNMYjMyWXJxWFpGNnZSalF5cGJqaGpCeDRCcTNIcXhMVFhyQTZTTkxnbndzYXVWUF9zSWFpMDcwUm1DWFF5ckhIU2paRjk1RU0zeGJmdkJobVMwd2RTanJCcFcwSUM1dms?oc=5",
@@ -15,8 +15,8 @@
  },
  "09505fcfc745fde0": {
   "first_kept": "2026-12-16T04:30:13+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-16T04:46:49+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-16T04:58:58+00:00",
   "item": {
    "title": "\"우주서 의약품 제조\"…'생태계 DCP' 본연구 가동",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsdDdkYXJCZC15eHJGLXR1VUZwbUxFNzFvMjlWbVZqRF9zWWltZGVDVjhLdkJPVm9pV25xblhBSVlRY1V3SVRyVlVwa1IwbWRYS3gyN0FEZjN2VjllQUlZMXp1TGFkdTFvVXpoYUFZZTgwR0o3THlsadIBeEFVX3lxTFBsdDdkYXJCZC15eHJGLXR1VUZwbUxFNzFvMjlWbVZqRF9zWWltZGVDVjhLdkJPVm9pV25xblhBSVlRY1V3SVRyVlVwa1IwbWRYS3gyN0FEZjN2VjllQUlZMXp1TGFkdTFvVXpoYUFZZTgwR0o3THlsaQ?oc=5",
@@ -25,6 +25,34 @@
    "source": "뉴시스 (via Google News)",
    "needs_original_url": true,
    "id": "09505fcfc745fde0"
+  }
+ },
+ "bcb7c17d5f36af63": {
+  "first_kept": "2026-12-16T04:58:58+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T04:58:58+00:00",
+  "item": {
+   "title": "Geespace and Bansat get spectrum to launch satellite IoT in Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNXBRYkpDTHl1YnM0dS1BRVFaRWpsYnlPcHBLa3VSanlwbHp5dGtLZ2M5T1kzUVBpR3pWVzk5QXptYjBGNjVLWjhQQXVVOXl2dGc4cDNuZDNYYl9pRkNKbi1MRFFKMEJUaV85SkZ2cDRuQkFwYUJKbDdlcms2bXVjS1BTY0JVTkwyeUgtQnFLcDNaRWFPRUhCbXBrbUhFQ2kxRWRPZ2w4cEtkQ1FQMjVnQkdiVHZndTZFMTAwWk1Hd29jZHlJNUl5bDZfeVBzXy1kNkpNZm5BZ0hlX2FXTVFXbERkUXJQWWJmVXpsUHkzcFpYOU9RLXc?oc=5",
+   "summary": "",
+   "published": "2026-12-16T04:50+00:00",
+   "source": "Developing Telecoms (via Google News)",
+   "needs_original_url": true,
+   "id": "bcb7c17d5f36af63"
+  }
+ },
+ "7c892b52b359dffa": {
+  "first_kept": "2026-12-16T04:58:58+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-16T04:58:58+00:00",
+  "item": {
+   "title": "중기부, 딥테크 5개팀 선정…4년간 연구개발비 최대 200억 지원",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NZE9oU3E5X1YtTTBrTDltanRQSUUxLVhOMGo3T1R2V3hkTFEtY0loNlBtT2kwVVc5cDhoWHE5b2NBcnVZYjZNOGhia0djVEt3Yzc0enMyVU5FdFHSAWBBVV95cUxQWDhnV2RUMDE1dU01NlBDalNPQk9oYVZjeXVJQk1wOXpnU042aUpycmNNakJob0dKdXh6SWE0VF9vVG9GQU5YQjAyWjdBYllIRk9FX19CVkJYZVp3MTNRSC0?oc=5",
+   "summary": "",
+   "published": "2026-12-16T04:36+00:00",
+   "source": "연합뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "7c892b52b359dffa"
   }
  }
 }

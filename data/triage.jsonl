@@ -18558,3 +18558,17 @@
 {"run": "2026-12-16 04:46", "id": "7c1ea6ca8d305ba4", "title": "Kazakhstan, UK seek to strengthen strategic partnership", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-16 04:46", "id": "00e8c5c41d65b41d", "title": "Eutelsat Communications A (E3B0.HA) Q3 FY2025 TU earnings call transcript", "decision": "out-of-scope", "reason": "earnings call transcript", "post": ""}
 {"run": "2026-12-16 04:46", "id": "ea17cbcd400efd6c", "title": "White Sands Missile Launch Inspires the Next Generation of STEM Leaders [Image 11 of 16]", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "bcb7c17d5f36af63", "title": "Geespace and Bansat get spectrum to launch satellite IoT in Colombia", "decision": "retry", "reason": "source not found by search/fetch", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "7c892b52b359dffa", "title": "중기부, 딥테크 5개팀 선정", "decision": "retry", "reason": "original article not found; likely Space Lintec related", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "78a58a1ba8d2875b", "title": "Kinetica-1 2nd sea launch", "decision": "covered", "reason": "same event", "post": "2026-12-16-kinetica-1-second-sea-launch-china-mobile-03-taijing-6.md"}
+{"run": "2026-12-16T04:58Z", "id": "9e77d34a898d9c45", "title": "Second U.S. Space Force mission this week from Vandenberg", "decision": "covered", "reason": "USSF-491", "post": "2026-12-15-ussf-491-falcon-9-starshield-sdn-backbone-vandenberg.md"}
+{"run": "2026-12-16T04:58Z", "id": "6f4394e232ad651e", "title": "Astroforge prepares for historic private asteroid mining mission", "decision": "retry", "reason": "only a TV clip found, no readable article", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "f822b8325093b48f", "title": "Planet signs €450 Million agreement in Europe", "decision": "covered", "reason": "same deal", "post": "2026-12-10-planet-q3-fy27-revenue-107-million-450-million-contract.md"}
+{"run": "2026-12-16T04:58Z", "id": "8b678c1f8d06cf4b", "title": "SpaceX small fire Starbase", "decision": "covered", "reason": "same event", "post": "2026-12-16-spacex-small-fire-massey-test-site-starbase.md"}
+{"run": "2026-12-16T04:58Z", "id": "09505fcfc745fde0", "title": "우주서 의약품 제조 DCP", "decision": "retry", "reason": "original Dec 16 article not found", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "1476cb41596d1778", "title": "regulatory approval for a space deal twice", "decision": "out-of-scope", "reason": "vague stock/filing aggregator, no identifiable event", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "744f214b7325acc1", "title": "SpaceX options traded", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "b613a4af298abfd4", "title": "GE Vernova stock", "decision": "out-of-scope", "reason": "stock quote page", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "84145d5b22dbed88", "title": "ISS cosmic ray camera Facebook", "decision": "out-of-scope", "reason": "social media filler", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "44daed93f1e9f92f", "title": "Romblon sea turtle", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-16T04:58Z", "id": "b7e62149528c784e", "title": "사천시 우주항공복합도시 MICE", "decision": "out-of-scope", "reason": "local municipal event facility, no readable source", "post": ""}
