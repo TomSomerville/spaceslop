@@ -4,6 +4,12 @@ date: 2026-12-17 12:25:00 +0000
 summary: "A five-month ESA study will define a secure satellite system in highly elliptical orbits covering the Arctic and high latitudes, complementing IRIS²."
 category: industry
 story_key: esa-heras-arctic-study
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/CentreSpatialCannes_SiegeThalesAleniaSpace.jpg/1280px-CentreSpatialCannes_SiegeThalesAleniaSpace.jpg
+  alt: "Thales Alenia Space headquarters at the Cannes-Mandelieu Space Center (archive photo)"
+  credit: "Guy Lebègue / Wikimedia Commons"
+  license: "CC BY-SA 3.0"
+  source_url: https://commons.wikimedia.org/wiki/File:CentreSpatialCannes_SiegeThalesAleniaSpace.jpg
 sources:
   - name: SatellitePro ME
     title: "Thales Alenia Space to study European satellite connectivity for Arctic regions"
