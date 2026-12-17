@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-17T20:27:44+00:00",
+ "updated": "2026-12-17T20:43:27+00:00",
  "upcoming": [
-  {
-   "name": "HASTE | Blizzard",
-   "net": "2026-12-16T20:39:00Z",
-   "status": "Payload Deployed",
-   "provider": "Rocket Lab",
-   "location": "Wallops Flight Facility, Virginia, USA"
-  },
   {
    "name": "Falcon 9 Block 5 | USSF-491",
    "net": "2026-12-17T06:19:16Z",
@@ -105,6 +98,13 @@
    "status": "To Be Confirmed",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "SpaceX",
+   "location": "Cape Canaveral SFS, FL, USA"
   }
  ]
 }
