@@ -11,6 +11,12 @@ sources:
   - name: News1
     title: "\"정부, 우주산업 첫 고객 돼야…민간 투자·해외 진출 마중물 역할\""
     url: https://news1.kr/industry/general-industry/6389649
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/8/82/KSLV-II_replica.jpg
+  alt: "Replica of South Korea's KSLV-II Nuri rocket on display at Naro Space Center (archive photo)"
+  credit: "ImpMK / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:KSLV-II_replica.jpg
 ---
 
 South Korea's government should act as the first big customer of its own commercial space industry, the head of Hanwha Aerospace's space business unit said at a Seoul conference this week, pointing to NASA's early purchases as the reason SpaceX got off the ground.
