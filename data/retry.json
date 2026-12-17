@@ -1,8 +1,8 @@
 {
  "f6fbe3b124cb6272": {
   "first_kept": "2026-12-17T00:44:49+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-17T00:44:49+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-17T01:00:33+00:00",
   "item": {
    "title": "한화에어로 \"스페이스X 키운 건 NASA…정부가 고객 돼줘야\"",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iNUFPOFJzUTJWOVVoSmJVbEVSWndKb1o3QXZ5SGRNYndKRmNESmJEWS1vdUVpZkZwd1BodHU5aVFqWkRrd0hiWXBCUWJwb2tVZmJkQjJ3?oc=5",
@@ -11,6 +11,90 @@
    "source": "지디넷코리아 (via Google News)",
    "needs_original_url": true,
    "id": "f6fbe3b124cb6272"
+  }
+ },
+ "d8b90caf34e55921": {
+  "first_kept": "2026-12-17T01:00:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T01:00:33+00:00",
+  "item": {
+   "title": "최종현학술원 “한국 우주개발, 기술 확보 넘어 국가전략으로 전환해야”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaVUxGRkZsSTR3RDlsdTVZRk52cWU5TXFfM0ZRNHhWeURXR1NKTlNNTW1ueDJoeUhscmdkU0I4aDJaVDJ3VE82cmxCZmpwWWJBTmRwNUtPUWc0cXZGcTZ5M2JHZ1VBVk95Q3FR0gFvQVVfeXFMT3Bfb3BKYklqR0JIOU1IamJQVUtVejVOQ2l6T1VWMFRmZ01ta3JuOTRVZGROcUFPbUljX2o3LWM3VHVVaEpJRzRDTUZDSXFnOEE4MURmYXRFS1IzRWtmNUlSSmFTQlFhSmtHOHMxMlg4?oc=5",
+   "summary": "",
+   "published": "2026-12-17T00:27+00:00",
+   "source": "뉴스로드 (via Google News)",
+   "needs_original_url": true,
+   "id": "d8b90caf34e55921"
+  }
+ },
+ "1790cacd6b509c83": {
+  "first_kept": "2026-12-17T01:00:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T01:00:33+00:00",
+  "item": {
+   "title": "ESA to help develop secure quantum communications",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTVkUnlkQlF6MHJDUm5IVFRLVjZnZTc3d1BYSnlub1N6Vlg2clhJYklleVVWb2kzTlhIaV9yRHdtSmxsazl0bDFjczJ3OThZVGFsSFFwM3hQSW40SzJzMWNnbURhcGhUdTJIaFdILTNXYXlERFU5ZUtLVTRmd1Rpam5RNWt1eFlz?oc=5",
+   "summary": "",
+   "published": "2026-12-16T22:03+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "1790cacd6b509c83"
+  }
+ },
+ "e066463ff82737b3": {
+  "first_kept": "2026-12-17T01:00:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T01:00:33+00:00",
+  "item": {
+   "title": "Alternativen zu Starlink: Wie die Ukraine ihr eigenes Weltraum-Internet bekommen soll",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPalZMdDBsVEJzRG5mVEU0UmxKTVVfOGVDdjlPX1p3N1dmZ01mX0tlVFRndGVtVjZtUHV4V053amNmb21BWjFnODRJTzZWQTdTOFVtN0RzdkVLRFdBaWFWanhnNEg1Sjl5dTZtbVN1MkppZFRMaE9qYUltN0xDLU5MYVdhX0FlV3NBUWJ0MWVSa1BJYWFwMVQycGxxODNYLWFtUk9ORmhOaXZxRFpoWVlvVnBsTHJ5S1cwRWU4RV9aVGVJYk9ybXdSdkZ1cGtwUFkxdmx4ZndCOWNUSUs5anJiNDlOeklXelMwQXlScnJpNHJwLVQ0ZFBUeEx2MA?oc=5",
+   "summary": "",
+   "published": "2026-12-16T21:01+00:00",
+   "source": "Spiegel (via Google News)",
+   "needs_original_url": true,
+   "id": "e066463ff82737b3"
+  }
+ },
+ "8ef49bf63886ce3f": {
+  "first_kept": "2026-12-17T01:00:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T01:00:33+00:00",
+  "item": {
+   "title": "19 New Space signatures for Copernicus Contributing Missions",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX3Nua1Rpc191UWNtbFJnQTBEYk53THZ6bHVueEFBaVpXZjlzbE1ROGNfcmpXY2xRMTN6MlhkcEJhMUdKU0cxVklnS2JqVmZJb2FwWWFOdlI1cHRqZjRyeV9jd050dHYwYlJKNnNhdjhGOFNrU2dEYk4yM0V0SGlwRkFjb3hwTVZEYllnWVRwLUpHRXhUcjRFQnJZWkFSM21RZHl5SFZSb3dTXzhOSHJ5Ny1vaEsyNC12dEhrTGpzLUkwRjc5SkI1Mzh6X1VZdWJDSk9lcFdmcFVSR3ROSmNxa1BGczFQU0pCWFE?oc=5",
+   "summary": "",
+   "published": "2026-12-16T21:01+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "8ef49bf63886ce3f"
+  }
+ },
+ "2e6b41bd171c2add": {
+  "first_kept": "2026-12-17T01:00:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T01:00:33+00:00",
+  "item": {
+   "title": "Moog : to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0xyeFVoNy1FNUliTDJjallXbUlkMHBwblVJODRDcmVKckNOVVlJb3RsOVBPNUQ5U3FidTZTMXo2NzB1bmx5empKWC1oTk9KT1IwY2Yyek1wUXJ5NHItR2h4dmxzbDlIWmJaOWxkOXZUOHRHQ1VJNzJOOHF6U3I2VnhmZU9rMnY4WlhpNU4zdm1Xamd4RmJMOHItNF9qUnhUa1RDTVJwS1dmRUM0b1JROFNoRnl2NElsbVdLSkFnSWc4Zw?oc=5",
+   "summary": "",
+   "published": "2026-12-16T15:18+00:00",
+   "source": "www.marketscreener.com (via Google News)",
+   "needs_original_url": true,
+   "id": "2e6b41bd171c2add"
+  }
+ },
+ "eca68d3525f4395a": {
+  "first_kept": "2026-12-17T01:00:33+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T01:00:33+00:00",
+  "item": {
+   "title": "Next artificial intelligence mission selected",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcnh3eVlidXRxTzluTFdXdno5ZlAwTkIzMHh5clMtUk40YVdxcnZ0YU05Sk1wNHp4ZnFHcWZCbTBjbVpHeXM0ZzZSblZBejFIeUlXRS05MUNQQVJJN2pJaHBXTEU0QmlIWnR0dVNnaExIOWZnWTk3S3lqQU5RaXJmcW5rSQ?oc=5",
+   "summary": "",
+   "published": "2026-12-15T15:29+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "eca68d3525f4395a"
   }
  }
 }
