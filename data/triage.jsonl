@@ -22156,3 +22156,24 @@
 {"run": "2026-12-17T22:43Z", "id": "2c29e1a7e7e2d1be", "title": "RelaxPro: Helping astronauts sleep and manage stress in space", "decision": "covered", "reason": "already on site or out of scope", "post": ""}
 {"run": "2026-12-17T22:43Z", "id": "bff0f491c0557eb1", "title": "IAF, ISRO successfully conduct precision airdrop for Gaganyaan Crew Module Recovery Parachute System", "decision": "covered", "reason": "already on site or out of scope", "post": ""}
 {"run": "2026-12-17T22:43Z", "id": "57440607757888c5", "title": "Deeptech startup Aktoria Robotics raises $6 million in seed round led by Accel", "decision": "covered", "reason": "already on site or out of scope", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "dfac87967251c9ba", "title": "NASA watchdog warns of lunar lander delays", "decision": "duplicate", "reason": "recap of March 2026 NASA OIG report, no new info", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "76b78c95418f450c", "title": "Starship booster on the pad for critical testing in Florida", "decision": "covered", "reason": "Booster 24 pad 39A", "post": "2026-12-17-booster-24-rolls-out-pad-39a-first-florida-propellant-loading.md"}
+{"run": "2026-12-17T23:05Z", "id": "3507eaa7f3ebf3bd", "title": "Live coverage: Ariane 6 weather satellite", "decision": "covered", "reason": "Metop-SG B1 launch", "post": "2026-12-17-metop-sg-b1-ariane-6-launch-kourou.md"}
+{"run": "2026-12-17T23:05Z", "id": "57d063499ca9359e", "title": "Live coverage: Ariane 6 weather satellite", "decision": "covered", "reason": "duplicate of above", "post": "2026-12-17-metop-sg-b1-ariane-6-launch-kourou.md"}
+{"run": "2026-12-17T23:05Z", "id": "f015c6ccf9d80bc5", "title": "Southaven mayor SpaceX data center $40B", "decision": "write", "reason": "new, DeSoto Times read", "post": "2026-12-17-southaven-mayor-spacexsi-investment-40-billion.md"}
+{"run": "2026-12-17T23:05Z", "id": "6e985531096a1091", "title": "York CEO satellite-tasked autonomy demo", "decision": "covered", "reason": "York Shadow UGV demo", "post": "2026-12-17-york-space-shadow-ugv-satcom-autonomous-demo.md"}
+{"run": "2026-12-17T23:05Z", "id": "2a68e97ba04bbc80", "title": "Redwire stock fully priced", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "f03bca1d2434bbb5", "title": "Leonardo DRS realigns", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "71babd17458d4604", "title": "Leonardo DRS new business units", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "ab9642de82ef405b", "title": "SpaceX shares children's accounts", "decision": "covered", "reason": "shares/accounts story", "post": "2026-12-14-shotwell-spacex-shares-first-trump-accounts.md"}
+{"run": "2026-12-17T23:05Z", "id": "3cdfa8f2b12ade2b", "title": "Senators probe favored SpaceX treatment", "decision": "covered", "reason": "BEAD letter", "post": "2026-12-17-senate-democrats-lutnick-spacex-bead-favoritism-letter.md"}
+{"run": "2026-12-17T23:05Z", "id": "4321e5f8960a8918", "title": "Mitsubishi H3 launch transfer", "decision": "duplicate", "reason": "transfer announced Nov 20; TV video recap, no new info", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "f36f5f5c0d7570dd", "title": "ESA Permanent residency in space", "decision": "out-of-scope", "reason": "feature, no news", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "6cfc0c966e069ed3", "title": "Planet Labs stock Google stake", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "b82e5e89d0382c08", "title": "KASA 200bn won fund", "decision": "covered", "reason": "New Space Fund 4", "post": "2026-11-27-korea-new-space-fund-4-passes-260-billion-won.md"}
+{"run": "2026-12-17T23:05Z", "id": "2b2718edf21e1af9", "title": "Europe astronaut transport Ariane 6", "decision": "covered", "reason": "ESA own astronaut transport", "post": "2026-12-15-esa-rome-meeting-own-astronauts-2036.md"}
+{"run": "2026-12-17T23:05Z", "id": "7b8b4f370f2b73f5", "title": "ESA Artemis II mission begins", "decision": "out-of-scope", "reason": "old feature", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "2cc428e2dff18d78", "title": "ESA A call for the cold", "decision": "out-of-scope", "reason": "science feature", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "9ed3fe15c0e913a1", "title": "ISS holiday photo", "decision": "out-of-scope", "reason": "filler", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "f54cc38d00740852", "title": "ISS holiday photo", "decision": "out-of-scope", "reason": "filler", "post": ""}
+{"run": "2026-12-17T23:05Z", "id": "4483cb068ca06e82", "title": "ISS holiday photo", "decision": "out-of-scope", "reason": "filler", "post": ""}
