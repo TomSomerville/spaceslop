@@ -4,6 +4,12 @@ date: 2026-12-17 13:10:00 +0000
 summary: "Frequency Forward wrote to FCC Chair Brendan Carr demanding Starmind's approval be revoked and asking the incoming Congress for a full review of the orbital data-center plan."
 category: policy
 story_key: frequency-forward-starmind-letter
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg
+  alt: "Archive photo of a SpaceX Starlink mission"
+  credit: "Official SpaceX Photos / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg
 sources:
   - name: Payload
     title: "FCC Watchdog Urges Congressional Oversight of ODC Approvals"
