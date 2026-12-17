@@ -29,4 +29,4 @@ Aschbacher also said ESA expects to have signed about 1,500 contracts by the end
 
 Space Intel Report's headline also refers to a MaiaSpace launch contract and to more than $4 billion in private funds attracted during 2026. Those sections sit behind the outlet's paywall and could not be read, and Economia dello Spazio's account of the press conference mentions neither. SpaceSlop has covered the [MaiaSpace launcher challenge contract](/2026/12/10/esa-signs-maiaspace-launcher-challenge-contract/) separately.
 
-Funding decisions for the next step are due in 2028, Aschbacher said, which lines up with the Commission's timeline for its own governmental Earth-observation service. The programme sits alongside the Rome intermediate ministerial meeting of December 15, which he linked to the Council's decisions.
+Funding decisions for the next step are due in 2028, Aschbacher said. He linked the Council's decisions to the Rome intermediate ministerial meeting of December 15.
