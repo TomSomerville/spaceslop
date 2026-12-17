@@ -8,6 +8,12 @@ sources:
   - name: ESA
     title: "Moon crane to take a load off lunar landers"
     url: https://www.esa.int/nl/media/about-us/directorates/technology-engineering-and-quality/moon-crane-to-take-a-load-off-lunar-landers
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Argonaut_lunar_lander_model.png/1280px-Argonaut_lunar_lander_model.png
+  alt: "CAD illustration of ESA's Argonaut lunar lander"
+  credit: "Animalculum / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Argonaut_lunar_lander_model.png
 ---
 
 ESA has described a folding crane designed to take cargo off lunar landers, a piece of infrastructure the agency's Argonaut landers will need if their payloads are to be useful. The Loader project, built by Romanian research institute COMOTI with Initium Space and supported by ESA's Technology Development Element, has tested a scaled model in the Netherlands. ESA's article is dated October 22 and resurfaced in news feeds this week.
