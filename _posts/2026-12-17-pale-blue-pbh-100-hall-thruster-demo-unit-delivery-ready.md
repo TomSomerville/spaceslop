@@ -4,6 +4,12 @@ date: 2026-12-17 09:20:00 +0000
 summary: "Japanese propulsion startup Pale Blue says its PBH-100 compact Hall thruster demonstration unit is ready to ship, with propellant preloaded, for in-orbit validation on small satellites."
 category: vehicles
 story_key: pale-blue-pbh-100-delivery-prep
+image:
+  path: https://images-assets.nasa.gov/image/GRC-2017-C-01056/GRC-2017-C-01056~large.jpg
+  alt: "Archive photo: a NASA Glenn Hall thruster being prepared for vacuum-chamber testing (not Pale Blue hardware)"
+  credit: "GRC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/GRC-2017-C-01056
 sources:
   - name: Pale Blue
     title: "Pale Blue Completes Delivery Preparations for PBH-100"
