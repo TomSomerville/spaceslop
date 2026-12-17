@@ -8,6 +8,12 @@ sources:
   - name: Business Insider (via KhanList)
     title: "Here's how much SpaceX expects to pay workers at its Starbase data center"
     url: https://khanlist.com/story/heres-how-much-spacex-expects-to-pay-workers-at-its-b6ea1b18
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume from Starship's sixth flight test, launched from Starbase, Texas, seen from the ISS in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX has given the city of Starbase, Texas, its first concrete pay figures for the gas-powered data center it is building next to its Starship factory. According to Business Insider, hourly workers are expected to earn $25 to $38 an hour, while salaried staff would get base pay of $90,000 to $150,000 a year. The ranges are described as expected and subject to change.
