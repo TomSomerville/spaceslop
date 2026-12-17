@@ -21056,3 +21056,10 @@
 {"run": "2026-12-17T11:45Z", "id": "cd305ebe58b9b686", "title": "Plato\u2019s launch on Ariane 6", "decision": "out-of-scope", "reason": "not space-industry news (stock/commentary, shopping, local, science, or non-industry)", "post": ""}
 {"run": "2026-12-17T11:45Z", "id": "616fc53f6879586c", "title": "\uc0ac\ucc9c\uc2dc, \uc6b0\uc8fc\ud56d\uacf5\ubcf5\ud569\ub3c4\uc2dc MICE \uc2dc\uc124 \uc870\uae30 \ucd94\uc9c4\u2026\uacbd\ub0a8 \uc9c0\uc6d0 \ud611\uc758", "decision": "out-of-scope", "reason": "not space-industry news (stock/commentary, shopping, local, science, or non-industry)", "post": ""}
 {"run": "2026-12-17T11:45Z", "id": "2d06ab2f6c956782", "title": "Solar Storm Excites Martian Magnetosphere", "decision": "out-of-scope", "reason": "not space-industry news (stock/commentary, shopping, local, science, or non-industry)", "post": ""}
+{"run": "2026-12-17 11:45Z", "id": "c2f2e8c869014608", "decision": "out-of-scope", "title": "", "reason": "Abyro Beacon launched in August; not new", "post": ""}
+{"run": "2026-12-17 11:45Z", "id": "764d6a53f9ff3183", "decision": "covered", "title": "", "reason": "isro-department-of-space-2026-year-end-review", "post": ""}
+{"run": "2026-12-17 11:45Z", "id": "d9ffc55815bb5e42", "decision": "covered", "title": "", "reason": "isro-department-of-space-2026-year-end-review", "post": ""}
+{"run": "2026-12-17 11:45Z", "id": "5dbda21ca5bf79a5", "decision": "covered", "title": "", "reason": "isro-two-stage-reefing-parachute-gaganyaan-sheopur", "post": ""}
+{"run": "2026-12-17 11:45Z", "id": "2ca35d49dea62909", "title": "Kochi hybrid rocket", "decision": "write", "reason": "", "post": "2026-12-17-kochi-university-hybrid-rocket-lift-off-january.md"}
+{"run": "2026-12-17 11:45Z", "id": "76c706876eab4177", "title": "Meridian", "decision": "write", "reason": "", "post": "2026-12-17-meridian-space-turnkey-constellation-ownership-pitch.md"}
+{"run": "2026-12-17 11:45Z", "id": "23afc0c095f872fd", "title": "York Space", "decision": "retry", "reason": "could not read source", "post": ""}
