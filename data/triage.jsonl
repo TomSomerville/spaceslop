@@ -22040,3 +22040,8 @@
 {"run": "2026-12-17T21:10Z", "id": "861ce8368dc1bfcc", "title": "Shenzhou-24 crew meets Shenzhou-23", "decision": "covered", "reason": "earlier Shenzhou-24 posts", "post": ""}
 {"run": "2026-12-17T21:10Z", "id": "f9a836d111feb0c0", "title": "Der Standard Starship landing explainer", "decision": "out-of-scope", "reason": "explainer/opinion", "post": ""}
 {"run": "2026-12-17T21:10Z", "id": "7a0c4539a8f6f95c", "title": "Skynopy Airbus", "decision": "covered", "reason": "", "post": "2026-12-16-skynopy-airbus-pleiades-neo-12-minute-delivery.md"}
+{"run": "2026-12-17T21:15Z", "id": "b39910dd102af17f", "title": "ESA ISR constellation funding / MaiaSpace", "decision": "retry", "reason": "only paywalled source readable; conflicting figures", "post": ""}
+{"run": "2026-12-17T21:15Z", "id": "a7c963b8e348e438", "title": "Cerberus Republic Space", "decision": "covered", "reason": "cerberus-closes-airbus-us-space-systems-republic-space", "post": ""}
+{"run": "2026-12-17T21:15Z", "id": "bc69ffbca34ccfe5", "title": "Senators probe SpaceX broadband", "decision": "out-of-scope", "reason": "Starlink broadband policy, no readable primary source", "post": ""}
+{"run": "2026-12-17T21:15Z", "id": "749193637db8d5b3", "title": "Grok lawsuit", "decision": "covered", "reason": "webb-family-sues-spacex-grok-wrongful-death", "post": ""}
+{"run": "2026-12-17T21:15Z", "id": "28b39381de137033", "title": "Thorium Space tests", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
