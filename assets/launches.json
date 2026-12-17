@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:43:52+00:00",
+ "updated": "2026-12-17T07:57:59+00:00",
  "upcoming": [
   {
    "name": "HASTE | Blizzard",
@@ -11,7 +11,7 @@
   {
    "name": "Falcon 9 Block 5 | USSF-491",
    "net": "2026-12-17T06:19:16Z",
-   "status": "Launch in Flight",
+   "status": "Launch Successful",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },

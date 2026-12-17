@@ -1,8 +1,8 @@
 {
  "9d9380faf0b6a053": {
   "first_kept": "2026-12-17T07:31:45+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-17T07:45:13+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-17T07:58:56+00:00",
   "item": {
    "title": "European Defence Fund Allocates €50 Million to Responsive Space in 2027 Work Program",
    "url": "https://spacewatch.global/2026/12/european-defence-fund-allocates-e50-million-to-responsive-space-in-2027-work-program/",
@@ -14,8 +14,8 @@
  },
  "6468eb147d8ccc92": {
   "first_kept": "2026-12-17T07:45:13+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-17T07:45:13+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-17T07:58:56+00:00",
   "item": {
    "title": "東京都、宇宙関連の開発助成で支援対象事業7件を決定",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0dm1wYzhDUThoWEExT1lhMDM2dlAwcWs4akFvb0dQZjVaeDdLVC1pM0VDZU9RQTZDTUtadFc4QlJwaXZHZ1c4?oc=5",
@@ -24,6 +24,76 @@
    "source": "Dellows News (via Google News)",
    "needs_original_url": true,
    "id": "6468eb147d8ccc92"
+  }
+ },
+ "df3f74650978487c": {
+  "first_kept": "2026-12-17T07:58:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T07:58:56+00:00",
+  "item": {
+   "title": "ハンファ、独自ロケットをノルウェーでも打ち上げへ",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2V4V283RFRubXBydHd0MWlmb2RnZlVIcERLMmJMSThYUk5vZzB1NFU2U2ZnWDdzbkF3RkJWYlFGR203ZXNSRXNIdlh6MWhzS2duWUlTN2M3ZFA5OTlpQWcwSm5wX2lMMzRzaTVGcEh5SC1CaWRWZXlKOVM1cklrcdIBlAFBVV95cUxNbFprMl9Nb0VOVDlMOThrTDRaSlhCYVkwcF9GMTB2R1pOOTg5cExaWHY3eXowSE5KdFpWMjA4Rkt2eFYzQ0VSd1Jwci05OC0xenZXV2ZudUtLLWIxOFJvbGZOY0pFcjluQkJldWpha0JVTjA5MWd4WThPTzdJdlV2eGdWN084REZTalFEQzd3Qm1ndkRp?oc=5",
+   "summary": "",
+   "published": "2026-12-17T07:39+00:00",
+   "source": "Chosunbiz (via Google News)",
+   "needs_original_url": true,
+   "id": "df3f74650978487c"
+  }
+ },
+ "c8994794064f83e0": {
+  "first_kept": "2026-12-17T07:58:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T07:58:56+00:00",
+  "item": {
+   "title": "Hanwha Aerospace plans rocket launches in Korea and Norway",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVzZNWWdXQnFPVjNyalBaNTA4V3h2OEd2MUNHWFFEb0tkdE92Y1pGOFZQenVlTFBOUTlxdW9SNFdUenROczhGRkRSN3Y5SGdKM1NFTGRMREpINDZkNGFrLVpFYjJlR2dYb3MzeU9TVU5ldEoxNGoyXzVEVktTNFFTaNIBlAFBVV95cUxPQTgyODhwZ1ozVTJvUjhMYW8wcTk2T1dTQ2llMm1UMVZXaFdtdGZ2aGp3UEtCMENsR09EU3RpU2QzMGZ2MU5ZYnpfNjJ1ZWNPcVA3Z25SbUpscGNQX3hhMTlFNnQtX0t2QnV5Y0VGZ3Z4ZmZzZGdibVpEMWxMZ2t4S1FsWXpkZ09WbU1Rd2YtREczTHUt?oc=5",
+   "summary": "",
+   "published": "2026-12-17T07:38+00:00",
+   "source": "Chosunbiz (via Google News)",
+   "needs_original_url": true,
+   "id": "c8994794064f83e0"
+  }
+ },
+ "727d22c8c4cdd1b1": {
+  "first_kept": "2026-12-17T07:58:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T07:58:56+00:00",
+  "item": {
+   "title": "한화에어로, 노르웨이서도 독자 발사체 쏜다… 2031년까지 30여회 발사 수요 대응",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUJLeXVDcFFaQ09sNzEzTHphb3pHZ2NIc1BVZnpZX003bzk2ZUNfZXdDaTNRU3BXWVVGQ0ZaUnltdkNrUUpud3RRVlpPdEYwcm9JZE12TURTQ2pqcl9HTW42NlN1Q3FVS0dUUlctZENSX3hmenB0LTA5NEs2dDBZRkNTbkt6U3pvMURZQ9IBoAFBVV95cUxPWFo2WXd2MHZJNEF6RjZVMk4zbFFpWnZQOE9lakJjUHdMNW9IY2IwU2I1aUdkaGFTdFpYaUo4WlpiOV9hUTJYQVEyWkFWRjdFMDJKZHJXNEtjYmN4N1dYUTBCU05CeldGdnUtRGxxTERXTzNxWGg3SFd6UVRQN09OOWVLc1RyZTI5WmdVaElMNFVwOHA2cnBQM2xxaktGclZX?oc=5",
+   "summary": "",
+   "published": "2026-12-17T07:37+00:00",
+   "source": "Chosunbiz (via Google News)",
+   "needs_original_url": true,
+   "id": "727d22c8c4cdd1b1"
+  }
+ },
+ "244697bb3083cf0f": {
+  "first_kept": "2026-12-17T07:58:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T07:58:56+00:00",
+  "item": {
+   "title": "中国 世界最大の多段折り畳み式傘状アンテナ搭載衛星の打ち上げに成功",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9adDhYOTAzdmI3bm1KM0ZPck84Zlgtc3J5blV5a2psdzBkcXZuOEVlSUo4RkRpT1ZBbF9Wa3NjQThZQnhPSUdVUmZXX3hNaGExaWfSAVRBVV95cUxNUDBQSkRnMmFUUk1BVDJYbGpSTTQwc0Q4VGhVcmpULWR1Y1RDYk9aUEd3WDZtVFpmQXdfa2pneEYxam5BVDZwdHJvSVNNOXdzdnVCUW8?oc=5",
+   "summary": "",
+   "published": "2026-12-17T05:40+00:00",
+   "source": "AFPBB News (via Google News)",
+   "needs_original_url": true,
+   "id": "244697bb3083cf0f"
+  }
+ },
+ "9329f2c379c26612": {
+  "first_kept": "2026-12-17T07:58:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T07:58:56+00:00",
+  "item": {
+   "title": "Moog to Provide Cruise Stage Thrusters for NASA's SkyFall Mars Mission",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0FPbThkQW4xQ2hEYWxXU193emlsMkZ3OF9PdEl3QVBvMGZMeENYT0FuWjJfX3lKVDJhbTdSb3dTX1NWbHppbjFqMUlVTlRrejRNR2kwNW44U041Q0dzSzIzMTM4UGFKYVNZVlA2RlEtYjVxa1J5UE83cVQtc2laVDlfY0JBWHZrX2w2YlRoUnF2eW5lM3p1dWdDV0YtVThPZ1FqZkxkWEZ6cVJCWlUtaUtB?oc=5",
+   "summary": "",
+   "published": "2026-12-16T07:42+00:00",
+   "source": "ASDNews (via Google News)",
+   "needs_original_url": true,
+   "id": "9329f2c379c26612"
   }
  }
 }
