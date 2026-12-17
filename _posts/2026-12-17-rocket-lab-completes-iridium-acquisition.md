@@ -8,6 +8,12 @@ sources:
   - name: PR Newswire (Rocket Lab)
     title: "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations"
     url: https://www.prnewswire.com/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-302970826.html
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20240515-PH-RKL01_0002/KSC-20240515-PH-RKL01_0002~large.jpg
+  alt: "Archive photo: technicians integrate NASA's PREFIRE CubeSats inside an Electron payload fairing at Rocket Lab's New Zealand facility, May 2024"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20240515-PH-RKL01_0002
 ---
 
 Rocket Lab announced on December 17 that it has completed its acquisition of Iridium Communications, closing the deal two days after the FCC approved the transfer of Iridium's licences. Iridium will now operate as "Iridium, a Rocket Lab Company."
