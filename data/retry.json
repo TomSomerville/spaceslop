@@ -1,8 +1,8 @@
 {
  "f7e1e47e1a128888": {
   "first_kept": "2026-12-17T02:29:33+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-17T02:29:33+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-17T02:46:03+00:00",
   "item": {
    "title": "저궤도 통신위성 256기 띄우려면 누리호 128회 쏴야…'한국형 COTS' 추진",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VUUYtOUJBeU00VWdTcEtkWnBmZHhxVHpoMVhPcnVkaWloM3JZWnJhZ0phRnFrbkhVWFRNV0U3MzdfT0I2R1RpWXE3WmdxRTd5Q1RuU2xBWlo2VHg0aGdZdg?oc=5",
@@ -11,6 +11,34 @@
    "source": "아시아경제 (via Google News)",
    "needs_original_url": true,
    "id": "f7e1e47e1a128888"
+  }
+ },
+ "014a87d80bb70df0": {
+  "first_kept": "2026-12-17T02:46:03+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T02:46:03+00:00",
+  "item": {
+   "title": "ロケットや衛星の強度検証ワンストップで 大阪の企業が川崎に新拠点",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOei11Y2t2Tks1NXFOZE5TaDE0dEZkQ1B5N24tS0toa0hGVHkwMVNOOERxQmR3S096YWtyNnhNY3V0ZEpBSTNlV25BamtkdEI0Njc5YTJYazNCdVowbU9SZEdSY1B0a1hFWFNEaG80ZlFiQnc0Y0RvQXZtb2pTSWpackxOT1paNzBzU2liS2tMNlF3V3dmejl2QtIBngFBVV95cUxQbGFybUdva0NhUC1xWE5FTTExZVRHYUN6dEpzbndNVFJOdGtodUhwY0NxVl9LUjAwQXlFX213RDdsT0p6Q1pHdmprbXA5SDlZZWE2MlpSLXlkOGJwRjRvQ0NyTHVrSE93Tmhob19nMUthM29LUHRLdEhWX0JqTllQMkJBeUhiZEtqblFoMTBodmhMQlExUDFJdEtmRUhLQQ?oc=5",
+   "summary": "",
+   "published": "2026-12-17T02:15+00:00",
+   "source": "ｄメニューニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "014a87d80bb70df0"
+  }
+ },
+ "480e50f99cb1b990": {
+  "first_kept": "2026-12-17T02:46:03+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T02:46:03+00:00",
+  "item": {
+   "title": "Payload on Ariane 6 for the Young Professionals",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRHZ6T1cwVlg5RUhLenFMRGVNNlJZU01BeGN1eE9NUkZmV2FqT09tZF9GQmdMVUhuMXlPc0F0Y09Tcm91NDM4Q2RTRVBWN1FWY1VXd3R3bFZnQ1ByYWFCeVF3UnN4MFJJcmYyMGcwWDZxbmpDTGhKSncyUnpFXzlsbTZvaWFvdw?oc=5",
+   "summary": "",
+   "published": "2026-12-17T01:21+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "480e50f99cb1b990"
   }
  }
 }
