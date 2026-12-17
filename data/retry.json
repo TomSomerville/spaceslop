@@ -1,8 +1,8 @@
 {
  "9d9380faf0b6a053": {
   "first_kept": "2026-12-17T07:31:45+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-17T07:31:45+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-17T07:45:13+00:00",
   "item": {
    "title": "European Defence Fund Allocates €50 Million to Responsive Space in 2027 Work Program",
    "url": "https://spacewatch.global/2026/12/european-defence-fund-allocates-e50-million-to-responsive-space-in-2027-work-program/",
@@ -10,6 +10,20 @@
    "published": "2026-12-17T07:00+00:00",
    "source": "SpaceWatch.Global",
    "id": "9d9380faf0b6a053"
+  }
+ },
+ "6468eb147d8ccc92": {
+  "first_kept": "2026-12-17T07:45:13+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-17T07:45:13+00:00",
+  "item": {
+   "title": "東京都、宇宙関連の開発助成で支援対象事業7件を決定",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB0dm1wYzhDUThoWEExT1lhMDM2dlAwcWs4akFvb0dQZjVaeDdLVC1pM0VDZU9RQTZDTUtadFc4QlJwaXZHZ1c4?oc=5",
+   "summary": "",
+   "published": "2026-12-17T05:00+00:00",
+   "source": "Dellows News (via Google News)",
+   "needs_original_url": true,
+   "id": "6468eb147d8ccc92"
   }
  }
 }
