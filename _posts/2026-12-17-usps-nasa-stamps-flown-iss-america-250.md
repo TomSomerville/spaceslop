@@ -8,6 +8,12 @@ sources:
   - name: USPS Newsroom
     title: "USPS, NASA Launch Commemorative Stamps Into Orbit to Celebrate Nation's 250th Anniversary"
     url: https://about.usps.com/newsroom/national-releases/2026/1215-usps-nasa-launch-commemorative-stamps-into-orbit.htm
+image:
+  path: https://images-assets.nasa.gov/image/200623_ISS_1/200623_ISS_1~large.jpg
+  alt: "Diagram of the International Space Station in its 2020 configuration (archive graphic)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/200623_ISS_1
 ---
 
 The U.S. Postal Service said on Dec. 15 that it worked with NASA to send seven commemorative stamps to the International Space Station, part of its celebration of the nation's 250th anniversary. The stamps rode up and back on two uncrewed SpaceX cargo missions, both launched from Cape Canaveral Space Force Station in Florida.
