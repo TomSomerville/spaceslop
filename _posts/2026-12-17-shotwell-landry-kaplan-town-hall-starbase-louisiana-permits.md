@@ -4,6 +4,12 @@ date: 2026-12-17 02:55:00 +0000
 summary: "At a town hall in Kaplan with Gov. Jeff Landry, SpaceX president Gwynne Shotwell laid out the permit path for the Vermilion Parish spaceport and said the company plans to stay for the long haul."
 category: policy
 story_key: spacex-louisiana-spaceport-permits
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test from Starbase, Texas, seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: KPLC / Acadiana News First
     title: "SpaceX president, Gov. Landry discuss permits, coastal access at Kaplan town hall"
