@@ -20,6 +20,12 @@ image:
   credit: "NASA/Bill Ingalls"
   license: "Public domain (NASA)"
   source_url: https://images.nasa.gov/details/NHQ202111230019
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202111230019/NHQ202111230019~large.jpg
+  alt: "A Falcon 9 stands ready at Space Launch Complex 4E, Vandenberg, in a 2021 archive photo from a different mission"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202111230019
 ---
 
 SpaceX has launched USSF-491, a classified mission for the U.S. Space Force, sending what Space.com calls "mystery payloads" to orbit from California's central coast early on Dec. 17 UTC. The launch followed the preview we published earlier this week, which covered the mission's setup.
