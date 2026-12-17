@@ -4,6 +4,12 @@ date: 2026-12-17 14:05:00 +0000
 summary: "Heliospace, a subsidiary of Helio Corporation, will build deployable boom hardware for an experiment on a future NASA lunar lander mission under a Phase III small-business contract."
 category: moon
 story_key: helio-heliospace-sbir-phase-iii-boom
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20250115-PH-CSH01_0001/KSC-20250115-PH-CSH01_0001~large.jpg
+  alt: "Archive photo: a Falcon 9 carrying Firefly's Blue Ghost Mission 1 lander lifts off from Kennedy Space Center in January 2025"
+  credit: "NASA/Cory S Huston"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20250115-PH-CSH01_0001
 sources:
   - name: Helio Corporation (via StockTitan)
     title: "Helio Subsidiary Wins NASA Contract for Lunar Hardware"
