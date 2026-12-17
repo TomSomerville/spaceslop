@@ -4,6 +4,12 @@ date: 2026-12-17 18:35:00 +0000
 summary: "SpaceX moved its first Florida-based Super Heavy to Kennedy's LC-39A early Thursday, ahead of the first propellant loading on the newly built Starship pad."
 category: vehicles
 story_key: booster-24-pad-39a-rollout
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/NASA_Marshall_visit_to_Super_Heavy_booster.jpg/1280px-NASA_Marshall_visit_to_Super_Heavy_booster.jpg
+  alt: "Archive photo of a Super Heavy booster without engines installed, at SpaceX"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:NASA_Marshall_visit_to_Super_Heavy_booster.jpg
 sources:
   - name: UPI
     title: "SpaceX begins to test booster ahead of Starship launch from Florida"
