@@ -7,7 +7,7 @@ story_key: nasa-moon-base-mission-control-fireside-chat
 sources:
   - name: NASA
     title: "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control"
-    url: https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-con
+    url: https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
 image:
   path: https://images-assets.nasa.gov/image/jsc2026e019217/jsc2026e019217~large.jpg
   alt: "Lead Artemis II Flight Director Jeff Radigan in the White Flight Control Room at Johnson Space Center during the April 2026 mission"
@@ -29,5 +29,3 @@ After the chat, Isaacman, García-Galán and Nelson will take questions from med
 ## What to watch for
 
 The release gives no agenda beyond the topics above, so details such as staffing models, communications delays and whether Houston remains the sole control centre are open questions, not announcements. Moon Base is described by NASA as a long-term lunar exploration and infrastructure initiative meant to establish a lasting human presence, and a continuously occupied site implies round-the-clock support unlike the crewed sorties of Apollo or the short Artemis missions flown so far.
-
-Whatever is said on Monday, it is the first time NASA has built a public event specifically around the operations side of the Moon Base plan.
