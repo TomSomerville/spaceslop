@@ -4,6 +4,12 @@ date: 2026-12-17 03:50:00 +0000
 summary: "South Australia has approved the heritage agreement overlay for Southern Launch's Whalers Way site, clearing the way for permanent orbital launch facilities, with construction targeted from mid-2027."
 category: industry
 story_key: southern-launch-whalers-way-approval
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/TED-02_Drone_Photo.png/1280px-TED-02_Drone_Photo.png
+  alt: "Launch of rocket TED-02 from a Southern Launch site on the Eyre Peninsula in 2020 (archive photo)"
+  credit: "Southern Launch / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:TED-02_Drone_Photo.png
 sources:
   - name: Southern Launch
     title: "Southern Launch set to ignite new era for Australia's space industry"
