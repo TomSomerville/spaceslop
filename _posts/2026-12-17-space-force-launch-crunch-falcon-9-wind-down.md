@@ -4,6 +4,12 @@ date: 2026-12-17 04:50:00 +0000
 summary: "Air Force and Space Force leaders say a two-to-three-year launch squeeze looms as SpaceX winds down Falcon 9 while New Glenn, Vulcan and Neutron all slip."
 category: policy
 story_key: space-force-launch-acceleration-initiative
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "Archive photo of a Falcon 9 vertical on the pad at Vandenberg"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 sources:
   - name: Air & Space Forces Magazine
     title: "Space Force, Aiming to Maximize Launch, Faces Near Term 'Crunch'"
