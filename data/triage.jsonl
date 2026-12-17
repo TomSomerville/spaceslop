@@ -22021,3 +22021,22 @@
 {"run": "2026-12-17T20:50Z", "id": "7e342ee143c151aa", "title": "Lockheed Martin (LMT) Stock May Be Below Fair Value As Missile Test Nears", "decision": "out-of-scope", "reason": "stock commentary/filler/off-beat", "post": ""}
 {"run": "2026-12-17T20:50Z", "id": "fb648df3df636e8a", "title": "力箭一號十五日內兩度海上發射", "decision": "covered", "reason": "Kinetica-1 second sea launch", "post": "2026-12-16-kinetica-1-second-sea-launch-china-mobile-03-taijing-6.md"}
 {"run": "2026-12-17T20:50Z", "id": "b510ee64296389f1", "title": "Cityscapes 3 (2026) by Alla Broeksmit - For Sale", "decision": "out-of-scope", "reason": "stock commentary/filler/off-beat", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "51eec50c46387800", "title": "Musk, SpaceX sued over Grok", "decision": "covered", "reason": "already on site", "post": "2026-12-17-webb-family-sues-spacex-grok-wrongful-death.md"}
+{"run": "2026-12-17T21:10Z", "id": "b39910dd102af17f", "title": "ESA $190M ISR constellation / MaiaSpace", "decision": "retry", "reason": "paywalled, only headline readable; no second source", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "478fec8031017519", "title": "ESA $190M ISR (Google dup)", "decision": "retry", "reason": "same story, paywalled", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "ae8117019c1ae846", "title": "Senators probe SpaceX BEAD", "decision": "retry", "reason": "Bloomberg paywalled, no readable source", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "08d2c1ea06925b75", "title": "Cerberus/Republic Space", "decision": "covered", "reason": "", "post": "2026-12-17-cerberus-closes-airbus-us-space-systems-republic-space.md"}
+{"run": "2026-12-17T21:10Z", "id": "7ddf095617a0fe77", "title": "Florida 2026 launches fewer", "decision": "retry", "reason": "Palm Beach Post not readable", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "33df7386d33298aa", "title": "Lonestar CEO on space data centers", "decision": "retry", "reason": "Yahoo exclusive not found/readable", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "523a1da693027493", "title": "SLIM mantle rock", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "86e17c77aedf3062", "title": "Swarming robots debris ESA", "decision": "out-of-scope", "reason": "research item, no industry event", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "d9d67f9c6d9c966a", "title": "Vandenberg leadership visit", "decision": "out-of-scope", "reason": "routine visit", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "a8e36a632a034ee0", "title": "MTG-I2 liftoff watch live", "decision": "duplicate", "reason": "stale livestream item; Metop-SG B1 covered", "post": "2026-12-17-metop-sg-b1-ariane-6-launch-kourou.md"}
+{"run": "2026-12-17T21:10Z", "id": "94fc4a1f6b9c4324", "title": "DLR farewell ASMG", "decision": "out-of-scope", "reason": "not news", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "3b707ceeacdec752", "title": "Vandenberg 85th launch", "decision": "covered", "reason": "USSF-491", "post": "2026-12-17-ussf-491-falcon-9-launches-classified-space-force-payload.md"}
+{"run": "2026-12-17T21:10Z", "id": "1559f368b87dfba8", "title": "Oklo stocks rally", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "d69ab4337cb1b3a4", "title": "Dead turtles Romblon", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "b3b5df389348c677", "title": "Whalers Way approval", "decision": "covered", "reason": "", "post": "2026-12-17-southern-launch-whalers-way-heritage-approval.md"}
+{"run": "2026-12-17T21:10Z", "id": "861ce8368dc1bfcc", "title": "Shenzhou-24 crew meets Shenzhou-23", "decision": "covered", "reason": "earlier Shenzhou-24 posts", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "f9a836d111feb0c0", "title": "Der Standard Starship landing explainer", "decision": "out-of-scope", "reason": "explainer/opinion", "post": ""}
+{"run": "2026-12-17T21:10Z", "id": "7a0c4539a8f6f95c", "title": "Skynopy Airbus", "decision": "covered", "reason": "", "post": "2026-12-16-skynopy-airbus-pleiades-neo-12-minute-delivery.md"}
