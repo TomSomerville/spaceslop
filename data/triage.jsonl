@@ -22045,3 +22045,14 @@
 {"run": "2026-12-17T21:15Z", "id": "bc69ffbca34ccfe5", "title": "Senators probe SpaceX broadband", "decision": "out-of-scope", "reason": "Starlink broadband policy, no readable primary source", "post": ""}
 {"run": "2026-12-17T21:15Z", "id": "749193637db8d5b3", "title": "Grok lawsuit", "decision": "covered", "reason": "webb-family-sues-spacex-grok-wrongful-death", "post": ""}
 {"run": "2026-12-17T21:15Z", "id": "28b39381de137033", "title": "Thorium Space tests", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-17T21:40Z", "id": "54c6cf2c15f2e110", "title": "Ariane 6 has a weather satellite to deliver", "decision": "covered", "reason": "Metop-SG B1 preview/launch posts", "post": "2026-12-17-metop-sg-b1-ariane-6-launch-kourou.md"}
+{"run": "2026-12-17T21:40Z", "id": "ed3fdfa26c6f8fee", "title": "Very early morning SpaceX rocket launch in Florida", "decision": "covered", "reason": "USSF-491 / Amazon Leo LF-04 already posted", "post": "2026-12-11-amazon-leo-lf-04-falcon-9-december-19.md"}
+{"run": "2026-12-17T21:40Z", "id": "b8fc3fb5ba0402f3", "title": "Starbase Louisiana: SpaceX president promises no impact on hunting", "decision": "covered", "reason": "same town hall event", "post": "2026-12-17-shotwell-landry-kaplan-town-hall-starbase-louisiana-permits.md"}
+{"run": "2026-12-17T21:40Z", "id": "b39910dd102af17f", "title": "ESA secures fresh $190M for ISR constellation", "decision": "write", "reason": "ERS-EO Element 1 funding", "post": "2026-12-17-esa-adds-177-million-ers-eo-element-1-isr-constellation.md"}
+{"run": "2026-12-17T21:40Z", "id": "6d621f18280ed74d", "title": "Lonestar CEO hybrid space data centers", "decision": "out-of-scope", "reason": "stock-ticker commentary/opinion", "post": ""}
+{"run": "2026-12-17T21:40Z", "id": "d256890ebd8ccd1d", "title": "Hubble Northern Coalsack Nebula", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-17T21:40Z", "id": "ed94ae094b0ae351", "title": "First person with spinal cord injury in space", "decision": "duplicate", "reason": "Stuttgart university feature on past flight", "post": ""}
+{"run": "2026-12-17T21:40Z", "id": "0b06e7154d174d36", "title": "DLR farewell Ron van Maanen ASMG", "decision": "out-of-scope", "reason": "minor personnel farewell", "post": ""}
+{"run": "2026-12-17T21:40Z", "id": "dc9c509167cd3560", "title": "Iridium completes acquisition", "decision": "covered", "reason": "same acquisition event", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"run": "2026-12-17T21:40Z", "id": "6198c0d4aa638240", "title": "El plan europeo para transportar astronautas", "decision": "covered", "reason": "ESA crew transport posts", "post": "2026-12-13-esa-redirects-263-million-crew-transport-lunar-lander.md"}
+{"run": "2026-12-17T21:40Z", "id": "4fa0f672e1dacf69", "title": "Why Lockheed Martin Stock Dropped Today", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
