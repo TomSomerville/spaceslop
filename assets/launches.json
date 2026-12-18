@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:43:56+00:00",
+ "updated": "2026-12-18T03:58:18+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-491",
@@ -93,18 +93,18 @@
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
   },
   {
+   "name": "Smart Dragon 3 | Unknown Payload",
+   "net": "2026-12-27T00:00:00Z",
+   "status": "To Be Confirmed",
+   "provider": "China Rocket Co. Ltd.",
+   "location": "Haiyang Oriental Spaceport"
+  },
+  {
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "net": "2026-12-28T20:00:00Z",
    "status": "To Be Confirmed",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
-  },
-  {
-   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "Cape Canaveral SFS, FL, USA"
   }
  ]
 }
