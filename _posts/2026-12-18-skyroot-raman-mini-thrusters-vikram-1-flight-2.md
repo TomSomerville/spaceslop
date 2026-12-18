@@ -4,6 +4,12 @@ date: 2026-12-18 12:30:00 +0000
 summary: "Skyroot says the four attitude-control thrusters on Vikram-1's upper-stage module passed acceptance testing, another step toward a second flight targeted around the turn of the year."
 category: vehicles
 story_key: skyroot-vikram-1-flight-2-prep
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Vikram_rocket_family-resized.png/1280px-Vikram_rocket_family-resized.png
+  alt: "Illustration of Skyroot Aerospace's Vikram rocket family"
+  credit: "Footy2000 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Vikram_rocket_family-resized.png
 sources:
   - name: Indian Defence News
     title: "Vikram-1's Raman Mini Thrusters Cleared For Flight-2 Orbital Mission"
