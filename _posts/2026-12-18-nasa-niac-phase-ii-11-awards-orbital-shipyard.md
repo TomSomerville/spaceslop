@@ -7,7 +7,7 @@ story_key: nasa-niac-phase-ii-2026-12
 sources:
   - name: NASA
     title: "NASA Announces New Awards for 11 Innovative Aerospace Concepts"
-    url: https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-ae
+    url: https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/
 ---
 
 NASA has selected 11 projects for Phase II funding under its NASA Innovative Advanced Concepts (NIAC) program, the agency said in an announcement dated December 18. Each award is worth up to $750,000 over two years. All 11 teams already finished a Phase I study, and NASA says that after Phase II the concepts could advance to the program's final phase, with more money and further consideration.
