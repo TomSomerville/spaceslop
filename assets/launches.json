@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:27:45+00:00",
+ "updated": "2026-12-18T22:43:48+00:00",
  "upcoming": [
   {
    "name": "Long March 6A | Yaogan 50-05",
@@ -14,6 +14,13 @@
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-20T00:36:00Z",
+   "status": "Go for Launch",
+   "provider": "Arianespace",
+   "location": "Guiana Space Centre, French Guiana"
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -91,13 +98,6 @@
    "status": "To Be Confirmed",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
-  },
-  {
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Arianespace",
-   "location": "Guiana Space Centre, French Guiana"
   },
   {
    "name": "Electron | LOXSAT 1",
