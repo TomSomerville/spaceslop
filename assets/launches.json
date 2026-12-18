@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:58:58+00:00",
+ "updated": "2026-12-18T14:15:39+00:00",
  "upcoming": [
   {
    "name": "Long March 6A | Unknown Payload",
@@ -93,18 +93,18 @@
    "location": "Haiyang Oriental Spaceport"
   },
   {
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "net": "2026-12-28T01:48:00Z",
+   "status": "To Be Confirmed",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
+  },
+  {
    "name": "Long March 12 | SatNet LEO Group TBD?",
    "net": "2026-12-28T20:00:00Z",
    "status": "To Be Confirmed",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
-  },
-  {
-   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "SpaceX",
-   "location": "Cape Canaveral SFS, FL, USA"
   }
  ]
 }
