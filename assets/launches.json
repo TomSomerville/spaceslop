@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:27:50+00:00",
+ "updated": "2026-12-18T21:43:37+00:00",
  "upcoming": [
   {
    "name": "Long March 6A | Yaogan 50-05",
@@ -42,13 +42,6 @@
    "status": "Go for Launch",
    "provider": "ExPace",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
-  {
-   "name": "Electron | LOXSAT 1",
-   "net": "2026-12-22T01:45:00Z",
-   "status": "Go for Launch",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
   {
    "name": "Vega-C | IRIDE 1",
@@ -105,6 +98,13 @@
    "status": "To Be Determined",
    "provider": "Arianespace",
    "location": "Guiana Space Centre, French Guiana"
+  },
+  {
+   "name": "Electron | LOXSAT 1",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Rocket Lab",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   }
  ]
 }
