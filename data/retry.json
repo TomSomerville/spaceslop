@@ -1,22 +1,8 @@
 {
- "e3448b9db667e2aa": {
-  "first_kept": "2026-12-18T22:47:36+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-18T23:29:37+00:00",
-  "item": {
-   "title": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWRoaDhtWm5mclViSV9MRDZYM0NId2ZrSnJiSmpJeTBnbERUT1RZdXVodDhRelZPY1g4eWdBclctbzVoWmQ4QW5aeEJUWml4WUlKaDg4di1na0hORXlKTlpUY1lGWVlMWUhxWU42bEVpZFJyNG91WF9pOTFYNlZPOG5xTmRuMmFrVWh5NDlidEp5UEpkRzZRYjRkdjNiZ05zQU42WGE0WW4?oc=5",
-   "summary": "",
-   "published": "2026-12-18T22:26+00:00",
-   "source": "Newsroom Arianespace (via Google News)",
-   "needs_original_url": true,
-   "id": "e3448b9db667e2aa"
-  }
- },
  "ec5c0934f2c98e7e": {
   "first_kept": "2026-12-18T22:47:36+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-18T23:29:37+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-18T23:46:01+00:00",
   "item": {
    "title": "USSF Taps SpaceX, ULA To Launch Five New Missions To GEO By 2029",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2RsWnNSaGZCRF82R0JSODIzcDY3MU9lZFM5WUNqZDZkcXJJZnFGbUJrWUxmbnE1ZUVHakVWV0FOZ0lIbDlZbWxTcXBieFZWcjZZS0plRnRGYnhYY2xEUEZCTEE0VGRRWWczbUczdlNRanpXRjZYcm5JdzdzeHUyRnRTbzczblVDcGwyX1RmM2NRN0FRbjQ4Nk82alQ?oc=5",
@@ -25,20 +11,6 @@
    "source": "Aviation Week (via Google News)",
    "needs_original_url": true,
    "id": "ec5c0934f2c98e7e"
-  }
- },
- "346381b82d5f2f54": {
-  "first_kept": "2026-12-18T23:29:37+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-18T23:29:37+00:00",
-  "item": {
-   "title": "AST SpaceMobile Tips Next-Gen Satellites To Connect Over Wi-Fi",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmdxeWJZSDhLc2gxWmlFNERBWi16X3Y3ekt4Si1WVnZPZ3g1WVVjejZUcXhGRnV3dFJiSHBacHRrWlY4ZmpFdHJXOHVFWEZWQjlZSVk0UjdtaGROMUdWRWVra1ZFUl9ZQWN2WHdKNUpwMnpiaXV4dDdoMVNiVGxsanlNN09YVTU4TDRyM285dU0wc0U5VFdoMU5IQXpkUDlfd2c4?oc=5",
-   "summary": "",
-   "published": "2026-12-18T22:44+00:00",
-   "source": "PCMag UK (via Google News)",
-   "needs_original_url": true,
-   "id": "346381b82d5f2f54"
   }
  }
 }
