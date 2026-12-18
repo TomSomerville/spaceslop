@@ -11,6 +11,12 @@ sources:
   - name: Business Wire (via Financial Content)
     title: "Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site"
     url: https://www.financialcontent.com/article/bizwire-2026-12-18-planet-ships-pelican-13-pelican-14-tanager-3-and-flock-4k-to-launch-site
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Falcon_9_Transporter-6_Launch_%287805962%29.jpg/1280px-Falcon_9_Transporter-6_Launch_%287805962%29.jpg
+  alt: "Archive photo of a Falcon 9 launching the Transporter-6 rideshare mission in January 2023"
+  credit: "U.S. Space Force photo by Joshua Conti / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Falcon_9_Transporter-6_Launch_(7805962).jpg
 ---
 
 Planet Labs said on December 18 that it has shipped 15 satellites to Vandenberg Space Force Base in California, where they will fly on SpaceX's upcoming Transporter-19 rideshare mission. The release does not give a launch date.
