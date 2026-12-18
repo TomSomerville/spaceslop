@@ -1,22 +1,8 @@
 {
- "e8da75c0a0cbaab5": {
-  "first_kept": "2026-12-18T02:00:43+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-18T02:00:43+00:00",
-  "item": {
-   "title": "香港2026之航天創新篇| 首位航天員升空特區政府3億推動科研發展- 香港",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NajdmSXRIaXdFUEhHeEtWbE5vZGh4d0tfeHFTTnlzN1lObDRBWW5raWFFQWVIMWhYZmZHNS1CWWZiVk1rWE01OWFSRWphcV9tRlB0S3lfWmdjQXg5R3hnYS1Xd2tqMzdCZ2tNWEJMd2NYZDlMOExz?oc=5",
-   "summary": "",
-   "published": "2026-12-18T01:42+00:00",
-   "source": "香港文匯報 (via Google News)",
-   "needs_original_url": true,
-   "id": "e8da75c0a0cbaab5"
-  }
- },
  "7b982be85d9a2220": {
   "first_kept": "2026-12-18T02:00:43+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-18T02:00:43+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-18T02:15:59+00:00",
   "item": {
    "title": "Bengaluru satellite centre chief leads space boss race",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NBSEdNNFlPdzFnZnYtbFdNa0JLa0s5R0lhQUxubndpdlFuYnROM0ZLQ0NHalZ4b0kxVEJVeHNmeHNEMXo1ZF90c2xlbl9vbC04cUJZZVk4cUw5SG1ySmlhWGNad29jMjNrZ2l2ZWdCeHN0SldqUTNYNjZRUEJGQ3VmRGNYbmFIdHVLekMtX3EwMjZHRXo1SGplbVpBQ0o5UHk3WE44SEdUVW9RWTliS2J4Y9IBwAFBVV95cUxQNFFFUWRRWGVOeFZhZWMyT3duMjc1UFphNFNjY0lLVy01UG9FSHloNHVjbFpsY3RxdmFObmNiaGVXMlBDMVpkaUM2NW9Nb0dBekJLMHJvNEtPMmE3enlPaV9WSU12bXNsNjE0LTdDTGt1elNqcWhmU2JydWhRWVJVbnpCRXF5RWVlRFpqdHI4eVN1OHNuTGl6YkxLSmtiWVFpckxJMm5hbEpxTFo1TXBSdWhtNkVHVUJfMXVVM0hjNzc?oc=5",
@@ -25,6 +11,20 @@
    "source": "The New Indian Express (via Google News)",
    "needs_original_url": true,
    "id": "7b982be85d9a2220"
+  }
+ },
+ "f2366a69877ecf64": {
+  "first_kept": "2026-12-18T02:15:59+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-18T02:15:59+00:00",
+  "item": {
+   "title": "中國太空領域“兩個中心”掛牌運行",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MSU5EenFxeHBiY3lHWlJWa3FlN1ZJS1pqWVZCYjAwdmQwYUs3eUNDZTJqNjk4TlBWZjQ0SHFIeDQtYy1PWWtDUXNpb1JobHg4Wk5ndE1oMUwxaFdaTVF2eE1yQVJRaFpiRG1fXzhzMA?oc=5",
+   "summary": "",
+   "published": "2026-12-17T07:46+00:00",
+   "source": "www.hkcna.hk (via Google News)",
+   "needs_original_url": true,
+   "id": "f2366a69877ecf64"
   }
  }
 }
