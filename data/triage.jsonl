@@ -22757,3 +22757,15 @@
 {"run": "2026-12-18T07:10Z", "id": "6e3f833e4a8eefab", "title": "ABM Analysts Boost Their Forecasts Following Better-Than-Expected Q4 Results", "decision": "out-of-scope", "reason": "not space industry news or recap/opinion", "post": ""}
 {"run": "2026-12-18T07:10Z", "id": "340252f1df86d008", "title": "Russia launches serial production of the Tuning Fork rocket", "decision": "retry", "reason": "no readable source found for Kamerton serial production", "post": ""}
 {"run": "2026-12-18T07:10Z", "id": "e95521f6252a12c1", "title": "Boeing Starliner gets uncrewed second chance from NASA", "decision": "covered", "reason": "same Starliner-1 FRR event", "post": "2026-12-17-starliner-1-flight-readiness-review-begins.md"}
+{"run": "2026-12-18T07:30Z", "id": "1d9f72331fb23cd4", "title": "Rocket Lab boucle le rachat d'Iridium", "decision": "covered", "reason": "same event", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"run": "2026-12-18T07:30Z", "id": "ee4c51d5d517de94", "title": "Ordenaciones en la torre de Babel", "decision": "out-of-scope", "reason": "religion", "post": ""}
+{"run": "2026-12-18T07:30Z", "id": "6defa0676dbefb33", "title": "L3Harris stock sale disclosed", "decision": "out-of-scope", "reason": "stock-trade filing", "post": ""}
+{"run": "2026-12-18T07:30Z", "id": "c9ed4958fa4fd742", "title": "SWISSto12 and Novaspace white paper", "decision": "out-of-scope", "reason": "marketing white paper, no news", "post": ""}
+{"run": "2026-12-18T07:30Z", "id": "b923afa8d15f21d9", "title": "EL ESPACIO: la nueva frontera", "decision": "out-of-scope", "reason": "opinion filler", "post": ""}
+{"run": "2026-12-18T07:30Z", "id": "ddcaf3b7bc3b2c12", "title": "Nara Space Universe Investment", "decision": "covered", "reason": "same event", "post": "2026-12-14-nara-space-universe-investment-private-equity-arm.md"}
+{"run": "2026-12-18T07:30Z", "id": "7c7b1f48497fc1bf", "title": "SpaceX fiancee alleges", "decision": "covered", "reason": "same lawsuit", "post": "2026-12-17-webb-family-sues-spacex-grok-wrongful-death.md"}
+{"run": "2026-12-18T07:30Z", "id": "bcb1e828e85568ee", "title": "SpaceX BEAD deal under fire", "decision": "covered", "reason": "same story", "post": "2026-12-17-senate-democrats-lutnick-spacex-bead-favoritism-letter.md"}
+{"run": "2026-12-18T07:30Z", "id": "32dc15e35c02b5c4", "title": "Korea DCP 5 teams", "decision": "covered", "reason": "same event", "post": "2026-12-16-korea-dcp-space-lintech-space-pharma-vintelecom.md"}
+{"run": "2026-12-18T07:30Z", "id": "340252f1df86d008", "title": "Russia Tuning Fork rocket serial production", "decision": "out-of-scope", "reason": "military missile, unverifiable", "post": ""}
+{"run": "2026-12-18T07:30Z", "id": "3a22038a02eb537c", "title": "Superpower AI Capital Ledger", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-18T07:30Z", "id": "34a4b3bd4de691fc", "title": "Startup $1.15B military contract fastest aircraft", "decision": "out-of-scope", "reason": "aircraft, not space", "post": ""}
