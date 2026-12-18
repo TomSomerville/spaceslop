@@ -8,6 +8,12 @@ sources:
   - name: VoxelMatters
     title: "Meet AERIS, a multi-material platform to 3D print parts from regolith and waste"
     url: https://www.voxelmatters.com/meet-aeris-a-multi-material-platform-to-3d-print-parts-from-regolith-and-waste/
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20220405-PH-FMX01_0173/KSC-20220405-PH-FMX01_0173~large.jpg
+  alt: "NASA engineers test a 3D printer in a vacuum chamber for regolith-based construction (archive photo)"
+  credit: "NASA/Frank Michaux"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20220405-PH-FMX01_0173
 ---
 
 Space Copy, a company based in Agoura Hills, California, has launched AERIS, its first multi-material manufacturing platform. The pitch is a closed loop: the system prepares feedstock, makes its own filament, prints, and handles post-processing, so a site with raw material and scrap does not need to ship in spools.
