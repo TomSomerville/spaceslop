@@ -8,6 +8,12 @@ sources:
   - name: NASA
     title: "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
     url: https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20240515-PH-RKL01_0002/KSC-20240515-PH-RKL01_0002~large.jpg
+  alt: "Archive photo: technicians integrate a NASA payload inside a Rocket Lab Electron fairing in New Zealand, May 2024"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20240515-PH-RKL01_0002
 ---
 
 NASA has put a launch window on LOXSAT, its Liquid Oxygen Flight Demonstration: the satellite is scheduled to fly "late December" on a Rocket Lab Electron from Launch Complex 1 on New Zealand's Mahia Peninsula. NASA's announcement gives no exact date. The public launch schedule data used by this newsroom lists a target of 22 December UTC, which has not been confirmed by NASA.
