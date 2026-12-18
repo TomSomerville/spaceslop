@@ -17,6 +17,12 @@ sources:
   - name: Spaceflight Now
     title: "SpaceX's Starship Super Heavy booster arrives in Florida for pre-launch testing"
     url: https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/
+image:
+  path: https://images-assets.nasa.gov/image/NHQ20261217_admin_0003/NHQ20261217_admin_0003~large.jpg
+  alt: "Super Heavy Booster 24 is transported to Launch Complex 39A at Kennedy Space Center"
+  credit: "NASA/John Kraus"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ20261217_admin_0003
 ---
 
 SpaceX has taken Super Heavy Booster 24 out of its Gigabay processing hangar at Kennedy Space Center and onto Launch Complex 39A, the first time a Starship booster has stood on the Florida pad. UPI, citing Florida Today, reported the booster reached the pad just after midnight Thursday.
