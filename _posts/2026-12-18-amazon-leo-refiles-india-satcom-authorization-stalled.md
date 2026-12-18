@@ -4,6 +4,12 @@ date: 2026-12-18 03:10:00 +0000
 summary: "Amazon Leo's second Indian satellite broadband application sits in a queue of 100-plus telecom filings that the DoT hasn't cleared in over a year."
 category: industry
 story_key: amazon-leo-india-refiling
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/KA-03_cropped.png/1280px-KA-03_cropped.png
+  alt: "An Atlas V launches Amazon's Kuiper 3 mission from Cape Canaveral in September 2025 (archive photo)"
+  credit: "U.S. Space Force photo by Gwendolyn Kurzen / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KA-03_cropped.png
 sources:
   - name: Communications Today
     title: "Amazon Leo refiles for India satcom entry as approvals stall"
