@@ -22339,3 +22339,14 @@
 {"run": "2026-12-18T01:30Z", "id": "348dad9130d2dbc3", "title": "German Chancellor makes in-flight call to ISS", "decision": "out-of-scope", "reason": "out of scope / not space industry / feature or unverifiable", "post": ""}
 {"run": "2026-12-18T01:30Z", "id": "015b7f81875f5bbf", "title": "From Columbus Control to Cupola", "decision": "out-of-scope", "reason": "out of scope / not space industry / feature or unverifiable", "post": ""}
 {"run": "2026-12-18T01:30Z", "id": "43cc006640ba55bc", "title": "Boeing Starliner gets uncrewed second chance from NASA", "decision": "covered", "reason": "same event already posted", "post": "2026-12-17-starliner-1-flight-readiness-review-begins.md"}
+{"run": "2026-12-18T01:28:33Z", "id": "5c6eb184f103b845", "title": "Posponen el lanzamiento del satélite europeo (Infobae)", "decision": "retry", "reason": "Metop-SG B1 possible postponement; no readable source confirms yet", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "834d84bd97f5d8f9", "title": "달 탐사→위성 인터넷…미·중 우주 경제 경쟁 가속", "decision": "out-of-scope", "reason": "generic commentary, no specific event", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "b83d902c6bb4a9dd", "title": "Student 3D-printed solid fuel rocket test (Yomiuri)", "decision": "out-of-scope", "reason": "student hobby test", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "addc0c918c0c2c53", "title": "Living in space (ESA)", "decision": "out-of-scope", "reason": "generic feature", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "2476408952d665ca", "title": "Amazon 40 satellites lost, 120 launches (Dosya Haber)", "decision": "covered", "reason": "existing coverage of Vulcan failure and 120-launch deal", "post": "2026-12-03-amazon-leo-120-new-glenn-launches.md"}
+{"run": "2026-12-18T01:28:33Z", "id": "41e53bb218a053d6", "title": "DLR evaluates SAXON Q quantum computer", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "2338c755c5f3de41", "title": "Senate Democrats say Trump broadband program favors SpaceX", "decision": "covered", "reason": "same event", "post": "2026-12-17-senate-democrats-lutnick-spacex-bead-favoritism-letter.md"}
+{"run": "2026-12-18T01:28:33Z", "id": "3f46da8b8b243445", "title": "Romblon turtles", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "d545259b6ee40585", "title": "ECB rates", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "1a2cee8f7fd1a4a9", "title": "Haoneng robot reducers", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-18T01:28:33Z", "id": "e4bd245afe0c6b46", "title": "Droneforce long-range drone", "decision": "out-of-scope", "reason": "not space", "post": ""}
