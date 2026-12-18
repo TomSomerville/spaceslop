@@ -1,8 +1,8 @@
 {
  "7b982be85d9a2220": {
   "first_kept": "2026-12-18T02:00:43+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-18T02:29:03+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-18T02:46:01+00:00",
   "item": {
    "title": "Bengaluru satellite centre chief leads space boss race",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NBSEdNNFlPdzFnZnYtbFdNa0JLa0s5R0lhQUxubndpdlFuYnROM0ZLQ0NHalZ4b0kxVEJVeHNmeHNEMXo1ZF90c2xlbl9vbC04cUJZZVk4cUw5SG1ySmlhWGNad29jMjNrZ2l2ZWdCeHN0SldqUTNYNjZRUEJGQ3VmRGNYbmFIdHVLekMtX3EwMjZHRXo1SGplbVpBQ0o5UHk3WE44SEdUVW9RWTliS2J4Y9IBwAFBVV95cUxQNFFFUWRRWGVOeFZhZWMyT3duMjc1UFphNFNjY0lLVy01UG9FSHloNHVjbFpsY3RxdmFObmNiaGVXMlBDMVpkaUM2NW9Nb0dBekJLMHJvNEtPMmE3enlPaV9WSU12bXNsNjE0LTdDTGt1elNqcWhmU2JydWhRWVJVbnpCRXF5RWVlRFpqdHI4eVN1OHNuTGl6YkxLSmtiWVFpckxJMm5hbEpxTFo1TXBSdWhtNkVHVUJfMXVVM0hjNzc?oc=5",
@@ -11,6 +11,20 @@
    "source": "The New Indian Express (via Google News)",
    "needs_original_url": true,
    "id": "7b982be85d9a2220"
+  }
+ },
+ "981c126786380fd9": {
+  "first_kept": "2026-12-18T02:46:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-18T02:46:01+00:00",
+  "item": {
+   "title": "위성통신부터 우주 데이터센터까지…‘허니비’로 우주 모빌리티 시대 여는 코스모비",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iYmI3VDR1aFc0a3REeXpHbjB6Uy10cU9fRE9DNnJtdm0xOWJieVlabi14a2lQcEpCTkNEN01pajFldC1yTWNteHBsY2ZadjJlaFVyeWFxRERpeVF1VnBvUERtS0FJQdIBZkFVX3lxTE5iYmI3VDR1aFc0a3REeXpHbjB6Uy10cU9fRE9DNnJtdm0xOWJieVlabi14a2lQcEpCTkNEN01pajFldC1yTWNteHBsY2ZadjJlaFVyeWFxRERpeVF1VnBvUERtS0FJQQ?oc=5",
+   "summary": "",
+   "published": "2026-12-17T05:22+00:00",
+   "source": "동아일보 (via Google News)",
+   "needs_original_url": true,
+   "id": "981c126786380fd9"
   }
  }
 }
