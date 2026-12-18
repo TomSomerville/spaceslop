@@ -8,6 +8,12 @@ sources:
   - name: IUX24 (Florida Today report)
     title: "SpaceX Plans to Retire Falcon 9 Rocket"
     url: https://www.iux24.com/news/spacex-plans-to-retire-falcon-9-rocket-raising-concerns-across-commercial-space-industry-20261218/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Falcon_9_first_stage_at_LZ-1%28two%29.jpg/1280px-Falcon_9_first_stage_at_LZ-1%28two%29.jpg
+  alt: "Archive photo of a Falcon 9 first stage after landing at Landing Zone 1"
+  credit: "SpaceX Photos / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_at_LZ-1(two).jpg
 ---
 
 Talk that SpaceX will retire Falcon 9 is landing hard on the companies that built their plans around it. Dale Ketcham, a former Space Florida executive, called the prospect a "surprise body blow" to the space industry, according to a Dec. 18 report that carries a Florida Today photo credit and was republished by IUX24. We could not locate the original Florida Today page, so the details below come from that republished copy.
