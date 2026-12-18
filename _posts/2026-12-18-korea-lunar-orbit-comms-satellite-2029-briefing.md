@@ -4,6 +4,12 @@ date: 2026-12-18 04:35:00 +0000
 summary: "KASA held a project briefing for a 2029 lunar-orbit communications satellite that would relay far-side data and test a laser link, with development starting in 2027."
 category: moon
 story_key: korea-lunar-orbit-comms-satellite-2029
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409190024/NHQ202409190024~large.jpg
+  alt: "Archive photo: KASA Administrator Youngbin Yoon speaks at a September 2024 meeting with NASA in Washington"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409190024
 sources:
   - name: Yonhap News (via Newstomato)
     title: "2029년 달 궤도 통신위성 보내 '광통신' 실증한다"
