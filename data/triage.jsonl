@@ -23635,3 +23635,18 @@
 {"run": "2026-12-18T18:30Z", "id": "df7ba4ff4af7330c", "title": "Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval", "decision": "covered", "reason": "same event already posted", "post": "2026-12-15-fcc-approves-rocket-lab-iridium-acquisition.md"}
 {"run": "2026-12-18T18:30Z", "id": "126ab2d4f4ccc0be", "title": "Rocket Lab's Neutron Is Set to Fly in 2027. Here's What $5,000 Invested Before Launch Could Be Worth by 2030", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-18T18:30Z", "id": "aa536f6b552267d0", "title": "\uc5ec\uc218\ud574\uacbd, \ub204\ub9ac\ud638 5\ucc28 \ubc1c\uc0ac \uc548\uc804\uad00\ub9ac\uacf5\ub85c\ub85c \uc6b0\uc8fc\ud56d\uacf5\uccad\uc7a5 \ud45c\ucc3d \uc218\uc0c1", "decision": "out-of-scope", "reason": "local award ceremony, no industry news", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "89e63016f8392e1c", "title": "Hanwha HLV-1", "decision": "covered", "reason": "same event", "post": "2026-12-17-hanwha-hlv-1-basic-design-complete-2028-launch.md"}
+{"run": "2026-12-18T18:45Z", "id": "d9c5c6afa8885fce", "title": "SpaceX ten Starship pads Louisiana", "decision": "covered", "reason": "Shotwell town hall post", "post": "2026-12-17-shotwell-landry-kaplan-town-hall-starbase-louisiana-permits.md"}
+{"run": "2026-12-18T18:45Z", "id": "d10a901fd03cf039", "title": "NICER ends", "decision": "covered", "reason": "", "post": "2026-12-16-nicer-stowed-on-cygnus-xl-for-may-disposal.md"}
+{"run": "2026-12-18T18:45Z", "id": "14a860a4eb9f9e05", "title": "SpaceX Bastrop $60M", "decision": "retry", "reason": "could not read source", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "a0e36045ebfb3add", "title": "TV segment", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "92fe667063778fa4", "title": "Rocket Lab first mission $266M", "decision": "covered", "reason": "", "post": "2026-12-18-rocket-lab-first-mission-266m-space-force-contract.md"}
+{"run": "2026-12-18T18:45Z", "id": "21c249eed5e2994d", "title": "data centers NH", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "3f8ecd619bbeda29", "title": "Kinzinger", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "8b3709565a21d283", "title": "L3Harris FAA", "decision": "out-of-scope", "reason": "FAA telecom outage, not space", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "70fed0f686edaf46", "title": "Ariane 6 infographic", "decision": "out-of-scope", "reason": "old graphic", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "fd20a0b7d5e9a4b7", "title": "VyomIC raises", "decision": "covered", "reason": "", "post": "2026-12-16-vyomic-rainmatter-rs106-crore-leo-pnt.md"}
+{"run": "2026-12-18T18:45Z", "id": "f86af0e6dee7e5e3", "title": "soccer", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "138a3894956c33d0", "title": "Klopp", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "71675182531a5dc5", "title": "toy series", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2026-12-18T18:45Z", "id": "launch-yaogan-50-05", "title": "Yaogan 50-05 Long March 6A", "decision": "write", "reason": "recent launch", "post": "2026-12-18-long-march-6a-yaogan-50-05-taiyuan.md"}
