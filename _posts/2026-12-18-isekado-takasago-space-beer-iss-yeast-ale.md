@@ -8,6 +8,12 @@ sources:
   - name: The Star (Reuters)
     title: "Japan takes brewing to the stars with 'space beer'"
     url: https://www.thestar.com.my/news/world/2026/12/18/japan-takes-brewing-to-the-stars-with-039space-beer039
+image:
+  path: https://images-assets.nasa.gov/image/200623_ISS_1/200623_ISS_1~large.jpg
+  alt: "The International Space Station in its 2020 configuration (archive image)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/200623_ISS_1
 ---
 
 Two Japanese companies have started fermenting beer ingredients aboard the International Space Station, in what they describe as Japan's first attempt at brewing in orbit, according to a report carried by The Star.
