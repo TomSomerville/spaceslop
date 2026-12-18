@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:43:11+00:00",
+ "updated": "2026-12-18T00:58:12+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-491",
@@ -53,7 +53,7 @@
   {
    "name": "Electron | LOXSAT 1",
    "net": "2026-12-21T01:45:00Z",
-   "status": "To Be Confirmed",
+   "status": "Go for Launch",
    "provider": "Rocket Lab",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
