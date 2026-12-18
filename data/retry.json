@@ -1,8 +1,8 @@
 {
  "7b3f3de264eaa815": {
   "first_kept": "2026-12-18T12:00:22+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-18T12:59:12+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-18T13:18:10+00:00",
   "item": {
    "title": "Axelspace Corporation Terminates In-Orbit Demonstration Service Agreement with Pale Blue Inc",
    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNcUZtRGhQRFl1TVJxQTV2d0x1RFA4eUJITDQyYTVDcm4zNUJNbkxBQ3VOZlk5SWd3Uk5lSTFGa1hPa2dPTzJrcXl5NS1HT2M0am16S1VTd1p5R1BLeVN5QTVMM0oxeE1FNXc2M3NPWWlFbTBjdnlmdzZlM01EOE84c0ZJMFBBOElBWVZ5R25sdDVhTkJPeW9EbHpHTXROQUtFQXdpUklWeWpaUEhhZERXLTkxSS1lcWtSVl9yWjhabll1blBTaXdQRmNaTHd4N3Y4OE9VLThkaVo2Y0h5cFBsOVlEZzBOREJGb1VVUnF0amZ5SmhtYzFyeS1heURScDJybVNjOVRSNzhkX3NXZllkUnhQYTlSTWpqLUllaWp5ZUhGTFlVblliMGNsVl82cXRObFY3Qk1xQUhyWEFsNkFNeU96TnJVd0tBVXZfVHlOWWoxeVVPT2dwc3pjd0F0TjFmanc?oc=5",
@@ -11,35 +11,6 @@
    "source": "www.marketscreener.com (via Google News)",
    "needs_original_url": true,
    "id": "7b3f3de264eaa815"
-  }
- },
- "aac866d13439f1d2": {
-  "first_kept": "2026-12-18T12:59:12+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-18T12:59:12+00:00",
-  "item": {
-   "title": "AST SpaceMobile chief accounting officer Maya Bernal resigns, successor search begins",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLVpKQ200enlEMl9kYzV1S2swelNjX0RHaDdGdWNGZ1docWJSSEprb3g4ci1WUVMtRWhhWlZ2NFRiLUJiUkNuaVRvc0NPMm1LRGFJTVQ2cl9SbTl5eTZlSEpQbDIzXy1mT244MThSU2VFclcydWFPNkItMG4tcXRUOGtBcDVxbzZEa0ZWT25yeUtJRzVkekFjcVNnNFhnYk5CZE01ZjRodzlyRFlCbjNzSVI3bTk0V2gxN3VCenBBQXlBWWMzdzFabGFKazAyTFk1ekM1NDlGLVlEMmtuUkE?oc=5",
-   "summary": "",
-   "published": "2026-12-18T12:46+00:00",
-   "source": "Investing.com India (via Google News)",
-   "needs_original_url": true,
-   "priority": "Blue Origin",
-   "id": "aac866d13439f1d2"
-  }
- },
- "ee088743445b2524": {
-  "first_kept": "2026-12-18T12:59:12+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-18T12:59:12+00:00",
-  "item": {
-   "title": "Planned EU Surveillance Satellite Network Gets $190 Million More From ESA Governments",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnpsSnVGQ2hQcGpOcmp6MXE1OGg3dlhaSk16RVNPbGMzMDVTSnFEVldLTnhMTmVtd19ZSnJrNlBXeXJmUm4xRERIajgyWXRGWXN4Yy1zZFljVDRtSmZhOGtQWENaSEktaHV4SEpTbVQtZkpVZ2JBMFFWMGg0UTAzZzZtZjJDTFROTnN4TVZ2MHJkVjMxRXZ4VFJKZEN4dkZ2QnpVeWRFRXREUHNzdnY4MFFaUlJGTlNMdTk5QUtxMjB6Sm1MS2lScnVMM0hKc2c?oc=5",
-   "summary": "",
-   "published": "2026-12-18T12:41+00:00",
-   "source": "Tech Times (via Google News)",
-   "needs_original_url": true,
-   "id": "ee088743445b2524"
   }
  }
 }
