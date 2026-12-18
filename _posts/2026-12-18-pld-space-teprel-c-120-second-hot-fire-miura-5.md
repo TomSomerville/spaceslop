@@ -4,6 +4,12 @@ date: 2026-12-18 09:50:00 +0000
 summary: "The Spanish launch company says a 120-second hot fire of its TEPREL-C engine is complete, part of the qualification campaign for Miura 5's first stage."
 category: vehicles
 story_key: pld-teprel-c-120s-hot-fire
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/8/84/Miura_5.png
+  alt: "Illustration of the Miura 5 launch vehicle (artwork, not a photo of the test)"
+  credit: "Animalculum / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Miura_5.png
 sources:
   - name: Infodefensa
     title: "PLD Space completa un encendido de 120 segundos del motor Teprel-C en la campaña de calificación de la primera etapa del Miura 5"
