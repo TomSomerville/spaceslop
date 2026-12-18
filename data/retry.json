@@ -1,8 +1,8 @@
 {
  "14a860a4eb9f9e05": {
   "first_kept": "2026-12-18T18:28:49+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-18T18:28:49+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-18T18:44:20+00:00",
   "item": {
    "title": "SpaceX plans $60M employee amenities project in Bastrop County",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3NoRTE0YjItQkpZVnFvQTlrd1E3Q3d4dTRoNzZ2VEs4ZVAtb1NTb3RtS3E3SG4zQnZ5RGxyalAxTEVZanBGV3BZcjlhck5vZGx4WlNWZEREM0xOZFNITlhWUEZSMU9NT3ZpMlZ1U2NHdmFOc2VGOVREdDJlRzQ0eVhrZlNQUExwWFF3QnhjNEQtd2VtVG16ZHZn?oc=5",
@@ -11,6 +11,20 @@
    "source": "The Real Deal (via Google News)",
    "needs_original_url": true,
    "id": "14a860a4eb9f9e05"
+  }
+ },
+ "ec61a40e87581c6b": {
+  "first_kept": "2026-12-18T18:44:20+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-18T18:44:20+00:00",
+  "item": {
+   "title": "任務完成！陸可回收火箭 再添成功案例",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42Mlk5cEFPakpVQUVGY2ZoTEQtVHNWU21fbVR2dWNpcGRtcmg4anJMbTIycGxnd0E0aXlTX0w0blFDczMyUkhmVXNPMERvQTJTb2ZSbjVxQkthWG1FWVVJMExKLTRfemRuVW01ZURoNXVMQdIBVkFVX3lxTE5yWC1fUTY4TWZtRWYtNjB3cnRDMGxQTDhxdmJlV2p0a1hNRVJJOV9OdGV2dWxDTGJNd2trSm81Qnd1bTUwQXZCbi1weFpJYTRzbFBad1Nn?oc=5",
+   "summary": "",
+   "published": "2026-12-18T18:23+00:00",
+   "source": "UDN (via Google News)",
+   "needs_original_url": true,
+   "id": "ec61a40e87581c6b"
   }
  }
 }
