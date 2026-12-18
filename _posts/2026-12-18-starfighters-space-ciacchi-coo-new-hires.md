@@ -4,6 +4,12 @@ date: 2026-12-18 15:45:00 +0000
 summary: "The F-104 flight-test company made its director of flight operations chief operations officer and hired three people for communications, sales and maintenance."
 category: industry
 story_key: starfighters-space-ciacchi-coo
+image:
+  path: https://images-assets.nasa.gov/image/KSC-2012-1073/KSC-2012-1073~large.jpg
+  alt: "Starfighters' F-104 aircraft at the Shuttle Landing Facility, Kennedy Space Center (2012 archive photo)"
+  credit: "KSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-2012-1073
 sources:
   - name: Starfighters Space (via StockTitan)
     title: "Starfighters Space Announces the Promotion and Addition of Personnel to Support Targeted Business Growth"
