@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:15:39+00:00",
+ "updated": "2026-12-18T14:28:35+00:00",
  "upcoming": [
   {
    "name": "Long March 6A | Unknown Payload",
@@ -7,13 +7,6 @@
    "status": "Go for Launch",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Taiyuan Satellite Launch Center, People's Republic of China"
-  },
-  {
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-19T00:37:05Z",
-   "status": "To Be Confirmed",
-   "provider": "Arianespace",
-   "location": "Guiana Space Centre, French Guiana"
   },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
@@ -105,6 +98,13 @@
    "status": "To Be Confirmed",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Arianespace",
+   "location": "Guiana Space Centre, French Guiana"
   }
  ]
 }
