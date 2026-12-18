@@ -11,6 +11,12 @@ sources:
   - name: Reuters (via WHTC)
     title: "Elon Musk says SpaceX and he will donate incremental shares monthly"
     url: https://whtc.com/2026/12/17/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/a/a3/Elon_Musk_2019.jpg
+  alt: "Archive photo of SpaceX CEO Elon Musk at U.S. Northern Command in 2019"
+  credit: "Courtesy Photo / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Elon_Musk_2019.jpg
 ---
 
 Elon Musk said on Thursday, December 17, that he and SpaceX will donate additional shares every month as more parents activate their children's Trump Accounts, according to Reuters. The statement turns what had been a one-time pledge into an ongoing, rolling distribution.
