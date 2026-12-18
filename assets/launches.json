@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:43:37+00:00",
+ "updated": "2026-12-18T21:57:55+00:00",
  "upcoming": [
   {
    "name": "Long March 6A | Yaogan 50-05",
@@ -79,9 +79,9 @@
    "location": "Haiyang Oriental Spaceport"
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "name": "Falcon 9 Block 5 | USSF-494",
    "net": "2026-12-28T01:48:00Z",
-   "status": "To Be Confirmed",
+   "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
   },
