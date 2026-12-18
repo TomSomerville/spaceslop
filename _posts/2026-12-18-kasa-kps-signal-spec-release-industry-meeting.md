@@ -4,6 +4,12 @@ date: 2026-12-18 04:50:00 +0000
 summary: "KASA told 21 companies it will release the GPS-compatible KPS signal specification first, with proprietary signals to follow, as the first satellite is assembled."
 category: policy
 story_key: kps-signal-spec-release
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409190024/NHQ202409190024~large.jpg
+  alt: "Archive photo: KASA Administrator Youngbin Yoon speaks at a September 2024 meeting with NASA in Washington"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409190024
 sources:
   - name: Economy Science
     title: "우주항공청, 한국형 위성항법시스템 신호 규격 공개 추진…KPS 산업 생태계 키운다"
