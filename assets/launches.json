@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:15:55+00:00",
+ "updated": "2026-12-18T00:27:58+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-491",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-18T00:36:00Z",
+   "net": "2026-12-18T00:37:05Z",
    "status": "Go for Launch",
    "provider": "Arianespace",
    "location": "Guiana Space Centre, French Guiana"
