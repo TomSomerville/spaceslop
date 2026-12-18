@@ -8,6 +8,12 @@ sources:
   - name: ArianeGroup
     title: "Flight VA272 launch update"
     url: https://www.ariane.group/en/news/flight-va272-launch-update/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/b/b3/Ariane_6_ESA-CC.jpg
+  alt: "Archive photo of Ariane 6 at Europe's spaceport in French Guiana during a mobile gantry test"
+  credit: "ESA / M. Pedoussaut CC-BY SA 3.0 IGO / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Ariane_6_ESA-CC.jpg
 ---
 
 ArianeGroup has put an official explanation on the halted Ariane 6 launch of Metop-SG B1. In its VA272 update, the launcher prime said that "due to a technical event, the synchronous sequence has to be stopped." Ariane 6 and its passenger, the Metop-SGB1 weather satellite, are "in stable and safe conditions," it added.
