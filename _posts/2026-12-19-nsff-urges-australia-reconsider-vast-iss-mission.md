@@ -8,6 +8,12 @@ sources:
   - name: Space & Defense
     title: "National Space Flight Foundation questions EPIC-1 funding decision, urges reconsideration of Vast proposal"
     url: https://spaceanddefense.io/national-space-flight-foundation-questions-epic-1-funding-decision-urges-reconsideration-of-vast-proposal/
+image:
+  path: https://images-assets.nasa.gov/image/200623_ISS_1/200623_ISS_1~large.jpg
+  alt: "Diagram of the International Space Station in its 2020 configuration (archive graphic)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/200623_ISS_1
 ---
 
 Australia's National Space Flight Foundation (NSFF) has asked the federal government to take another look at Vast's offer to fly an Australian to the International Space Station in 2027, a day after the European Space Agency turned down Canberra's final bid for a seat on its EPIC-1 mission. The call was reported by Space & Defense on December 19. It follows our earlier report on [ESA's rejection](/2026/12/18/esa-rejects-australia-final-bid-bennell-pegg-epic/).
