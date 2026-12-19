@@ -24547,3 +24547,4 @@
 {"run": "2026-12-19T09:45Z", "id": "053f8eabdf2d3d84", "title": "\u611b\u570b\u4e3b\u7fa9\u6559\u80b2\u57fa\u5730| \u5c08\u984c\u7bc0\u76ee", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-19T09:45Z", "id": "1cac66fd06da0d50", "title": "Waverley paddle steamer appears in photograph taken from space", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-19T09:45Z", "id": "f17c4d10b39eed3f", "title": "Abyro Capital picks four spacetech startups under Beacon accelerator program, earmarks $2.5 million", "decision": "write", "reason": "Beacon cohort", "post": "2026-12-19-abyro-capital-beacon-four-indian-spacetech-startups.md"}
+{"run":"2026-12-19T09:50Z","id":"none","title":"no new candidates; sweeps found nothing uncovered","decision":"covered","reason":"collector returned 0 candidates; web sweeps and launch list all already on site","post":""}
