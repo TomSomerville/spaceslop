@@ -8,9 +8,6 @@ sources:
   - name: Stock Titan
     title: "Some Satellite Hardware Leaves the US Weapons Export List, but Rockets Stay"
     url: https://www.stocktitan.net/articles/us-space-export-rules-itar-satellite-hardware-june-2027
-  - name: LIFE (Taiwan)
-    title: "美國鬆綁部分衛星硬體出口管制 火箭與引擎續列軍品清單"
-    url: https://news.google.com/rss/articles/CBMi9AJBVV95cUxNcFJsbXoyLXVub2JyblVaTU1OTkVxbjRQd0djdzZBOXhtWnhJNHJZMzRxOE1sNERjaEhjZ1MwMDB2Y1BudVkxbnY5bzdFVU9xV3NPRFQ5
 ---
 The United States is loosening export controls on a slice of satellite hardware, but not on the rockets that launch it. Two interim final rules, one from the State Department covering the U.S. Munitions List (USML) and a companion from Commerce's Bureau of Industry and Security (BIS), were filed for public inspection on December 18, according to an analysis by Stock Titan. Federal Register publication is scheduled for December 21, and both rules take effect on June 1, 2027.
 
@@ -28,4 +25,4 @@ Launch vehicles, rocket motors and engines (including combustion chambers, ignit
 
 SpaceX argued in a December 2024 comment letter that release mechanisms, adapters and dispensers belong on the Commerce Control List. The new rules move separation systems and release mechanisms, but not the payload fairings SpaceX also asked about. Unnamed commenters who said controls on liquid-propellant launch vehicles may hurt U.S. competitiveness were turned down by State.
 
-Comments are due 60 days after publication, around February 19, 2027. Existing ITAR authorizations stay valid until they expire. A Taiwanese outlet, LIFE, also reported the change, noting that rockets and engines remain on the munitions list. The State Department's own release was not readable this run, so the details above rest on the Stock Titan analysis of the rule text.
+Comments are due 60 days after publication, around February 19, 2027. Existing ITAR authorizations stay valid until they expire. The State Department's own release was not readable this run, so the details above rest on the Stock Titan analysis of the rule text.

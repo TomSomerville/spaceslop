@@ -8,9 +8,6 @@ sources:
   - name: Analytics India Magazine
     title: "Abyro Capital Picks 4 Space Startups, Earmarks $2.5 Mn Fund"
     url: https://analyticsindiamag.com/ai-news/abyro-capital-picks-4-space-startups-earmarks-25-mn-fund
-  - name: The Economic Times
-    title: "Abyro Capital picks four spacetech startups under Beacon accelerator program, earmarks $2.5 million"
-    url: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYl96dXVHUlh0WHY2bHpxT3RYcElYWEhybXNpMGIwUUhVUWRUSVZHdmhFWFN0VENpd283QUJUd19zOEFBYTUwWDNCZFgwTzBrYUpEV3FlMWZsQlVpUEdjRFVubXRkVldybmhndldZUWo1aS1Oc0I2NzFVSi1Z
 ---
 Abyro Capital, a Hyderabad-based venture firm, has selected four Indian spacetech startups for the first cohort of its Beacon programme and set aside $2.5 million for space investments, about 10 percent of its fund. The four came from more than 100 applications. The money is earmarked rather than committed: the startups become eligible for investment as they hit technical and commercial milestones.
 
