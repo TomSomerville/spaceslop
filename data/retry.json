@@ -1,8 +1,8 @@
 {
  "da8691b3e3065d09": {
   "first_kept": "2026-12-19T00:17:59+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-19T00:46:06+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-19T01:00:10+00:00",
   "item": {
    "title": "AST SpaceMobile Tips Next-Gen Satellites To Connect Over Wi-Fi",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUm1kZzZtT2JpYy1DU3ExSWIyWWFnTXliUWpINjdUZHh3TVo0dmt5WFBFVUxhd3Z6VHJMUmxPTE9DSVM1XzBxakh4WTQ5NVpybWxkY0hNczRReFhIU3VQNU1XN1E0bXl2eXJiVTFHVE81ZGV6UElZWlZWeTk2U3FQek5YYkhSaEx0dXAxbWdvVlp0WnVtdnhtUlZEZDlWX1V0dXRR?oc=5",
@@ -11,6 +11,20 @@
    "source": "PCMag Australia (via Google News)",
    "needs_original_url": true,
    "id": "da8691b3e3065d09"
+  }
+ },
+ "c429f9871ed9aeea": {
+  "first_kept": "2026-12-19T01:00:10+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-19T01:00:10+00:00",
+  "item": {
+   "title": "HydRON – The fibre of the sky",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUDVwTUhERGVuS3BVUnpTckIxZEgxVTRoclhDZTh6bjd6Y09MeGtHOUV1TWU3c1ZKZ1drN0RLeHE2c2FPX2gyRmlxR0tzZm5YdjNXZ2FFZlBCdmpLc2VKYnV3c0JGSUFabU9JMTZ4UWJ5TmhCaHpwMV9BRHgxZkFXQ1BONnRqdU9lblNibldOMUV5OHREaWd4aURVV1NfanVSR1kzTFJXTVQ0MmExLWtsbmRXdHkxcF9QOHBpakx5TTViS1J4aFowZEwyRGNoUHB4TUlWb3BMQkp2bm4xQV84?oc=5",
+   "summary": "",
+   "published": "2026-12-18T22:23+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "c429f9871ed9aeea"
   }
  }
 }
