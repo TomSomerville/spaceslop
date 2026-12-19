@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:15:38+00:00",
+ "updated": "2026-12-19T10:27:42+00:00",
  "upcoming": [
   {
    "name": "Long March 6A | Yaogan 50-05",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T10:52:00Z",
+   "net": "2026-12-19T11:18:00Z",
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA"
@@ -73,8 +73,8 @@
   },
   {
    "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-26T10:00:00Z",
-   "status": "To Be Confirmed",
+   "net": "2026-12-26T11:40:00Z",
+   "status": "Go for Launch",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
   },

@@ -22,6 +22,6 @@ Lim said a systematic support framework is needed to back the Jeju space vision 
 
 ## Why it matters
 
-Jeju is one of the candidate locations in South Korea's search for a second space center, a process covered in our reporting on [Korea's second space center shortlist](/2026/12/05/korea-second-space-center-goheung-jeju/). A local ordinance does not decide that contest, but it signals that the province wants the rules for companies, safety and neighbouring communities in place before any national decision, and it gives it a policy hook for the startup events it has already hosted.
+Jeju lost the contest to host South Korea's second space center, which went to Goheung ([reported December 9](/2026/12/09/korea-confirms-goheung-second-space-center/)). The ordinance suggests the island is pressing ahead with its own space ambitions anyway. A local ordinance cannot change that national decision, but it puts rules for companies, launch safety and neighbouring communities in place before any future activity.
 
 The caveat is that every report found is a regional press item built on the same sponsor material. The full text of the ordinance, its budget commitments and its promulgation and effective dates were not available, so those details remain unconfirmed.

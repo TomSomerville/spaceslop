@@ -24580,3 +24580,20 @@
 {"run": "2026-12-19T10:20Z", "id": "738d94df18119e5d", "title": "화성시, 내년 예산 6조 돌파…울산시 넘고 기초지자체 최대", "decision": "out-of-scope", "reason": "non-space or local noise", "post": ""}
 {"run": "2026-12-19T10:20Z", "id": "4882064326b18790", "title": "순천시, 우주·방산 '1순위 정책 사업'...구체적 실행 로드맵은 '과제'", "decision": "out-of-scope", "reason": "non-space or local noise", "post": ""}
 {"run": "2026-12-19T10:20Z", "id": "db47b947f21b8cac", "title": "화성시, 예산 6조 시대 열었다…내년 본예산 6조1625억원 확정", "decision": "out-of-scope", "reason": "non-space or local noise", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "044b1d10bd00524f", "title": "임정은 의원 대표발의, 우주산업 육성 및 지원 조례 본회의 통과", "decision": "write", "reason": "Jeju ordinance", "post": "2026-12-19-jeju-council-passes-space-industry-ordinance.md"}
+{"run": "2026-12-19 10:28Z", "id": "2198f221b37fc3b1", "title": "Taiwan eyes closer NASA ties as US space bill clears Congress", "decision": "retry", "reason": "TASA Act via Taiwan News; source 403", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "48eae60ceac4e828", "title": "中国で再使用型ロケット実験機が垂直離着陸に成功", "decision": "covered", "reason": "Galactic Energy VTVL hop", "post": "2026-12-18-galactic-energy-pallas-1-vtvl-hop-5km-landing.md"}
+{"run": "2026-12-19 10:28Z", "id": "05fb0c8e7164fc11", "title": "Amazon Expands Launch Partnerships as SpaceX Prepares Leo Mission", "decision": "covered", "reason": "Amazon Leo LF-04", "post": "2026-12-11-amazon-leo-lf-04-falcon-9-december-19.md"}
+{"run": "2026-12-19 10:28Z", "id": "9304aae755825850", "title": "SpaceX Launches Amazon Leo Satellites Despite Starlink Rivalry", "decision": "covered", "reason": "Amazon Leo LF-04", "post": "2026-12-11-amazon-leo-lf-04-falcon-9-december-19.md"}
+{"run": "2026-12-19 10:28Z", "id": "5c2827afca874226", "title": "小型ロケット「カイロス」打ち上げ前に応援イベント 和歌山", "decision": "out-of-scope", "reason": "Kairos send-off event, no news", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "f787dab95a9fec37", "title": "Rocket Lab Shares Gain 6% Ahead of SpaceX Starship Launch", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "6bd46507c8ae8320", "title": "SpaceX Gains 6.4 Percent as Citi Sees Starship Progress", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "d6a1a01f6283fd2e", "title": "Rocket Lab Gains 6% as Space Stocks Rally Ahead of Starship Launch", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "a2294cf4f9bad5b4", "title": "Price performance", "decision": "out-of-scope", "reason": "stock price", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "8a76a8c1338f039d", "title": "Simply wow! First look at Starship Super Heavy booster at KSC Launch Complex 39A", "decision": "covered", "reason": "Booster 24 at LC-39A", "post": "2026-12-19-booster-24-first-tanking-test-lc-39a-completed.md"}
+{"run": "2026-12-19 10:28Z", "id": "d2704895a7385a70", "title": "Ariane 6 liftoff VA271 – vertical", "decision": "covered", "reason": "Ariane 6 launch image", "post": "2026-12-18-ariane-6-va272-rescheduled-december-19.md"}
+{"run": "2026-12-19 10:28Z", "id": "c37001d750a7fd09", "title": "MAGPIE team at signing ceremony", "decision": "duplicate", "reason": "MAGPIE signing, September event image", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "3059463a4196f133", "title": "ESA and Canada renew partnership in space science and technology", "decision": "duplicate", "reason": "ESA-Canada, no new Dec info found", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "c87fcd9e8141bd73", "title": "ESA's Celeste demonstrates 5G positioning signals from low Earth orbit", "decision": "duplicate", "reason": "Celeste 5G demo dated Aug/Sept", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "ce7f6111b27eb104", "title": "NASA installs the DraGNS spectrometer on its Dragonfly Titan rotorcraft", "decision": "out-of-scope", "reason": "Dragonfly instrument science", "post": ""}
+{"run": "2026-12-19 10:28Z", "id": "4b7145f294a94491", "title": "Moon was inside-out during its infancy, study finds", "decision": "out-of-scope", "reason": "lunar science", "post": ""}
