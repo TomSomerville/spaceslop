@@ -4,6 +4,12 @@ date: 2026-12-19 06:40:00 +0000
 summary: "SpaceX has reportedly finished the first cryogenic tanking of a Super Heavy at Kennedy's LC-39A, a pad-systems test run without engines, while Flight 16 stays on for Texas."
 category: vehicles
 story_key: booster-24-pad-39a-rollout
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kennedy_Space_Center%2C_Launch_Complex_39A.jpg/1280px-Kennedy_Space_Center%2C_Launch_Complex_39A.jpg
+  alt: "Launch Complex 39A at Kennedy Space Center with the Starship launch tower on the right, January 2026"
+  credit: "Olga Ernst / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Kennedy_Space_Center,_Launch_Complex_39A.jpg
 sources:
   - name: Spaceflight Now
     title: "SpaceX places first Starship booster on Florida launch pad ahead of testing"
