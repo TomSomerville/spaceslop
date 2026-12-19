@@ -24905,3 +24905,10 @@
 {"run": "2026-12-19T15:45Z", "id": "e9d6234743e13cab", "title": "Ariane 6 artist's view", "decision": "out-of-scope", "reason": "image caption, no story", "post": ""}
 {"run": "2026-12-19T15:45Z", "id": "56ed7fe342d99365", "title": "Kanagawa Univ small rocket Nagasaki", "decision": "covered", "reason": "same event", "post": "2026-12-12-kanagawa-university-hybrid-rocket-launches-nagasaki.md"}
 {"run": "2026-12-19T15:45Z", "id": "c7bd8cb1b2bc2578", "title": "First MetOp-SG to launch in August", "decision": "out-of-scope", "reason": "old item, superseded by 2026-12-19 Ariane 6 Metop-SG B1 coverage", "post": ""}
+{"run": "2026-12-19T16:00Z", "id": "243ea6e1400d2bde", "title": "SpaceX launches 24 Amazon Leo satellites", "decision": "covered", "reason": "same event", "post": "2026-12-19-amazon-leo-lf-04-launches-b1080-30th-landing.md"}
+{"run": "2026-12-19T16:00Z", "id": "31b16844b67efbdd", "title": "Özdemir sees chances in space", "decision": "out-of-scope", "reason": "regional political commentary, no event", "post": ""}
+{"run": "2026-12-19T16:00Z", "id": "b0b0e62ef37ec3b1", "title": "格隆汇快讯", "decision": "out-of-scope", "reason": "stock ticker flash, no story", "post": ""}
+{"run": "2026-12-19T16:00Z", "id": "faa6d5a34249f74a", "title": "Kairos 4 one month out, local festival", "decision": "out-of-scope", "reason": "local festival; launch date already covered", "post": "2026-11-24-space-one-kairos-flight-4-january-22.md"}
+{"run": "2026-12-19T16:00Z", "id": "e8c33810acf48c22", "title": "Shenzhou-23/24 handover", "decision": "covered", "reason": "same event, Nov 28", "post": "2026-11-28-shenzhou-23-24-crews-complete-handover.md"}
+{"run": "2026-12-19T16:00Z", "id": "fc0d6e08700a19aa", "title": "China-Pakistan joint flight foreign ministry", "decision": "covered", "reason": "same event", "post": "2026-11-25-shenzhou-24-launches-first-foreign-astronaut.md"}
+{"run": "2026-12-19T16:00Z", "id": "1f6fdd71e34e34ef", "title": "Starship, Starliner Space Coast spotlight", "decision": "covered", "reason": "previews already on site", "post": "2026-12-19-starship-flight-16-two-stage-catch-december-20.md"}
