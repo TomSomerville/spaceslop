@@ -8,6 +8,12 @@ sources:
   - name: European Spaceflight
     title: "UK Government's Ownership Stake in SaxaVord Revealed to Be Around 35%"
     url: https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Latitude_Test_Zone_at_SaxaVord_Spaceport_1.jpg/1280px-Latitude_Test_Zone_at_SaxaVord_Spaceport_1.jpg
+  alt: "Latitude's test zone at SaxaVord Spaceport on Unst, Shetland (archive photo)"
+  credit: "Latitude / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Latitude_Test_Zone_at_SaxaVord_Spaceport_1.jpg
 ---
 
 The UK government owns roughly 35 percent of SaxaVord Spaceport, the first time the size of its stake has been made public. European Spaceflight reports that Secretary of State for Scotland Douglas Alexander gave the figure on December 9 while appearing before the Scottish Affairs Committee, where he described the spaceport's prospects as "pretty bright."
