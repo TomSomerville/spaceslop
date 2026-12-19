@@ -24819,3 +24819,9 @@
 {"run": "2026-12-19T13:50Z", "id": "3a931e12cc1ac54c", "title": "香港學校開設航天必修課 學生學做火箭和衛星 還參與嫦娥七號採樣車項目", "decision": "out-of-scope", "reason": "not space industry news / education / agency feature", "post": ""}
 {"run": "2026-12-19T13:50Z", "id": "65fe6e2f070045f8", "title": "Exploring the Moon", "decision": "out-of-scope", "reason": "not space industry news / education / agency feature", "post": ""}
 {"run": "2026-12-19T13:50Z", "id": "40b20ad0cfafb971", "title": "A Dizzying Year For Space 8 Essential Reads On Space Exploration In 2026", "decision": "out-of-scope", "reason": "not space industry news / education / agency feature", "post": ""}
+{"run": "2026-12-19T13:58Z", "id": "0c01be72b837ca0b", "title": "Department of Space Year-End Review 2026", "decision": "covered", "reason": "same event", "post": "2026-12-17-isro-department-of-space-2026-year-end-review.md"}
+{"run": "2026-12-19T13:58Z", "id": "13273647e70b7b91", "title": "SpaceX launches 24 Amazon Leo satellites", "decision": "covered", "reason": "same launch", "post": "2026-12-19-amazon-leo-lf-04-launches-b1080-30th-landing.md"}
+{"run": "2026-12-19T13:58Z", "id": "0345f2ea23ba302f", "title": "SpaceX rocket from Florida sends Amazon Leo sats", "decision": "covered", "reason": "same launch", "post": "2026-12-19-amazon-leo-lf-04-launches-b1080-30th-landing.md"}
+{"run": "2026-12-19T13:58Z", "id": "88a3281d7711bc1b", "title": "Canada India trade investment", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-19T13:58Z", "id": "52570da42fd4169d", "title": "NASA's Moon Base plan: room for four, resupply required", "decision": "covered", "reason": "Moon Base architecture already covered; no readable original", "post": "2026-12-17-nasa-updates-exploration-architecture-moon-base-mars.md"}
+{"run": "2026-12-19T13:58Z", "id": "d286b3c7f16a974e", "title": "Elements Eco Residences", "decision": "out-of-scope", "reason": "not space", "post": ""}
