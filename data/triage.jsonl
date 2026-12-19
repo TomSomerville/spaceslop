@@ -25239,3 +25239,13 @@
 {"run": "2026-12-19T23:00Z", "id": "d1c53b94dda2b4f2", "title": "Message from Outer Space to ECSL & IISL Members by ESA Astronaut Matthias Maurer", "decision": "out-of-scope", "reason": "astronomy/outreach/filler/non-space", "post": ""}
 {"run": "2026-12-19T23:00Z", "id": "e80a0cdcb361257b", "title": "Leonardo is aiming for energy autonomy: 43 MW of photovoltaic panels installed at 20 industrial sites", "decision": "out-of-scope", "reason": "astronomy/outreach/filler/non-space", "post": ""}
 {"run": "2026-12-19T23:00Z", "id": "bef4281e38aea0a2", "title": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News", "decision": "covered", "reason": "Iridium close already covered; rest stock tracker", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"id": "627db9f53f0f841c", "title": "SpaceX reschedules Starship's 16th flight test", "decision": "retry", "reason": "source unreadable (Google link); new date unconfirmed", "post": "", "run": "2026-12-19T23:17Z"}
+{"id": "eda162d6e6", "title": "Starship Flight 16 stacked", "decision": "covered", "reason": "existing Starship 16 post", "post": "2026-12-19-starship-flight-16-two-stage-catch-december-20.md", "run": "2026-12-19T23:17Z"}
+{"id": "6412616230", "title": "SpaceX millionaires buying homes", "decision": "out-of-scope", "reason": "real estate", "post": "", "run": "2026-12-19T23:17Z"}
+{"id": "7e58b6a957", "title": "Japan first beer brew aboard ISS", "decision": "covered", "reason": "same event", "post": "2026-12-18-isekado-takasago-space-beer-iss-yeast-ale.md", "run": "2026-12-19T23:17Z"}
+{"id": "bd4b4e230d", "title": "Skylab Christmas 1973", "decision": "out-of-scope", "reason": "history", "post": "", "run": "2026-12-19T23:17Z"}
+{"id": "d224ea77e3", "title": "IAQG IA9100", "decision": "out-of-scope", "reason": "aerospace quality standard, not space industry", "post": "", "run": "2026-12-19T23:17Z"}
+{"id": "b23f7f72f4", "title": "Soccer game log", "decision": "out-of-scope", "reason": "not space", "post": "", "run": "2026-12-19T23:17Z"}
+{"id": "d27b40354a", "title": "ESA Earth observation", "decision": "out-of-scope", "reason": "vague feature", "post": "", "run": "2026-12-19T23:17Z"}
+{"id": "544217b1e4", "title": "Flight va272 rescheduled", "decision": "write", "reason": "weather slip to Dec 21", "post": "2026-12-19-ariane-6-va272-weather-delay-december-21.md", "run": "2026-12-19T23:17Z"}
+{"id": "d3979fe7e9", "title": "Flug va272 start verschoben", "decision": "duplicate", "reason": "German version of same", "post": "2026-12-19-ariane-6-va272-weather-delay-december-21.md", "run": "2026-12-19T23:17Z"}
