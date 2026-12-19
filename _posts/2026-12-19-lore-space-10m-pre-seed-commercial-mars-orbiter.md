@@ -11,6 +11,12 @@ sources:
   - name: The Bay Area Brief
     title: "A startup wants to fly the first fully commercial Mars orbiter in 2028"
     url: https://thebayareabrief.com/articles/lore-space-first-fully-commercial-mars-orbiter-mars-1-2028-lauren-lyons-10-million-funding-data-relay-explained-dec-17-2026
+image:
+  path: https://images-assets.nasa.gov/image/PIA04758/PIA04758~large.jpg
+  alt: "Artist concept of NASA's Mars Reconnaissance Orbiter, an archive illustration of a Mars orbiter, not Lore Space's spacecraft"
+  credit: "NASA/JPL"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/PIA04758
 ---
 
 Lore Space, a new deep-space startup, came out of stealth on December 16 with a $10 million pre-seed round and a plan to put a privately built orbiter around Mars in late 2028.
