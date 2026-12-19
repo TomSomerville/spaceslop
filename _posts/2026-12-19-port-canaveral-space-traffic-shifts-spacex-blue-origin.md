@@ -8,6 +8,12 @@ sources:
   - name: Orlando Sentinel
     title: "Port Canaveral's busy space footprint to shift from SpaceX to Blue Origin, others"
     url: https://www.yahoo.com/news/us/articles/port-canaveral-busy-space-footprint-120000331.html
+image:
+  path: https://images-assets.nasa.gov/image/KSC-2012-3381/KSC-2012-3381~large.jpg
+  alt: "Archive photo (2012): an Atlas V booster is towed from the dock at Port Canaveral after arriving by barge"
+  credit: "KSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-2012-3381
 ---
 
 Port Canaveral's space business is changing hands. According to the Orlando Sentinel, the Florida port is handling far fewer SpaceX recoveries as the company moves Starlink launches to California, and it is betting that Blue Origin and others will take up the slack.
