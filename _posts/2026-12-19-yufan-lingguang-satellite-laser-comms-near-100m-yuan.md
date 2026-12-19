@@ -20,10 +20,8 @@ Yufan Lingguang was founded in November 2023 and works on the optical transmissi
 
 ## Flight record
 
-The company says nearly 30 of its units are already in orbit, supporting national key constellations and leading commercial space projects, with the longest in-orbit run exceeding two years. It also claims more than 6,000 hours of cumulative continuous link time. These figures come from the company by way of 36Kr and were not independently verified. The report also says the company holds a leading share in supplies for the second generation of the national satellite network constellation, a claim attributed to the outlet's reporting and likewise unconfirmed elsewhere.
+The company says nearly 30 of its units are already in orbit, supporting national key constellations and leading commercial space projects, with the longest in-orbit run exceeding two years. It also claims more than 6,000 hours of cumulative continuous link time. These figures come from the company by way of 36Kr and were not independently verified.
 
 ## Why it matters
 
-Laser inter-satellite links are becoming standard on large constellations, and China's megaconstellation plans, including the state-run SatNet programme, create demand for suppliers of such terminals and their components. A subcontractor with hardware already flying and money from an aerospace-industry-linked investor is the typical profile of the supply chain being built behind those programmes. The funding is reportedly meant for research and development and for production-line build-out.
-
-The company's earlier rounds were smaller. Public records point to an angel round in September 2024 worth tens of millions of yuan, though those details come from secondary listings rather than the company.
+Laser inter-satellite links are becoming standard on large constellations, which creates demand for suppliers of terminals and their components. A subcontractor with hardware already flying and money from an aerospace-industry-linked investor is a typical profile for the supply chain being built behind China's constellation programmes. The funding is reportedly meant for research and development and for production-line build-out.
