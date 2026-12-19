@@ -25214,3 +25214,12 @@
 {"run": "2026-12-19T22:40Z", "id": "fbb53fac4c34eb98", "title": "Musk $1T ARR", "decision": "covered", "reason": "Stale October earnings-call claim, stock commentary", "post": ""}
 {"run": "2026-12-19T22:40Z", "id": "a458be8beee141b1", "title": "Flex Axiom Solutions spin-off", "decision": "out-of-scope", "reason": "Not space industry", "post": ""}
 {"run": "2026-12-19T22:40Z", "id": "828c9301f80af196", "title": "Ukraine Nokia satcom", "decision": "covered", "reason": "Same event as Nokia/ICEYE LOI", "post": "2026-12-11-iceye-nokia-space-communications-2028-european-spacex-alternative.md"}
+{"run": "2026-12-19T22:50Z", "id": "e0b83ef35739e875", "title": "IAQG 發佈 IA9100:2026™ 標準", "decision": "out-of-scope", "reason": "aviation quality standard, not space", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "f739fcb15207cb60", "title": "Rocket Lab Stock And Other Defense Names Tied To Huntsville Space Command", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "1f49423605ec3025", "title": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape", "decision": "covered", "reason": "Apollo SpaceX financing, already triaged earlier", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "c3bcf1799cf0b563", "title": "帥化民談參觀珠海航展：這仗根本不該打", "decision": "out-of-scope", "reason": "commentary on air show, not industry", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "37703e0c11b29b5a", "title": "261207-F-WJ837-5531", "decision": "out-of-scope", "reason": "no content, image filename", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "7e029fa56c8a8370", "title": "神二十四乘組見記者 湯洪波將三訪“天宮”", "decision": "duplicate", "reason": "old Shenzhou/Korea item, already covered or out of scope", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "33452505c2e05d6a", "title": "神二十三返回在即 東風著陸場準備就緒", "decision": "duplicate", "reason": "old Shenzhou/Korea item, already covered or out of scope", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "4b7e6bd5d952cb57", "title": "神二十四今早發射 航天員乘組出征", "decision": "duplicate", "reason": "old Shenzhou/Korea item, already covered or out of scope", "post": ""}
+{"run": "2026-12-19T22:50Z", "id": "4fa1a987e0f8ef94", "title": "韓国、感染症発生から100日以内のワクチン開発・供給目指す…ロケット打ち上げ費用も10分の1に（KOREA WAVE）", "decision": "duplicate", "reason": "old Shenzhou/Korea item, already covered or out of scope", "post": ""}
