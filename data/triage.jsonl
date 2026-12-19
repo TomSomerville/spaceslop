@@ -24024,3 +24024,9 @@
 {"run": "2026-12-18T23:50Z", "id": "48ed25debba11be6", "title": "2026-12-18 \u300a\u74b0\u770b\u5929\u4e0b\u300b\uff1a \u6b50\u6d32\u7c4c\u5099\u81ea\u4e3b\u8f09\u4eba\u822a\u5929\u80fd\u529b\u5206\u6790\u6307\u5180\u6e1b\u5c0d\u7f8e\u4f9d\u8cf4", "decision": "out-of-scope", "reason": "not in scope / not news", "post": ""}
 {"run": "2026-12-18T23:50Z", "id": "252b14f9441dd92e", "title": "US unveils innovative approach to launching hypersonic jet prototypes", "decision": "out-of-scope", "reason": "not in scope / not news", "post": ""}
 {"run": "2026-12-18T23:50Z", "id": "a0937009ccb12e54", "title": "Star Clusters in the Andromeda Galaxy", "decision": "out-of-scope", "reason": "not in scope / not news", "post": ""}
+{"run": "2026-12-19T00:10Z", "id": "006a95aa7c919f1e", "title": "", "decision": "retry", "reason": "Booster 24 test WESH; no source readable", "post": ""}
+{"run": "2026-12-19T00:10Z", "id": "ec5c0934f2c98e7e", "title": "", "decision": "retry", "reason": "USSF GEO missions; Aviation Week unreadable, no corroboration", "post": ""}
+{"run": "2026-12-19T00:10Z", "id": "eeafb997f58cfbcb", "title": "", "decision": "out-of-scope", "reason": "ESA ALEK article dated April 2025, old", "post": ""}
+{"run": "2026-12-19T00:10Z", "id": "1ef16ccbe3ccd8d8", "title": "", "decision": "covered", "reason": "MDA CLS", "post": ""}
+{"run": "2026-12-19T00:10Z", "id": "955f6213c5044fdd", "title": "", "decision": "covered", "reason": "architecture", "post": ""}
+{"run": "2026-12-19T00:10Z", "id": "2516782ab4c45134", "title": "", "decision": "covered", "reason": "galactic energy", "post": ""}
