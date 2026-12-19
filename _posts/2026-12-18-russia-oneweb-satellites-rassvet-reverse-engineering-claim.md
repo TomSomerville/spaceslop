@@ -8,6 +8,12 @@ sources:
   - name: bne IntelliNews
     title: "Russia may have reverse engineered 36 seized OneWeb satellites to build its Starlink rival"
     url: https://www.intellinews.com/russia-may-have-reverse-engineered-36-seized-oneweb-satellites-to-build-its-starlink-rival/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/f/f6/Soyuz_2.1b_GLONASS-K2_13L_launch_01.jpg
+  alt: "A Soyuz-2.1b rocket lifts off on an earlier mission (archive photo, not the Rassvet launch)"
+  credit: "Ministry of Defence of the Russian Federation / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Soyuz_2.1b_GLONASS-K2_13L_launch_01.jpg
 ---
 
 Ukraine's Defense Express reported on December 12 that Russia may have reverse-engineered the 36 OneWeb satellites it has held since 2022 to speed up Rassvet, its Starlink competitor. It offered no direct proof, and bne IntelliNews, which summarised the claim, stresses that point.
