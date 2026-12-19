@@ -25249,3 +25249,11 @@
 {"id": "d27b40354a", "title": "ESA Earth observation", "decision": "out-of-scope", "reason": "vague feature", "post": "", "run": "2026-12-19T23:17Z"}
 {"id": "544217b1e4", "title": "Flight va272 rescheduled", "decision": "write", "reason": "weather slip to Dec 21", "post": "2026-12-19-ariane-6-va272-weather-delay-december-21.md", "run": "2026-12-19T23:17Z"}
 {"id": "d3979fe7e9", "title": "Flug va272 start verschoben", "decision": "duplicate", "reason": "German version of same", "post": "2026-12-19-ariane-6-va272-weather-delay-december-21.md", "run": "2026-12-19T23:17Z"}
+{"run": "2026-12-19T23:40Z", "id": "5968dfca20bf8308", "title": "Tesla stock options after SpaceX merger", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-19T23:40Z", "id": "627db9f53f0f841c", "title": "SpaceX reschedules Starship 16th flight", "decision": "covered", "reason": "Flight 16 already covered; no new readable detail", "post": "2026-12-19-starship-flight-16-two-stage-catch-december-20.md"}
+{"run": "2026-12-19T23:40Z", "id": "b1bdcf594cf435ba", "title": "Flight VA272 launch rescheduled", "decision": "covered", "reason": "same VA272 slip", "post": "2026-12-19-ariane-6-va272-weather-delay-december-21.md"}
+{"run": "2026-12-19T23:40Z", "id": "db7e22a00d3e29d1", "title": "K-pop", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-19T23:40Z", "id": "83a32f47a4167f1b", "title": "Honduras aviation alert SpaceX launch", "decision": "duplicate", "reason": "Starship debris/airspace, minor", "post": ""}
+{"run": "2026-12-19T23:40Z", "id": "248cd10b28004848", "title": "SpaceX 24 Amazon satellites", "decision": "covered", "reason": "Amazon Leo LF-04 launch", "post": "2026-12-19-amazon-leo-lf-04-launches-b1080-30th-landing.md"}
+{"run": "2026-12-19T23:40Z", "id": "5f1f20bf55ce00fa", "title": "ESA debris radar first objects", "decision": "out-of-scope", "reason": "vague, no source readable", "post": ""}
+{"run": "2026-12-19T23:40Z", "id": "829db66dd99d39f3", "title": "Spire stock quote", "decision": "out-of-scope", "reason": "stock page", "post": ""}
