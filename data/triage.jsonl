@@ -24525,3 +24525,12 @@
 {"run": "2026-12-19T09:02Z", "id": "4d91868c1b498cce", "title": "Exploration mass spectrometer: investigating the lunar exosphere", "decision": "out-of-scope", "reason": "not space industry / science", "post": ""}
 {"run": "2026-12-19T09:02Z", "id": "73a7f6ce234fd383", "title": "Will an Enlarged Lightbridge Partnership Move Oklo (NYSE:OKLO) Higher After Its Near 4% Advance?", "decision": "out-of-scope", "reason": "stock commentary, nuclear not space", "post": ""}
 {"run": "2026-12-19T09:02Z", "id": "7afc8210eee18b7f", "title": "Exploring the Moon", "decision": "out-of-scope", "reason": "not space industry / science", "post": ""}
+{"run": "2026-12-19T09:30Z", "id": "adf280ffe91bf717", "title": "Starship Flight 16: 2 Stages, 75-Min Window Dec. 20", "decision": "covered", "reason": "same event", "post": "2026-12-19-starship-flight-16-two-stage-catch-december-20.md"}
+{"run": "2026-12-19T09:30Z", "id": "37600d0ae1891833", "title": "SpaceX BEAD / pledges key facts", "decision": "covered", "reason": "same as existing Musk pledge and BEAD posts", "post": "2026-12-18-musk-spacex-monthly-share-donations-trump-accounts.md"}
+{"run": "2026-12-19T09:30Z", "id": "971a96d0da5abc76", "title": "Michibiki 7 H3 Aug 7", "decision": "out-of-scope", "reason": "stale: August item resurfaced", "post": ""}
+{"run": "2026-12-19T09:30Z", "id": "0ec5c6f1db7cbf2f", "title": "Rocket Lab Iridium deal commentary", "decision": "covered", "reason": "opinion on already-covered acquisition", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"run": "2026-12-19T09:30Z", "id": "68f4ba1efb28e959", "title": "Parmitano training", "decision": "out-of-scope", "reason": "archive ESA item", "post": ""}
+{"run": "2026-12-19T09:30Z", "id": "c2954faa1f61898a", "title": "STS-121 crew", "decision": "out-of-scope", "reason": "2006 archive item", "post": ""}
+{"run": "2026-12-19T09:30Z", "id": "c619386430a3ae63", "title": "Horizons roll out", "decision": "out-of-scope", "reason": "archive ESA item", "post": ""}
+{"run": "2026-12-19T09:30Z", "id": "b0e10ce96afe9665", "title": "Small sat laser comm terminal market", "decision": "duplicate", "reason": "market blurb, unreadable stub; laser comms covered", "post": ""}
+{"run": "2026-12-19T09:30Z", "id": "d4f3d030e4a5ec00", "title": "JW Pharma space CRO", "decision": "covered", "reason": "same event", "post": "2026-12-17-jw-pharmaceutical-space-protein-ai-drug-discovery.md"}
