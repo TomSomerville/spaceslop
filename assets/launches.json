@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:43:12+00:00",
+ "updated": "2026-12-19T16:58:10+00:00",
  "upcoming": [
   {
    "name": "Long March 6A | Yaogan 50-05",
@@ -11,7 +11,7 @@
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "net": "2026-12-19T11:18:00Z",
-   "status": "Launch in Flight",
+   "status": "Launch Successful",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA"
   },
