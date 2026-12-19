@@ -25257,3 +25257,9 @@
 {"run": "2026-12-19T23:40Z", "id": "248cd10b28004848", "title": "SpaceX 24 Amazon satellites", "decision": "covered", "reason": "Amazon Leo LF-04 launch", "post": "2026-12-19-amazon-leo-lf-04-launches-b1080-30th-landing.md"}
 {"run": "2026-12-19T23:40Z", "id": "5f1f20bf55ce00fa", "title": "ESA debris radar first objects", "decision": "out-of-scope", "reason": "vague, no source readable", "post": ""}
 {"run": "2026-12-19T23:40Z", "id": "829db66dd99d39f3", "title": "Spire stock quote", "decision": "out-of-scope", "reason": "stock page", "post": ""}
+{"run": "2026-12-19 23:47 UTC", "id": "e5f1a4eadab96101", "title": "York Space Q3 revenue", "decision": "duplicate", "reason": "Q3 results dated Nov 12; stale, no new info", "post": ""}
+{"run": "2026-12-19 23:47 UTC", "id": "26fcc92c2650bc3b", "title": "York Space stock takeaways", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-19 23:47 UTC", "id": "b240d24dcef32e44", "title": "SpaceX reschedules Starship flight 16", "decision": "covered", "reason": "Dec 20 date already reported", "post": "2026-12-19-starship-flight-16-two-stage-catch-december-20.md"}
+{"run": "2026-12-19 23:47 UTC", "id": "e18580f6897a49fb", "title": "Sophie Adenot return to Earth", "decision": "duplicate", "reason": "October 2026 event, stale", "post": ""}
+{"run": "2026-12-19 23:47 UTC", "id": "172f416a9eb7fb11", "title": "China launches new remote sensing satellite", "decision": "covered", "reason": "Yaogan 50-05 already on site", "post": "2026-12-19-long-march-6a-yaogan-50-05-taiyuan.md"}
+{"run": "2026-12-19 23:47 UTC", "id": "fafac6680fd477c1", "title": "Mouse astronauts Shenzhou", "decision": "out-of-scope", "reason": "bio science payload, minor; no source read", "post": ""}
