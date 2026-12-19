@@ -8,6 +8,12 @@ sources:
   - name: Nordic Defence Sector
     title: "Ovzon receives orders worth SEK 296 million"
     url: https://nordicdefencesector.com/en/article/ovzon-receives-orders-worth-sek-296-million
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Falcon_9_OVZON-3_Launch_%288189463%29.jpg/1280px-Falcon_9_OVZON-3_Launch_%288189463%29.jpg
+  alt: "Archive photo: a Falcon 9 launches the Ovzon 3 satellite from Cape Canaveral in January 2024"
+  credit: "U.S. Space Force photo by Joshua Conti / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Falcon_9_OVZON-3_Launch_(8189463).jpg
 ---
 
 Swedish satellite communications company Ovzon has announced orders worth SEK 296 million from an existing customer in a European NATO country. The customer is not named.
