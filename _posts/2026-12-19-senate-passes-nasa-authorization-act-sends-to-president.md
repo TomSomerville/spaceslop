@@ -8,6 +8,12 @@ sources:
   - name: Senate Commerce Committee
     title: "NASA Authorization Act Passes Senate, Goes to President's Desk"
     url: https://www.commerce.senate.gov/press/dem/release/nasa-authorization-act-passes-senate-goes-to-presidents-desk/
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202610210003/NHQ202610210003~large.jpg
+  alt: "NASA Administrator Jared Isaacman speaks to visitors at NASA Headquarters in Washington (archive photo, October 2026)"
+  credit: "NASA/Joel Kowsky"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202610210003
 ---
 
 The Senate passed the NASA Authorization Act of 2026 on December 18, completing congressional action and sending the bill to the president, according to the Senate Commerce Committee. The committee's release says his signature is expected. It gives no vote tally, and a web search summary indicated passage by unanimous consent, which we could not confirm from a primary record. The House cleared the same bill, H.R. 7273, on December 16 by [413 to 10](/2026/12/17/house-passes-nasa-authorization-act-413-10/).
