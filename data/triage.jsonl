@@ -26107,3 +26107,7 @@
 {"run": "2026-12-20T20:30Z", "id": "5d6878969425299d", "title": "Prediction: This Will Be the Best-Performing Space Stock of 2027", "decision": "out-of-scope", "reason": "stock commentary / non-space", "post": ""}
 {"run": "2026-12-20T20:30Z", "id": "7362741b191aeee8", "title": "Amazon supera los 450 satélites en órbita con un nuevo lanzamiento de SpaceX y acelera el despliegue de su competidor de Starlink", "decision": "covered", "reason": "same event already posted", "post": "2026-12-19-amazon-leo-lf-04-launches-b1080-30th-landing.md"}
 {"run": "2026-12-20T20:30Z", "id": "98ab8d458e57346f", "title": "India trade wrap 2026: Record exports, rising imports, and tariff changes", "decision": "out-of-scope", "reason": "stock commentary / non-space", "post": ""}
+{"run": "2026-12-20T20:29Z", "id": "4b7f6b45bf56c454", "title": "Metop-SGB1 delayed to Dec 22", "decision": "covered", "reason": "same event", "post": "2026-12-20-ariane-6-metop-sg-b1-high-altitude-winds-december-22.md"}
+{"run": "2026-12-20T20:29Z", "id": "ddf7711216b8ad7e", "title": "Hybrid Rocket Motors explainer", "decision": "out-of-scope", "reason": "missile explainer", "post": ""}
+{"run": "2026-12-20T20:29Z", "id": "ee9039ef1f90a130", "title": "Nuri as Falcon 9 alternative", "decision": "write", "reason": "new story", "post": "2026-12-20-nuri-falcon-9-alternative-2030-korean-satellite-demand.md"}
+{"run": "2026-12-20T20:29Z", "id": "d1b9ad471947c154", "title": "Starlink field sales roles", "decision": "out-of-scope", "reason": "routine Starlink", "post": ""}
