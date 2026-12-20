@@ -25282,3 +25282,12 @@
 {"run": "2026-12-20T00:15Z", "id": "164831db5df15a59", "title": "Bought Tesla Stock for the SpaceX Merger?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-20T00:15Z", "id": "2733cbeb938857ff", "title": "US space firm unveils robotic lunar craft (Korean)", "decision": "retry", "reason": "could not identify or read original", "post": ""}
 {"run": "2026-12-20T00:15Z", "id": "70ac809f7e416097", "title": "Seraphim earnings transcript", "decision": "out-of-scope", "reason": "investment trust earnings call", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "28bb67192a23405d", "title": "LG U+ volunteering", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "211d417ef77d1531", "title": "KASA lunar orbit comms satellite", "decision": "covered", "reason": "same event", "post": "2026-12-18-korea-lunar-orbit-comms-satellite-2029-briefing.md"}
+{"run": "2026-12-20T00:40Z", "id": "7b9221c44e801257", "title": "Intuitive Machines stock commentary", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "435e406ae5c25225", "title": "Tesla stock SpaceX merger options", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "c3e704e90db1a4ef", "title": "Romblon sea turtles", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "f586f6db785d2447", "title": "ESA Artemis II mission begins", "decision": "out-of-scope", "reason": "old ESA page, no new event", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "70563e1dad9cbac5", "title": "youth soccer", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "2733cbeb938857ff", "title": "US firm unveils robotic lunar craft", "decision": "retry", "reason": "could not resolve source", "post": ""}
+{"run": "2026-12-20T00:40Z", "id": "aaad4b93bf5f8714", "title": "ESA The voyage home", "decision": "out-of-scope", "reason": "old ESA page, no new event", "post": ""}
