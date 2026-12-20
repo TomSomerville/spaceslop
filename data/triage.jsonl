@@ -25303,3 +25303,13 @@
 {"run":"2026-12-20T00:50Z","id":"ec351d1a5788e83b","title":"Snow grain size","decision":"out-of-scope","reason":"science","post":""}
 {"run":"2026-12-20T00:50Z","id":"da4c74e68e26d764","title":"Pacers","decision":"out-of-scope","reason":"not space","post":""}
 {"run":"2026-12-20T00:50Z","id":"45e455a823e978db","title":"Powerus stock","decision":"out-of-scope","reason":"stock","post":""}
+{"run": "2026-12-20T01:05Z", "id": "6d96b9f94e9c5857", "title": "Aplazan por segunda vez lanzamiento del satélite europeo que mejorará pronóstico climático", "decision": "covered", "reason": "Metop-SG B1 delay", "post": "2026-12-19-ariane-6-metop-sg-b1-slips-again-december-20.md"}
+{"run": "2026-12-20T01:05Z", "id": "5c6f4afdd319d6b9", "title": "Planet Labs PBC (PL) Seasonal returns chart", "decision": "out-of-scope", "reason": "stock chart", "post": ""}
+{"run": "2026-12-20T01:05Z", "id": "95b10657b133f7a8", "title": "SpaceX planning for Sunday afternoon launch from VSFB", "decision": "out-of-scope", "reason": "routine Starlink LEO launch", "post": ""}
+{"run": "2026-12-20T01:05Z", "id": "65402ae184f2ebd3", "title": "L3Harris expands on two fronts: $1 billion rocket motor campus and doubled submarine power capacity", "decision": "covered", "reason": "L3Harris SRM campus", "post": "2026-12-18-l3harris-breaks-ground-virginia-solid-rocket-motor-campus.md"}
+{"run": "2026-12-20T01:05Z", "id": "27bbda54322687ab", "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T01:05Z", "id": "5f4d8ddd32125693", "title": "IAQG 發佈 IA9100:2026™ 標準", "decision": "out-of-scope", "reason": "aerospace quality standard, not space industry news", "post": ""}
+{"run": "2026-12-20T01:05Z", "id": "c94d2eccc22cb237", "title": "사이언스타임즈/사용자메뉴/과학기술/전체", "decision": "out-of-scope", "reason": "menu page, no story", "post": ""}
+{"run": "2026-12-20T01:05Z", "id": "7b4a5688d05912cb", "title": "US Starlink Users Will See 1Gbps Speeds, But Not Until 2029 (Or Is It 2027?)", "decision": "out-of-scope", "reason": "routine Starlink service", "post": ""}
+{"run": "2026-12-20T01:05Z", "id": "2733cbeb938857ff", "title": "[테크 브리핑]美 우주업체, 로봇 달 탐사 우주선 공개", "decision": "out-of-scope", "reason": "vague unreadable Korean brief, retries exhausted", "post": ""}
+{"run": "2026-12-20T01:05Z", "id": "32d6485c818f500c", "title": "Rocket Lab shares rise as NASA nears bulk launch purchase for moon base", "decision": "duplicate", "reason": "stale Oct Bloomberg report, no new info", "post": ""}
