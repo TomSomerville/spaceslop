@@ -25334,3 +25334,9 @@
 {"run": "2026-12-20T01:40Z", "id": "2c811192a827003a", "title": "Shenzhou-23 return imminent", "decision": "covered", "reason": "Shenzhou-23 already landed Nov 30", "post": "2026-11-30-shenzhou-23-lands-dongfeng-zeeshan-ali.md"}
 {"run": "2026-12-20T01:40Z", "id": "80a83f205d780b0b", "title": "Bay City shooting", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-20T01:40Z", "id": "c99feb072d17ba50", "title": "Pakistan mining attack", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T01:43:33Z", "id": "bd179b0d739d630c", "title": "Kairos 4 launch Jan 22 event", "decision": "covered", "reason": "Same event as existing post", "post": "2026-11-24-space-one-kairos-flight-4-january-22.md"}
+{"run": "2026-12-20T01:43:33Z", "id": "d1ba92e4df30a153", "title": "L3Harris Virginia rocket motor campus", "decision": "covered", "reason": "Same groundbreaking", "post": "2026-12-18-l3harris-breaks-ground-virginia-solid-rocket-motor-campus.md"}
+{"run": "2026-12-20T01:43:33Z", "id": "59afe599f758bb4c", "title": "L3Harris Virginia expansion", "decision": "duplicate", "reason": "Duplicate of above", "post": "2026-12-18-l3harris-breaks-ground-virginia-solid-rocket-motor-campus.md"}
+{"run": "2026-12-20T01:43:33Z", "id": "aba6cde67602199a", "title": "High school hockey", "decision": "out-of-scope", "reason": "Not space", "post": ""}
+{"run": "2026-12-20T01:43:33Z", "id": "39c66a31d88afb55", "title": "Musk: some chance Starship Sunday", "decision": "covered", "reason": "Same event", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run": "2026-12-20T01:43:33Z", "id": "36ae75598f6fc88b", "title": "SpaceX Don't Panic", "decision": "out-of-scope", "reason": "Promotional documentary episode, no industry news", "post": ""}
