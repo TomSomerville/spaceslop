@@ -1,1 +1,16 @@
-{}
+{
+ "2733cbeb938857ff": {
+  "first_kept": "2026-12-20T00:17:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-20T00:17:14+00:00",
+  "item": {
+   "title": "[테크 브리핑]美 우주업체, 로봇 달 탐사 우주선 공개",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KZGI3a2xkSlROSmhleDVOd1dJdWlIeGdfbkNBa09ya0dQNWhjM1NJbUJ4d1lqNjdNMEwwczdnUTBDbDQ3VHl2MTlTMEhKcUNfaEtHNQ?oc=5",
+   "summary": "",
+   "published": "2026-12-19T15:34+00:00",
+   "source": "아이뉴스24 (via Google News)",
+   "needs_original_url": true,
+   "id": "2733cbeb938857ff"
+  }
+ }
+}
