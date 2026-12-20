@@ -11,6 +11,12 @@ sources:
   - name: Instapundit
     title: "Today's Starship launch scrubbed due to a ground side issue"
     url: https://instapundit.com/845124/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume from Starship's sixth flight test, seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX called off Sunday's attempt to launch Starship Flight 16, saying it was standing down because of a "ground side issue." The company has a backup attempt scheduled for Monday, December 21, according to local station KRGV.
