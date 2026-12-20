@@ -25291,3 +25291,15 @@
 {"run": "2026-12-20T00:40Z", "id": "70563e1dad9cbac5", "title": "youth soccer", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-20T00:40Z", "id": "2733cbeb938857ff", "title": "US firm unveils robotic lunar craft", "decision": "retry", "reason": "could not resolve source", "post": ""}
 {"run": "2026-12-20T00:40Z", "id": "aaad4b93bf5f8714", "title": "ESA The voyage home", "decision": "out-of-scope", "reason": "old ESA page, no new event", "post": ""}
+{"run":"2026-12-20T00:50Z","id":"f956a0265943a856","title":"Starship 16th flight test could still launch Sunday","decision":"write","reason":"new schedule info","post":"2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run":"2026-12-20T00:50Z","id":"53276cf2300ce90e","title":"SpaceX reschedules Starship 16th flight test","decision":"write","reason":"same event","post":"2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run":"2026-12-20T00:50Z","id":"9b19e3607d47c4b6","title":"NASA watchdog lunar lander delays","decision":"write","reason":"new, in scope","post":"2026-12-20-nasa-oig-human-landing-system-delays-crew-safety-gaps.md"}
+{"run":"2026-12-20T00:50Z","id":"ab1b25ed5755eaa3","title":"MetOp-SG-B1 Ariane 6 delayed again","decision":"covered","reason":"same slip already reported","post":"2026-12-19-ariane-6-va272-weather-delay-december-21.md"}
+{"run":"2026-12-20T00:50Z","id":"26fda4c9dc0a7531","title":"MetOp-SG-B1 aplazado","decision":"covered","reason":"same","post":"2026-12-19-ariane-6-va272-weather-delay-december-21.md"}
+{"run":"2026-12-20T00:50Z","id":"2cbd91ba5eb6a1fa","title":"NASA kryogene Treibstoffe","decision":"covered","reason":"LOXSAT","post":"2026-12-18-loxsat-electron-launch-nasa-cryogenic-demo.md"}
+{"run":"2026-12-20T00:50Z","id":"2733cbeb938857ff","title":"US space firm robot moon craft","decision":"retry","reason":"could not resolve source","post":""}
+{"run":"2026-12-20T00:50Z","id":"fe6e0e3e0b6a53d7","title":"Cuba airspace","decision":"out-of-scope","reason":"not space industry","post":""}
+{"run":"2026-12-20T00:50Z","id":"98265f3dacb3f8de","title":"Tesla stock SpaceX merger","decision":"out-of-scope","reason":"stock commentary","post":""}
+{"run":"2026-12-20T00:50Z","id":"ec351d1a5788e83b","title":"Snow grain size","decision":"out-of-scope","reason":"science","post":""}
+{"run":"2026-12-20T00:50Z","id":"da4c74e68e26d764","title":"Pacers","decision":"out-of-scope","reason":"not space","post":""}
+{"run":"2026-12-20T00:50Z","id":"45e455a823e978db","title":"Powerus stock","decision":"out-of-scope","reason":"stock","post":""}
