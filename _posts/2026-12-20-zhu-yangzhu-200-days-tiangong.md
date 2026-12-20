@@ -8,6 +8,12 @@ sources:
   - name: China in Space
     title: "Zhu Yangzhu Surpasses 200 Continuous Days on Tiangong!"
     url: https://www.china-in-space.com/p/zhu-yangzhu-surpasses-200-continuous
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tianhe_Core_Module_Rendering_01.png/1280px-Tianhe_Core_Module_Rendering_01.png
+  alt: "Rendering of the Tianhe core module with its robotic arm at docking position (illustration, not a photo of the crew)"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Tianhe_Core_Module_Rendering_01.png
 ---
 
 Zhu Yangzhu has now spent more than 200 consecutive days on China's Tiangong space station. According to China in Space's weekly rundown of the China Manned Space Agency's "Tiangong TV" programme, he stood at just over 209 days in orbit as of December 20. His crewmates, Tang Hongbo and Wu Yi, marked the milestone with him in the core module.
