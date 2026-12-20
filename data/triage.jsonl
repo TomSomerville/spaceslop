@@ -25600,3 +25600,12 @@
 {"run": "2026-12-20T07:50Z", "id": "25be1204250a23ca", "title": "Crew-4 arrive at Kennedy Space Center", "decision": "out-of-scope", "reason": "not space industry, stock commentary, or old/non-news item", "post": ""}
 {"run": "2026-12-20T07:50Z", "id": "724b408da8c93a70", "title": "U.S. patent application details autonomous satellites for Bitcoin mining in space", "decision": "out-of-scope", "reason": "not space industry, stock commentary, or old/non-news item", "post": ""}
 {"run": "2026-12-20T07:50Z", "id": "6a650cd0fa4ecdbb", "title": "Underground astronauts preparing for space", "decision": "out-of-scope", "reason": "not space industry, stock commentary, or old/non-news item", "post": ""}
+{"run": "2026-12-20T07:58Z", "id": "0bfd0d42f11187b1", "title": "SpaceX Ends Tesla Merger Talks", "decision": "covered", "reason": "same event", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-20T07:58Z", "id": "b507c3fcc907e258", "title": "Iran Martyr Soleimani satellites Q1", "decision": "retry", "reason": "original Saba/French source unreadable; no corroborating source for Q1 claim", "post": ""}
+{"run": "2026-12-20T07:58Z", "id": "d44543f3c758407d", "title": "Vietnam free trade zones", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T07:58Z", "id": "5600016eddb44627", "title": "Starship double catch", "decision": "covered", "reason": "Flight 16 attempt already covered", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run": "2026-12-20T07:58Z", "id": "1ff460f1bc514412", "title": "UK PrSM", "decision": "out-of-scope", "reason": "missiles", "post": ""}
+{"run": "2026-12-20T07:58Z", "id": "f39bfa7808db3ac8", "title": "Singapore F-35B", "decision": "out-of-scope", "reason": "aircraft", "post": ""}
+{"run": "2026-12-20T07:58Z", "id": "15578ad1acc892bf", "title": "Rocket Lab stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T07:58Z", "id": "7f29f473315551e1", "title": "Korea youth startup", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T07:58Z", "id": "5cffe33259cdf162", "title": "Unknown object in space", "decision": "out-of-scope", "reason": "filler", "post": ""}
