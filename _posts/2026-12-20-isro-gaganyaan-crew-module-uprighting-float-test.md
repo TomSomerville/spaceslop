@@ -4,6 +4,12 @@ date: 2026-12-20 17:40:00 +0000
 summary: "ISRO inflated the backup floats of the Gaganyaan Crew Module Uprighting System in a ground test, another qualification step before the uncrewed G1 flight."
 category: vehicles
 story_key: gaganyaan-crew-module-uprighting-system-test
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Crew_module_infographic.jpg/1280px-Crew_module_infographic.jpg
+  alt: "Infographic of ISRO's Gaganyaan crew and service module, shown at a 2018 space expo"
+  credit: "Dean Sumith / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Crew_module_infographic.jpg
 sources:
   - name: The Tribune
     title: "ISRO successfully tests safety system for Gaganyaan crew module ahead of G1 mission"
