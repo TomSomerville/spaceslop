@@ -25799,3 +25799,19 @@
 {"run": "2026-12-20T13:10Z", "id": "5a264af0dcfbe1eb", "title": "Space Academy on the Space Coast?", "decision": "out-of-scope", "reason": "local reader poll, education", "post": ""}
 {"run": "2026-12-20T13:10Z", "id": "57fe342678951df9", "title": "Hellenic Fire System moves a step closer to launch", "decision": "duplicate", "reason": "ESA item dated March 2026, satellites since launched", "post": ""}
 {"run": "2026-12-20T13:10Z", "id": "0e95cc40613f2ff8", "title": "UAE-Moroccan symposium", "decision": "out-of-scope", "reason": "youth symposium, no industry news", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "c2c2aba126b8eabf", "title": "SpaceX lanzar\u00e1 hoy Starship...", "decision": "covered", "reason": "Starship Flight 16 already covered", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run": "2026-12-20T13:30Z", "id": "ebd8f2407848e8a3", "title": "JAXA MMX 8K images", "decision": "covered", "reason": "MMX images covered", "post": "2026-12-17-mmx-first-camera-images-mars-cruise.md"}
+{"run": "2026-12-20T13:30Z", "id": "b3ff79ed25566ae4", "title": "Baden-W\u00fcrttemberg Weltraum", "decision": "out-of-scope", "reason": "regional economy feature, no event", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "37bca0a4c9de477f", "title": "ISRO scientist UPSC", "decision": "out-of-scope", "reason": "not industry", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "de811dd08f5c0643", "title": "Starlink 15-21 Dec 20", "decision": "out-of-scope", "reason": "routine Starlink LEO launch", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "61e6659562854fd1", "title": "Chandra Christmas tree", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "e6f0fe078adac73d", "title": "Donalds backs Rob Long Space Florida", "decision": "retry", "reason": "paywalled (402), no readable source", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "1188fdf85c072206", "title": "Korean innovation SMEs", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "caaf7cd3cb4df773", "title": "Marlins", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "68f835f461dc53d7", "title": "SpaceX stock prediction", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "7c8bbe60c3fdb7ca", "title": "Australian astronaut disappointed", "decision": "covered", "reason": "Bennell-Pegg bid covered", "post": "2026-12-18-esa-rejects-australia-final-bid-bennell-pegg-epic.md"}
+{"run": "2026-12-20T13:30Z", "id": "052aa944dada4795", "title": "running event", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "90a88a95c14479ab", "title": "Kairos 4 January", "decision": "covered", "reason": "launch date already covered", "post": "2026-11-24-space-one-kairos-flight-4-january-22.md"}
+{"run": "2026-12-20T13:30Z", "id": "15074056964f65b0", "title": "ESA Heracles motor", "decision": "out-of-scope", "reason": "2019 archive article, stale", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "8edf320a67693727", "title": "youth corps", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T13:30Z", "id": "f9dd508d8b16ad01", "title": "Introducing Celeste", "decision": "duplicate", "reason": "ESA Celeste previously triaged, no new event", "post": ""}
