@@ -25322,3 +25322,15 @@
 {"run": "2026-12-20T01:20Z", "id": "ba10d9537f61b985", "title": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-20T01:20Z", "id": "6483086a5782ab6b", "title": "NASA Takes Quantum Communications to Skies", "decision": "duplicate", "reason": "NASA Glenn quantum flight dates to Oct/Nov, not space industry news", "post": ""}
 {"run": "2026-12-20T01:20Z", "id": "63d103591ae7579c", "title": "Free helmet and diamond coating, plus financing options, on Ultraviolet motorcycle purchases this Dashain", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "986c1b23e427de2e", "title": "Russia Holds 36 OneWeb Satellites", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-18-russia-oneweb-satellites-rassvet-reverse-engineering-claim.md"}
+{"run": "2026-12-20T01:40Z", "id": "ea520ccd9e00b090", "title": "Supermoon", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "42d494b60fcac7e7", "title": "extinct wolf patent", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "7c5176c152c715b5", "title": "Austin weather", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "b7a2b3798e1fa9a0", "title": "SpaceX rocket ecosystem opinion", "decision": "out-of-scope", "reason": "opinion filler", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "8eef8cbbaf3dab49", "title": "Tesla stock SpaceX merger", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "9ca064e8d165f9ad", "title": "Lockheed stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "0c6e79a3d836a6bb", "title": "Faces of Ariane 6", "decision": "out-of-scope", "reason": "staff profile filler", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "da04c3db599500fe", "title": "Andreessen portfolio", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "2c811192a827003a", "title": "Shenzhou-23 return imminent", "decision": "covered", "reason": "Shenzhou-23 already landed Nov 30", "post": "2026-11-30-shenzhou-23-lands-dongfeng-zeeshan-ali.md"}
+{"run": "2026-12-20T01:40Z", "id": "80a83f205d780b0b", "title": "Bay City shooting", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T01:40Z", "id": "c99feb072d17ba50", "title": "Pakistan mining attack", "decision": "out-of-scope", "reason": "not space", "post": ""}
