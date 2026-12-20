@@ -11,6 +11,12 @@ sources:
   - name: KRGV
     title: "SpaceX reschedules Starship's 16th flight test at Boca Chica"
     url: https://www.krgv.com/news/spacex-reschedules-starship-s-16th-flight-test-at-boca-chica/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume from Starship's sixth flight test, seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX has left the door open for a Sunday launch of Starship Flight 16, but the date now hangs on the weather at Starbase, Texas. Local station KRGV reports that Elon Musk posted on X that there is "some chance Starship will fly tomorrow if weather trends positive." If conditions don't cooperate, the flight moves to Monday, December 21.
