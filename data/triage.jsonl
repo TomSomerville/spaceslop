@@ -26047,3 +26047,7 @@
 {"run": "2026-12-20T18:20Z", "id": "ea38500ab2340fa8", "title": "Altas temperaturas ponen en alerta a varias regiones de Colombia por el fen\u00f3meno de El Ni\u00f1", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-20T18:20Z", "id": "7833f00a9d995713", "title": "China's sci-tech advances deliver tangible benefits to global partners", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-20T18:20Z", "id": "6e5d8a308c023c16", "title": "\u2018Architect Labs\u2019, founded by Nepali youth, raises $24 million in seed funding", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-20T18:40Z", "id": "e435ea9a3ebf3656", "title": "MIT datacenter pollution / SpaceX", "decision": "out-of-scope", "reason": "datacenter pollution commentary", "post": ""}
+{"run": "2026-12-20T18:40Z", "id": "52a917e492d4af06", "title": "Decisions loom on ISS deorbit plans", "decision": "retry", "reason": "SpaceNews paywalled after first paragraph", "post": ""}
+{"run": "2026-12-20T18:40Z", "id": "37afda6060b8e37b", "title": "GSLV NVS-03", "decision": "covered", "reason": "already published", "post": "2026-12-05-nvs-03-operational-navic-pnt-restored.md"}
+{"run": "2026-12-20T18:40Z", "id": "6cdbeb3624d62f95", "title": "SpaceX stock after Tesla merger", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
