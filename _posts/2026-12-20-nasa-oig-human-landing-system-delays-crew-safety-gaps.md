@@ -11,6 +11,12 @@ sources:
   - name: NASA OIG
     title: "Artemis Lander Program Faces Schedule Delays and Unmitigated Crew Safety Risks"
     url: https://oig.nasa.gov/news/artemis-lander-program-faces-schedule-delays-and-unmitigated-crew-safety-risks
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/f/f4/Starship_HLS_docking_system_2024.jpg
+  alt: "NASA test of the Starship HLS docking system, a 2024 archive photo from Artemis III development"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Starship_HLS_docking_system_2024.jpg
 ---
 
 NASA's Office of Inspector General says the Artemis lunar lander programme is holding costs in check but running behind, with crew-safety questions still open. News coverage this week, including a WESH report dated December 17, describes an audit of NASA's Human Landing System (HLS) contracts with SpaceX and Blue Origin. The OIG's own page for the audit carries a March 10, 2026 date, so the audit may have been publicised earlier than this week's coverage suggests; we could not confirm the exact release date.
