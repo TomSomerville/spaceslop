@@ -21,7 +21,7 @@ According to Hindustan Times' account of the post, Isaacman argued that NASA has
 
 The coverage available describes the supplemental only as an extra White House request for NASA and does not itemize what the money would buy. The Space Academy's cost and structure were likewise not given in the reporting. Congress has not acted on either item as of this writing.
 
-The appeal arrives a day before the Senate passed the NASA Authorization Act, which backs priorities including a Moon base; we covered that [separately](/2026/12/19/senate-passes-nasa-authorization-act-sends-to-president/). Isaacman cited bipartisan support for that bill as a sign the agency's agenda can clear Congress.
+The appeal came as the NASA Authorization Act of 2026, which backs priorities including a Moon base, was moving through Congress; the Senate passed it two days later, as we reported separately. Isaacman cited bipartisan support for that bill as a sign the agency's agenda can clear Congress.
 
 ## The Space Academy
 
@@ -29,4 +29,4 @@ The academy is not a new idea. NASA said in September that it is leading work to
 
 NASA's published timeline calls for groundbreaking no later than 2027, temporary hosting of the first 300 students in 2028, and a permanent campus operating by 2031. Putting the academy in the defense authorization would give it a statutory footing and a funding path, which is presumably why Isaacman is asking for that vehicle.
 
-The practical question is whether either request can move before the current stopgap funding runs out. A House stopgap earlier this month carried NASA funding to March 19, per our earlier reporting, leaving a short window for a supplemental to ride along with anything else.
+The practical question is whether either request can move before the current stopgap funding runs out. A House stopgap earlier this month carried NASA funding to March 19, as we reported earlier, leaving a short window for a supplemental to ride along with anything else.

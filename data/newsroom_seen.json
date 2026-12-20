@@ -4350,6 +4350,12 @@
   "isispace.nl/isispace-group-supplier-code-of-conduct"
  ],
  "Mynaric": [
+  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
+  "mynaric.com/blog/the-economics-of-constellations",
+  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
+  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
+  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
+  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond",
   "mynaric.com/news/mynarics-condor-optical-communications-terminal-achieves-bidirectional-space-to-ground-data-transfer-validating-the-companys-vision-for-scalable-optical-connectivity",
   "mynaric.com/news/mynaric-selected-for-esa-hydron-user-segment-demonstration-activities-under-element-3",
   "mynaric.com/news/mynaric-achieves-free-space-quantum-key-distribution-using-commercially-available-condor-mk3-terminals",
@@ -4478,13 +4484,7 @@
   "mynaric.com/news/mynaric-ag-announces-price-range-for-planned-ipo-and-publishes-securities-prospectus",
   "mynaric.com/news/mynaric-ag-specialist-in-laser-based-air-and-space-communication-networks-plans-ipo",
   "mynaric.com/news/mynaric-signs-design-and-manufacturing-services-agreement-with-airborne-wireless-network-inc",
-  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity",
-  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
-  "mynaric.com/blog/the-economics-of-constellations",
-  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
-  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
-  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
-  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond"
+  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity"
  ],
  "Andøya Space": [
   "andoyaspace.no/who-we-are/history/60-years-in-space",
@@ -7840,19 +7840,6 @@
   "qascom.com/news/qascom-at-the-munich-space-summit-2026"
  ],
  "Reflex Aerospace": [
-  "reflexaerospace.com/space-situational-awareness-domain-awareness",
-  "reflexaerospace.com/signal-intelligence-satellite-solutions",
-  "reflexaerospace.com/become-a-supplier-partner",
-  "reflexaerospace.com/press-releases/reflex-aerospace-und-isee-erhalten-zuschlag-fr-responsive-launch-demonstration",
-  "reflexaerospace.com/press-releases/reflex-aerospace-baut-satellitenproduktion-in-europa-mit-untersttzung-einer-geplanten-investition-von-nvidia-aus",
-  "reflexaerospace.com/press-releases/reflex-aerospace-scales-european-satellite-production-backed-by-planned-nvidia-investment",
-  "reflexaerospace.com/press-releases/orbital-selects-reflex-as-exclusive-satellite-platform-partner-space-data-center-constellation",
-  "reflexaerospace.com/press-releases/rafael-and-reflex-aerospace-announce-strategic-partnership",
-  "reflexaerospace.com/press-releases/rheinmetall-iceye-space-solutions-unites-with-germanys-newspace",
-  "reflexaerospace.com/press-releases/arkadia-space-and-reflex-sign-agreement-for-green-propulsion",
-  "reflexaerospace.com/press-releases/liveeo-twinspector-mission",
-  "reflexaerospace.com/press-releases/reflex-aerospace-series-a",
-  "reflexaerospace.com/press-releases/reflex-aerospace-umbra-announce-plans-for-cutting-edge-sar-capabilities",
   "reflexaerospace.com/blog/custom-satellites-how-bespoke-smallsat-manufacturing-works-and-when-it-makes-sense",
   "reflexaerospace.com/blog/funding-your-satellite-mission",
   "reflexaerospace.com/blog/microfactories-and-the-future-of-satellite-manufacturing",
@@ -7863,6 +7850,16 @@
   "reflexaerospace.com/blog/space-to-ground-laser-communication",
   "reflexaerospace.com/blog/additive-manufacturing-and-generative-design",
   "reflexaerospace.com/blog/reflex-anniversary-2024",
+  "reflexaerospace.com/press-releases/reflex-aerospace-und-isee-erhalten-zuschlag-fr-responsive-launch-demonstration",
+  "reflexaerospace.com/press-releases/reflex-aerospace-baut-satellitenproduktion-in-europa-mit-untersttzung-einer-geplanten-investition-von-nvidia-aus",
+  "reflexaerospace.com/press-releases/reflex-aerospace-scales-european-satellite-production-backed-by-planned-nvidia-investment",
+  "reflexaerospace.com/press-releases/orbital-selects-reflex-as-exclusive-satellite-platform-partner-space-data-center-constellation",
+  "reflexaerospace.com/press-releases/rafael-and-reflex-aerospace-announce-strategic-partnership",
+  "reflexaerospace.com/press-releases/rheinmetall-iceye-space-solutions-unites-with-germanys-newspace",
+  "reflexaerospace.com/press-releases/arkadia-space-and-reflex-sign-agreement-for-green-propulsion",
+  "reflexaerospace.com/press-releases/liveeo-twinspector-mission",
+  "reflexaerospace.com/press-releases/reflex-aerospace-series-a",
+  "reflexaerospace.com/press-releases/reflex-aerospace-umbra-announce-plans-for-cutting-edge-sar-capabilities",
   "reflexaerospace.com/press-releases/sidus-space-and-reflex-aerospace-sign-mou-to-launch-joint-venture-for-global-satellite-solutions",
   "reflexaerospace.com/press-releases/optimas-begins-a-european-project-for-cybersecure-communications",
   "reflexaerospace.com/press-releases/reflex-aerospace-announces-shipment-of-first-commercial-satellite",
@@ -7876,7 +7873,10 @@
   "reflexaerospace.com/press-releases/additive-manufacturing-esaf",
   "reflexaerospace.com/press-releases/reflex-aerospace-and-media-broadcast-satellite-mbs-partner-to-accelerate-innovation-in-orbit",
   "reflexaerospace.com/press-releases/rocket-launch-slot-booked-for-first-commercial-mission",
-  "reflexaerospace.com/press-releases/successful-2022-reflex-aerospace-receives-seven-million-euros-in-seed-financing-round"
+  "reflexaerospace.com/press-releases/successful-2022-reflex-aerospace-receives-seven-million-euros-in-seed-financing-round",
+  "reflexaerospace.com/space-situational-awareness-domain-awareness",
+  "reflexaerospace.com/signal-intelligence-satellite-solutions",
+  "reflexaerospace.com/become-a-supplier-partner"
  ],
  "SEOPS": [
   "seops.space/press-release/seops-expands-waymaker-rideshare-program-with-third-falcon-9-launch-with-spacex",
