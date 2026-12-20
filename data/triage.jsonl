@@ -25901,3 +25901,4 @@
 {"run": "2026-12-20T15:32Z", "id": "ecdf8f58dd073e5a", "title": "Lost in Space (1965)", "decision": "out-of-scope", "reason": "astronomy/entertainment/filler", "post": ""}
 {"run": "2026-12-20T15:32Z", "id": "eb7b881738833197", "title": "SpaceX Starship Launch", "decision": "covered", "reason": "Flight 16 preview exists", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
 {"run": "2026-12-20T15:32Z", "id": "d4f2e049863851b6", "title": "The New York Times. . Play in the morning.", "decision": "out-of-scope", "reason": "astronomy/entertainment/filler", "post": ""}
+{"run": "2026-12-20T15:55Z", "id": "cee5a73951ac0cf9", "title": "First Starship Booster Reaches Florida's Pad 39A", "decision": "covered", "reason": "Booster 24 rollout to 39A already covered", "post": "2026-12-17-booster-24-rolls-out-pad-39a-first-florida-propellant-loading.md"}
