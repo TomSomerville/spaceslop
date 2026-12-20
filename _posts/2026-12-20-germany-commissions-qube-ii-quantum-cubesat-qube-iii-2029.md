@@ -11,6 +11,12 @@ sources:
   - name: SQuaD
     title: "QUBE II officially commissioned"
     url: https://www.squad-germany.de/en/qube-ii-officially-commissioned/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/a/a0/NanoRacks_CubeSat_deployer_deploying_CXBN-2_and_IceCube.jpg
+  alt: "Archive photo of CubeSats being released from a NanoRacks deployer; not the QUBE satellites"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:NanoRacks_CubeSat_deployer_deploying_CXBN-2_and_IceCube.jpg
 ---
 
 Germany has formally switched on the science phase of QUBE II, a roughly 10 kg quantum-communication CubeSat, and has lined up money for a larger follow-on called QUBE III. Federal Research Minister Dorothee Bär commissioned the satellite at OHB System's site in Oberpfaffenhofen, which starts the in-orbit free-space optical key-exchange experiments.
