@@ -32,8 +32,8 @@ The notices also say the work is co-financed under the EU programme HE TOP1 (pro
 
 ## Why it matters
 
-Conjunction screening, the routine work of calculating whether two objects in orbit might come close and whether someone needs to move, has become a core government function as constellations grow. The AEE is based in Seville, and a separate gazette-linked listing describes its civil space surveillance centre at Torrejón air base, which serves more than 100 users and 546 satellites.
+Conjunction screening, the routine work of calculating whether two objects in orbit might come close and whether someone needs to move, has become a core government function as constellations grow. The AEE is based in Seville, according to the notices.
 
-Single-bid awards are not unusual for a niche, small-volume service, and GMV and Deimos are established Spanish space-systems houses. The launch-phase lot is the more distinctive piece: it covers screening of a rocket's planned trajectory against objects already in orbit, a service that matters more as launch rates climb worldwide.
+Each lot drew only one offer, which is typical of a niche service with few qualified suppliers. The launch-phase lot is the more distinctive piece: it covers screening of a rocket's planned trajectory against objects already in orbit, a service that matters more as launch rates climb worldwide.
 
 The sums are small by space-industry standards, but they show a young national agency turning its mandate on space safety into purchasable services rather than in-house tooling alone.
