@@ -26085,3 +26085,7 @@
 {"run": "2026-12-20T19:30Z", "id": "f3b223d26c", "title": "NASA funding 11 projects", "decision": "out-of-scope", "reason": "stale NIAC award from July 2026", "post": ""}
 {"run": "2026-12-20T19:30Z", "id": "4489d6d032", "title": "NASA habitable planets signs", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
 {"run": "2026-12-20T19:30Z", "id": "76efb2ed88", "title": "Agent skills registry", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T20:00Z", "id": "b86c0e141ee64734", "title": "SpaceX's 16th starship flight targets historic dual-stage catch", "decision": "covered", "reason": "Already covered", "post": "2026-12-19-starship-flight-16-two-stage-catch-december-20.md"}
+{"run": "2026-12-20T20:00Z", "id": "435426cd9c862078", "title": "5-star analyst puts SpaceX stock investors on 2027 alert", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T20:00Z", "id": "22be90746c2be6bd", "title": "Korean SME innovation top 10", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-20T20:00Z", "id": "92395d8058ede78c", "title": "NASA Chief Seeks $2 Billion Boost, Space Academy Approval", "decision": "write", "reason": "policy", "post": "2026-12-20-isaacman-asks-congress-2-billion-supplemental-space-academy.md"}
