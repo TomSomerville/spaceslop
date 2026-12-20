@@ -11,6 +11,12 @@ sources:
   - name: Space Group
     title: "Wind Grounds Ariane 6 Overnight; Planned Wind-Measurement Satellite Launch"
     url: https://www.spacegroup.no/wind-grounds-ariane-6-overnight-planned-wind-measurement-satellite-launch/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e757530/iss072e757530~large.jpg
+  alt: "Archive photo from the space station: the plume of an earlier Ariane 6 launch above Earth's horizon at orbital sunset"
+  credit: "Don Pettit / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e757530
 ---
 
 Ariane 6 will not fly the Metop-SG B1 weather satellite on 20 December after all. Arianespace called off the attempt because of high-altitude winds and has reset the launch for 00:36 UTC on Tuesday 22 December, according to ESA's launch page. In French Guiana that is 21:36 local time on Monday 21 December, and 01:36 CET in Europe.
