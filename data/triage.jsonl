@@ -26078,3 +26078,10 @@
 {"run": "2026-12-20T19:30Z", "id": "a52d03cff105485f", "title": "FAA alerta vuelos cerca de Cuba Starship", "decision": "covered", "reason": "Starship Flight 16 launch window already covered", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
 {"run": "2026-12-20T19:30Z", "id": "52a917e492d4af06", "title": "Decisions loom on ISS deorbit plans", "decision": "retry", "reason": "SpaceNews paywalled after first paragraph; extension law already covered in 2026-12-19 senate post", "post": ""}
 {"run": "2026-12-20T19:30Z", "id": "edf4c97b2a7b536c", "title": "Substack post", "decision": "out-of-scope", "reason": "social/commentary", "post": ""}
+{"run": "2026-12-20T19:30Z", "id": "f34b578141", "title": "FAA/Cuba hazard alert Starship", "decision": "covered", "reason": "Starship Flight 16 already covered", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run": "2026-12-20T19:30Z", "id": "123feb7364", "title": "Daily Assam Current Affairs", "decision": "out-of-scope", "reason": "exam digest", "post": ""}
+{"run": "2026-12-20T19:30Z", "id": "74c5b6862b", "title": "South Korea KSLV-II Nuri and CAS500", "decision": "out-of-scope", "reason": "vague aggregator roundup; Korean space already covered", "post": ""}
+{"run": "2026-12-20T19:30Z", "id": "52a917e492", "title": "Decisions loom on ISS deorbit plans", "decision": "retry", "reason": "SpaceNews paywalled", "post": ""}
+{"run": "2026-12-20T19:30Z", "id": "f3b223d26c", "title": "NASA funding 11 projects", "decision": "out-of-scope", "reason": "stale NIAC award from July 2026", "post": ""}
+{"run": "2026-12-20T19:30Z", "id": "4489d6d032", "title": "NASA habitable planets signs", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-20T19:30Z", "id": "76efb2ed88", "title": "Agent skills registry", "decision": "out-of-scope", "reason": "not space", "post": ""}
