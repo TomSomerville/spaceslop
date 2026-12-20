@@ -4,6 +4,12 @@ date: 2026-12-20 19:55:00 +0000
 summary: "NASA's administrator asked lawmakers on X to pass a $2 billion White House supplemental and authorize a US Space Academy in the defense bill, warning NASA is borrowing hardware from future missions."
 category: policy
 story_key: isaacman-2b-supplemental-space-academy
+image:
+  path: https://images-assets.nasa.gov/image/ACD26-0007-005/ACD26-0007-005~large.jpg
+  alt: "NASA Administrator Jared Isaacman speaks to employees at NASA Ames in January 2026 (archive photo)"
+  credit: "Brandon Torres / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/ACD26-0007-005
 sources:
   - name: Hindustan Times (via KhanList)
     title: "NASA chief urges Congress to approve $2 billion funding request, warns 'we cannot borrow time'"
