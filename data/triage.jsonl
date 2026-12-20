@@ -25681,3 +25681,10 @@
 {"run": "2026-12-20T09:50Z", "id": "aa56531732adba17", "title": "NBA", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-20T09:50Z", "id": "e6910cf992e9e622", "title": "NHL", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-20T09:50Z", "id": "54e109f31c40c5d5", "title": "Redwire stock quote page", "decision": "out-of-scope", "reason": "stock-price page", "post": ""}
+{"run": "2026-12-20T10:02Z", "id": "a6586b54d4dfe01b", "title": "SpaceX CEO Elon Musk's post on Starship's Flight 16 launch date", "decision": "covered", "reason": "Same event as existing Flight 16 weather/Monday backup post", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run": "2026-12-20T10:02Z", "id": "8ae7c30832212fc7", "title": "NASA startet im All den ersten Test für Raumschiff-Tankstellen", "decision": "covered", "reason": "LOXSAT launch already covered, no new info", "post": "2026-12-18-loxsat-electron-launch-nasa-cryogenic-demo.md"}
+{"run": "2026-12-20T10:02Z", "id": "6aebaa31acc0128f", "title": "산업단지 분양률 저조", "decision": "out-of-scope", "reason": "industrial parks, not space", "post": ""}
+{"run": "2026-12-20T10:02Z", "id": "b7e8b65807c6565b", "title": "India National Startup Advisory Council", "decision": "out-of-scope", "reason": "general startups, not space", "post": ""}
+{"run": "2026-12-20T10:02Z", "id": "5abad8d5a926f3a9", "title": "HawkEye 360 is an exciting play on the space sector", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-20T10:02Z", "id": "70be5382f11d4486", "title": "Germany Commissions QUBE II", "decision": "write", "reason": "new", "post": "2026-12-20-germany-commissions-qube-ii-quantum-cubesat-qube-iii-2029.md"}
+{"run": "2026-12-20T10:02Z", "id": "d0979fb4aacabe5b", "title": "iPhone 17 Pro lunar orbit", "decision": "out-of-scope", "reason": "consumer-tech filler", "post": ""}
