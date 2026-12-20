@@ -14,6 +14,12 @@ sources:
   - name: Boletín Oficial del Estado (lot 1 award notice)
     title: "Anuncio de formalización de contratos de: Dirección de la Agencia Espacial Española. Objeto: Servicios para actividades relacionadas con la prevención de colisiones en órbita"
     url: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40549
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Agencia_Espacial_Espa%C3%B1ola.jpg/1280px-Agencia_Espacial_Espa%C3%B1ola.jpg
+  alt: "Rear facade of the Spanish Space Agency headquarters in Seville"
+  credit: "Jl FilpoC / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Agencia_Espacial_Espa%C3%B1ola.jpg
 ---
 
 Spain's space agency, the Agencia Espacial Española (AEE), has formalized the contracts behind its orbital collision-prevention services programme. Notices published in the country's official gazette in December show the three lots going to two Madrid-area firms: GMV and Deimos Engineering and Systems. A Diario de Sevilla headline put the programme's value at 1.1 million euros.
