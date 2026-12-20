@@ -11,6 +11,12 @@ sources:
   - name: Korea Today
     title: "중기부, 우주 의약품·전고체전지 등 DCP 5개 팀 본연구 착수"
     url: https://www.thekorean.today/63635
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Astronaut_Nick_Hague_works_on_space_biology_research_%28iss072e146315%29.jpg/1280px-Astronaut_Nick_Hague_works_on_space_biology_research_%28iss072e146315%29.jpg
+  alt: "Archive photo: an astronaut works on space biology research inside the ISS Kibo module in 2024"
+  credit: "NASA Johnson Space Center / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Astronaut_Nick_Hague_works_on_space_biology_research_(iss072e146315).jpg
 ---
 
 South Korea's Ministry of SMEs and Startups has moved five teams from the preliminary to the main research phase of its Deep-tech Challenge Project (DCP), and two of them are space plays. The kickoff ceremony was held on 16 December at the Westin Seoul Parnas. Each selected project can receive up to 20 billion won (roughly $14 million at recent exchange rates) over four years.
