@@ -8,6 +8,12 @@ sources:
   - name: Spaceflight Now
     title: "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16"
     url: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume from Starship's sixth flight test, seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX has now put a cause on Sunday's Starship Flight 16 scrub: "a significant leak in our ground side propellant loading system," in the words of its post on X, as quoted by Spaceflight Now. Flight controllers called the abort roughly 21 minutes before liftoff, with the window due to open at 3 p.m. CST (2100 UTC) from Pad 2 at Starbase.
