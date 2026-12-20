@@ -26015,3 +26015,14 @@
 {"run": "2026-12-20T17:50Z", "id": "7fdd8ae5571b9ab0", "title": "Lockheed Martin Corp (LMT) Financials: Income Statement, Balance Sheet and Cash Flow", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-20T17:50Z", "id": "76bcb8eca55fdcc3", "title": "OpenAI\u2019s four-dimensional math result checks out, @aaswaminathan01 says", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-20T17:50Z", "id": "25fe572033e77065", "title": "Traffic contact on Blue Ridge Drive, Severance CO", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-20T17:45Z", "id": "7c43a07f6c60c3d5", "title": "Follow Starship's Latest Launch", "decision": "covered", "reason": "live preview of flight 16, not yet flown", "post": "2026-12-20-starship-flight-16-sunday-attempt-weather-monday-backup.md"}
+{"run": "2026-12-20T17:45Z", "id": "86aa58ee16079044", "title": "Pictures: The 64 Space Coast launches of 2026", "decision": "out-of-scope", "reason": "photo gallery recap", "post": ""}
+{"run": "2026-12-20T17:45Z", "id": "d23e46b76bebca1e", "title": "How to Get Rocket League on Steam", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T17:45Z", "id": "52a917e492d4af06", "title": "Decisions loom on ISS deorbit plans", "decision": "retry", "reason": "SpaceNews paywalled; only lede readable", "post": ""}
+{"run": "2026-12-20T17:45Z", "id": "23e6f4222e44021e", "title": "Grizzlies injury", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T17:45Z", "id": "ab6420736e43a16b", "title": "SpaceX eyes January for first Starship launch from Florida", "decision": "covered", "reason": "same event as Dec 8 Musk statement and Dec 17/19 booster pad posts", "post": "2026-12-08-musk-first-florida-starship-launch-next-month.md"}
+{"run": "2026-12-20T17:45Z", "id": "b26bd8ed69bdeab6", "title": "SpaceX Falcon 9 Launches 24 Amazon Leo Satellites to Orbit", "decision": "covered", "reason": "LF-04 already written", "post": "2026-12-19-amazon-leo-lf-04-launches-b1080-30th-landing.md"}
+{"run": "2026-12-20T17:45Z", "id": "d216449341a5dc48", "title": "Rocket Lab completa la adquisici\u00f3n de Iridium", "decision": "covered", "reason": "closing already covered", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"run": "2026-12-20T17:45Z", "id": "64b54f7db272477a", "title": "Anthropic LLM pretraining", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T17:45Z", "id": "3ce09e8ed3b97257", "title": "Smart Telecom auction", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-20T17:45Z", "id": "62da9e9064d5ea72", "title": "ChatGPT savings tool", "decision": "out-of-scope", "reason": "not space", "post": ""}
