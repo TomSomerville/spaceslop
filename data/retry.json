@@ -1,8 +1,8 @@
 {
  "b4d10cc74fd6996d": {
   "first_kept": "2026-12-21T15:48:15+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-21T16:58:34+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-21T17:16:20+00:00",
   "item": {
    "title": "Former NASA official to lead HEO’s U.S. office",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1relBoUk1uQTh4RnJNemE1VUNTYW5ka2IyZ0piNHJicXd3c2JCam9IazE3anREVTVPUzRDd0ctNDR4Q2d4bnM1QV9JX1FuV1Z0QjlmaU0tejRGNHlRbWNmbnpxQ2hIdUlUb3JSbGZpX1dyRXUzOVE?oc=5",
@@ -11,6 +11,20 @@
    "source": "SpaceNews (via Google News)",
    "needs_original_url": true,
    "id": "b4d10cc74fd6996d"
+  }
+ },
+ "1e43a51c687e2768": {
+  "first_kept": "2026-12-21T17:16:20+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T17:16:20+00:00",
+  "item": {
+   "title": "memos | 21 Dec 2026 Memo: Defense Innovation OnRamp Hub Program Expansion",
+   "url": "https://www.diu.mil/latest/memo-defense-innovation-onramp-hub-program-expansion",
+   "summary": "New post on Defense Innovation Unit's official news page (DoD commercial technology adoption (space portfolio)).",
+   "published": null,
+   "source": "Defense Innovation Unit newsroom",
+   "company": "Defense Innovation Unit",
+   "id": "1e43a51c687e2768"
   }
  }
 }
