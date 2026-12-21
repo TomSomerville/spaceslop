@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:58:58+00:00",
+ "updated": "2026-12-21T20:15:49+00:00",
  "upcoming": [
   {
    "name": "Long March 8A | SatNet LEO Group 32",
@@ -9,9 +9,9 @@
    "location": "Wenchang Space Launch Site, People's Republic of China"
   },
   {
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-21T18:35:00Z",
-   "status": "Go for Launch",
+   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+   "net": "2026-12-21T18:37:00Z",
+   "status": "Launch Successful",
    "provider": "ExPace",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
   },
