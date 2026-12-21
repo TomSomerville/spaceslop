@@ -1,8 +1,8 @@
 {
  "f32ce431e907b935": {
   "first_kept": "2026-12-21T09:31:51+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-21T09:31:51+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-21T09:45:47+00:00",
   "item": {
    "title": "7.5 Million Euros Christmas Gift For Space Research",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUFuS0dTYWxCVG9YX1FWMDNsNklWZlpJdzBUcmFjQ1VMbVI5MEMxQTE2ejdMRG9xdjY2TG1MU3YwS0plVzFiX1poMEJOb2ktVnhRZlA5bjg1dU1TcGZhbkNwWWlLTmJEMm8weThTN0oxeENIUjJ2cFlWM2RrMlN0SnlXOUs?oc=5",
@@ -11,6 +11,20 @@
    "source": "Mirage News (via Google News)",
    "needs_original_url": true,
    "id": "f32ce431e907b935"
+  }
+ },
+ "e03d83e21aa56af0": {
+  "first_kept": "2026-12-21T09:45:47+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T09:45:47+00:00",
+  "item": {
+   "title": "Avibras Aeroco avanza hacia la producción del motor cohete S50 en Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVXpWQmk5a2I5Mk1NcDltUklGdnhaQUJjQVRVTU1LcTJSWnp5TnJlOVdNeHVKYXMtT2lrZnRDaVhkT1Z0Y2xZb3huNHk0TmtabDFoU1cyZ1h3WlRGcjQ1Z0g4dEFYdFgzR1ZiNUlxMEJpdjQtVVd5WWdPYVpldjZRUmhLWEhwT0x6MnRVVE10SEltUjhaczB1VzNOQ25uRngwTHVFaEZsLTAtU1hhTjlpUHdCNA?oc=5",
+   "summary": "",
+   "published": "2026-12-20T11:06+00:00",
+   "source": "Infodefensa (via Google News)",
+   "needs_original_url": true,
+   "id": "e03d83e21aa56af0"
   }
  }
 }
