@@ -26725,3 +26725,16 @@
 {"run": "2026-12-21T05:50Z", "id": "a1bc0f96aa46b4e1", "title": "Prediction: This Will Be the Best-Performing Space Stock of 2027", "decision": "out-of-scope", "reason": "stock commentary/not space industry", "post": ""}
 {"run": "2026-12-21T05:50Z", "id": "c3118a5a3a870334", "title": "Best of 2026-12-19", "decision": "out-of-scope", "reason": "stock commentary/not space industry", "post": ""}
 {"run": "2026-12-21T05:50Z", "id": "cb935845ca9e5570", "title": "Rocket Lab Says Iridium Takeover Will Double Its Size Overnight, Teases More Deals", "decision": "covered", "reason": "same event already posted", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"run": "2026-12-21T05:45Z", "id": "1a018cceaee626bc", "title": "6G forum Hwaseong", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-21T05:45Z", "id": "146f1a0d290925dd", "title": "Grok share SpaceX coding tool", "decision": "out-of-scope", "reason": "AI tooling", "post": ""}
+{"run": "2026-12-21T05:45Z", "id": "1951e486fd022e5c", "title": "Starship postponed", "decision": "covered", "reason": "same event", "post": "2026-12-20-starship-flight-16-spacex-confirms-ground-leak-retry-monday.md"}
+{"run": "2026-12-21T05:45Z", "id": "20cba576ff8d2bbb", "title": "Indian startups weekly funding roundup", "decision": "out-of-scope", "reason": "generic multi-sector roundup", "post": ""}
+{"run": "2026-12-21T05:45Z", "id": "d3090d042beb4eba", "title": "Long March 8A launch", "decision": "covered", "reason": "same event", "post": "2026-12-21-long-march-8-satnet-group-32-wenchang.md"}
+{"run": "2026-12-21T05:45Z", "id": "124f4f789706c0c4", "title": "PhilSA debris", "decision": "covered", "reason": "same event", "post": "2026-12-21-long-march-8-satnet-group-32-wenchang.md"}
+{"run": "2026-12-21T05:45Z", "id": "48d2b4d3bdb6b39b", "title": "American Starfleet nuclear", "decision": "out-of-scope", "reason": "opinion explainer, no new event", "post": ""}
+{"run": "2026-12-21T05:45Z", "id": "84acf176cd978abe", "title": "ISRO next chief opinion", "decision": "out-of-scope", "reason": "opinion", "post": ""}
+{"run": "2026-12-21T05:45Z", "id": "acaaad73523d6346", "title": "H3 private transfer", "decision": "covered", "reason": "same event", "post": "2026-11-30-h3-launch-operations-move-to-mhi-flight-11.md"}
+{"run": "2026-12-21T05:45Z", "id": "e7005e4a1b47c6f2", "title": "Soyuz crew launch", "decision": "out-of-scope", "reason": "no December crew launch confirmed; likely stale", "post": ""}
+{"run": "2026-12-21T05:45Z", "id": "f22f8da33f7cfc15", "title": "Kioxia SSD", "decision": "write", "reason": "JAXA fund", "post": "2026-12-21-kioxia-jaxa-space-strategy-fund-self-recovering-ssd.md"}
+{"run": "2026-12-21T05:45Z", "id": "63261b59d4b85fad", "title": "Planet Labs IPO anniversary", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-21T05:45Z", "id": "806d0ec3ba204263", "title": "Meng stock trades", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
