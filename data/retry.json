@@ -1,8 +1,8 @@
 {
  "0abc842b62dcc479": {
   "first_kept": "2026-12-21T22:58:26+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-21T22:58:26+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-21T23:17:14+00:00",
   "item": {
    "title": "他国の人工衛星を監視する「ＳＤＡ衛星」、初号機を２月２７日にもＨ３ロケットで打ち上げへ",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQm55d2pqRmN5cHNkdXgwZ05LWlZ1TUFIWGFhLUZSOUVrTVpjWXVUSm1YVm5zNGVBWWZ4UWpIRUtXcHliOWp3UnlERDJUd0ZlSnZfOF9xek1ITXFOYXliMFBxNk1ZNWJZdW9ySEgybkk1QW8xNkUzejhYc195SXl1YWxrd3dEYUtoMHlpVdIBkgFBVV95cUxPcTYwZlV1dG5DdlNPbm9BN0pzR0w0REJKdnZOV1dwVFJ0TXZtSFBEWkN4bDBOOXVuZmdSNjRnYzVINkhiOUM5d0RZRXdQM3B2WnpxRUh6Q3N5a3A5b2ZyZF9DVGdHYXpiRm5tYkdkWkx0bGxBd0hzeUdIUlBfcjFoV0twcEtoUDl2UGk0WXRMU3F1Zw?oc=5",
@@ -11,6 +11,48 @@
    "source": "ｄメニューニュース (via Google News)",
    "needs_original_url": true,
    "id": "0abc842b62dcc479"
+  }
+ },
+ "de9863126ebe0076": {
+  "first_kept": "2026-12-21T23:17:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T23:17:14+00:00",
+  "item": {
+   "title": "오태석 청장 \"로켓 회수 기술 로드맵, 비용 1/10로 낮출 듯\"[한판승부]",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xaElsalk2VHhkc240UVFvMnRrdXhRZWhCMlZEQjJwZ25IQlVMcl9MemNlclVHOHVYUkwyckNuXzV6OTNvTVpvcWZQSW1RdEE2Nnc?oc=5",
+   "summary": "",
+   "published": "2026-12-21T23:00+00:00",
+   "source": "노컷뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "de9863126ebe0076"
+  }
+ },
+ "b476bab32e84d212": {
+  "first_kept": "2026-12-21T23:17:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T23:17:14+00:00",
+  "item": {
+   "title": "他国の人工衛星を監視する「ＳＤＡ衛星」、初号機を２月２７日にもＨ３ロケットで打ち上げへ（読売新聞オンライン）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JS0NNWmhVSDA1ZWdTejh2LU1HdmJBWHpXYWFOQUFfc2pTMnY4UXEtNlNCQUtfSnFTNE4ybGlucXNfUE9NTUNsSWgySGRTaUl6VHJNblhHVmhBUkJ0RVhoRkMycEF3dEhlVE5iRDhPWGUyY1d1aTI2b1VmeFA0NWc?oc=5",
+   "summary": "",
+   "published": "2026-12-21T22:58+00:00",
+   "source": "Yahoo!ニュース (via Google News)",
+   "needs_original_url": true,
+   "id": "b476bab32e84d212"
+  }
+ },
+ "a3a28d7ed393d2ac": {
+  "first_kept": "2026-12-21T23:17:14+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T23:17:14+00:00",
+  "item": {
+   "title": "NASA Chief Says First Moon Base Mission Is Just Weeks Away",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEhfVExoRjhsWlVDM2RoUE5tVU1oaDlCNUxLT0c1bjVyR2wyNENtVHR3ZkpiZW1reE5yb1BPUTNjNE1XblQxWEpvSFJWbjl5dVE1NGxyRDZaUmtJZVQ2WnU2S09pTUYtclN0b3BpWl9lclpvQTE1LTN1Z0RLMnhETA?oc=5",
+   "summary": "",
+   "published": "2026-12-21T22:04+00:00",
+   "source": "Yahoo (via Google News)",
+   "needs_original_url": true,
+   "id": "a3a28d7ed393d2ac"
   }
  }
 }
