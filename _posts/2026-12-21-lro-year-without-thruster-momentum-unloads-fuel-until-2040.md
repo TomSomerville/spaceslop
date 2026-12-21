@@ -19,5 +19,3 @@ The spacecraft has four wheels, each about 30 pounds and 18 inches across. It ma
 LRO still burns about a tablespoon of fuel twice a year to adjust its orbit around lunar eclipses and protect its power supply. About 20 pounds remain. NASA cautions that aging hardware could still end the mission sooner.
 
 "The team has fundamentally changed the way we fly the spacecraft over the last few years," said LRO project scientist Brent Garry. Senior systems engineer Toni Deboeck described the aim as "making it work for us instead of against us."
-
-The orbiter remains a workhorse for lunar surface mapping, including data used to scout landing sites for the Moon programs now under way, so squeezing out another decade and a half of life matters to planners.
