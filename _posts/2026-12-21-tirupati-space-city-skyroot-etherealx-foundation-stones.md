@@ -4,6 +4,12 @@ date: 2026-12-21 19:40:00 +0000
 summary: "Chief Minister Naidu is due to break ground on December 25 for Skyroot and EtherealX facilities, the anchor tenants of a 4,918-acre space manufacturing park near Sriharikota."
 category: industry
 story_key: tirupati-space-city-skyroot-etherealx
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Satish_Dhawan_Space_Centre%2C_India_by_Planet_Labs.jpg/1280px-Satish_Dhawan_Space_Centre%2C_India_by_Planet_Labs.jpg
+  alt: "Archive satellite image of the Satish Dhawan Space Centre at Sriharikota, 2017"
+  credit: "Planet Labs, Inc. / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Satish_Dhawan_Space_Centre,_India_by_Planet_Labs.jpg
 sources:
   - name: The Hans India
     title: "Tirupati set to emerge as hub for private space industry"
