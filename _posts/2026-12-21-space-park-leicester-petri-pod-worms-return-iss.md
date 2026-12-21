@@ -11,6 +11,12 @@ sources:
   - name: SpaceWatch.GLOBAL
     title: "Space Park Leicester's Miniature Biological Laboratory Completes Seven-Month ISS Mission"
     url: https://spacewatch.global/2026/12/space-park-leicesters-miniature-biological-laboratory-completes-seven-month-iss-mission/
+image:
+  path: https://images-assets.nasa.gov/image/200623_ISS_1/200623_ISS_1~large.jpg
+  alt: "Diagram of the International Space Station in its 2020 configuration (archive image)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/200623_ISS_1
 ---
 
 A small, autonomous biology laboratory built in Leicester has come home from the International Space Station after seven months mounted on the outside of the outpost. The Fluorescent Deep Space Petri-Pod (FDSPP) splashed down in the Pacific Ocean and is now at Ohio University, where the science team has started taking it apart and testing it.
