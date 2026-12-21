@@ -1,1 +1,44 @@
-{}
+{
+ "2f988461d97c87cd": {
+  "first_kept": "2026-12-21T19:18:05+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T19:18:05+00:00",
+  "item": {
+   "title": "NASA calls for unified command structure for moon base operations",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaG5GMkJ3YjVCa2VkVWNxbzJRRmFIaE5ZbGYwNlNpWS1wbUdIenptS3Y5a1cwZkxtdTdoM2stZmlBSldWUkt0V01kbVlud3ppeFhjdGx1TURLRTAybkR0eVhVbjhfVm5Cckd0NVdFVmV5V2ZVVG44YkVoX3JKSjB1R0JwTVkzYXAxMkNteks5TkU3ZGNVQ0dQSGRhckZMak1yTXp1dlBkMV9EWFV4V2lMcnAzMkRzVnR0T1g2MHF3WTAwc3QtdnhJOXBTUExLSnNvTVNoN3dFVG1SVHBIRFBGMXVvVXhiY2s1bm5uLTRYVHZjbUdCbFZBQUVpVQ?oc=5",
+   "summary": "",
+   "published": "2026-12-21T18:56+00:00",
+   "source": "rocketcitynow.com (via Google News)",
+   "needs_original_url": true,
+   "id": "2f988461d97c87cd"
+  }
+ },
+ "55fb3baeffe5aa0d": {
+  "first_kept": "2026-12-21T19:18:05+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T19:18:05+00:00",
+  "item": {
+   "title": "NASA chief outlines plan for moon base",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2M2WlZHNUlOQlNzaXF4MVBPdEdEVGMzSU83WlU3Qk90cEZ4TUZyUHpQbl80Y2pFZFBoRTdkWjBHUC1OYmwxcjdiSEF3YUg5NnhKRUR3MUdnaEl3WFFjVGxOamItWkdfN0NrV3ctMHJUaGJkb2UwU2pBckhfVVFwVmtzYmtnUk9aeDZpMUdLX1MzZG12bmE5WHR3?oc=5",
+   "summary": "",
+   "published": "2026-12-21T17:47+00:00",
+   "source": "The Hill (via Google News)",
+   "needs_original_url": true,
+   "id": "55fb3baeffe5aa0d"
+  }
+ },
+ "25ef3a67741a8ae3": {
+  "first_kept": "2026-12-21T19:18:05+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T19:18:05+00:00",
+  "item": {
+   "title": "NASA’s Moon Base ambitions come with Earthbound homework",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWcENGVld4a1Ewd25nVkkxYUExWW85UXpGZXd1RFV4SEVGaVAyYWxSQjhYTHFnT1pzdldwWnZ6MW5URHp1aEEtbQ?oc=5",
+   "summary": "",
+   "published": "2026-12-21T17:37+00:00",
+   "source": "Digg (via Google News)",
+   "needs_original_url": true,
+   "id": "25ef3a67741a8ae3"
+  }
+ }
+}
