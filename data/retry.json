@@ -1,8 +1,8 @@
 {
  "1e43a51c687e2768": {
   "first_kept": "2026-12-21T17:16:20+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-21T17:30:52+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-21T17:43:51+00:00",
   "item": {
    "title": "memos | 21 Dec 2026 Memo: Defense Innovation OnRamp Hub Program Expansion",
    "url": "https://www.diu.mil/latest/memo-defense-innovation-onramp-hub-program-expansion",
@@ -11,20 +11,6 @@
    "source": "Defense Innovation Unit newsroom",
    "company": "Defense Innovation Unit",
    "id": "1e43a51c687e2768"
-  }
- },
- "153e6e05f17d337f": {
-  "first_kept": "2026-12-21T17:30:52+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-21T17:30:52+00:00",
-  "item": {
-   "title": "LIVE: NASA hold a press conference about the moon base",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUcyWGhMXzlDUWJxamgydzR4RW5qdHVDMktaeVZpV0FidkgxME5VNXpzdEZKS205ZHNQVS14ejB4dGd6UkFaUWgySTlVLVFWUTdUZHNfeXRlZEM3QTdkXy1GbEVELWF5bmEtdGNpTDV4bklJQUVWUW82Vk16S1dNU3VaVG5haGdDaTFPU1BWN3lyZklIZnR4dzRSQnZHdjZ4SC00dVlBRGVReEFPZ252QWhldkZUTkd6dWtRWkNILXhxVlA2bUlhS1lMS2lfeUh1dkcySk03YklURWFuTEE?oc=5",
-   "summary": "",
-   "published": "2026-12-21T14:59+00:00",
-   "source": "Daily Gate City (via Google News)",
-   "needs_original_url": true,
-   "id": "153e6e05f17d337f"
   }
  }
 }
