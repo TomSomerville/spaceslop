@@ -11,6 +11,12 @@ sources:
   - name: Spaceflight Now
     title: "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16"
     url: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg/1280px-Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg
+  alt: "Archive photo: a Super Heavy booster returning to the tower during Starship flight test 5"
+  credit: "Steve Jurvetson / Wikimedia Commons"
+  license: "CC BY 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg
 ---
 
 Half of the double catch is done. According to a live blog from Starlust, Booster 23 was caught by the launch tower arms at Starbase's Pad 2 at about 1:20 p.m. PST on Monday, a few minutes after Flight 16 lifted off. The blog calls it the first catch of a third-generation (V3) Super Heavy. Seeking Alpha's headline on the flight carried the same claim, though this newsroom could read only the live blog in detail.
