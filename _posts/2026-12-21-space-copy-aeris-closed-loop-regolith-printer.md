@@ -8,6 +8,12 @@ sources:
   - name: 3DPrinting.com
     title: "Space Copy AERIS Turns Regolith and Waste Into 3D Printed Parts"
     url: https://3dprinting.com/news/space-copy-aeris-turns-regolith-and-waste-into-3d-printed-parts/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/3D-printed_ceramic_parts_made_from_lunar_regolith_ESA18889804.jpeg/1280px-3D-printed_ceramic_parts_made_from_lunar_regolith_ESA18889804.jpeg
+  alt: "Archive photo: ceramic parts 3D printed from simulated lunar regolith in an ESA-led study, not Space Copy's hardware"
+  credit: "European Space Agency / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:3D-printed_ceramic_parts_made_from_lunar_regolith_ESA18889804.jpeg
 ---
 
 Space Copy, a startup based in San Diego and Edmonton, is now accepting 3D-printing-as-a-service contracts for AERIS, a large closed-loop printer built to turn waste and local feedstock, including lunar regolith simulant, into usable parts, 3DPrinting.com reported on 18 December.
