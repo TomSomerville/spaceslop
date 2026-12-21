@@ -11,6 +11,12 @@ sources:
   - name: Spaceflight Now
     title: "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16"
     url: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume from Starship's sixth flight test, seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 Starship Flight 16 left Starbase on Monday, one day after a ground-side leak scrubbed the first attempt. According to a live blog from Starlust, SpaceX gave the go for propellant loading about 3 hours before the window, weather was reported as good with no range issues, and the vehicle lifted off at 3:14 p.m. CST (2114 UTC) from Pad 2. The launch-schedule listing for the mission also showed it as in flight.
