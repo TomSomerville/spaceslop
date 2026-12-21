@@ -4,6 +4,12 @@ date: 2026-12-21 17:40:00 +0000
 summary: "Seven Mexican agencies filed a 16-page document with the FAA on Dec. 7, and Mexico is drafting a protocol to bill launch companies for debris that reaches its waters."
 category: policy
 story_key: mexico-spacex-debris-faa-filing
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo from the space station of the plume from Starship's sixth flight test, launched from Starbase in Texas in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: UPI
     title: "Mexico seeks to make SpaceX pay for rocket debris cleanup in Gulf"
