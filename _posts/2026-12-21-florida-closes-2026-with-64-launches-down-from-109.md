@@ -8,6 +8,12 @@ sources:
   - name: Spectrum News 13
     title: "SpaceX launches last mission from Florida of the year"
     url: https://mynews13.com/fl/orlando/space/2026/12/18/spacex-amazon-leo-4
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409240009/NHQ202409240009~large.jpg
+  alt: "A Falcon 9 on the pad at Space Launch Complex 40, Cape Canaveral, in a 2024 archive photo"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409240009
 ---
 
 Florida's launch year is over, and it came in far lighter than the one before. A SpaceX Falcon 9 lifted off from Space Launch Complex 40 at Cape Canaveral on the morning of December 19 with 24 Amazon Leo satellites, and Spectrum News 13 counts it as the 64th and final Florida launch of 2026. The state logged 109 in 2025.
