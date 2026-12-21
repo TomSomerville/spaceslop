@@ -1,8 +1,8 @@
 {
  "b4d10cc74fd6996d": {
   "first_kept": "2026-12-21T15:48:15+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-21T16:16:31+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-21T16:32:38+00:00",
   "item": {
    "title": "Former NASA official to lead HEO’s U.S. office",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1relBoUk1uQTh4RnJNemE1VUNTYW5ka2IyZ0piNHJicXd3c2JCam9IazE3anREVTVPUzRDd0ctNDR4Q2d4bnM1QV9JX1FuV1Z0QjlmaU0tejRGNHlRbWNmbnpxQ2hIdUlUb3JSbGZpX1dyRXUzOVE?oc=5",
@@ -15,8 +15,8 @@
  },
  "5f8dd7d5a2c0f953": {
   "first_kept": "2026-12-21T16:16:31+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-21T16:16:31+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-21T16:32:38+00:00",
   "item": {
    "title": "India bets big on space diplomacy with G20 satellite and Indo-French climate satellite under Venus mission",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZEtZbnVaYXpwc3M2aVg2azMzWVdpU1QyblRHdkZpZWtPLTJQZjEwZlVGcDNQc0FCcHVkUDJBbEh0TEhYeW0zS1EwYU82VkN1eUFhRTlEb1hpUzVQLWt2WmhtRHVVclhvWDJyUXlWZmtRRkY1NmdzZlFvdWxXZlhCd3ZQWmU1V2tMWjB1MmNRVnUyZU5uYWRzMWhlOUR1bU00RnBKM2Z6Q0NPWWF3Tm1abGNCbjVZRDdlV2hNTmlsZTNFTF9CZzNBWUV1T2RzaHQwVXBrT3FnUjNXSmhEem15a1VyRQ?oc=5",
@@ -25,6 +25,20 @@
    "source": "Deccan Herald (via Google News)",
    "needs_original_url": true,
    "id": "5f8dd7d5a2c0f953"
+  }
+ },
+ "39c09fae833c7d14": {
+  "first_kept": "2026-12-21T16:32:38+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T16:32:38+00:00",
+  "item": {
+   "title": "Rwanda Expands Space Sector Through Satellite Data, Global Partnerships",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS2dHTDlkdTdJN3dJOWwyMTNwWmR3Y0tCb3lkUlJ0TVY4MjdvbkZWMFNTbE1WbTc1YVhBSUNNM3pVUVhRc0wwLXd5Mi12MVE4RHQ0d2hOZGw5V3lka0d2MXdZMk1XRnJnR0o1dTdxQ3VBY3EyTGRIdXJzWXRnNnpoTHJNa3Jic2RxbXdaZmMyc2lmNUNqbzkzM3R0Mkd5bUxGa0JZ?oc=5",
+   "summary": "",
+   "published": "2026-12-21T14:58+00:00",
+   "source": "Taarifa Rwanda (via Google News)",
+   "needs_original_url": true,
+   "id": "39c09fae833c7d14"
   }
  }
 }
