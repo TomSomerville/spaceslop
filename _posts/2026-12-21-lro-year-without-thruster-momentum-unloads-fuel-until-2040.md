@@ -4,6 +4,12 @@ date: 2026-12-21 20:58:00 +0000
 summary: "NASA's Lunar Reconnaissance Orbiter now sheds reaction-wheel momentum by pointing, not firing thrusters, leaving about 20 pounds of fuel that engineers expect to last until roughly 2040."
 category: moon
 story_key: lro-fuel-saving-momentum-management
+image:
+  path: https://images-assets.nasa.gov/image/PIA18163/PIA18163~large.jpg
+  alt: "Artist concept of the Lunar Reconnaissance Orbiter above the Moon"
+  credit: "NASA/GSFC"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/PIA18163
 sources:
   - name: NASA
     title: "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel"
