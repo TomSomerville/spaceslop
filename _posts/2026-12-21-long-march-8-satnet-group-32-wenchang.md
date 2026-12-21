@@ -11,6 +11,12 @@ sources:
   - name: Space Launch Schedule
     title: "CASC SatNet LEO Group TBD? Long March 8A Rocket Launch"
     url: https://www.spacelaunchschedule.com/launch/long-march-8a-satnet-leo-group-tbd/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Wenchang_Space_Launch_Site_02.jpg/1280px-Wenchang_Space_Launch_Site_02.jpg
+  alt: "Wenchang Space Launch Site seen from a nearby beach (archive photo, not the launch itself)"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Wenchang_Space_Launch_Site_02.jpg
 ---
 
 A Long March 8 rocket lifted off from the Hainan commercial launch site at Wenchang in the early hours of Monday, December 21 UTC (about 08:46 local time in the Philippines, per the country's space agency), carrying a batch of nine low Earth orbit communications satellites for China's state-owned SatNet constellation. The launch-tracking database we draw on lists the mission, designated SatNet LEO Group 32, as a success. Chinese state media had not yet published its own orbit-insertion statement when we checked, so the group number rests on the tracker.
