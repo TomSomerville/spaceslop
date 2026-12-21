@@ -1,8 +1,8 @@
 {
  "e5d05bce0484ceaf": {
   "first_kept": "2026-12-21T01:19:43+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-21T02:17:29+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-21T02:29:26+00:00",
   "item": {
    "title": "Advisory on the Long March 8A rocket launch",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yUnk4Tll1TUpwdmszMzAwUmIyVG5Yc0FvUFdIQ0x1cTBscmhmSUphcVFJeXVYSC1UZ0Z2Y1JteWl6MVJHNm5ENzI3VnhTYWNzNWQyMDNOLWg4SGhVQnFZTWF3RmRRUE9wZDVZMFc4WGNuemVUMU1FdEV3TDN0Y00?oc=5",
@@ -11,6 +11,34 @@
    "source": "Philippine Space Agency (via Google News)",
    "needs_original_url": true,
    "id": "e5d05bce0484ceaf"
+  }
+ },
+ "2dfa62f3639dd60c": {
+  "first_kept": "2026-12-21T02:29:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T02:29:26+00:00",
+  "item": {
+   "title": "PhilSA: Chinese rocket debris may have fallen within PH waters, EEZ",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR2s2UE9OZDFWQXl6cVg4N2FGNWVJeTVBcEp1TVVmeHRib0JWc0hlTDliUGZGZ2FKYnk5c0lYb3VtenMyTFkyXzB1Q3Bob2ZUbmNieGtrLWo0YnBMWXdwbnJzZmJ5aExBRjJCX0xWckpqN21qaGgxRjJzMzB5OHNOdDVrc2YydmtPdUZ4M0JvdzdSdFFXQ2pvbmNPRkxUdlpNeVJkVi00eVQzWF9FOEd0RGp2LS1DZ1c4NE16aHdCODZKUi1f0gHPAUFVX3lxTFBCX0NtSTE5NlNNM2JTVm1UeW1CcFJtZUUtNklNZGxWMHlhbXpWUFZuUE1TcDVOdG1lZEluaHI1MWJCVkVKdDNxaHJFRFJKT1piajlSTjNjUkRMVHlDUTBlSzRrc2dnWU9IQ2JXOEhjR3lIbnVIMlVEOGp3Sm54SFVEeFhYZ1l5ekp6V25NdnJ1LXBfTVZKMEVUTERVaHhSR2pIZnhRQ0hjeGN0TmJjWTNtMjVvUFdERVJFQmtyUFVnWDBDeWxSNk1PS044QlREbw?oc=5",
+   "summary": "",
+   "published": "2026-12-21T02:13+00:00",
+   "source": "GMA Network (via Google News)",
+   "needs_original_url": true,
+   "id": "2dfa62f3639dd60c"
+  }
+ },
+ "a193f38908a24a6f": {
+  "first_kept": "2026-12-21T02:29:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-21T02:29:26+00:00",
+  "item": {
+   "title": "Vessels told not to sail near rocket debris zones on Monday",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUU8tODN5cDBQZDlVeDZLWjRvX3laRWF2dDE5bVphblBCdi1LYXJRaExSendlZFpMNTVmVDdacFVsTVR6UHQwdVNOcG5mWmUzbWJVTjRSUnJOUXNyTzloWUh3SnhMREpqTXFYREU0c1NjMTdMU3lVZXJ0S1kxeVBKR3BZYXY4WHZfV3F2alpJMWRVRGFHaGpnQTg3dmJMOXFXWUHSAacBQVVfeXFMUGJ5bVB1VkVMajhwazlGcGJ5MlVLeC1OUlNlVVhXZktVU2FMbGotSEd0QktRRDRwQVczZi1QOHM2UkdfSWJoOTJyWC1HVGVxUkNfUHVIVTZneFF4clJPWk52VGUxV2w1bWRiZVo4MEpscTNoNE9iWTVTbXBmeHpWcUdHLU5NbVVGZ0hYTUZldW1vb1ZfMVYySTNERm1FYmxYbzdZemxYY0k?oc=5",
+   "summary": "",
+   "published": "2026-12-21T02:04+00:00",
+   "source": "Inquirer.net (via Google News)",
+   "needs_original_url": true,
+   "id": "a193f38908a24a6f"
   }
  }
 }
