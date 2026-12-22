@@ -6886,6 +6886,7 @@
   "avio.com/press-release/first-half-2025-results-consolidation-vega-c-launch-activities-new-contract-us",
   "avio.com/press-release/first-half-2026-results-revenues-and-profits-continue-to-grow-at-double-digit-pace",
   "avio.com/press-release/flight-va261-success-last-launch-ariane-5",
+  "avio.com/press-release/flight-vv-31-launch-postponement",
   "avio.com/press-release/flight-vv16-vega-ssms-poc-flight-launch-delay-due-weather-conditions",
   "avio.com/press-release/flight-vv19-another-success-vega",
   "avio.com/press-release/flight-vv24-postponement-launch",
@@ -7016,8 +7017,7 @@
   "avio.com/press-release/press-realease/ariane-5-va231-successful-flight",
   "avio.com/press-release/press-realease/p120c-solid-rocket-motor-successfull-qualification-test",
   "avio.com/press-release/press-realease/successful-flight-ariane-5-va235",
-  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects",
-  "avio.com/press-release/flight-vv-31-launch-postponement"
+  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects"
  ],
  "Thales Alenia Space": [
   "thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first",
@@ -7498,6 +7498,11 @@
   "exobiosphere.com/news/exobiosphere-selected-by-esa-to-deliver-end-to-end-microgravity-research-service",
   "exobiosphere.com/news/european-space-agency-awards-exobiosphere-200k-contract-to-advance-space-enabled-bioengineering",
   "exobiosphere.com/news/exobiosphere-wins-1-million-investment-on-meet-the-drapers-accelerating-space-based-drug-discovery",
+  "exobiosphere.com/news/gravity-ai",
+  "exobiosphere.com/news/ohtsizon",
+  "exobiosphere.com/news/myrspacecardio",
+  "exobiosphere.com/news/notredame-exobiosphere",
+  "exobiosphere.com/news/cedars-sinai",
   "exobiosphere.com/news/lih-and-exobiosphere",
   "exobiosphere.com/news/exobiosphere-joins-the-cedars-sinai-accelerator-program-with-a-14m-seed-extension-investment-nbsp",
   "exobiosphere.com/news/elevationspace-and-exobiosphere-sign-mou-to-enable-high-frequency-sample-return-from-space",
@@ -7511,12 +7516,7 @@
   "exobiosphere.com/news/exobiosphere-joins-eynovation-to-accelerate-space-based-biotech",
   "exobiosphere.com/news/dr-bruno-santos-joins-exobiosphere-as-the-director-of-rd",
   "exobiosphere.com/news/exobiosphere-joins-top-incubator-for-space-based-drug-development",
-  "exobiosphere.com/news/exobiosphere-earns-coveted-spot-in-fit-4-starts-12th-edition",
-  "exobiosphere.com/news/gravity-ai",
-  "exobiosphere.com/news/ohtsizon",
-  "exobiosphere.com/news/myrspacecardio",
-  "exobiosphere.com/news/notredame-exobiosphere",
-  "exobiosphere.com/news/cedars-sinai"
+  "exobiosphere.com/news/exobiosphere-earns-coveted-spot-in-fit-4-starts-12th-edition"
  ],
  "HEO": [
   "heospace.com/jp/stories/2022-in-review",
