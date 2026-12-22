@@ -8,6 +8,12 @@ sources:
   - name: Teslarati
     title: "SpaceX completes first-ever double catch of Starship and Booster"
     url: https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the ISS, November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX has recovered both halves of a Starship in one flight for the first time. Ship 43 came back to Starbase on Tuesday and was caught by the launch tower's arms at about 2:46 p.m. ET, according to Teslarati's account, roughly a day after Booster 23 was caught on Monday. Headlines from WRAL, WTOP, The Verge, Scientific American and Breaking the News carried the same result on Tuesday afternoon, though this newsroom could read only the Teslarati report in full.
