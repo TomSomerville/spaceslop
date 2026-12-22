@@ -1,8 +1,8 @@
 {
  "7f33bc9012c6b2b6": {
   "first_kept": "2026-12-22T15:43:56+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-22T16:02:19+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-22T16:17:34+00:00",
   "item": {
    "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
    "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
@@ -14,8 +14,8 @@
  },
  "9faec83a1db35603": {
   "first_kept": "2026-12-22T16:02:19+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-22T16:02:19+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-22T16:17:34+00:00",
   "item": {
    "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDZpZWgtbHQ0clVMTmptMmVSR0Y1WW9sb3NvVkV0UVpXSERDbDZRaklmdWFORzJsYm1aWkRKbzZrMmdFN1NwSFhFdl9Rai1QQlB3NDhtU0V6WUQwYnNlWHJVWlBNOHhyVk1hQk5qQmJocUhhOF9IQTU4Zkdlbnp4U2NGU3VZN1dGclZlWUhETzhzM3hlLUgyYkJlTWw?oc=5",
@@ -24,6 +24,20 @@
    "source": "Ars Technica (via Google News)",
    "needs_original_url": true,
    "id": "9faec83a1db35603"
+  }
+ },
+ "03ec8e08672cbf30": {
+  "first_kept": "2026-12-22T16:17:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T16:17:34+00:00",
+  "item": {
+   "title": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTHpuazFJd1NzNzZFTllqSER3MWJqUVh4OHdteFJJZGY3RXgyUW1aUTVDWThndENQOTVGdU5VVWFObElxejE4aXIyNEM0TTlUOXhZYmphek11Wkk2dTh4RHV5eHk4dHJLb3hBZ1oyLUJzYng2MVJxVVdtd3VMdDBBNzFzRm42U1RwRGVaaHhWYk13eGYwMk9jRDNsUW5DR1ZybVRzcE9PNHc4NVlacUlFa2ljbE0tc3d5Q084dUNHUUw2S1JtaDZNWF9DXzRUdUZyeko4c2dWTy1LWUE1UGptTF9kSWdHUQ?oc=5",
+   "summary": "",
+   "published": "2026-12-22T16:10+00:00",
+   "source": "Space Force — Space Systems Command (.mil) (via Google News)",
+   "needs_original_url": true,
+   "id": "03ec8e08672cbf30"
   }
  }
 }
