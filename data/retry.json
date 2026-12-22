@@ -1,8 +1,8 @@
 {
  "e6c1e94bbaf47ed0": {
   "first_kept": "2026-12-22T20:17:20+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-22T20:17:20+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-22T20:28:34+00:00",
   "item": {
    "title": "[단독] 현대차그룹, 달 탐사 넘어 기지 건설 기술 개발⋯공동 IP 계약 5건 체결 [현대차 우주개척]",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMakFNUEM3TzZmLVd5WktsVTBVZVh1MUh0OUVzQ1AyQTN4b1hYM2xaV0RJeWJZZ1doYW05ekh4Ylc3azd1TTlGckNpanFNYS1XSTRSX3I0cFR2aVJiYnZ3Yk1ubnBpNVVscl9xczl3?oc=5",
@@ -15,8 +15,8 @@
  },
  "72a0556d1613a3c9": {
   "first_kept": "2026-12-22T20:17:20+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-22T20:17:20+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-22T20:28:34+00:00",
   "item": {
    "title": "지상 넘어 달에서 맞붙는 완성차…도요타·GM도 우주 모빌리티 경쟁 [현대차 우주개척]",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UNU9fR0UzLVV6ZGQ5b3BQS0hOZ1h4TENLa2JTZUxIcnJnSGRJcVMxMDBvaHpSVzZheFRkRTEwaUlKOGZlTjlzb3BnXy1ES0U2RkpjYXR3cXhxbnRBdGpuNUNvVE1zWjVEQ0dPdFhB?oc=5",
@@ -29,8 +29,8 @@
  },
  "b5c0ea5b33b0509f": {
   "first_kept": "2026-12-22T20:17:20+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-22T20:17:20+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-22T20:28:34+00:00",
   "item": {
    "title": "로보틱스 넘어 우주까지…현대차그룹, 미래 먹거리 영토 넓힌다 [현대차 우주개척]",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YemgyaEFZT0E1ZTNTVEx0VUpScENTMkVuVDZiVm00QmxRQ0swMHdLZTZRdlJNeExoczRrUGdiNzhSVEhFbmR5UjNPdVRQOG1mZkR0U1AwdHdCQlVwVEZCUGxFUlNnSEh2RUhGREdR?oc=5",
@@ -39,6 +39,20 @@
    "source": "이투데이 (via Google News)",
    "needs_original_url": true,
    "id": "b5c0ea5b33b0509f"
+  }
+ },
+ "3a3b0cd14f03cfc9": {
+  "first_kept": "2026-12-22T20:28:34+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T20:28:34+00:00",
+  "item": {
+   "title": "神二十三乘組出席國新辦記者會 交流範圍和開放程度有新拓展 在軌189天創紀錄 黎家盈今在京亮相",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YTlBUNFRObXFVMGF6WWJ1YWlPbk1FMjZrMXFFcERTRFo0dTF2THRpek9GV2RScVo2Ml9vZnNObGR3SXNzWVE2XzZyVXBEbjBWM25PVFJFVm5USEhVQ3kydUZhOEdrdWxVV3UtUHVaMm52eDY1?oc=5",
+   "summary": "",
+   "published": "2026-12-22T20:15+00:00",
+   "source": "大公文匯網 (via Google News)",
+   "needs_original_url": true,
+   "id": "3a3b0cd14f03cfc9"
   }
  }
 }
