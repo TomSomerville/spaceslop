@@ -1,22 +1,8 @@
 {
- "028a198589b78ec9": {
-  "first_kept": "2026-12-21T23:44:43+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-22T01:18:37+00:00",
-  "item": {
-   "title": "他国の人工衛星を監視する「ＳＤＡ衛星」、初号機を２月２７日にもＨ３ロケットで打ち上げへ",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZmdaS0p3blVnLTJDMGxIRGh2RzFFTm5kWnVUR2xSNngzazNhZGdFUzRsampLZGhrOUhvYXlxeXBnU3VOaXpBMjdHZU14Y29GUUltcURmLTlpYlAzUkRsRzRWcGE0UQ?oc=5",
-   "summary": "",
-   "published": "2026-12-21T20:00+00:00",
-   "source": "読売新聞 (via Google News)",
-   "needs_original_url": true,
-   "id": "028a198589b78ec9"
-  }
- },
  "75c85ab08f08a27f": {
   "first_kept": "2026-12-22T00:28:53+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-22T01:18:37+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-22T01:30:30+00:00",
   "item": {
    "title": "Vast CEO Max Haot Says a Commercial Station Must Beat the ISS Shutdown — at One-Tenth the Cost",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lek9ualpqLVNBd2h4STBvazRqYWxTS0JXTG5BZ1RYUjlSV3BQNnlWbTlWUldlbzlNNGY0Vjd5TU5NTF9vbkxRcXIxeWhRVGRHWnZBdDFiTWoxNE0?oc=5",
@@ -25,6 +11,34 @@
    "source": "BigGo Finance (via Google News)",
    "needs_original_url": true,
    "id": "75c85ab08f08a27f"
+  }
+ },
+ "0b3508ad13e254b9": {
+  "first_kept": "2026-12-22T01:30:30+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T01:30:30+00:00",
+  "item": {
+   "title": "루미르, ‘LumirX-1’ 발사 일정 확정…위성영상 사업 본격화",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4za05XT2M4QWJObC01MmdPUVdtdEZFNngweWY4c0lsRFVuZ2xIMFJKN2p2aUZGMFVZQmRUdjZodUg1VlhwLUg5SmI2eXE3YkhM?oc=5",
+   "summary": "",
+   "published": "2026-12-22T01:18+00:00",
+   "source": "톱데일리 (via Google News)",
+   "needs_original_url": true,
+   "id": "0b3508ad13e254b9"
+  }
+ },
+ "3078ec3c3995cea7": {
+  "first_kept": "2026-12-22T01:30:30+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T01:30:30+00:00",
+  "item": {
+   "title": "스페이스린텍, 우주 신약개발 국책과제 선정",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iQ214SEZfOHNpUmpvSjQtQllyT29SNEh1Z3lvcEZJZFdKYjl2UWdKeXg0bWN6ZmhCZzZDNVlOeUJCNTExZUhuRlFpV2pFN0M5Qy1pT2E0WnpDZ0FpNGNzQjRPT2w?oc=5",
+   "summary": "",
+   "published": "2026-12-22T00:45+00:00",
+   "source": "서울경제TV (via Google News)",
+   "needs_original_url": true,
+   "id": "3078ec3c3995cea7"
   }
  }
 }
