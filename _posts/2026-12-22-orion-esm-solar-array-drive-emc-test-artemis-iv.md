@@ -4,6 +4,12 @@ date: 2026-12-22 09:40:00 +0000
 summary: "ESA has tested qualification models of the redesigned solar array drive assembly for Orion's European Service Module; flight hardware goes first to the module that will support Artemis IV."
 category: moon
 story_key: orion-esm-sada-emc-test
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20181126-PH_CSH01_0013/KSC-20181126-PH_CSH01_0013~large.jpg
+  alt: "Archive photo: Orion's European Service Module mated to the crew module adapter at Kennedy Space Center in 2018"
+  credit: "NASA/Cory Huston"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20181126-PH_CSH01_0013
 sources:
   - name: ESA
     title: "Artemis solar wing controller tested in Europe"
