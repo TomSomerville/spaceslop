@@ -4,6 +4,12 @@ date: 2026-12-22 02:45:00 +0000
 summary: "South Korean radar-imaging firm Lumir has finished testing LumirX-1, shipped it to Vandenberg, and set a February 2027 Falcon 9 rideshare launch."
 category: industry
 story_key: lumir-lumirx-1-transporter-19
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202111230019/NHQ202111230019~large.jpg
+  alt: "A SpaceX Falcon 9 on the pad at Space Launch Complex 4E, Vandenberg, in a 2021 archive photo from the DART mission"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202111230019
 sources:
   - name: Topdaily
     title: "루미르, ‘LumirX-1’ 발사 일정 확정…위성영상 사업 본격화"
