@@ -1,8 +1,8 @@
 {
  "b2f5295a43c84cb3": {
   "first_kept": "2026-12-22T22:44:42+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-22T23:17:59+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-22T23:30:35+00:00",
   "item": {
    "title": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbE1qVUw0NElDcmJMNDlvbkY1RFN6Z2t0b3ZUYmdfdENmczFGdW1ub2NiSFBCeEtZNEh4RnBkZnBHeEwyS3M5T0xSeEM5ekFUblpRZXJNTGRqQ0xSRHNfbXZCRERUdmxLMThJRk5OOUV0V3ZMY1VaX1F1aTJQdmwwY01qTkswNFBVaWlVRzF0cXVNWlhZM2xRXzdXNUNBUWI4QzBXNUlvV0NEZWtCRWNsY1ZyMnQxRE9kOHI1V1Voa0VaanJEbjJvTVJILWVtOEFq?oc=5",
@@ -11,6 +11,20 @@
    "source": "Space Force — Space Systems Command (.mil) (via Google News)",
    "needs_original_url": true,
    "id": "b2f5295a43c84cb3"
+  }
+ },
+ "ce83da0db6aadc26": {
+  "first_kept": "2026-12-22T23:30:35+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T23:30:35+00:00",
+  "item": {
+   "title": "The Moon is open for business: SSC explores how industry partnerships and innovation could",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVmd0Z2hkQXJpSUNwZmdTbjFUY2Y2QjJjZlVUQzEwTWJuQVBZVW9NZG9mNE55N3VsSUM0c29xdGRrYlM4Zi1NYjBaNVhBTWZybGlhNWdWT3VKN09tV0RmcHhEM2JzNUtLbDZmNHJOSHE2X3VOdzVxZkpZUU03WEZDcVJ5T3VuTFpNLWVscG1BYVFSVV80Y25qQ3dsOUpfYWliLTBSdTdYZmRSaGtCYjYzYmF0UWNyRHlQMkx1a2U2M1ZBMFJVM2ViTEdlRThXb2FMb095ODlWOW8xdjVKVTNEVktxbHpuZw?oc=5",
+   "summary": "",
+   "published": "2026-12-22T22:45+00:00",
+   "source": "Space Force — Space Systems Command (.mil) (via Google News)",
+   "needs_original_url": true,
+   "id": "ce83da0db6aadc26"
   }
  }
 }
