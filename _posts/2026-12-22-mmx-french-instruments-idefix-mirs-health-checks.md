@@ -22,4 +22,4 @@ Idefix's navigation cameras, derived from the Caspex cameras, also photographed 
 
 MIRS, an infrared spectrometer developed by the LIRA laboratory with CNES as project owner, was checked on the nights of 7, 10 and 16 November in Japan. The first two sessions confirmed all subsystems worked and opened the instrument's protective cover, using commands sent in real time despite a roughly 30-second signal delay between Earth and the probe. The third mixed real-time commands, time-tagged commands from MMX, and command sequences preloaded in MIRS memory. Project lead Christophe Donny said the instrument responds perfectly and that the operating procedures worked as well.
 
-MMX is bound for Mars's moons, and Idefix is the rover meant to be deployed to the surface of Phobos. CNES's note does not give arrival or landing dates, so those are not covered here. The first MMX camera images from the cruise were reported earlier this month.
+MMX is bound for the moons of Mars. CNES's note does not give arrival or landing dates, so those are not covered here. The first MMX camera images from the cruise were reported earlier this month.
