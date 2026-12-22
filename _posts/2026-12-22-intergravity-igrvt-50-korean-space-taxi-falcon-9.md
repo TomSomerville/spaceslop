@@ -8,6 +8,12 @@ sources:
   - name: Hello DD (헬로디디)
     title: "한국형 '우주택시' 뜬다···항우연 3총사의 승부수"
     url: https://www.hellodd.com/news/articleView.html?idxno=114098
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409270001/NHQ202409270001~large.jpg
+  alt: "Archive photo: a SpaceX Falcon 9 with a Dragon spacecraft raised vertical at Space Launch Complex 40 ahead of Crew-9 in 2024"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409270001
 ---
 
 Intergravity, a South Korean startup spun out of the Korea Aerospace Research Institute (KARI), plans to put its first orbital transfer vehicle into space in February 2027. Hello DD reports that the 50 kg iGRVT-50 will fly on a SpaceX Falcon 9, which makes it a rideshare passenger that carries its own engine for the last leg of the trip.
