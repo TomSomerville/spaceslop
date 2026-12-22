@@ -4,6 +4,12 @@ date: 2026-12-22 12:20:00 +0000
 summary: "The State Department has approved a potential $12 billion package of ballistic missile warning satellites, ground stations and encrypted communications gear for Saudi Arabia."
 category: policy
 story_key: saudi-missile-warning-satellite-sale
+image:
+  path: https://images-assets.nasa.gov/image/s91-50773/s91-50773~large.jpg
+  alt: "Archive photo of a US Defense Support Program missile warning satellite during processing in 1991; not a Saudi satellite"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/s91-50773
 sources:
   - name: The Defense Post
     title: "US Approves $12 Billion Missile Warning Satellite Sale to Saudi Arabia"
