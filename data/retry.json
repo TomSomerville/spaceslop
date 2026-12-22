@@ -1,8 +1,8 @@
 {
  "03ec8e08672cbf30": {
   "first_kept": "2026-12-22T16:17:34+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-22T16:29:18+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-22T16:44:57+00:00",
   "item": {
    "title": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTHpuazFJd1NzNzZFTllqSER3MWJqUVh4OHdteFJJZGY3RXgyUW1aUTVDWThndENQOTVGdU5VVWFObElxejE4aXIyNEM0TTlUOXhZYmphek11Wkk2dTh4RHV5eHk4dHJLb3hBZ1oyLUJzYng2MVJxVVdtd3VMdDBBNzFzRm42U1RwRGVaaHhWYk13eGYwMk9jRDNsUW5DR1ZybVRzcE9PNHc4NVlacUlFa2ljbE0tc3d5Q084dUNHUUw2S1JtaDZNWF9DXzRUdUZyeko4c2dWTy1LWUE1UGptTF9kSWdHUQ?oc=5",
@@ -11,6 +11,34 @@
    "source": "Space Force — Space Systems Command (.mil) (via Google News)",
    "needs_original_url": true,
    "id": "03ec8e08672cbf30"
+  }
+ },
+ "eca6f07e93389975": {
+  "first_kept": "2026-12-22T16:44:57+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T16:44:57+00:00",
+  "item": {
+   "title": "Japón está a punto de lanzar a órbita su primer satélite dedicado a la vigilancia espacial.",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTFGNGFyYXpISW1kZ2RKMjlGeFU0NzJaTVh6UzRQQUMwSThFRU9HVEJOSnlfZnN4ZnY0OEpWckxqd0xmTlpaMUpMSHEzOHhHdXEySDZUMnBrVXdQdE8tYVFCd25tZy1PUmZLRjBYSTQtYW50TnVkeFUwWlJ4U2k0MDBaeThjUi11ejQyUk1nR25mejUxWnZONlBmd0d0U2tNck8zRmJR?oc=5",
+   "summary": "",
+   "published": "2026-12-22T14:33+00:00",
+   "source": "Vietnam.vn (via Google News)",
+   "needs_original_url": true,
+   "id": "eca6f07e93389975"
+  }
+ },
+ "2c67add9cdcadbf1": {
+  "first_kept": "2026-12-22T16:44:57+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T16:44:57+00:00",
+  "item": {
+   "title": "EIB provides € 70 million to ELT Group",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQXR0ZWt3UllfVkl6aENMMjhaSXJTbW4zNEdPU29uMzZDT2JkTnNyeGZkdHY0blBJSHNNMkItV1U0Nlo2ZG5jMVBUWWdmRi1iakUwRjJvVjd0QW1ldW1GSWkzRl9hWVp5cTVoTllqVmRMLVdhX2dEbE45ZWJyelBpM3p1dno?oc=5",
+   "summary": "",
+   "published": "2026-12-22T11:26+00:00",
+   "source": "AVIONEWS (via Google News)",
+   "needs_original_url": true,
+   "id": "2c67add9cdcadbf1"
   }
  }
 }
