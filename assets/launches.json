@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:58:47+00:00",
+ "updated": "2026-12-22T20:15:47+00:00",
  "upcoming": [
   {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -79,13 +79,6 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Arianespace",
-   "location": "Guiana Space Centre, French Guiana"
-  },
-  {
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-31T00:00:00Z",
    "status": "To Be Determined",
@@ -105,6 +98,13 @@
    "status": "To Be Confirmed",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "H3-30 | IGS Optical Time Diversification 1",
+   "net": "2027-01-10T23:00:00Z",
+   "status": "Go for Launch",
+   "provider": "Mitsubishi Heavy Industries",
+   "location": "Tanegashima Space Center, Japan"
   }
  ]
 }
