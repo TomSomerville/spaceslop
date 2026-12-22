@@ -1,8 +1,8 @@
 {
  "03ec8e08672cbf30": {
   "first_kept": "2026-12-22T16:17:34+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-22T17:00:10+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-22T17:16:24+00:00",
   "item": {
    "title": "Erin Carper appointed as first-ever Space Force Portfolio Acquisition Executive for SATCOM and PNT",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTHpuazFJd1NzNzZFTllqSER3MWJqUVh4OHdteFJJZGY3RXgyUW1aUTVDWThndENQOTVGdU5VVWFObElxejE4aXIyNEM0TTlUOXhZYmphek11Wkk2dTh4RHV5eHk4dHJLb3hBZ1oyLUJzYng2MVJxVVdtd3VMdDBBNzFzRm42U1RwRGVaaHhWYk13eGYwMk9jRDNsUW5DR1ZybVRzcE9PNHc4NVlacUlFa2ljbE0tc3d5Q084dUNHUUw2S1JtaDZNWF9DXzRUdUZyeko4c2dWTy1LWUE1UGptTF9kSWdHUQ?oc=5",
@@ -11,6 +11,34 @@
    "source": "Space Force — Space Systems Command (.mil) (via Google News)",
    "needs_original_url": true,
    "id": "03ec8e08672cbf30"
+  }
+ },
+ "6aeaf13eeb8186e8": {
+  "first_kept": "2026-12-22T17:16:24+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T17:16:24+00:00",
+  "item": {
+   "title": "Leonardo stock: Telespazio launches HERABIT satellite partnership",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONVZiSllmWlo0QU5BajFuamlGdjB2OF9kQ2lQdVA3R0hnZV91MjVZM2NFM0Z0eVpnajFFR3RYZWxzMUtBZUF6aEludWl1aldqd1pWbFdVM0Z3TzZmbGZMLVdHb1hWaGR6LXBRSDNJWlliN25FajZIU3U4Z1htR2drUmxFMS1ocWlSd3BYUjVYLVhFcjFCOTI1Wkp2LXNXX2Q5SlRpZjEwOW1DQWhwMlYyZUpPTEYxSEkybS1DRDhsNlhWc1ZrR3c?oc=5",
+   "summary": "",
+   "published": "2026-12-22T16:32+00:00",
+   "source": "AD HOC NEWS (via Google News)",
+   "needs_original_url": true,
+   "id": "6aeaf13eeb8186e8"
+  }
+ },
+ "197d644dab66362a": {
+  "first_kept": "2026-12-22T17:16:24+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T17:16:24+00:00",
+  "item": {
+   "title": "BlackSky Technology imagery becomes available to retail investors through SkyFi",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZENuamtNVFJURlQwRVo5WUZWcWJtclYxTHc0LU9pUFo0Y2NHOE1KQnY1RGFweERIYmR5dHBnZ0d5YmhVRUIyQTl3di0wZFJqbXE1c0wxM0xzVTc1Tmppc2E5dmlGdXprOC1WSFRjbVRmMF9nVnRSYlpHeGNvTEloNVpmODd3cGF4Rkd4Q3l3?oc=5",
+   "summary": "",
+   "published": "2026-12-22T16:31+00:00",
+   "source": "Traders Union (via Google News)",
+   "needs_original_url": true,
+   "id": "197d644dab66362a"
   }
  }
 }
