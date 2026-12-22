@@ -4,6 +4,12 @@ date: 2026-12-22 15:45:00 +0000
 summary: "Miskolc-based Admatis is making polyurethane-and-regolith-simulant foam samples on the ISS, with the results due back in spring 2027."
 category: manufacturing
 story_key: admatis-regolith-foam-iss
+image:
+  path: https://images-assets.nasa.gov/image/200623_ISS_1/200623_ISS_1~large.jpg
+  alt: "Diagram of the International Space Station in its 2020 configuration (archive graphic)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/200623_ISS_1
 sources:
   - name: Nexa News (relaying Hungary Today)
     title: "Miskolc-Based Admatis Launches Lunar Construction Material Experiment to ISS"
