@@ -8,6 +8,12 @@ sources:
   - name: CNES
     title: "MMX : les instruments français passent leurs tests de bonne santé avec succès"
     url: https://cnes.fr/actualites/mmx-instruments-francais-passent-leurs-tests-de-bonne-sante-succes
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/e/e7/Mmxspacecraft_0.jpg
+  alt: "Artist's concept of Japan's MMX spacecraft at the Martian moons"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Mmxspacecraft_0.jpg
 ---
 
 CNES, the French space agency, reports that the two French-built instruments on Japan's Martian Moons eXploration (MMX) probe have passed their first in-flight health checks. MMX launched on an H3 rocket from Tanegashima on 19 October 2026, and the checkouts ran in late October and November.
