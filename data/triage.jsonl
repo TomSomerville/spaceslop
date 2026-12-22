@@ -29141,3 +29141,6 @@
 {"run": "2026-12-22T08:45Z", "id": "23b06af998542225", "title": "SpaceX successfully catches booster after Starship rocket launch. #BBCNews", "decision": "covered", "reason": "same Starship flight 16", "post": "2026-12-21-starship-flight-16-booster-23-caught-first-v3-catch.md"}
 {"run": "2026-12-22T08:45Z", "id": "847e0f6e06faa5ef", "title": "L’action AST SpaceMobile bondit de 24 % après un accord avec AT&T, Verizon et T-Mobile", "decision": "covered", "reason": "same event", "post": "2026-12-21-carrier-jv-picks-ast-spacemobile-first-d2d-partner.md"}
 {"run": "2026-12-22T08:45Z", "id": "a98a59dd6cc62b98", "title": "Demands raised in India to ban X and Netflix over allegations of broadcasting pornographic content", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-22T08:44Z", "id": "433cc69289978232", "title": "Gilmour approvals", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-22T08:44Z", "id": "c19e913ba722ec10", "title": "And\u00f8ya newsroom post", "decision": "out-of-scope", "reason": "post unreadable, no content (empty title)", "post": ""}
+{"run": "2026-12-22T08:44Z", "id": "8b20f6dc0cb8b942", "title": "Amazon Leo tops 450", "decision": "covered", "reason": "already covered by Amazon LF-04 posts", "post": ""}
