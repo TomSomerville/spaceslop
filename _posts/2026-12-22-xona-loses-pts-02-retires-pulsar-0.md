@@ -8,6 +8,12 @@ sources:
   - name: Payload
     title: "Exclusive: Xona Loses Test Sat, Says Service Still on Track"
     url: https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/XONA_Pulsar_Wingspan_%2855464475764%29.jpg/1280px-XONA_Pulsar_Wingspan_%2855464475764%29.jpg
+  alt: "Wall art at Xona's headquarters showing a Pulsar satellite at 1:1 scale with its solar wings unfolded"
+  credit: "jurvetson / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:XONA_Pulsar_Wingspan_(55464475764).jpg
 ---
 
 Xona Space Systems, which is building a commercial low Earth orbit positioning, navigation and timing (PNT) network, has had anomalies on two of its satellites. Payload reported the news in an exclusive on December 22: the company has lost contact with an experimental satellite launched in October and has retired its first spacecraft, Pulsar-0. Xona says commercial service is still on track for the middle of 2027.
