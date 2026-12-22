@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-22T18:28:51+00:00",
+ "updated": "2026-12-22T18:43:29+00:00",
  "upcoming": [
-  {
-   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
-   "net": "2026-12-21T18:37:00Z",
-   "status": "Launch Successful",
-   "provider": "ExPace",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
   {
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "net": "2026-12-21T21:13:57Z",
@@ -105,6 +98,13 @@
    "status": "To Be Determined",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "net": "2027-01-03T08:50:00Z",
+   "status": "To Be Confirmed",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
   }
  ]
 }
