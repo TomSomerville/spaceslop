@@ -11,6 +11,12 @@ sources:
   - name: Wowtale
     title: "초소형위성 홀추력기 개발 '코스모비', 신보 퍼스트펭귄 기업 선정"
     url: https://wowtale.net/2026/12/22/270036/
+image:
+  path: https://images-assets.nasa.gov/image/GRC-2017-C-01056/GRC-2017-C-01056~large.jpg
+  alt: "Archive photo: a high-power Hall thruster prepared for vacuum chamber testing at NASA Glenn"
+  credit: "GRC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/GRC-2017-C-01056
 ---
 
 Cosmobee, a South Korean startup developing electric propulsion for small satellites, has been selected as a "First Penguin" company by the Korea Credit Guarantee Fund (Shinbo), according to Korean reports published on 22 December.

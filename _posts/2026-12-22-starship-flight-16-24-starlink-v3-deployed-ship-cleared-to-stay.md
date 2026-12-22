@@ -11,6 +11,12 @@ sources:
   - name: Teslarati
     title: "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit"
     url: https://www.teslarati.com/spacex-starship-flight-16-booster-catch/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg/1280px-Starship_Booster_Return_on_Final_Approach_%2854063904149%29.jpg
+  alt: "Archive photo: a Super Heavy booster returning to the tower during Starship flight test 5"
+  credit: "Steve Jurvetson / Wikimedia Commons"
+  license: "CC BY 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg
 ---
 
 The open question in [our earlier Flight 16 report](/2026/12/21/starship-flight-16-booster-23-caught-first-v3-catch/), whether Ship 43 would actually release its payload, now has an answer. According to Space.com's live coverage, the ship deployed all 24 Starlink V3 satellites after reaching orbit, then passed an orbital check that cleared it to continue the planned day-long mission.
