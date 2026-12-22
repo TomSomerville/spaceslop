@@ -11,6 +11,12 @@ sources:
   - name: New Space Economy
     title: "Planet Labs Federal Wins Seven-Figure US Navy Contract for Pacific Satellite Data"
     url: https://newspaceeconomy.ca/2026/12/18/planet-labs-federal-navy-pacific-maritime-data/
+image:
+  path: https://images-assets.nasa.gov/image/iss049e002428/iss049e002428~large.jpg
+  alt: "Archive photo of Planet Labs Dove satellites deployed from the International Space Station in 2016"
+  credit: "Kate Rubins / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss049e002428
 ---
 
 Planet Labs said on December 17 that its subsidiary Planet Labs Federal has been named prime contractor on a new US Navy contract called Maritime Open Water Access. The company describes the award as seven figures, which it puts between $1 million and just under $10 million. The exact value and duration were not disclosed.
