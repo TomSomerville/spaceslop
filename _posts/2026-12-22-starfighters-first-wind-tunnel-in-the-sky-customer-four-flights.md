@@ -4,6 +4,12 @@ date: 2026-12-22 17:20:00 +0000
 summary: "Starfighters Space has signed a four-flight campaign to test spacecraft materials at supersonic speed under an F-104, with flights from Florida starting before the end of 2026."
 category: industry
 story_key: starfighters-wind-tunnel-in-the-sky-first-campaign
+image:
+  path: https://images-assets.nasa.gov/image/KSC-2012-1073/KSC-2012-1073~large.jpg
+  alt: "Archive 2012 photo of Starfighters' F-104 aircraft at Kennedy Space Center's Shuttle Landing Facility"
+  credit: "KSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-2012-1073
 sources:
   - name: Business Wire via Finviz
     title: "Starfighters Space Secures Four-Flight Agreement with Nasdaq-100 Company for Spacecraft Materials Testing"
