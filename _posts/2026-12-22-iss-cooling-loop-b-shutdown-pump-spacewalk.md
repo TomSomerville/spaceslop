@@ -4,6 +4,12 @@ date: 2026-12-22 01:10:00 +0000
 summary: "Loop B on the International Space Station shut down unexpectedly Monday morning, and a restart failed. Nonessential gear is powered off and NASA is considering a spacewalk to replace the pump."
 category: stations
 story_key: iss-cooling-loop-b-shutdown
+image:
+  path: https://images-assets.nasa.gov/image/200623_ISS_1/200623_ISS_1~large.jpg
+  alt: "Archive diagram of the 2020 International Space Station configuration"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/200623_ISS_1
 sources:
   - name: NASA Space Station Blog
     title: "NASA Troubleshooting Space Station Thermal System Issue"
