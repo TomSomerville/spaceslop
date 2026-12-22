@@ -1,8 +1,8 @@
 {
  "0c44a1a02bf67f0a": {
   "first_kept": "2026-12-22T12:17:24+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-22T12:28:42+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-22T12:46:00+00:00",
   "item": {
    "title": "Spaceport Cornwall signs agreement to explore testing first-of-its-kind rocket",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcTJKVHhYeG5iN3dibFFrV3FKOHBjdDUtWUxINGd0ZURGbWJlV0JhaFd2M0gtTXZGejlUcHlBVUlUMll1eVoxVGhEYmg2TWt6TjUySkJOZ21oZnZjV0djQnBJaVo0ZWMwaGFCcmFkWGdlY25vVnFlVjRWYmFSbVI3Tll5Y2h0cW5ZMENtcmxlVkFIN0s5UDZRT09MUllxbFhyNlA5RW1FZVo?oc=5",
@@ -11,20 +11,6 @@
    "source": "Falmouth Packet (via Google News)",
    "needs_original_url": true,
    "id": "0c44a1a02bf67f0a"
-  }
- },
- "c7bdec33a90b8a1d": {
-  "first_kept": "2026-12-22T12:28:42+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-22T12:28:42+00:00",
-  "item": {
-   "title": "加拿大力拚自主火箭發射 業者呼籲法案納入地面測試 - 商傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPQTlZaFkzblVJSW41R2Y4TW92aVFCcUJiQ2NHSFpzbnBya1BKUlMyRXVBX00xNTRpaUtyVEVJZEE3OENQSWpLTXY4NnB5cHliV1VTOEYxTUZXN2w1QmJoSG8yYXI2UC12UjlhUHY2cVVZWEVpUVJRcVRDOGVwYTJNRy0tY3ZWZEprUzlBNmhwMWdpSHNfN28yWnNCSGZ3RW1TdTRLVnF4RVBCVkJIbU5uOGRkWlhHd3N3d05oRTBzQWR6MlBYbkpGQTEzSUxWODJub2Y4NWtsUEtONWN3NTZJS2dyU29OOUJpbHpyajBqRzU2aHFrV183LTZFRGE0SEh6aXp3WjFmWE9pbWlMNmZyOEM2dUdtVHI3azZrU3hCT3J6bFcxOVlFVkE5VzRzSkoyT0c3OVJRTXpGM1dfS1dqellkbmNrTlRWSmlwUGl1UGNSb0JPOUNOR1NKWkhQajRLb0hlbldSWW85ODcxNXVCRTNfV2ZMdkNxSXZtTHBFOGhVSV9GWG9Kaw?oc=5",
-   "summary": "",
-   "published": "2026-12-22T12:19+00:00",
-   "source": "商傳媒 - SUN MEDIA (via Google News)",
-   "needs_original_url": true,
-   "id": "c7bdec33a90b8a1d"
   }
  }
 }
