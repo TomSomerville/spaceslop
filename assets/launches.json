@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:43:20+00:00",
+ "updated": "2026-12-22T15:58:04+00:00",
  "upcoming": [
   {
    "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
@@ -14,13 +14,6 @@
    "status": "Payload Deployed",
    "provider": "SpaceX",
    "location": "SpaceX Starbase, TX, USA"
-  },
-  {
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-23T00:36:00Z",
-   "status": "Go for Launch",
-   "provider": "Arianespace",
-   "location": "Guiana Space Centre, French Guiana"
   },
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -49,13 +42,6 @@
    "status": "To Be Confirmed",
    "provider": "Rocket Lab",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-  },
-  {
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-26T09:44:25Z",
-   "status": "To Be Confirmed",
-   "provider": "Avio S.p.A",
-   "location": "Guiana Space Centre, French Guiana"
   },
   {
    "name": "Long March 4B | Unknown Payload",
@@ -91,6 +77,20 @@
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Arianespace",
+   "location": "Guiana Space Centre, French Guiana"
+  },
+  {
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Avio S.p.A",
+   "location": "Guiana Space Centre, French Guiana"
   },
   {
    "name": "Long March 12A | Flight 2",
