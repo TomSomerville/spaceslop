@@ -1,8 +1,8 @@
 {
  "5f8e40d1fa718c08": {
   "first_kept": "2026-12-22T01:45:16+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-22T02:17:43+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-22T02:30:25+00:00",
   "item": {
    "title": "日자위대, '타국 군사위성 감시' 위성 발사 추진…첫 직접 운용",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45c19LTTJ3eFpyOVE2RXpFdlI2b2ZkOVNFSFVUTF8tcmNxOTI4SU9WRWt3ODY1eFVzQjZEUXpYbGZya3BFVVl6dnNkZjdFRHdfTi1WeVg3cFVBSjTSAWBBVV95cUxPN1l5eXlESVlpZXBXS1pVUS1aRjFEM0JVVWxXaFY5cDBfSzV3VklnV2NEMVJleklxWHZFMjkycjRZajRLZE5jRHhUQmU3aWlQOEotRlRsVUctUm8xc09lT0Q?oc=5",
@@ -11,6 +11,34 @@
    "source": "연합뉴스 (via Google News)",
    "needs_original_url": true,
    "id": "5f8e40d1fa718c08"
+  }
+ },
+ "149e758844850c44": {
+  "first_kept": "2026-12-22T02:30:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T02:30:25+00:00",
+  "item": {
+   "title": "港產航天員黎家盈聯同神二十三乘組明日會見傳媒",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxONERTbUQ5cmc0Rll4NS1XZWh4bFlQYzEyS1B4bFM2ZERHZEVoaDFHdHBpTkkzWmZOMlB4UkktWndOcVpsbzVnUUZQVVFhU0JoOU5fTlpJallHZXNCTEREX1RpMXZpaUVyd3ZaWDMtTVpfOTZQODFUVUpSX252MzQ0UTJmUF9OT25PdGlTS2VUOXR0Q1ZhN2pVa0p3RXgtNW5FeVhIUnZrSXhRbWFISUZfWV9aUlF1VDZUelVkeW0zTXFRUHdkOENtYUtCcnpBNkItYS1LaDV5TjMwVWpmcXFQampkcExrSlFSaGVjX2dQdkJkV1l0YVZPcmg5N3hLUm1fNGRjeGl6aXd1LTdsQlctVFplUVpGX0dsdUlVWHEzRnB6QXN2aFdQcjJpN0xKendvMXBTWHBBNWxfNVZOOExuOW44Z2kzMjA4LU94U1d5MDF0bkNmWDFXRWkxbw?oc=5",
+   "summary": "",
+   "published": "2026-12-22T02:23+00:00",
+   "source": "Yahoo (via Google News)",
+   "needs_original_url": true,
+   "id": "149e758844850c44"
+  }
+ },
+ "19336fa5f78a358c": {
+  "first_kept": "2026-12-22T02:30:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-22T02:30:25+00:00",
+  "item": {
+   "title": "North Qld spaceport locks in 2027 hypersonic rocket launch",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQNVdQTUVENU1MYkRqcnFSTDRDTm5ES01QUHJDZE5YTWwwNlVES25OR2wzX1JDRC1QdzhQMU9mVEVyZlZ6eUlCLUVFVnE5ckJxRjhwRDJBS2ZnT1hoaXJfcU1abzBoSk1HQmFoenFuMkpKYmNmTC15NWlSTnVFdjk5Z2RZTXRQZU1jV2JNdTQxcVNVckRnRThSZXFOM3c3Tkg3MEhmSXhkeG5BajVIU013U0pxQXNQQWI4TnY5NGg0ZDl1bWlnNDdQOFVuUTNwWE1WdjNBeV9PTV91TjBCOFBjanNiekJOcDUxLUpjbDQ4cm9KWDBUZWZGZ0U5b3JyV0hwRDYyZmhrc2lfNjF2NDRoc1VTMnc4OFk?oc=5",
+   "summary": "",
+   "published": "2026-12-22T02:03+00:00",
+   "source": "The Courier Mail (via Google News)",
+   "needs_original_url": true,
+   "id": "19336fa5f78a358c"
   }
  }
 }
