@@ -28766,3 +28766,4 @@
 {"run": "2026-12-22T02:44Z", "id": "87b1707e86b9724f", "title": "TecDAX Analysis of the Day: Defense and Software Gain Momentum", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-22T02:44Z", "id": "b4ef6e86177cbb44", "title": "We are studying glioblastoma in orbit: why is it convenient for us", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-22T02:44Z", "id": "73a765bf5ad605c2", "title": "Resumen semanal: York Space Systems obtiene un contrato para una misión clasificada y demuestra el lanzamiento autónomo de un dron", "decision": "covered", "reason": "same event already published", "post": "2026-12-14-york-space-ninth-contract-2026-classified-customer.md"}
+{"run":"2026-12-22T03:30Z","id":"c901cbd8b24d4f28","title":"H3 12号機 Feb 27","decision":"write","reason":"new launch date, first SDF-run SDA sat","post":"2026-12-22-h3-flight-12-sda-satellite-february-27.md"}

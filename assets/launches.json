@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:43:22+00:00",
+ "updated": "2026-12-22T02:58:00+00:00",
  "upcoming": [
   {
    "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
@@ -44,6 +44,13 @@
    "location": "Xichang Satellite Launch Center, People's Republic of China"
   },
   {
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T05:15:00Z",
+   "status": "To Be Confirmed",
+   "provider": "Rocket Lab",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
+  },
+  {
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-26T09:44:25Z",
    "status": "To Be Confirmed",
@@ -84,13 +91,6 @@
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
   {
    "name": "Long March 12A | Flight 2",
