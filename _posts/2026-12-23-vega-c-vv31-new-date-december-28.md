@@ -11,6 +11,12 @@ sources:
   - name: AVIONEWS
     title: "Avio: new launch data for flight VV31"
     url: https://www.avionews.it/?item=1272098
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vega-C-_launching_Smile_into_space_ESA518186.png/1280px-Vega-C-_launching_Smile_into_space_ESA518186.png
+  alt: "ESA illustration of a Vega-C rocket lifting off; an archive graphic, not the VV31 mission"
+  credit: "European Space Agency / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Vega-C-_launching_Smile_into_space_ESA518186.png
 ---
 
 Avio has given Vega-C flight VV31 a new launch date: December 28, 2026, at 06:44 local time in French Guiana, which is 09:44 UTC. The release is dated December 23, the day the rocket was originally due to fly.
