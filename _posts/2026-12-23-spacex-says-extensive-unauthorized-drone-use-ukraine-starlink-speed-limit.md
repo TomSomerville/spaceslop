@@ -11,6 +11,12 @@ sources:
   - name: Kyiv Post
     title: "Congress Urged to Halt SpaceX's $8 Billion Deal Over Ukraine Starlink Restrictions"
     url: https://www.kyivpost.com/post/93607
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20220421-PH-KLS01_0042/KSC-20220421-PH-KLS01_0042~large.jpg
+  alt: "Archive photo: a Falcon 9 carrying Starlink satellites lifts off from Cape Canaveral in April 2022"
+  credit: "NASA/Kim Shiflett"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20220421-PH-KLS01_0042
 ---
 
 SpaceX has given its fullest public account yet of why Starlink service in Ukraine was throttled in October, saying it found "extensive" unauthorized drone use on the network once speed limits went in. The statement, reported by CNBC on Wednesday, comes as lawmakers and Ukrainian-American groups press Congress to investigate the restrictions.
