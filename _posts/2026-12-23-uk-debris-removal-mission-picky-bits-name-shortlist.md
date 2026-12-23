@@ -8,6 +8,12 @@ sources:
   - name: Brit Brief
     title: "Operation Picky Bits: UK's space junk mission naming competition closes"
     url: https://britbrief.co.uk/tech/space/operation-picky-bits-uk-space-junk-mission-name-contest-closes.html
+image:
+  path: https://images-assets.nasa.gov/image/iss056e025305/iss056e025305~large.jpg
+  alt: "Archive photo: the RemoveDEBRIS satellite deployed from the ISS in 2018, an earlier debris-removal demonstration"
+  credit: "Drew Feustel / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss056e025305
 ---
 
 The UK Space Agency's first debris-removal mission may end up with a name nobody planned: "Operation Picky Bits" is one of the leading suggestions after a public naming competition closed with thousands of entries, according to Brit Brief. The name is not confirmed. A panel of judges is still working through the submissions, and the winner is due to be announced in January.
