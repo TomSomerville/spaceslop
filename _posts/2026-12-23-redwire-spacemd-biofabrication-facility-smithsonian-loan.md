@@ -4,6 +4,12 @@ date: 2026-12-23 19:10:00 +0000
 summary: "Redwire's SpaceMD unit has loaned the BioFabrication Facility, a Zero-G printer and a wrench printed in orbit to the National Air and Space Museum for display."
 category: manufacturing
 story_key: redwire-spacemd-smithsonian-loan
+image:
+  path: https://images-assets.nasa.gov/image/jsc2022e072969/jsc2022e072969~large.jpg
+  alt: "Archive image of Redwire's BioFabrication Facility and the ADSEP unit, which together make up the bioprinting system flown to the ISS"
+  credit: "Redwire / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/jsc2022e072969
 sources:
   - name: Redwire
     title: "SpaceMD and Redwire innovations land at the Smithsonian"
