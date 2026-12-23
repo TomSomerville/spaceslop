@@ -11,6 +11,12 @@ sources:
   - name: GuruFocus
     title: "SpaceX (SPCX) Eyes $250B Nvidia Chip Buy in 2027"
     url: https://www.gurufocus.com/news/9268863/spacex-spcx-eyes-250b-nvidia-chip-buy-in-2027
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of a SpaceX Starship launch from Starbase, seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 SpaceX is on track to spend about $250 billion on Nvidia chips in 2027, according to a report published on December 23 by the New York Times and picked up by several outlets. The figure would be roughly a third of Nvidia's projected $700 billion in sales, and the report says it would make SpaceX one of the chipmaker's largest customers. One secondary account, citing a person familiar with Nvidia's finances, says SpaceX has already become the largest.
