@@ -1,1 +1,30 @@
-{}
+{
+ "dc1b4ac9a0f3e976": {
+  "first_kept": "2026-12-23T10:02:46+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T10:02:46+00:00",
+  "item": {
+   "title": "제2우주센터 고흥 결정 뒤에도…제주, 한화와 1조원대 우주산업 협약",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HYm5IWXAwZ3c0VWVXdWZYVUY4RFRUWTBNTzRYTkxGaU9pb1FhaTdfWGU5ekVmWnA2aXUtemVTVjR4d2hVQkg4Y2xnT200dVJFellIQW43LW1HYlpmYmVwb0tRTnBxVDNCcjJJMw?oc=5",
+   "summary": "",
+   "published": "2026-12-23T09:32+00:00",
+   "source": "뉴스N제주 (via Google News)",
+   "needs_original_url": true,
+   "id": "dc1b4ac9a0f3e976"
+  }
+ },
+ "c51253e4fd386632": {
+  "first_kept": "2026-12-23T10:02:46+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T10:02:46+00:00",
+  "item": {
+   "title": "Space-made cancer drug candidate returns to Earth as Korea joins space pharma race",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUNlcVVDU3k0TDNSd1Rhb1FnbFBMb3JST0dvT3R1d0F5X1ZiNnVEaGpQUE9FUUdqZ0NhbmxYVjhFVWhUUjY4eEhrd0l3MTBIMkhTT1R3UjM1TG50T3F1WWprRmNaR1VuMzhZLUdkQVZOSzJaRjZwdkZqM1RfYnVQd3E0RC0wNjI2ZmJHb2t6azlxcXhhTmRBOF9rNEd5OWlGOXVURUJqMnE3bHZZcHhNZ0RZNWJYc0w2d2xHWlpIcFE0NzdPNVBIeVRmN3BGT3c?oc=5",
+   "summary": "",
+   "published": "2026-12-23T09:21+00:00",
+   "source": "Korea JoongAng Daily (via Google News)",
+   "needs_original_url": true,
+   "id": "c51253e4fd386632"
+  }
+ }
+}
