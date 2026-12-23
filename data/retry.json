@@ -1,8 +1,8 @@
 {
  "9b6cfcb6da586024": {
   "first_kept": "2026-12-23T13:19:51+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-23T13:45:40+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-23T14:00:51+00:00",
   "item": {
    "title": "SpaceX sues Paxton again, this time over Starbase records - San Antonio Express-News",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHlxVk1SblFIUHRlYmRWYklMWjhqOWVGcWhYb0haYzlhVGhCazB2MnI4MkotaEFtWmhwNTZQUF9XR0dCNGRiWUNDLWxnajlOQVE2V0VxRE44MWtHMmJwSi1TZ0FXeVhfVzVPQWhBV3lzT2FZdVhrWjJFS3h4OHcteEZUODF5b0w2TEtudWtNU2hYWDI2Q3hPTnQtSHNfSEVORlg1cWdLTkNPUQ?oc=5",
@@ -11,6 +11,34 @@
    "source": "San Antonio Express-News (via Google News)",
    "needs_original_url": true,
    "id": "9b6cfcb6da586024"
+  }
+ },
+ "ab9875cddd51a52a": {
+  "first_kept": "2026-12-23T14:00:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T14:00:51+00:00",
+  "item": {
+   "title": "BofA sees rocket launch shortage reshaping the space industry as consolidation accelerates",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZVZ5YXZzQVhxTThiYTR5STRucW8xUnhleUNUbi1ub1hGbUw0RDU5OHUtX2F0OTh2WFV6QTJkTnB1MmZZSXVxMkhBT3AtYmpzVHdsd2o4TnFFZHFxTm5pb1BUc3p2aHMxV19GLWQ0SU96RjFzUWdmNDNTTjhIVzhobUpmUkhldWN3STNBeEhPMUNNRGdWdE1yMXRpUk54UlpGMmlCTDZyb3dLdHVGQmxMY2FXWVpPdUxZNUpMNEI3Q1pfdw?oc=5",
+   "summary": "",
+   "published": "2026-12-23T13:14+00:00",
+   "source": "Seeking Alpha (via Google News)",
+   "needs_original_url": true,
+   "id": "ab9875cddd51a52a"
+  }
+ },
+ "f6794227e7d15e14": {
+  "first_kept": "2026-12-23T14:00:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T14:00:51+00:00",
+  "item": {
+   "title": "BofA sees rocket launch shortage reshaping the space industry as consolidation accelerates",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRmVTSDNYcDRUOGEtaVd3WmRFY1BCdml6YmNKdmhCWDdsemUtenpXMzhIdDhFQTVBMlZ6RVN1RGs4a3l1UWlWcUotblVmN1B0TnFxbXVlMkNTdVpjeHJDOXBEbExiWVlsaVpXWGZUZGIzaFA0RVZiVXZBZU1zTkVWcjNMdjFONEkxazM2RktFX2lxZktrcXAwTHRQRy1LYWFzME1iOFhGdWZSQWdCTHVlREgzWVROeW5aTjhpWHJoUndVTjhvSTZWMW5QYVNEVUg5RTJZeFJXek81cjh0eTd5X0J5aVZXakV3?oc=5",
+   "summary": "",
+   "published": "2026-12-23T13:14+00:00",
+   "source": "TradingView (via Google News)",
+   "needs_original_url": true,
+   "id": "f6794227e7d15e14"
   }
  }
 }
