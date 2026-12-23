@@ -4,6 +4,12 @@ date: 2026-12-23 21:40:00 +0000
 summary: "Mexican outlets report cracked school windows near Starbase after Flight 16, but the claims trace mostly to one activist group and have no independent assessment."
 category: policy
 story_key: matamoros-starship-vibration-schools
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: N+ Tamaulipas
     title: "Lanzamiento de Starship deja presuntos daños en escuela en Matamoros, Tamaulipas"
