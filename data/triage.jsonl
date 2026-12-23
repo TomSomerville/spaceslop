@@ -30968,3 +30968,10 @@
 {"run": "2026-12-23T04:30Z", "id": "6ed6160bad060000", "title": "China private enterprises emerging industries", "decision": "out-of-scope", "reason": "generic policy, not space-specific", "post": ""}
 {"run": "2026-12-23T04:30Z", "id": "ab9c5455dcfe313d", "title": "Satellogic Form 4", "decision": "out-of-scope", "reason": "insider filing", "post": ""}
 {"run": "2026-12-23T04:30Z", "id": "451806c4823ddf65", "title": "Korean defense investment column", "decision": "out-of-scope", "reason": "opinion column", "post": ""}
+{"run": "2026-12-23T04:40Z", "id": "a8d4137ca32bccc8", "title": "SpaceX Completes First Full Starship Recovery", "decision": "covered", "reason": "same event as Flight 16 double catch", "post": "2026-12-22-starship-flight-16-ship-43-caught-first-double-catch.md"}
+{"run": "2026-12-23T04:40Z", "id": "c9ff97d286ac59ec", "title": "\u5728\u8ecc189\u5929 \u9ece\u5bb6\u76c8", "decision": "out-of-scope", "reason": "unclear, crew medical/profile item, no readable source", "post": ""}
+{"run": "2026-12-23T04:40Z", "id": "22cfcaa5a97aa0d1", "title": "NASA sets launch date for SpaceX manned mission", "decision": "covered", "reason": "Crew-13 already at ISS; covered by Crew-13 posts", "post": "2026-12-22-crew-13-dragon-redocks-harmony-space-facing-port-starliner.md"}
+{"run": "2026-12-23T04:40Z", "id": "3f35e5f6d97f8f9a", "title": "BlackSky Form 4", "decision": "out-of-scope", "reason": "insider filing", "post": ""}
+{"run": "2026-12-23T04:40Z", "id": "e5d857d219f99a8a", "title": "NASA Readying Unplanned Space Walks At ISS", "decision": "covered", "reason": "same event", "post": "2026-12-22-iss-cooling-loop-b-shutdown-pump-spacewalk.md"}
+{"run": "2026-12-23T04:40Z", "id": "c7b578f9a9e7fee8", "title": "Intuitive Machines Appoints David Keffer", "decision": "covered", "reason": "same event", "post": "2026-12-22-intuitive-machines-names-david-keffer-board.md"}
+{"run": "2026-12-23T04:40Z", "id": "a85d26371b6f9981", "title": "Fake-banker scam victims", "decision": "out-of-scope", "reason": "not space", "post": ""}
