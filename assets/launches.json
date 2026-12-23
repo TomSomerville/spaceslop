@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:43:24+00:00",
+ "updated": "2026-12-23T19:58:50+00:00",
  "upcoming": [
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -23,18 +23,18 @@
    "location": "Xichang Satellite Launch Center, People's Republic of China"
   },
   {
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T05:15:00Z",
-   "status": "To Be Confirmed",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
-  },
-  {
    "name": "Long March 4B | Unknown Payload",
    "net": "2026-12-26T11:40:00Z",
    "status": "Go for Launch",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
+  },
+  {
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T12:45:00Z",
+   "status": "Go for Launch",
+   "provider": "Rocket Lab",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand"
   },
   {
    "name": "Smart Dragon 3 | Geely Constellation Group 07?",
