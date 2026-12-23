@@ -1,1 +1,44 @@
-{}
+{
+ "505afc048212103c": {
+  "first_kept": "2026-12-23T19:17:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T19:17:01+00:00",
+  "item": {
+   "title": "Kioxia wants heat to give worn flash memory a second act in space",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAtTXlLOHBvTEZrYzdXeDBiQU5pRThsaXRaY3hwcl9HZjdLbzdyRnAwZnZXQmZuWEpwTmxSVnhVT09lOHhx?oc=5",
+   "summary": "",
+   "published": "2026-12-23T19:01+00:00",
+   "source": "Digg (via Google News)",
+   "needs_original_url": true,
+   "id": "505afc048212103c"
+  }
+ },
+ "6395fe73488def9c": {
+  "first_kept": "2026-12-23T19:17:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T19:17:01+00:00",
+  "item": {
+   "title": "SpaceX Offers More Details on Ukraine Starlink Controversy",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
+   "summary": "",
+   "published": "2026-12-23T18:40+00:00",
+   "source": "Bloomberg.com (via Google News)",
+   "needs_original_url": true,
+   "id": "6395fe73488def9c"
+  }
+ },
+ "0b105669b67728ae": {
+  "first_kept": "2026-12-23T19:17:01+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T19:17:01+00:00",
+  "item": {
+   "title": "NASA plans a 1 mph road-trip livestream for Artemis III’s short stack",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5iN2d2NldlUWozSzhpeDBmaW1TQURnSW1kTExtaDROSURYNVAzUEpNVVJIbHhTUXBDMTB2VGRDejV0XzlDdUN5LQ?oc=5",
+   "summary": "",
+   "published": "2026-12-23T09:31+00:00",
+   "source": "Digg (via Google News)",
+   "needs_original_url": true,
+   "id": "0b105669b67728ae"
+  }
+ }
+}
