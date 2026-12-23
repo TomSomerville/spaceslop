@@ -1,16 +1,30 @@
 {
- "ce83da0db6aadc26": {
-  "first_kept": "2026-12-22T23:30:35+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-22T23:58:37+00:00",
+ "f8c5c8fed034f418": {
+  "first_kept": "2026-12-23T00:17:02+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T00:17:02+00:00",
   "item": {
-   "title": "The Moon is open for business: SSC explores how industry partnerships and innovation could",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVmd0Z2hkQXJpSUNwZmdTbjFUY2Y2QjJjZlVUQzEwTWJuQVBZVW9NZG9mNE55N3VsSUM0c29xdGRrYlM4Zi1NYjBaNVhBTWZybGlhNWdWT3VKN09tV0RmcHhEM2JzNUtLbDZmNHJOSHE2X3VOdzVxZkpZUU03WEZDcVJ5T3VuTFpNLWVscG1BYVFSVV80Y25qQ3dsOUpfYWliLTBSdTdYZmRSaGtCYjYzYmF0UWNyRHlQMkx1a2U2M1ZBMFJVM2ViTEdlRThXb2FMb095ODlWOW8xdjVKVTNEVktxbHpuZw?oc=5",
+   "title": "NASA Schedules ISS Spacewalk Repairs",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0lzVUhzNWthTG5RUVZtejdjRVVYVEhnLW1xUmk3aU5BWmVwUXJxeU5XQktRWGNrX29PeWVyZWFQQy1IVDg4WG1ZeTV5enNGeExfcXRZc0IwQjg5MEFQeW13YWJuZXFNSW42Q3I0TmI1cGJGQUhiZ05IdVBEN0t6U3F2cHVSRXJibjVaMm1n?oc=5",
    "summary": "",
-   "published": "2026-12-22T22:45+00:00",
-   "source": "Space Force — Space Systems Command (.mil) (via Google News)",
+   "published": "2026-12-23T00:06+00:00",
+   "source": "Aviation Week (via Google News)",
    "needs_original_url": true,
-   "id": "ce83da0db6aadc26"
+   "id": "f8c5c8fed034f418"
+  }
+ },
+ "6a6af20670c32076": {
+  "first_kept": "2026-12-23T00:17:02+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T00:17:02+00:00",
+  "item": {
+   "title": "Astronauts prep for spacewalks to fix International Space Station's broken AC unit",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblFxVnBEU2Fzb0p2RkhUdGpudFpZY1lwUWxhOHVzRExXcTNaajNSN0ZKLWV0SW4tYnJJSVA3VEhPaV9QZzdQSXM4bV9sM3NvQ3RRRmw5M0ZaWTcwY2h3S1NCdzdHT0l2X2xPaGJKMHU5b1Uwa1ZQYVNOMUs0b3VjV01nSGpEUkYzNkN2SHdlRXkzSUI1X1JDR1pwaWhzZXlJSUhqSGZzNnZKV3pXckJkdU93YmtvUVgwYUE?oc=5",
+   "summary": "",
+   "published": "2026-12-22T23:46+00:00",
+   "source": "Reuters (via Google News)",
+   "needs_original_url": true,
+   "id": "6a6af20670c32076"
   }
  }
 }
