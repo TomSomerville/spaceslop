@@ -4,6 +4,12 @@ date: 2026-12-23 17:40:00 +0000
 summary: "JPL is building three 550-pound hydrazine-fueled drones for the lunar south pole, to ride a New Glenn launch in late 2028 and a Firefly Elytra Dark transfer vehicle."
 category: moon
 story_key: nasa-moonfall-drones
+image:
+  path: https://images-assets.nasa.gov/image/PIA24466/PIA24466~large.jpg
+  alt: "Illustration of NASA's Ingenuity Mars Helicopter, the design heritage for MoonFall (archive image, not a MoonFall vehicle)"
+  credit: "NASA/JPL-Caltech"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/PIA24466
 sources:
   - name: NASA
     title: "NASA's MoonFall Lunar Drones Taking Shape at JPL"
