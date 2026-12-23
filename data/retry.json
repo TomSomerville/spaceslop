@@ -1,1 +1,30 @@
-{}
+{
+ "f126250522ea5335": {
+  "first_kept": "2026-12-23T10:59:55+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T10:59:55+00:00",
+  "item": {
+   "title": "Behind SpaceX's Potential $250 Billion Chip Purchase Plan: A Look Back at Its Partnership With Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUVjUEx6UGhPVWxvOE5JX20xY1VnMjRYZ0Z1R3dBT2F2V2lBNkJxWndVV3c5c0NGR0xzWThUR19zSE5SbjJVbHE3VWNOcGw5el9NaW5ublB0V3N1OG92WVZsQkVKNVhjUWVPVU9qRzV2cWZob2x0UlJma2FXdG1ua0d3Rl9ESWhiVGN2YXFoTjFSdG5GUGZsYjJVM1UzenhJWDIweGhjZnV2clc4T0F6bQ?oc=5",
+   "summary": "",
+   "published": "2026-12-23T10:36+00:00",
+   "source": "Moomoo (via Google News)",
+   "needs_original_url": true,
+   "id": "f126250522ea5335"
+  }
+ },
+ "e86539f224576b95": {
+  "first_kept": "2026-12-23T10:59:55+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T10:59:55+00:00",
+  "item": {
+   "title": "SpaceX on track to buy $250B of Nvidia chips next year: report (NVDA)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFp5aFlVZ0JCajFJcW42X00wMlF1VTdzS0Y2WHl5RFhScmtHVDVjRWJ2NkdzcVpvQ2h1TzRGYUUtVy1HZWUydWNUN1gtV3ZBZ3RUWUp5Y0dnVTdRb2IyX2lPNi1nLTlNWDROQW5USTBzck5CbGZGYXV2VVhhVnZSQU9KUHBqNlJ0dEdqZmcxWWJxdw?oc=5",
+   "summary": "",
+   "published": "2026-12-23T10:26+00:00",
+   "source": "Seeking Alpha (via Google News)",
+   "needs_original_url": true,
+   "id": "e86539f224576b95"
+  }
+ }
+}
