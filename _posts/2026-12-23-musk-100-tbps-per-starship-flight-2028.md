@@ -4,6 +4,12 @@ date: 2026-12-23 17:05:00 +0000
 summary: "After Flight 16 deployed 24 V3 satellites, Musk said bigger payloads and faster satellites should lift each Starship launch to about 100 terabits of added capacity in 2028."
 category: vehicles
 story_key: musk-starship-100tb-per-flight
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: Tesla North
     title: "Musk Eyes 100 Tbps of Starlink Capacity Per Starship Flight by 2028"
