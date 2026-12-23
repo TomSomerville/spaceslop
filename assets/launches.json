@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:28:43+00:00",
+ "updated": "2026-12-23T14:44:03+00:00",
  "upcoming": [
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -51,13 +51,6 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "net": "2026-12-28T20:00:00Z",
-   "status": "To Be Confirmed",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "location": "Wenchang Space Launch Site, People's Republic of China"
-  },
-  {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net": "2026-12-30T18:21:00Z",
    "status": "Go for Launch",
@@ -79,13 +72,6 @@
    "location": "Guiana Space Centre, French Guiana"
   },
   {
-   "name": "Long March 12A | Flight 2",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China"
-  },
-  {
    "name": "Falcon 9 Block 5 | NROL-195",
    "net": "2027-01-03T08:50:00Z",
    "status": "To Be Confirmed",
@@ -100,11 +86,25 @@
    "location": "Tanegashima Space Center, Japan"
   },
   {
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2027-01-16T14:00:00Z",
+   "status": "To Be Confirmed",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "location": "Wenchang Space Launch Site, People's Republic of China"
+  },
+  {
    "name": "Atlas V N22 | Starliner-1",
    "net": "2027-01-19T19:35:00Z",
    "status": "To Be Confirmed",
    "provider": "United Launch Alliance",
    "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "KAIROS | JSDF SDA Demonstration satellite",
+   "net": "2027-01-22T06:00:00Z",
+   "status": "Go for Launch",
+   "provider": "Space One",
+   "location": "Spaceport Kii, Japan"
   }
  ]
 }
