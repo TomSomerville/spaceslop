@@ -774,6 +774,8 @@
   "rdw.com/newsroom/type/press-release",
   "rdw.com/newsroom/type/events",
   "rdw.com/newsroom/type/in-the-news",
+  "rdw.com/newsroom/spacemd-and-redwire-innovations-land-at-the-smithsonian",
+  "rdw.com/newsroom/2026/12/23",
   "rdw.com/newsroom/spacemd-achieves-vascular-tissue-bioprint-in-space-to-advance-new-treatments-for-premature-aging",
   "rdw.com/newsroom/2026/12/21",
   "rdw.com/newsroom/why-redwires-advanced-navigation-uas-are-built-for-the-contested-battlespace",
@@ -794,9 +796,9 @@
   "rdw.com/newsroom/2026/11/25",
   "rdw.com/newsroom/this-company-just-won-40-million-to-help-power-the-moon",
   "rdw.com/newsroom/2026/11/19",
-  "rdw.com/newsroom/redwire-awarded-15-million-contract-to-deliver-elsa-high-performance-low-mass-solar-array-wings-to-ascendarc-for-geo-communications-satellite",
   "rdw.com/product-archive/octopus-isr-and-optics-payloads",
   "rdw.com/capabilities/rf-systems-and-satellite-payloads",
+  "rdw.com/newsroom/redwire-awarded-15-million-contract-to-deliver-elsa-high-performance-low-mass-solar-array-wings-to-ascendarc-for-geo-communications-satellite",
   "rdw.com/newsroom/paragon-and-redwire-collaborate-to-deliver-integrated-life-support-systems-for-commercial-and-lunar-space-stations",
   "rdw.com/newsroom/2026/11/12",
   "rdw.com/newsroom/redwire-appoints-defense-tech-cto-to-accelerate-innovation-in-autonomous-systems",
@@ -1167,9 +1169,7 @@
   "rdw.com/newsroom/redwire-names-al-tadros-as-chief-growth-officer",
   "rdw.com/newsroom/redwire-expands-european-operations-and-opens-regional-office-in-warsaw-welcomes-new-general-manager-to-lead-operations",
   "rdw.com/newsroom/redwire-selected-by-european-space-agency-to-design-concept-for-revolutionary-mars-spacecraft",
-  "rdw.com/newsroom/redwire-prepares-for-a-major-european-satellite-delivery-in-the-fourth-quarter-as-international-customer-demand-increases",
-  "rdw.com/newsroom/redwire-wins-nasa-contract-to-advance-new-in-space-manufacturing-capability-for-journeys-to-moon-mars-and-beyond",
-  "rdw.com/newsroom/redwire-awarded-contract-to-provide-onboard-computer-for-esas-comet-interceptor-mission-to-study-pristine-comet"
+  "rdw.com/newsroom/redwire-prepares-for-a-major-european-satellite-delivery-in-the-fourth-quarter-as-international-customer-demand-increases"
  ],
  "Astranis": [
   "astranis.com/blog/stc-group-advances-saudi-arabia-connectivity-with-dedicated-satellite",
@@ -6890,7 +6890,6 @@
   "avio.com/press-release/first-half-2025-results-consolidation-vega-c-launch-activities-new-contract-us",
   "avio.com/press-release/first-half-2026-results-revenues-and-profits-continue-to-grow-at-double-digit-pace",
   "avio.com/press-release/flight-va261-success-last-launch-ariane-5",
-  "avio.com/press-release/flight-vv-31-launch-postponement",
   "avio.com/press-release/flight-vv16-vega-ssms-poc-flight-launch-delay-due-weather-conditions",
   "avio.com/press-release/flight-vv19-another-success-vega",
   "avio.com/press-release/flight-vv24-postponement-launch",
@@ -7022,6 +7021,7 @@
   "avio.com/press-release/press-realease/p120c-solid-rocket-motor-successfull-qualification-test",
   "avio.com/press-release/press-realease/successful-flight-ariane-5-va235",
   "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects",
+  "avio.com/press-release/flight-vv-31-launch-postponement",
   "avio.com/press-release/new-launch-date-for-flight-vv-31"
  ],
  "Thales Alenia Space": [
