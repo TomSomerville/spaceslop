@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:28:15+00:00",
+ "updated": "2026-12-23T15:43:42+00:00",
  "upcoming": [
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -51,6 +51,13 @@
    "location": "Vandenberg SFB, CA, USA"
   },
   {
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "status": "Go for Launch",
+   "provider": "Avio S.p.A",
+   "location": "Guiana Space Centre, French Guiana"
+  },
+  {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "net": "2026-12-30T18:21:00Z",
    "status": "Go for Launch",
@@ -63,13 +70,6 @@
    "status": "To Be Determined",
    "provider": "Russian Space Forces",
    "location": "Plesetsk Cosmodrome, Russian Federation"
-  },
-  {
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-31T00:00:00Z",
-   "status": "To Be Determined",
-   "provider": "Avio S.p.A",
-   "location": "Guiana Space Centre, French Guiana"
   },
   {
    "name": "Falcon 9 Block 5 | NROL-195",
