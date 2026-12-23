@@ -1,8 +1,8 @@
 {
  "f126250522ea5335": {
   "first_kept": "2026-12-23T10:59:55+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-23T11:17:01+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-23T11:30:25+00:00",
   "item": {
    "title": "Behind SpaceX's Potential $250 Billion Chip Purchase Plan: A Look Back at Its Partnership With Nvidia",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUVjUEx6UGhPVWxvOE5JX20xY1VnMjRYZ0Z1R3dBT2F2V2lBNkJxWndVV3c5c0NGR0xzWThUR19zSE5SbjJVbHE3VWNOcGw5el9NaW5ublB0V3N1OG92WVZsQkVKNVhjUWVPVU9qRzV2cWZob2x0UlJma2FXdG1ua0d3Rl9ESWhiVGN2YXFoTjFSdG5GUGZsYjJVM1UzenhJWDIweGhjZnV2clc4T0F6bQ?oc=5",
@@ -15,8 +15,8 @@
  },
  "e86539f224576b95": {
   "first_kept": "2026-12-23T10:59:55+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-23T11:17:01+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-23T11:30:25+00:00",
   "item": {
    "title": "SpaceX on track to buy $250B of Nvidia chips next year: report (NVDA)",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFp5aFlVZ0JCajFJcW42X00wMlF1VTdzS0Y2WHl5RFhScmtHVDVjRWJ2NkdzcVpvQ2h1TzRGYUUtVy1HZWUydWNUN1gtV3ZBZ3RUWUp5Y0dnVTdRb2IyX2lPNi1nLTlNWDROQW5USTBzck5CbGZGYXV2VVhhVnZSQU9KUHBqNlJ0dEdqZmcxWWJxdw?oc=5",
@@ -29,8 +29,8 @@
  },
  "d6b112fc4bfe9c0c": {
   "first_kept": "2026-12-23T11:17:01+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-23T11:17:01+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-23T11:30:25+00:00",
   "item": {
    "title": "Fitness, clinic and restaurant amenities part of SpaceX's $60M Bastrop project - Austin American-Statesman",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZtMU8ya1Z2VFJ2eVlMczlaYXl5V0pBVHBiZ0RKdlVEUVJ3QVNmN3JZX2FNbzJiYWtBYXFGOENldUc1WGVtazlEdDc3US00UzlaeFE2S3ZhZlEwOFhlRExwenFmdUxTcjVRUXpxc0tOOTVZTEZ1WXcxcnRlVWg4cjhUXzI2Wmc?oc=5",
@@ -43,8 +43,8 @@
  },
  "6ed059de5ea0dea2": {
   "first_kept": "2026-12-23T11:17:01+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-23T11:17:01+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-23T11:30:25+00:00",
   "item": {
    "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
    "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast",
@@ -57,8 +57,8 @@
  },
  "3090e4eae717f9f1": {
   "first_kept": "2026-12-23T11:17:01+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-23T11:17:01+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-23T11:30:25+00:00",
   "item": {
    "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZG9kQWVIUW9xRkdLMnJqQWlQbEVsUlNuTHdJY3oyM0tRV0d4MWY5c1VsRWZSTUZrQnVndm5XUDRrbWFNSGZiOTRWbHUtMlh4QUFqWjM5YmUzMTFHY2RWcnJhRkV0VU9LQ1BuWWVIZzh6S2VsQzVzYkJOYll0UTBCQmZwdWwtR1hVVXNlQnNFQkdodXdPTVROQlVzTEVab3daZHpmOGtJdUFDRWxxUklISXBKeXJhVTh1RVQzVG1Yem9pSERZUmwtMkJ2R0tyWmRf?oc=5",
@@ -67,6 +67,34 @@
    "source": "Space (via Google News)",
    "needs_original_url": true,
    "id": "3090e4eae717f9f1"
+  }
+ },
+ "9136d09ebe44ffe7": {
+  "first_kept": "2026-12-23T11:30:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T11:30:25+00:00",
+  "item": {
+   "title": "SpaceX on Track for $250B in Nvidia Chips in 2027: NYT",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHY2alJ5djZmem01bkt0eU44d1Q2TVg5dGZrcXVwYVQwdjMyRDJBcHBhUW5fNTRzeFhFVEd3YTByLWRpWnk4QmRIdjJlNHNyLXVJYXZWRkJkRWhrVEJKRmtpX2ozNFNwYWJWUHRPVm9SbGxXSHk3aGFaZEdOd2RyT0FwYzVQZHc5NVpKMTNyYw?oc=5",
+   "summary": "",
+   "published": "2026-12-23T11:15+00:00",
+   "source": "The Defiant (via Google News)",
+   "needs_original_url": true,
+   "id": "9136d09ebe44ffe7"
+  }
+ },
+ "499679d01d2e626f": {
+  "first_kept": "2026-12-23T11:30:25+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-23T11:30:25+00:00",
+  "item": {
+   "title": "Blue Origin draws investment from Paladin Capital as competition with SpaceX intensifies (BORGN)",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR05tSVdObUJuLVBaQjFTR19pMzN4MUlfak1iV1JXay00MHRzRlN2bzByQVNyQnFrS0RiN0VJVHRMS1o1WER5YmY5SG01dEtBekxsMXVVUl9GNWkwOE4zYVN0djJ3XzhfX0UyLVNDVjM4ZHFuS1hldExocFNpeGtyT2Izb3JmVWVUd1NnVmZQZzZQM0VBTTE1bkF4clV1UEQ4d3VuREJIZ0Q1YTNQTGNkWmlJN19kU3hYRE1mbXZqZXNheXFm?oc=5",
+   "summary": "",
+   "published": "2026-12-23T11:14+00:00",
+   "source": "Seeking Alpha (via Google News)",
+   "needs_original_url": true,
+   "id": "499679d01d2e626f"
   }
  }
 }
