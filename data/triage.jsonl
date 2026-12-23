@@ -32060,3 +32060,6 @@
 {"run": "2026-12-23 16:40", "id": "ce5e884459de0489", "title": "Ariane 6 n\u2019aura vol\u00e9 que cinq fois cette ann\u00e9e", "decision": "retry", "reason": "original unreadable", "post": ""}
 {"run": "2026-12-23 16:40", "id": "aea6a5b6ae8d38fc", "title": "SpaceX pulls off historic Starship double catch in reusability breakthrough", "decision": "covered", "reason": "Flight 16 double catch", "post": "2026-12-22-starship-flight-16-ship-43-caught-first-double-catch.md"}
 {"run": "2026-12-23 16:40", "id": "752db9499d8210e6", "title": "ESA crew transport funding: what \u20ac100 million covers", "decision": "covered", "reason": "ESA reallocation covered", "post": "2026-12-13-esa-redirects-263-million-crew-transport-lunar-lander.md"}
+{"run": "2026-12-23 17:05", "id": "b552d6ef2be6c978", "title": "Musk Eyes 100 Tbps", "decision": "write", "reason": "published", "post": "2026-12-23-musk-100-tbps-per-starship-flight-2028.md"}
+{"run": "2026-12-23 17:05", "id": "0e71b962966a6d30", "title": "Kratos $200M funding", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-23 17:05", "id": "114220c507b814ff", "title": "Terra final image", "decision": "out-of-scope", "reason": "Earth science mission end", "post": ""}
