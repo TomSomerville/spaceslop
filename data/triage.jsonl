@@ -30956,3 +30956,15 @@
 {"run": "2026-12-23 04:10", "id": "06cb4db8c2904153", "title": "RBC Capital reiterates MDA Space stock Outperform after CLS acquisition By Investing.com", "decision": "covered", "reason": "same event already on site", "post": "2026-12-15-mda-space-completes-cls-70-percent-acquisition.md"}
 {"run": "2026-12-23 04:10", "id": "564e4d76c29afc12", "title": "These are the final images from NASA's Mars Odyssey", "decision": "out-of-scope", "reason": "not space industry, stock commentary, planetary science or off-topic", "post": ""}
 {"run": "2026-12-23 04:10", "id": "50c9b144841725ea", "title": "中國成功發射微厘空間低軌衛星系統07組01星02星", "decision": "covered", "reason": "same event already on site", "post": "2026-12-21-kuaizhou-1a-centispace-1-group-07-jiuquan.md"}
+{"run": "2026-12-23T04:30Z", "id": "05a0bbcca6ba25b2", "title": "spacex-starship-16-ship-catch", "decision": "covered", "reason": "same event as Flight 16 ship catch posts", "post": "2026-12-22-starship-flight-16-ship-43-caught-first-double-catch.md"}
+{"run": "2026-12-23T04:30Z", "id": "424de48db8802e78", "title": "黎家盈 189 days in orbit appearance", "decision": "duplicate", "reason": "Shenzhou-23 return already covered; ceremonial follow-up, no new info", "post": ""}
+{"run": "2026-12-23T04:30Z", "id": "c56305993d9d963d", "title": "Spectators watch SpaceX double catch", "decision": "covered", "reason": "Flight 16 catch covered", "post": "2026-12-22-starship-flight-16-ship-43-caught-first-double-catch.md"}
+{"run": "2026-12-23T04:30Z", "id": "940ca1f49254bdf6", "title": "Defense Stocks Wrap Up", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-23T04:30Z", "id": "40d702265decaa20", "title": "Miryang investment", "decision": "out-of-scope", "reason": "regional investment, not space industry", "post": ""}
+{"run": "2026-12-23T04:30Z", "id": "7ebb583c7e2102ad", "title": "Miryang investment", "decision": "out-of-scope", "reason": "regional investment, not space industry", "post": ""}
+{"run": "2026-12-23T04:30Z", "id": "e4c075fc45bac210", "title": "Starship first double catch", "decision": "covered", "reason": "Flight 16 catch covered", "post": "2026-12-22-starship-flight-16-ship-43-caught-first-double-catch.md"}
+{"run": "2026-12-23T04:30Z", "id": "3bf6d8328660b18b", "title": "LG Innotek camera", "decision": "covered", "reason": "already posted", "post": "2026-12-22-lg-innotek-camera-first-earth-image-ulysses-nuri-5.md"}
+{"run": "2026-12-23T04:30Z", "id": "22cfcaa5a97aa0d1", "title": "NASA sets launch date for SpaceX crew mission", "decision": "retry", "reason": "source unreadable; no matching report found", "post": ""}
+{"run": "2026-12-23T04:30Z", "id": "6ed6160bad060000", "title": "China private enterprises emerging industries", "decision": "out-of-scope", "reason": "generic policy, not space-specific", "post": ""}
+{"run": "2026-12-23T04:30Z", "id": "ab9c5455dcfe313d", "title": "Satellogic Form 4", "decision": "out-of-scope", "reason": "insider filing", "post": ""}
+{"run": "2026-12-23T04:30Z", "id": "451806c4823ddf65", "title": "Korean defense investment column", "decision": "out-of-scope", "reason": "opinion column", "post": ""}
