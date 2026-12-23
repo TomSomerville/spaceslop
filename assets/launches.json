@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-23T14:16:20+00:00",
+ "updated": "2026-12-23T14:28:43+00:00",
  "upcoming": [
-  {
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-22T21:00:00Z",
-   "status": "Go for Launch",
-   "provider": "Russian Space Forces",
-   "location": "Plesetsk Cosmodrome, Russian Federation"
-  },
   {
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
    "net": "2026-12-23T05:16:00Z",
@@ -70,6 +63,13 @@
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Russian Space Forces",
+   "location": "Plesetsk Cosmodrome, Russian Federation"
   },
   {
    "name": "Vega-C | IRIDE 1",
