@@ -4,6 +4,12 @@ date: 2026-12-24 12:55:00 +0000
 summary: "NASA's Anil Menon and CSA's Joshua Kutryk began the Christmas Eve spacewalk at 7:22 a.m. EST to start replacing the failed pump module on one of the station's external cooling loops."
 category: stations
 story_key: iss-cooling-loop-b-shutdown
+image:
+  path: https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg
+  alt: "Archive photo: Anil Menon exits the Quest airlock at the start of an August 2026 spacewalk"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss075e0041132
 sources:
   - name: NASA Space Station Blog
     title: "Spacewalkers Exit Station to Replace Faulty Pump with Spare"
