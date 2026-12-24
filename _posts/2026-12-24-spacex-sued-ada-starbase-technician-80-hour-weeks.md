@@ -14,6 +14,12 @@ sources:
   - name: The Korea Daily
     title: "SpaceX lawsuit — 24-Year-Old Technician's Family Sues Over 80-Hour Workweeks"
     url: https://en.koreadaily.com/spacex-lawsuit-worker-death-80-hour-workweeks/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of a Starship launch from Starbase seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 The family of a 24-year-old SpaceX technician has sued the company, alleging it broke disability law by refusing to cut his hours and instead required him to work up to about 80 hours a week. The allegations are unproven, and SpaceX had not responded to media requests for comment as of reports published on 23 December.
