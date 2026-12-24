@@ -1,8 +1,8 @@
 {
  "5a8754d861735b1e": {
   "first_kept": "2026-12-24T19:58:32+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-24T20:44:04+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-24T21:00:10+00:00",
   "item": {
    "title": "Virgin Galactic Static Test Article Lands at SwRI for Testing",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0lidmdSVzJ2MXAxemptNTZSSGpHbEc2d3V1RFQzT1d6cU8wTHAxUFcxTFBPODZqbHZCRHE0c19Kano2NEg4d0tJRFZmV3hNZXBPX1YwQWgtTm1TZzZUS0VaVWtWZmdKQUE3QnpyTzdpZ2hKMjU1MDVfY2J4RnBKZndRbUYtYU40?oc=5",
@@ -11,19 +11,6 @@
    "source": "Traders Union (via Google News)",
    "needs_original_url": true,
    "id": "5a8754d861735b1e"
-  }
- },
- "9451347484927759": {
-  "first_kept": "2026-12-24T20:44:04+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-24T20:44:04+00:00",
-  "item": {
-   "title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-   "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-   "summary": "To cap off 2026, a year that has seen significant changes to NASA’s human exploration… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-   "published": "2026-12-24T20:30+00:00",
-   "source": "NASASpaceflight",
-   "id": "9451347484927759"
   }
  }
 }
