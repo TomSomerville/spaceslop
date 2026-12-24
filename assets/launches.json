@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T14:58:06+00:00",
+ "updated": "2026-12-24T15:15:36+00:00",
  "upcoming": [
   {
-   "name": "Long March 2C | Unknown Payload",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
    "net": "2026-12-24T14:27:00Z",
-   "status": "Launch in Flight",
+   "status": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Xichang Satellite Launch Center, People's Republic of China"
   },

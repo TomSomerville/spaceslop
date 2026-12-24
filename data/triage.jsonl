@@ -33748,3 +33748,12 @@
 {"run": "2026-12-24T15:15Z", "id": "db47f7166f3d68af", "title": "Space Open Doors - OQ Technology", "decision": "out-of-scope", "reason": "2024 event page, not news", "post": ""}
 {"run": "2026-12-24T15:15Z", "id": "b31e3abaad7e29f5", "title": "Space Open Doors - GomSpace", "decision": "out-of-scope", "reason": "2024 event page, not news", "post": ""}
 {"run": "2026-12-24T15:15Z", "id": "ed1eca8f036ebdf3", "title": "Space Open Doors - Lunar Outpost", "decision": "out-of-scope", "reason": "2024 event page, not news", "post": ""}
+{"run": "2026-12-24T15:30Z", "id": "a9b65a51c2578fd5", "title": "SpaceX Stock (SPCX) Motley Fool", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-24T15:30Z", "id": "8f1df68c11181f1b", "title": "NASA Christmas shot (Facebook)", "decision": "out-of-scope", "reason": "social post filler", "post": ""}
+{"run": "2026-12-24T15:30Z", "id": "ad98df582cbc71f3", "title": "Blue Moon Metals financing", "decision": "out-of-scope", "reason": "mining company, not space", "post": ""}
+{"run": "2026-12-24T15:30Z", "id": "c61d613c65a36de6", "title": "Rocket Launch Pad Guide", "decision": "out-of-scope", "reason": "explainer/listicle", "post": ""}
+{"run": "2026-12-24T15:30Z", "id": "7086de2e48028a49", "title": "Rocket Lab LOXSAT launch (Japanese)", "decision": "covered", "reason": "same event", "post": "2026-12-23-loxsat-electron-launch-success-photon-eta-space.md"}
+{"run": "2026-12-24T15:30Z", "id": "5fff4eb26c1a990f", "title": "China Tiangong laser cutting (German)", "decision": "covered", "reason": "same event", "post": "2026-12-21-china-tiangong-remote-laser-cutting-experiment.md"}
+{"run": "2026-12-24T15:30Z", "id": "3d8891fa2b73dc96", "title": "Rocket Lab Iridium acquisition (Spanish)", "decision": "covered", "reason": "same event", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"run": "2026-12-24T15:30Z", "id": "117933328219161d", "title": "Starship double catch (Spanish)", "decision": "covered", "reason": "same event", "post": "2026-12-22-starship-flight-16-ship-43-caught-first-double-catch.md"}
+{"run": "2026-12-24T15:30Z", "id": "8821eab8ed22b678", "title": "BofA launch capacity commentary", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
