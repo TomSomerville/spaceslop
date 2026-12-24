@@ -11,6 +11,12 @@ sources:
   - name: Saga Shimbun
     title: "佐賀など九州にロケット産業集積 政府が地域未来戦略に選定、2040年度までに投資380億円 食・観光資源つなぐ投資も"
     url: https://www.saga-s.co.jp/articles/-/1856169
+image:
+  path: https://images-assets.nasa.gov/image/201402210005HQ/201402210005HQ~large.jpg
+  alt: "The Takesaki Observation Center at JAXA's Tanegashima Space Center, shown in a 2014 archive photo"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/201402210005HQ
 ---
 
 Japan's national government has drawn up a plan to turn Kyushu into a hub for rockets and launch sites, with a target of at least eight launches a year from the Tanegashima Space Center by fiscal 2030. Japanese outlets reported the plan this week: Saga Shimbun said the government announced it on December 22, and Kagoshima broadcaster MBC covered the Tanegashima details on December 24.
