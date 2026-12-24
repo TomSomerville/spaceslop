@@ -14,6 +14,12 @@ sources:
   - name: Yomiuri Shimbun (via Tokyo Beloud)
     title: "「宇宙庁」創設を自民党が提言…宇宙技術産業化に向け企業支援やＪＡＸＡの法人形態見直しも"
     url: https://www.beloud.com/news/153985843
+image:
+  path: https://images-assets.nasa.gov/image/201402210011HQ/201402210011HQ~large.jpg
+  alt: "Entrance sign of JAXA's Tanegashima Space Center, 2014 archive photo"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/201402210011HQ
 ---
 
 Japan's Liberal Democratic Party wants the government to stand up a dedicated "Space Agency" (宇宙庁) quickly, and to revisit how JAXA is organised as a legal entity. The proposal, compiled by the party's Space Development Special Committee on 24 November and still being reported in Japanese outlets this week, is meant to feed into the revision of Japan's Basic Space Plan, which the government is expected to carry out in fiscal 2027.
