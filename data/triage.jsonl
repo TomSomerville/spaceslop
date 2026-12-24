@@ -34267,3 +34267,11 @@
 {"run": "2026-12-24T23:10Z", "id": "42015a5a87d580f7", "title": "International Space Station Astronauts take important Christmas Evening Spacewalk to investigate issue on spacecraft", "decision": "covered", "reason": "same event already on site", "post": "2026-12-24-iss-spacewalk-begins-cooling-pump-menon-kutryk.md"}
 {"run": "2026-12-24T23:10Z", "id": "1dc28e98490e70e9", "title": "Overnight News Digest: December 23, 2026", "decision": "out-of-scope", "reason": "astronomy/stock commentary/minor non-industry", "post": ""}
 {"run": "2026-12-24T23:10Z", "id": "f819826986e5276e", "title": "UN recognises 30 June as Asteroid Day", "decision": "out-of-scope", "reason": "astronomy/stock commentary/minor non-industry", "post": ""}
+{"run": "2026-12-24T23:40Z", "id": "927b689402432602", "title": "OHB S3-NGT", "decision": "write", "reason": "new", "post": "2026-12-24-ohb-s3-ngt-554-million-esa-sentinel-3-topography.md"}
+{"run": "2026-12-24T23:40Z", "id": "80b9b1972e67a1d6", "title": "Key lunar mission test 2027", "decision": "covered", "reason": "same event", "post": "2026-12-24-china-2027-crewed-mission-emblems-shenzhou-25-26-chang-e-7-lanyue-1.md"}
+{"run": "2026-12-24T23:40Z", "id": "8f62629a2030b07a", "title": "ISS spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-24-iss-spacewalk-begins-cooling-pump-menon-kutryk.md"}
+{"run": "2026-12-24T23:40Z", "id": "8306b37544882c30", "title": "Japan reusable engine 100%", "decision": "covered", "reason": "same event", "post": "2026-12-17-isc-reusable-engine-full-rated-output-test.md"}
+{"run": "2026-12-24T23:40Z", "id": "a8ea74a02cf789cd", "title": "ISS spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-24-iss-spacewalk-begins-cooling-pump-menon-kutryk.md"}
+{"run": "2026-12-24T23:40Z", "id": "bad636dc6582a9dd", "title": "Starlink Ukraine", "decision": "covered", "reason": "same event", "post": "2026-12-23-spacex-says-extensive-unauthorized-drone-use-ukraine-starlink-speed-limit.md"}
+{"run": "2026-12-24T23:40Z", "id": "a54be53ca978a30a", "title": "Rocket Lab Iridium", "decision": "covered", "reason": "old deal, completed", "post": "2026-12-17-rocket-lab-completes-iridium-acquisition.md"}
+{"run": "2026-12-24T23:40Z", "id": "d5f207b20b93aa4b", "title": "HK astronaut wheat reception", "decision": "out-of-scope", "reason": "ceremonial", "post": ""}
