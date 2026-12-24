@@ -8,6 +8,12 @@ sources:
   - name: FOX 7 Austin
     title: "Blue Origin deal reworked, approved by Williamson County Commissioners"
     url: https://www.fox7austin.com/news/blue-origin-deal-reworked-approved-williamson-county-commissioners
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/6/63/Blue_Origin_New_Glenn_flight_2.jpg
+  alt: "A New Glenn rocket launches from Space Launch Complex 36 at Cape Canaveral in November 2025 (archive photo)"
+  credit: "U.S. Space Force photo by Senior Airman Samuel Becker / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Blue_Origin_New_Glenn_flight_2.jpg
 ---
 
 Williamson County commissioners on December 22 approved a reworked economic development agreement with Blue Origin for its planned satellite manufacturing campus in Hutto, Texas, according to FOX 7 Austin. The new document replaces the one the county approved earlier this year, and the headline terms are unchanged: about 2,000 jobs averaging $88,000 a year.
