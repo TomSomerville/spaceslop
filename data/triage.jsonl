@@ -33121,3 +33121,12 @@
 {"run": "2026-12-24T07:00Z", "id": "44c15d9388d6e7fc", "title": "米スペースX ロケット完全回収に初成功", "decision": "duplicate", "reason": "already covered by existing posts or out of scope", "post": ""}
 {"run": "2026-12-24T07:00Z", "id": "0a73f8b7ea55bc20", "title": "Artemis III short stack rollout targeted for Dec. 28; tanking coverage set for Jan. 6", "decision": "duplicate", "reason": "already covered by existing posts or out of scope", "post": ""}
 {"run": "2026-12-24T07:00Z", "id": "82cb17a5267ad8f3", "title": "Spacestrategyfund kioxia", "decision": "duplicate", "reason": "already covered by existing posts or out of scope", "post": ""}
+{"run": "2026-12-24T07:10Z", "id": "c885d999663d4631", "title": "First uncrewed Gaganyaan mission in 2027", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-23-gaganyaan-g1-first-quarter-2027-parliament.md"}
+{"run": "2026-12-24T07:10Z", "id": "863a9da409c7bc32", "title": "'World first' rocket to be tested in Cornwall", "decision": "retry", "reason": "could not find original article", "post": ""}
+{"run": "2026-12-24T07:10Z", "id": "47217a539ec8ca60", "title": "LDP proposes Space Agency", "decision": "retry", "reason": "Google link unresolved; only June proposal found", "post": ""}
+{"run": "2026-12-24T07:10Z", "id": "283648a55ddbf2da", "title": "LDP proposes Space Agency (Yomiuri)", "decision": "retry", "reason": "Google link unresolved; only June proposal found", "post": ""}
+{"run": "2026-12-24T07:10Z", "id": "f44f50ac9483e22c", "title": "Eta Space LOXSAT", "decision": "covered", "reason": "same event", "post": "2026-12-23-loxsat-electron-launch-success-photon-eta-space.md"}
+{"run": "2026-12-24T07:10Z", "id": "382abc14de3a8117", "title": "Launch success school (Asahi)", "decision": "out-of-scope", "reason": "unclear/education feature, no source readable", "post": ""}
+{"run": "2026-12-24T07:10Z", "id": "f6af41454dce5d11", "title": "Axiata exits Vodafone Idea", "decision": "out-of-scope", "reason": "telecom", "post": ""}
+{"run": "2026-12-24T07:10Z", "id": "cc887b40dcc372ae", "title": "118 Chinese apps banned India", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-24T07:10Z", "id": "56f69645302cd76e", "title": "Nepali mission stuck", "decision": "out-of-scope", "reason": "not space", "post": ""}
