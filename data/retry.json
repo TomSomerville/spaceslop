@@ -1,1 +1,30 @@
-{}
+{
+ "a2c83fd60e3b9cca": {
+  "first_kept": "2026-12-24T03:30:10+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-24T03:30:10+00:00",
+  "item": {
+   "title": "In Turin wird das erste bewohnbare Mondmodul vorgestellt, ein Prototyp für lange Missionen",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSl9HeVMwSzhDd2lpMmJVUEVMc09BSVl2OE4zX1hndUpBYl9MR2dDTjV6Zkk4UHo2RWVSMkpRNU83Q0NwLWtBbmdETGlGcGxNdXJUVmlnNlNJX0ZvNzBlTU9wRUJHYW1HNkNjak5ZVDJMd3d3bTBrYTFkOTFxRTJUZ1hGZTBmYnZCRWd1c2ZWUVVHMGMwaDZIR3h6cXhzeHYwaFpBOHp6ZXNLTk53QWFSeUpB?oc=5",
+   "summary": "",
+   "published": "2026-12-23T04:20+00:00",
+   "source": "Foro3D (via Google News)",
+   "needs_original_url": true,
+   "id": "a2c83fd60e3b9cca"
+  }
+ },
+ "bb01136bf2863b46": {
+  "first_kept": "2026-12-24T03:30:10+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-24T03:30:10+00:00",
+  "item": {
+   "title": "Companies from India to the US shortlisted for satellite project, Chinese firms excluded",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQbnlDZDRQaVRoRW43dUNDcmxTSER6YkZVLVdUM3hWekVONnltb3BkMUJZVnpwMnBmQk1xVXV0amlIa2lMT2MtcVFTTmhzRFJfSjVwQ01abnBjRVdXdVBOOXdqRWRKSlZiR1FKcXJzOERTeDltZjA3YVh6eDRWSFBlNS1sYm0xNk9UMi1YUUc1OEMyeDZHZm1TLVVxSlEzOUdjNVczdmJHV3Y4RW9LeHBSeUVBbk5JU0ZDUmFxQWlxdXFiV3diNUJEVG9lSnN4VXJ3RFc5OF83MkRPTHBFMlFoMm1qRzQ1TXVPZXB3MWJCZHgyZTlyREN6Y2ZvTzB3Y2FkNjB4X28tV1h1dlY4a2N5WVlEWFFYaFp0c1B2eVJLQ3hWU1hKejc0NmFiWWttQ2ctRG5Kb3IyUE1SOFFXMW93OWNTSTNneFk1?oc=5",
+   "summary": "",
+   "published": "2026-12-22T23:04+00:00",
+   "source": "TechPana (via Google News)",
+   "needs_original_url": true,
+   "id": "bb01136bf2863b46"
+  }
+ }
+}
