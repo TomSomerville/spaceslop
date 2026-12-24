@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:43:01+00:00",
+ "updated": "2026-12-24T16:57:58+00:00",
  "upcoming": [
   {
    "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -37,18 +37,18 @@
    "location": "Haiyang Oriental Spaceport"
   },
   {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-28T01:48:00Z",
-   "status": "Go for Launch",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
-  },
-  {
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
    "status": "Go for Launch",
    "provider": "Avio S.p.A",
    "location": "Guiana Space Centre, French Guiana"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2026-12-30T01:20:00Z",
+   "status": "Go for Launch",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
