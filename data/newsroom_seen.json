@@ -6949,7 +6949,6 @@
   "avio.com/press-release/new-board-directors-appointed-roberto-italia-chairman-and-giulio-ranzo-ceo-0",
   "avio.com/press-release/new-board-directors-appointed-roberto-italia-chairman-and-giulio-ranzo-ceo-continuity",
   "avio.com/press-release/new-launch-contract-vega-and-another-one-two-vega-c-launches-signed",
-  "avio.com/press-release/new-launch-date-for-flight-vv-31",
   "avio.com/press-release/new-launch-service-contracts-vega-c-and-new-development-activities",
   "avio.com/press-release/new-order-for-over-35-me-signed-with-mbda-in-france-",
   "avio.com/press-release/new-order-for-over-55-me-signed-with-mbda-in-france",
@@ -7047,7 +7046,8 @@
   "avio.com/press-release/press-realease/ariane-5-va231-successful-flight",
   "avio.com/press-release/press-realease/p120c-solid-rocket-motor-successfull-qualification-test",
   "avio.com/press-release/press-realease/successful-flight-ariane-5-va235",
-  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects"
+  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects",
+  "avio.com/press-release/new-launch-date-for-flight-vv-31"
  ],
  "Thales Alenia Space": [
   "thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first",
@@ -7529,11 +7529,6 @@
   "exobiosphere.com/news/exobiosphere-selected-by-esa-to-deliver-end-to-end-microgravity-research-service",
   "exobiosphere.com/news/european-space-agency-awards-exobiosphere-200k-contract-to-advance-space-enabled-bioengineering",
   "exobiosphere.com/news/exobiosphere-wins-1-million-investment-on-meet-the-drapers-accelerating-space-based-drug-discovery",
-  "exobiosphere.com/news/gravity-ai",
-  "exobiosphere.com/news/ohtsizon",
-  "exobiosphere.com/news/myrspacecardio",
-  "exobiosphere.com/news/notredame-exobiosphere",
-  "exobiosphere.com/news/cedars-sinai",
   "exobiosphere.com/news/lih-and-exobiosphere",
   "exobiosphere.com/news/exobiosphere-joins-the-cedars-sinai-accelerator-program-with-a-14m-seed-extension-investment-nbsp",
   "exobiosphere.com/news/elevationspace-and-exobiosphere-sign-mou-to-enable-high-frequency-sample-return-from-space",
@@ -7547,7 +7542,12 @@
   "exobiosphere.com/news/exobiosphere-joins-eynovation-to-accelerate-space-based-biotech",
   "exobiosphere.com/news/dr-bruno-santos-joins-exobiosphere-as-the-director-of-rd",
   "exobiosphere.com/news/exobiosphere-joins-top-incubator-for-space-based-drug-development",
-  "exobiosphere.com/news/exobiosphere-earns-coveted-spot-in-fit-4-starts-12th-edition"
+  "exobiosphere.com/news/exobiosphere-earns-coveted-spot-in-fit-4-starts-12th-edition",
+  "exobiosphere.com/news/gravity-ai",
+  "exobiosphere.com/news/ohtsizon",
+  "exobiosphere.com/news/myrspacecardio",
+  "exobiosphere.com/news/notredame-exobiosphere",
+  "exobiosphere.com/news/cedars-sinai"
  ],
  "HEO": [
   "heospace.com/jp/stories/2022-in-review",
@@ -7914,19 +7914,6 @@
   "qascom.com/news/the-next-frontier-of-navigation-isnt-just-about-knowing-where-we-are-its-about-knowing-we-can-trust-it"
  ],
  "Reflex Aerospace": [
-  "reflexaerospace.com/space-situational-awareness-domain-awareness",
-  "reflexaerospace.com/signal-intelligence-satellite-solutions",
-  "reflexaerospace.com/become-a-supplier-partner",
-  "reflexaerospace.com/press-releases/reflex-aerospace-und-isee-erhalten-zuschlag-fr-responsive-launch-demonstration",
-  "reflexaerospace.com/press-releases/reflex-aerospace-baut-satellitenproduktion-in-europa-mit-untersttzung-einer-geplanten-investition-von-nvidia-aus",
-  "reflexaerospace.com/press-releases/reflex-aerospace-scales-european-satellite-production-backed-by-planned-nvidia-investment",
-  "reflexaerospace.com/press-releases/orbital-selects-reflex-as-exclusive-satellite-platform-partner-space-data-center-constellation",
-  "reflexaerospace.com/press-releases/rafael-and-reflex-aerospace-announce-strategic-partnership",
-  "reflexaerospace.com/press-releases/rheinmetall-iceye-space-solutions-unites-with-germanys-newspace",
-  "reflexaerospace.com/press-releases/arkadia-space-and-reflex-sign-agreement-for-green-propulsion",
-  "reflexaerospace.com/press-releases/liveeo-twinspector-mission",
-  "reflexaerospace.com/press-releases/reflex-aerospace-series-a",
-  "reflexaerospace.com/press-releases/reflex-aerospace-umbra-announce-plans-for-cutting-edge-sar-capabilities",
   "reflexaerospace.com/blog/custom-satellites-how-bespoke-smallsat-manufacturing-works-and-when-it-makes-sense",
   "reflexaerospace.com/blog/funding-your-satellite-mission",
   "reflexaerospace.com/blog/microfactories-and-the-future-of-satellite-manufacturing",
@@ -7937,6 +7924,16 @@
   "reflexaerospace.com/blog/space-to-ground-laser-communication",
   "reflexaerospace.com/blog/additive-manufacturing-and-generative-design",
   "reflexaerospace.com/blog/reflex-anniversary-2024",
+  "reflexaerospace.com/press-releases/reflex-aerospace-und-isee-erhalten-zuschlag-fr-responsive-launch-demonstration",
+  "reflexaerospace.com/press-releases/reflex-aerospace-baut-satellitenproduktion-in-europa-mit-untersttzung-einer-geplanten-investition-von-nvidia-aus",
+  "reflexaerospace.com/press-releases/reflex-aerospace-scales-european-satellite-production-backed-by-planned-nvidia-investment",
+  "reflexaerospace.com/press-releases/orbital-selects-reflex-as-exclusive-satellite-platform-partner-space-data-center-constellation",
+  "reflexaerospace.com/press-releases/rafael-and-reflex-aerospace-announce-strategic-partnership",
+  "reflexaerospace.com/press-releases/rheinmetall-iceye-space-solutions-unites-with-germanys-newspace",
+  "reflexaerospace.com/press-releases/arkadia-space-and-reflex-sign-agreement-for-green-propulsion",
+  "reflexaerospace.com/press-releases/liveeo-twinspector-mission",
+  "reflexaerospace.com/press-releases/reflex-aerospace-series-a",
+  "reflexaerospace.com/press-releases/reflex-aerospace-umbra-announce-plans-for-cutting-edge-sar-capabilities",
   "reflexaerospace.com/press-releases/sidus-space-and-reflex-aerospace-sign-mou-to-launch-joint-venture-for-global-satellite-solutions",
   "reflexaerospace.com/press-releases/optimas-begins-a-european-project-for-cybersecure-communications",
   "reflexaerospace.com/press-releases/reflex-aerospace-announces-shipment-of-first-commercial-satellite",
@@ -7950,7 +7947,10 @@
   "reflexaerospace.com/press-releases/additive-manufacturing-esaf",
   "reflexaerospace.com/press-releases/reflex-aerospace-and-media-broadcast-satellite-mbs-partner-to-accelerate-innovation-in-orbit",
   "reflexaerospace.com/press-releases/rocket-launch-slot-booked-for-first-commercial-mission",
-  "reflexaerospace.com/press-releases/successful-2022-reflex-aerospace-receives-seven-million-euros-in-seed-financing-round"
+  "reflexaerospace.com/press-releases/successful-2022-reflex-aerospace-receives-seven-million-euros-in-seed-financing-round",
+  "reflexaerospace.com/space-situational-awareness-domain-awareness",
+  "reflexaerospace.com/signal-intelligence-satellite-solutions",
+  "reflexaerospace.com/become-a-supplier-partner"
  ],
  "SEOPS": [
   "seops.space/press-release/seops-expands-waymaker-rideshare-program-with-third-falcon-9-launch-with-spacex",
