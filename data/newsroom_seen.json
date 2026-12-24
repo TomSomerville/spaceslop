@@ -4394,12 +4394,6 @@
   "isispace.nl/isispace-group-supplier-code-of-conduct"
  ],
  "Mynaric": [
-  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
-  "mynaric.com/blog/the-economics-of-constellations",
-  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
-  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
-  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
-  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond",
   "mynaric.com/news/mynarics-condor-optical-communications-terminal-achieves-bidirectional-space-to-ground-data-transfer-validating-the-companys-vision-for-scalable-optical-connectivity",
   "mynaric.com/news/mynaric-selected-for-esa-hydron-user-segment-demonstration-activities-under-element-3",
   "mynaric.com/news/mynaric-achieves-free-space-quantum-key-distribution-using-commercially-available-condor-mk3-terminals",
@@ -4528,7 +4522,13 @@
   "mynaric.com/news/mynaric-ag-announces-price-range-for-planned-ipo-and-publishes-securities-prospectus",
   "mynaric.com/news/mynaric-ag-specialist-in-laser-based-air-and-space-communication-networks-plans-ipo",
   "mynaric.com/news/mynaric-signs-design-and-manufacturing-services-agreement-with-airborne-wireless-network-inc",
-  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity"
+  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity",
+  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
+  "mynaric.com/blog/the-economics-of-constellations",
+  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
+  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
+  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
+  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond"
  ],
  "Andøya Space": [
   "andoyaspace.no/who-we-are/history/60-years-in-space",
@@ -7529,11 +7529,6 @@
   "exobiosphere.com/news/exobiosphere-selected-by-esa-to-deliver-end-to-end-microgravity-research-service",
   "exobiosphere.com/news/european-space-agency-awards-exobiosphere-200k-contract-to-advance-space-enabled-bioengineering",
   "exobiosphere.com/news/exobiosphere-wins-1-million-investment-on-meet-the-drapers-accelerating-space-based-drug-discovery",
-  "exobiosphere.com/news/gravity-ai",
-  "exobiosphere.com/news/ohtsizon",
-  "exobiosphere.com/news/myrspacecardio",
-  "exobiosphere.com/news/notredame-exobiosphere",
-  "exobiosphere.com/news/cedars-sinai",
   "exobiosphere.com/news/lih-and-exobiosphere",
   "exobiosphere.com/news/exobiosphere-joins-the-cedars-sinai-accelerator-program-with-a-14m-seed-extension-investment-nbsp",
   "exobiosphere.com/news/elevationspace-and-exobiosphere-sign-mou-to-enable-high-frequency-sample-return-from-space",
@@ -7547,7 +7542,12 @@
   "exobiosphere.com/news/exobiosphere-joins-eynovation-to-accelerate-space-based-biotech",
   "exobiosphere.com/news/dr-bruno-santos-joins-exobiosphere-as-the-director-of-rd",
   "exobiosphere.com/news/exobiosphere-joins-top-incubator-for-space-based-drug-development",
-  "exobiosphere.com/news/exobiosphere-earns-coveted-spot-in-fit-4-starts-12th-edition"
+  "exobiosphere.com/news/exobiosphere-earns-coveted-spot-in-fit-4-starts-12th-edition",
+  "exobiosphere.com/news/gravity-ai",
+  "exobiosphere.com/news/ohtsizon",
+  "exobiosphere.com/news/myrspacecardio",
+  "exobiosphere.com/news/notredame-exobiosphere",
+  "exobiosphere.com/news/cedars-sinai"
  ],
  "HEO": [
   "heospace.com/jp/stories/2022-in-review",
