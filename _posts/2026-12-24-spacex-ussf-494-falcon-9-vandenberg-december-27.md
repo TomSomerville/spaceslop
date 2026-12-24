@@ -14,6 +14,12 @@ sources:
   - name: Business Upturn
     title: "SpaceX targets December 27 for Falcon 9 launch carrying classified US Space Force mission"
     url: https://businessupturn.com/usa/business/spacex-targets-december-27-for-falcon-9-launch-carrying-classified-us-space-force-mission/
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202111230010/NHQ202111230010~large.jpg
+  alt: "Archive photo: a Falcon 9 stands on Space Launch Complex 4E at Vandenberg Space Force Base before the 2021 DART launch"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202111230010
 ---
 
 SpaceX is targeting Sunday, December 27, for a Falcon 9 launch of USSF-494, a classified national security mission for the US Space Force, from Space Launch Complex 4E at Vandenberg Space Force Base in California.
