@@ -32967,3 +32967,14 @@
 {"run": "2026-12-24T04:30Z", "id": "6acf03a889589c3a", "title": "TechPana", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-24T04:30Z", "id": "aa6b52a1e120aff7", "title": "TechPana", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-24T04:30Z", "id": "3b7e75a0da6466fc", "title": "TechPana", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-24T04:28Z", "id": "3c9dae9a1462edeb", "title": "CCTV astronauts first appearance", "decision": "duplicate", "reason": "Shenzhou crew coverage already on site", "post": "2026-12-23-shenzhou-23-crew-first-press-conference-beijing.md"}
+{"run": "2026-12-24T04:28Z", "id": "bfb172de06bbe731", "title": "ISS Christmas Eve spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-23-iss-christmas-eve-spacewalk-cooling-pump-menon-kutryk.md"}
+{"run": "2026-12-24T04:28Z", "id": "40db2d67c510b896", "title": "SpaceX Ukraine Starlink restrictions", "decision": "covered", "reason": "same event", "post": "2026-12-23-spacex-says-extensive-unauthorized-drone-use-ukraine-starlink-speed-limit.md"}
+{"run": "2026-12-24T04:28Z", "id": "7d7e9e58500d93dd", "title": "Strengthening India's Space Sovereignty", "decision": "out-of-scope", "reason": "government explainer, no new event", "post": ""}
+{"run": "2026-12-24T04:28Z", "id": "ef3060bc0cd50a63", "title": "Artemis III rollout and tank test", "decision": "covered", "reason": "same event", "post": "2026-12-22-artemis-iii-short-stack-rollout-dec-28-tanking-jan-6.md"}
+{"run": "2026-12-24T04:28Z", "id": "1913302db31f4b34", "title": "Solar racing with JUICE", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-24T04:28Z", "id": "3229c59832546db9", "title": "China launches 9 Guowang satellites", "decision": "covered", "reason": "same launch", "post": "2026-12-21-long-march-8-satnet-group-32-wenchang.md"}
+{"run": "2026-12-24T04:28Z", "id": "ead893164ae08631", "title": "LG Innotek camera first Earth image", "decision": "covered", "reason": "same event", "post": "2026-12-22-lg-innotek-camera-first-earth-image-ulysses-nuri-5.md"}
+{"run": "2026-12-24T04:28Z", "id": "a2c83fd60e3b9cca", "title": "Turin lunar module", "decision": "retry", "reason": "no source resolved", "post": ""}
+{"run": "2026-12-24T04:28Z", "id": "bb01136bf2863b46", "title": "India/US satellite project shortlist", "decision": "retry", "reason": "no source resolved", "post": ""}
+{"run": "2026-12-24T04:28Z", "id": "818a15626736d15c", "title": "JAXA reform interview", "decision": "retry", "reason": "original not found", "post": ""}
