@@ -1,8 +1,8 @@
 {
  "863a9da409c7bc32": {
   "first_kept": "2026-12-24T06:18:03+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-24T06:18:03+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-24T06:31:46+00:00",
   "item": {
    "title": "'World first' rocket to be tested in Cornwall",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0xIUFBGUUViSjdHeXl6b2pDZ0VPSzhZbjlZWVNTRFZsOFlHb2FmSjBERWd6NF9uX0J4R1NwWkZiVDFxX1ZUay0xd1dPOEwyS2FOdGhua0RxUUZnRWRTRlc0emFkYWt5X0ltVl9Zd2RmYW1vXzNlUUwwWVVFSU9vQ3g0ZzFSaERubS1SaURzVQ?oc=5",
@@ -11,20 +11,6 @@
    "source": "Cornwall Live (via Google News)",
    "needs_original_url": true,
    "id": "863a9da409c7bc32"
-  }
- },
- "4367936556eacc4f": {
-  "first_kept": "2026-12-24T06:18:03+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-24T06:18:03+00:00",
-  "item": {
-   "title": "「宇宙庁」創設を自民党が提言…宇宙技術産業化に向け企業支援やＪＡＸＡの法人形態見直しも",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWkyZUFDR1kxM0ZCV0I0cDVXNjZIMTZRcmJ5QWNSY00yWlBnRTJTSmtaeFJyRDNLRTJsMkVpb2tmbGc5VnRGZUJTVHFpVDVrM0dZMGZRa1VDdmsxb0gwOFEzZm9lRGhIbWJIT3V3OG5kbDgxRTZJQ3BHcVFlV0hrbkRmYzBwd3lTcWpCWkJtX0JDejRfWFZGNU9PONIBjgFBVV95cUxPZW5sdU45VFVhNGVpbXFwQ2R0eGRDR3NmLVRaaUViMVl0VjBXaW5pQW1KLWhtNmIzTEVtUkpZOTd0cDl6RkwtOHJ4OTBYODVNOWFLLXlWc3I2alhlZE9jMkxFNUNYOGpNZmRwdXBxVVpGRUVSZ1VQN21teHZON0xIVEt1R2hkZkpyV0xhZ0R3?oc=5",
-   "summary": "",
-   "published": "2026-12-24T06:00+00:00",
-   "source": "ｄメニューニュース (via Google News)",
-   "needs_original_url": true,
-   "id": "4367936556eacc4f"
   }
  }
 }
