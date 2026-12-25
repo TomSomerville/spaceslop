@@ -4,6 +4,12 @@ date: 2026-12-25 00:40:00 +0000
 summary: "After Christmas Eve's walk left the pump swap unfinished, NASA now plans U.S. spacewalk 103 no earlier than Dec. 27, with a fourth outing held in reserve."
 category: stations
 story_key: iss-cooling-loop-b-pump-spacewalks
+image:
+  path: https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg
+  alt: "Anil Menon exits the station's Quest airlock at the start of an August 2026 spacewalk (archive photo)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss075e0041132
 sources:
   - name: NASA Space Station Blog
     title: "NASA Updates Spacewalk Dates to Replace Space Station Pump Module"
