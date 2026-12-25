@@ -8,6 +8,12 @@ sources:
   - name: Nikkei
     title: "宇宙戦略基金の予算、内閣府で一括計上 政府が計画工程表を改定"
     url: https://www.nikkei.com/article/DGXZQOUA252010V21C26A2000000/
+image:
+  path: https://images-assets.nasa.gov/image/201402270013HQ/201402270013HQ~large.jpg
+  alt: "Archive photo of a Japanese H-IIA rocket on its pad at Tanegashima Space Center in 2014"
+  credit: "NASA/Bill Ingalls"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/201402270013HQ
 ---
 
 Japan's government revised its Space Basic Plan roadmap on December 25, tilting launch procurement firmly toward domestic rockets and pulling more of the space budget under the Cabinet Office. Nikkei reports that the Space Development Strategy Headquarters, chaired by Prime Minister Sanae Takaichi, approved the update by written circulation rather than in a meeting. The roadmap is revised every year and sets the timing of individual space policies.
