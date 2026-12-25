@@ -34700,3 +34700,9 @@
 {"run": "2026-12-25T09:50Z", "id": "9192f7214d462734", "title": "SpaceX Confirms Ukraine Satellite Restrictions Over Drone Use", "decision": "covered", "reason": "Ukraine Starlink restrictions", "post": "2026-12-23-spacex-says-extensive-unauthorized-drone-use-ukraine-starlink-speed-limit.md"}
 {"run": "2026-12-25T09:50Z", "id": "2d8c8b95d4fb2a35", "title": "2026 中國科技創新惠及世界", "decision": "out-of-scope", "reason": "routine Starlink/defense/non-space/entertainment", "post": ""}
 {"run": "2026-12-25T09:50Z", "id": "fbeae68456b77574", "title": "Airtel Seychelles introduces Starlink Direct-to-Cell service", "decision": "out-of-scope", "reason": "routine Starlink/defense/non-space/entertainment", "post": ""}
+{"run": "2026-12-25T10:05Z", "id": "fcfc31e1bf654948", "title": "Starlink in Ukraine: Why SpaceX Set a Speed Limit", "decision": "out-of-scope", "reason": "routine Starlink Ukraine service story", "post": ""}
+{"run": "2026-12-25T10:05Z", "id": "da5776c30fe5d5b3", "title": "日本版スペースシャトル実現に一歩前進。国産の再使用型ロケットエンジンが定格出力100％の燃焼試験に成功", "decision": "covered", "reason": "ISC reusable engine full-rated test already covered 12-17", "post": ""}
+{"run": "2026-12-25T10:05Z", "id": "f90c834580444d10", "title": "中国、リモートセンシング衛星群の打ち上げに成功", "decision": "covered", "reason": "Yaogan launch covered", "post": ""}
+{"run": "2026-12-25T10:05Z", "id": "6b11686200d2fd53", "title": "Ｈ３失敗、文科省が再発防止指示 衛星台座の不具合原因", "decision": "duplicate", "reason": "H3 F8 failure follow-up from July 2026 report; old news", "post": ""}
+{"run": "2026-12-25T10:05Z", "id": "399dac02acf625ed", "title": "NASA：美加宇航員歷時6個多小時任務失敗- 國際", "decision": "covered", "reason": "ISS spacewalk covered", "post": ""}
+{"run": "2026-12-25T10:05Z", "id": "0b1a4f35a9dc7546", "title": "Forest mission sealed within rocket fairing for liftoff", "decision": "out-of-scope", "reason": "2025 Biomass item, stale", "post": ""}
