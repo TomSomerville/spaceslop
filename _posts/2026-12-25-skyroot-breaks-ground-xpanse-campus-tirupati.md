@@ -8,6 +8,12 @@ sources:
   - name: Business Today
     title: "India's space race gets a boost: Skyroot to invest ₹400 crore in 295 acre Andhra Pradesh campus"
     url: https://www.businesstoday.in/india/story/indias-space-race-gets-a-boost-skyroot-to-invest-rs400-crore-in-295-acre-andhra-pradesh-campus-575694-2026-12-25
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Vikram_rocket_family-resized.png/1280px-Vikram_rocket_family-resized.png
+  alt: "Illustration of the Vikram rocket family developed by Skyroot Aerospace"
+  credit: "Footy2000 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Vikram_rocket_family-resized.png
 ---
 
 Skyroot Aerospace has started construction of its Xpanse campus at Space City in Tirupati, Andhra Pradesh, a Rs 400 crore facility meant to turn the company's Vikram rockets from occasional launches into a production line. Business Today reports that Andhra Pradesh Chief Minister N. Chandrababu Naidu attended the groundbreaking on Friday. This is the ceremony previewed in our [earlier piece on the Tirupati Space City foundation stones](/2026/12/21/tirupati-space-city-skyroot-etherealx-foundation-stones/).
