@@ -35750,3 +35750,11 @@
 {"run": "2026-12-25T20:45Z", "id": "74533d305ccb498d", "title": "Pentagon plans shared laser weapon for all military branches", "decision": "out-of-scope", "reason": "terrestrial laser weapon, not space industry", "post": ""}
 {"run": "2026-12-25T20:45Z", "id": "8d61f293de7fc99f", "title": "Webb on Ariane 5 poised for launch", "decision": "out-of-scope", "reason": "old 2021 Webb item, science", "post": ""}
 {"run": "2026-12-25T20:45Z", "id": "a588178ee3cee03b", "title": "31-year-old man having possible seizure in Moon, Coraopolis PA", "decision": "out-of-scope", "reason": "local news named Moon, PA", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "202c53b6913c8d4a", "title": "Japan, South Korea, and Taiwan build satellite networks of their own", "decision": "retry", "reason": "in scope (sovereign constellations) but original Quartz article not found", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "6e91cb1d744a5850", "title": "F\u00e9licette cat 1963", "decision": "out-of-scope", "reason": "history/entertainment", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "a0700bd6708ff410", "title": "L3Harris bull case", "decision": "out-of-scope", "reason": "stock commentary on radio contract", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "08bc77280eeb8109", "title": "Maxell earnings", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "3b0202d5fe853b91", "title": "Krave Haven", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "81528b02d61fa919", "title": "ATENEA Artemis II recap", "decision": "out-of-scope", "reason": "recap of past cubesat mission, no new event", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "e66b4218b4fc2527", "title": "carbon fiber prices", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T21:05Z", "id": "182602ef8a61c3f4", "title": "ISS spacewalk Christmas Eve", "decision": "covered", "reason": "already covered by 2026-12-24-iss-spacewalk-ends-pump-swap-unfinished-stuck-clamp.md", "post": ""}
