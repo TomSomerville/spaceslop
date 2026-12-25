@@ -10,6 +10,12 @@ image:
   credit: "JSC / NASA"
   license: "Public domain (NASA)"
   source_url: https://images.nasa.gov/details/iss075e0041132
+image:
+  path: https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg
+  alt: "Archive photo: NASA's Anil Menon exits the Quest airlock for an August 2026 spacewalk"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss075e0041132
 sources:
   - name: NASA Space Station Blog
     title: "NASA Updates Spacewalk Dates to Replace Space Station Pump Module"
