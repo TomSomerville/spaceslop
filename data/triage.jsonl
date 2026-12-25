@@ -34774,3 +34774,16 @@
 {"run": "2026-12-25T11:45Z", "id": "0655a5cc40d89460", "title": "SpaceX stock chatter", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-25T11:45Z", "id": "da2fba023871b6a8", "title": "Santa viewpoint", "decision": "out-of-scope", "reason": "filler", "post": ""}
 {"run": "2026-12-25T11:45Z", "id": "7eb09365add6819c", "title": "CHAPEA crew emerges", "decision": "out-of-scope", "reason": "stale (Oct 31) analog habitat, not industry", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "7b313bdbef666896", "title": "SpaceX Nvidia chips", "decision": "covered", "reason": "same event", "post": "2026-12-23-spacex-nvidia-250-billion-chips-2027-nyt-report.md"}
+{"run": "2026-12-25T12:00Z", "id": "6fc540e48128df78", "title": "Shenzhou-24 experiments", "decision": "out-of-scope", "reason": "routine crew science update", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "10db04d8227aee18", "title": "JWST anniversary", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "6939f4bf0bf01e02", "title": "Curiosity record", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "6d374d1e720156df", "title": "Zhu Yangzhu record", "decision": "covered", "reason": "same event", "post": "2026-12-25-zhu-yangzhu-210-days-matches-chinese-endurance-record.md"}
+{"run": "2026-12-25T12:00Z", "id": "4057d5e6220253a2", "title": "ISS spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-24-iss-spacewalk-ends-pump-swap-unfinished-stuck-clamp.md"}
+{"run": "2026-12-25T12:00Z", "id": "af54ac61e031c5a5", "title": "India Starlink clearance", "decision": "out-of-scope", "reason": "Starlink country availability", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "961a0e029e9ab769", "title": "Singapore F-35B", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "a060c1a1bdcabb40", "title": "Pakistan $265M space projects", "decision": "write", "reason": "ECNEC approval", "post": "2026-12-25-pakistan-ecnec-space-centre-paksat-2-265-million.md"}
+{"run": "2026-12-25T12:00Z", "id": "daa660294089aab9", "title": "India satcom TRAI", "decision": "out-of-scope", "reason": "no verifiable new December event; stale policy", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "76070c06c8877f06", "title": "Snow Golden Isles", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "3f594630f5a776f0", "title": "Carbon fibre prices", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T12:00Z", "id": "273392ea66aed2f8", "title": "TASL background", "decision": "out-of-scope", "reason": "company profile", "post": ""}
