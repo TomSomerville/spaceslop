@@ -4,6 +4,12 @@ date: 2026-12-25 11:10:00 +0000
 summary: "JAXA has selected ispace for a Space Strategy Fund Phase 3 project on lunar sample-return technologies, with support capped at ¥2.0 billion and tied to stage-gate reviews."
 category: moon
 story_key: ispace-jaxa-lunar-sample-return-ssf
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/RESILIENCE-lander-replica04_20250528atHanedaAirPort.jpg/1280px-RESILIENCE-lander-replica04_20250528atHanedaAirPort.jpg
+  alt: "Replica of ispace's Resilience lunar lander on display at Haneda Airport, 2025"
+  credit: "テレストレラッソ / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:RESILIENCE-lander-replica04_20250528atHanedaAirPort.jpg
 sources:
   - name: TipRanks
     title: "ispace Selected for JAXA Lunar Sample-Return Project With Up to ¥2.0 Billion Support"
