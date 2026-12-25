@@ -34613,3 +34613,11 @@
 {"run": "2026-12-25T07:50Z", "id": "86623acfa931ab9f", "title": "Stifel Raises SpaceX Stock Target to $225 After Starship Success", "decision": "out-of-scope", "reason": "stock price commentary", "post": ""}
 {"run": "2026-12-25T07:50Z", "id": "bb7f7bbe0b8de2fb", "title": "2026 science: Riemann proof, Moon flight and new therapies", "decision": "out-of-scope", "reason": "general science year-end", "post": ""}
 {"run": "2026-12-25T07:50Z", "id": "270c43783c27189a", "title": "[심층보도]174개 공공기관 중 경남은 단 6곳…국가균형발전의 기준은 무엇인가", "decision": "out-of-scope", "reason": "regional public agencies, not space", "post": ""}
+{"run": "2026-12-25T07:45:00Z", "id": "a4edd74464189a2e", "title": "長征2号丙 遥感51号", "decision": "covered", "reason": "same launch", "post": "2026-12-24-long-march-2c-yaogan-51-01-03-xichang.md"}
+{"run": "2026-12-25T07:45:00Z", "id": "6dcd489ea28670ec", "title": "Soyuz MS-30 Is Due in March 2027", "decision": "retry", "reason": "no readable source for KeepTrack piece", "post": ""}
+{"run": "2026-12-25T07:45:00Z", "id": "0a3d41117b88fb8b", "title": "Dynolt Raises $5M", "decision": "out-of-scope", "reason": "EV charger power electronics, not space", "post": ""}
+{"run": "2026-12-25T07:45:00Z", "id": "e6892146c1b00722", "title": "三菱電機 Starlab出資", "decision": "covered", "reason": "same deal", "post": "2026-12-23-mitsubishi-electric-invests-starlab-space-resupply.md"}
+{"run": "2026-12-25T07:45:00Z", "id": "5cfe8aacef22583d", "title": "ISS spacewalk emergency", "decision": "covered", "reason": "same spacewalk", "post": "2026-12-24-iss-spacewalk-ends-pump-swap-unfinished-stuck-clamp.md"}
+{"run": "2026-12-25T07:45:00Z", "id": "55d3a4e89c7b7ff2", "title": "Kioxia self-healing SSDs", "decision": "covered", "reason": "same", "post": "2026-12-21-kioxia-jaxa-space-strategy-fund-self-recovering-ssd.md"}
+{"run": "2026-12-25T07:45:00Z", "id": "5ae497f0f7bab041", "title": "Astronauts spacewalk ISS cooling", "decision": "covered", "reason": "same spacewalk", "post": "2026-12-24-iss-spacewalk-ends-pump-swap-unfinished-stuck-clamp.md"}
+{"run": "2026-12-25T07:45:00Z", "id": "445d2b6a44210734", "title": "China space figurines", "decision": "out-of-scope", "reason": "entertainment/merch", "post": ""}
