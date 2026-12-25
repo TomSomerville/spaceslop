@@ -4,6 +4,12 @@ date: 2026-12-24 13:15:00 +0000
 summary: "After agreeing to coordinate operations from orbit-raising to disposal, SpaceX withdrew its request that the FCC hold off on Telesat's Lightspeed U.S. market access application."
 category: policy
 story_key: telesat-spacex-fcc-deferral-withdrawn
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "Archive photo of a Falcon 9 vertical at Vandenberg Air Force Base"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 sources:
   - name: FCC filing (ICFS)
     title: "Telesat and SpaceX Agreement on Space Sustainability"

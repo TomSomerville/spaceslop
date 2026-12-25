@@ -4,6 +4,12 @@ date: 2026-12-25 05:50:00 +0000
 summary: "Douglas residents Diana LaMar and Steven Helffrich and a Connecticut man have appealed the county's 7-2 approval of SpaceX's Arizona campus, citing 24/7 construction, floodplain siting and a growing footprint."
 category: industry
 story_key: spacex-cochise-county-supercomputer
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "Archive photo of a Falcon 9 vertical at Vandenberg Air Force Base"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 sources:
   - name: KTAR
     title: "Appeals filed against SpaceX data center approval in Cochise County"

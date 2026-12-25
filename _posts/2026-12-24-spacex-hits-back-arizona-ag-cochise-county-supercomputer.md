@@ -4,6 +4,12 @@ date: 2026-12-24 01:55:00 +0000
 summary: "SpaceX says Attorney General Kris Mayes is misleading residents about its proposed Cochise County supercomputer campus, which it says would use up to 6 GW and no on-site power plants."
 category: industry
 story_key: spacex-cochise-county-supercomputer
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "Archive photo of a Falcon 9 vertical at Vandenberg Air Force Base"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 sources:
   - name: Tesla North
     title: "SpaceX Fires Back at Arizona Attorney General Over $50 Billion Supercomputer"
