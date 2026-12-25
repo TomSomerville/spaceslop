@@ -11,6 +11,12 @@ sources:
   - name: Brightside Industries
     title: "BIYAYA"
     url: https://www.brightsideindustries.com/programs/biyaya
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ariane_6_upper_stage_on_DLR_P5.2_test_stand_03.jpg/1280px-Ariane_6_upper_stage_on_DLR_P5.2_test_stand_03.jpg
+  alt: "An Ariane 6 upper stage on a DLR test stand in Lampoldshausen (archive photo)"
+  credit: "DLR / Wikimedia Commons"
+  license: "CC BY 3.0 de"
+  source_url: https://commons.wikimedia.org/wiki/File:Ariane_6_upper_stage_on_DLR_P5.2_test_stand_03.jpg
 ---
 
 A US company building a sovereign communications satellite for the Philippines says the spacecraft is roughly 65 percent complete and is being lined up for launch before President Ferdinand Marcos Jr.'s term ends in 2028.
