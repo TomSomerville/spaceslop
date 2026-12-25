@@ -35737,3 +35737,8 @@
 {"run": "2026-12-25T20:20Z", "id": "b1a777b1fec18c3d", "title": "LATEST MOBILE PHONES", "decision": "out-of-scope", "reason": "not space industry / filler", "post": ""}
 {"run": "2026-12-25T20:20Z", "id": "8e6cfc5dbe4b5a5b", "title": "Space station cooling failure sends astronauts outside on Christmas Eve spacewalk", "decision": "covered", "reason": "Christmas Eve spacewalk covered", "post": "2026-12-24-iss-spacewalk-ends-pump-swap-unfinished-stuck-clamp.md"}
 {"run": "2026-12-25T20:20Z", "id": "36c9907f89bd1486", "title": "Govt says satellite internet rules fair to all amid questions over Starlink's entry", "decision": "out-of-scope", "reason": "Starlink India availability", "post": ""}
+{"run": "2026-12-25T20:40Z", "id": "efb21ca9b5253272", "title": "ISS cooling spacewalk (Chinese-language)", "decision": "covered", "reason": "same event", "post": "2026-12-25-nasa-reschedules-iss-pump-spacewalk-103-december-27.md"}
+{"run": "2026-12-25T20:40Z", "id": "b08966652e7f9c5a", "title": "Macau sci-tech patriotism piece", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-25T20:40Z", "id": "627719e86c03e44f", "title": "NASA MoonFall drone tests", "decision": "covered", "reason": "same event", "post": "2026-12-23-nasa-moonfall-lunar-drones-jpl-new-glenn-elytra-dark.md"}
+{"run": "2026-12-25T20:40Z", "id": "1cd4776c53315ea4", "title": "nws-forecast-2026-12-25", "decision": "out-of-scope", "reason": "weather forecast", "post": ""}
+{"run": "2026-12-25T20:40Z", "id": "5147b44e8004d635", "title": "Watch live: Ariane 6 launch", "decision": "covered", "reason": "Ariane 6 MetOp-SG-B1 postponed to January", "post": "2026-12-23-ariane-6-metop-sg-b1-postponed-early-january-2027.md"}
