@@ -35832,3 +35832,8 @@
 {"run": "2026-12-25T23:20Z", "id": "096279cb6f1f520c", "title": "As\u00ed prepara la NASA su pr\u00f3xima misi\u00f3n a la Luna: los detalles t\u00e9cnicos de Artemis III", "decision": "out-of-scope", "reason": "feature/opinion/off-beat/astronomy or recap", "post": ""}
 {"run": "2026-12-25T23:20Z", "id": "0596c3d48bfe9c2e", "title": "New tests for rendezvous and docking interoperability", "decision": "duplicate", "reason": "ESA article dated 24 Sept 2026, stale", "post": ""}
 {"run": "2026-12-25T23:20Z", "id": "f831190617c0fc60", "title": "\u201cCondor T\u201d \u2014 an armored luxury truck with a wild character that can actually be bought", "decision": "out-of-scope", "reason": "feature/opinion/off-beat/astronomy or recap", "post": ""}
+{"run": "2026-12-25T23:30Z", "id": "b7475a8626379929", "title": "Japanese SpaceX recovery stock commentary", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-25T23:30Z", "id": "f27ce44d18eb24cd", "title": "Korean startup ministry regional offices", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T23:30Z", "id": "68573c5d0c6749d8", "title": "Kutryk fourth spacewalk Sunday", "decision": "covered", "reason": "same event as reschedule post", "post": "2026-12-25-nasa-reschedules-iss-pump-spacewalk-103-december-27.md"}
+{"run": "2026-12-25T23:30Z", "id": "fed8d60a1a035073", "title": "Kratsios superintelligence interview", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-25T23:30Z", "id": "8c70e567e635f876", "title": "6 hour spacewalk cooling repair", "decision": "covered", "reason": "same event as spacewalk-ends post", "post": "2026-12-24-iss-spacewalk-ends-pump-swap-unfinished-stuck-clamp.md"}
