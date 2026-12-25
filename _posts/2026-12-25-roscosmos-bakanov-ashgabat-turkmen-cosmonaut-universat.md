@@ -11,6 +11,12 @@ sources:
   - name: News Central Asia
     title: "Turkmenistan and Roscosmos Chart New Course for Space Cooperation Ahead of 2027 Space Anniversary"
     url: https://www.newscentralasia.net/2026/12/25/turkmenistan-and-roscosmos-chart-new-course-for-space-cooperation-ahead-of-2027-space-anniversary/
+image:
+  path: https://images-assets.nasa.gov/image/nhq201610140006/nhq201610140006~large.jpg
+  alt: "A Soyuz rocket and spacecraft being assembled at Baikonur in 2016 (archive photo)"
+  credit: "NASA/Victor Zelentsov"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/nhq201610140006
 ---
 
 Roscosmos director general Dmitry Bakanov travelled to Ashgabat this week and used the visit to float two concrete offers to Turkmenistan: help selecting and training a national cosmonaut, and launch a small satellite together under Russia's Universat programme. Nothing has been signed, and the accounts available describe proposals rather than agreements.
