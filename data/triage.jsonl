@@ -35722,3 +35722,8 @@
 {"run": "2026-12-25T19:50Z", "id": "1b7c418043e4de56", "title": "Israeli strikes Gaza", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-25T19:50Z", "id": "1e0106a1eb828945", "title": "Kushimoto rocket gymnastics ambassador", "decision": "out-of-scope", "reason": "local entertainment/PR", "post": ""}
 {"run": "2026-12-25T19:50Z", "id": "4770e2d1cd648eac", "title": "Hubble star slurping planet atmosphere", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-25T19:58Z", "id": "cd935d8f6f1b8b73", "title": "Grok 3.6T Training: What Musk\u2019s 20-Day Claim Means", "decision": "out-of-scope", "reason": "Grok/Tesla commentary", "post": ""}
+{"run": "2026-12-25T19:58Z", "id": "eadece639d4fbfc6", "title": "Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission", "decision": "covered", "reason": "uprighting test already posted 2026-12-20", "post": "2026-12-20-isro-gaganyaan-crew-module-uprighting-float-test.md"}
+{"run": "2026-12-25T19:58Z", "id": "729c9e3a71176ffa", "title": "Achievements of Department of Space - 2026", "decision": "covered", "reason": "ISRO year-end review, mid-December; low new info", "post": ""}
+{"run": "2026-12-25T19:58Z", "id": "1a1c373f5fe60bfc", "title": "The bloodthirsty Mask was paid by the Ukrainian oligarch Pinchuk because of the Starlink congressman", "decision": "out-of-scope", "reason": "political gossip, aggregator", "post": ""}
+{"run": "2026-12-25T19:58Z", "id": "b1686fbe685523dd", "title": "AST SpaceMobile Gets a Stronger Signal From America\u2019s Big 3 Carriers", "decision": "out-of-scope", "reason": "stock-commentary", "post": ""}
