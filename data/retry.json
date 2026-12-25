@@ -1,8 +1,8 @@
 {
  "a33f38648136a5c7": {
   "first_kept": "2026-12-25T06:59:13+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-25T06:59:13+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-25T07:16:16+00:00",
   "item": {
    "title": "宇宙基本計画の工程表改定＝政府衛星、国産ロケット優先に",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qaTdvTXN2bVdXODVOQk12SnF1OFYwZk1xUG5WRXBOQ2dFV1Z2M2g4NnpvcFNhQlVEUDZ5dGF5VTJvN0lfV0RIZzhZS1ZPM0EySkZKYjY1UDRiMVpubHE5VndrZjZfUdIBa0FVX3lxTE9hcEYwWFZncXN2N2NkQUxJUVhxQkQzUDVFNDlWRjJaRFF4bzJ2NjhYaVV6NEpNQTJiRTdxMUVSc3hjUlp5WFlpWktXd1A1S2sxbmZab0lrYU1FRWZSSGFqYXZLWTZqUUpkUGFJ?oc=5",
@@ -13,32 +13,18 @@
    "id": "a33f38648136a5c7"
   }
  },
- "6bb161bf16b6d0f4": {
-  "first_kept": "2026-12-25T06:59:13+00:00",
+ "6dcd489ea28670ec": {
+  "first_kept": "2026-12-25T07:16:16+00:00",
   "attempts": 1,
-  "last_tried": "2026-12-25T06:59:13+00:00",
+  "last_tried": "2026-12-25T07:16:16+00:00",
   "item": {
-   "title": "中公布明年8航天任務夢舟1號首飛聚焦驗證載人登月技術| 中外大事紀| 中國 | 世界新聞網",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qV2JTdjZubUFIR3psNDFfR3JmQmJocy1ydkxYZXBzZUsxaExWUHYyeTA3NTl0dk51MW13cm1IbUJuTzFneGN6c3ZQSHluU1NRakV5NXBJV2dtWFcwUXZ5Z2hyTmwyNkRBVkZtX1gwenFxWGdXb09zbU5CX3hmUQ?oc=5",
+   "title": "Soyuz MS-30 Is Due in March 2027. How Firm Is That Month?",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aT19Xa3E4a3M0ZUQxMHNUVHlLQS1HLUdFNi00Zk5kSmJHRDZyQnQ4N0RWdkF5UmFQZzBCa2xsNURSQWgzOUJBQUNFcFl1S3ZMRjNGbWJ2ejU4ZVd1cVdpNkowbUlKUGlWeUg2ZDBB?oc=5",
    "summary": "",
-   "published": "2026-12-25T06:30+00:00",
-   "source": "世界新聞網 (via Google News)",
+   "published": "2026-12-25T07:07+00:00",
+   "source": "KeepTrack (via Google News)",
    "needs_original_url": true,
-   "id": "6bb161bf16b6d0f4"
-  }
- },
- "bb6b380f1f0689be": {
-  "first_kept": "2026-12-25T06:59:13+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-25T06:59:13+00:00",
-  "item": {
-   "title": "China launches new remote sensing satellites",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55WVNTX0hhbTFlZW9jSXpJbFlJZTktVW9NRnRnQm0xRnF0YVVmV0ZOeTRYaGZrZ2ZGbW9uZ1VWSlVzd1ZGVDgtU295bDFNRTZhM1JabjlGLVp5Vk1rNHROa0ZB?oc=5",
-   "summary": "",
-   "published": "2026-12-25T06:14+00:00",
-   "source": "Global Times (via Google News)",
-   "needs_original_url": true,
-   "id": "bb6b380f1f0689be"
+   "id": "6dcd489ea28670ec"
   }
  }
 }
