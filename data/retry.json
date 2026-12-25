@@ -1,8 +1,8 @@
 {
  "6dcd489ea28670ec": {
   "first_kept": "2026-12-25T07:16:16+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-25T07:45:00+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-25T07:58:53+00:00",
   "item": {
    "title": "Soyuz MS-30 Is Due in March 2027. How Firm Is That Month?",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aT19Xa3E4a3M0ZUQxMHNUVHlLQS1HLUdFNi00Zk5kSmJHRDZyQnQ4N0RWdkF5UmFQZzBCa2xsNURSQWgzOUJBQUNFcFl1S3ZMRjNGbWJ2ejU4ZVd1cVdpNkowbUlKUGlWeUg2ZDBB?oc=5",
@@ -11,6 +11,20 @@
    "source": "KeepTrack (via Google News)",
    "needs_original_url": true,
    "id": "6dcd489ea28670ec"
+  }
+ },
+ "5798628d7879e1de": {
+  "first_kept": "2026-12-25T07:58:53+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-25T07:58:53+00:00",
+  "item": {
+   "title": "Eight missions on China's space agenda for 2027",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1VlQXRpYXd5ZUtCVE5YRXA3SUVIODR2S0FNNnVfeUxOamZmalhpZG15STg5aE1HY2xQeEdBeVoxb1QzazM0Zk1vNTJ1M251YV9vWk04WUNhd09KTU00UEVUMEhZNVJZTFdVa0s3UW5YWFFqVWF6OTBvLU9fQ1Rhb0pBUHM1VW1XS250M2NoSEc4ZThUTm91QzhncGh3Y0ZUX3kzcjZ0Yw?oc=5",
+   "summary": "",
+   "published": "2026-12-25T07:49+00:00",
+   "source": "CGTN (via Google News)",
+   "needs_original_url": true,
+   "id": "5798628d7879e1de"
   }
  }
 }
