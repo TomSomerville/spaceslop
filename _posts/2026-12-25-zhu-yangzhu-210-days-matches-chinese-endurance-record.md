@@ -8,6 +8,12 @@ sources:
   - name: EFE via Swissinfo
     title: "El astronauta Zhu Yangzhu bate el récord chino de permanencia ininterrumpida en el espacio"
     url: https://www.swissinfo.ch/spa/el-astronauta-zhu-yangzhu-bate-el-r%c3%a9cord-chino-de-permanencia-ininterrumpida-en-el-espacio/92575922
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tiangong_Space_Station_Rendering_2021.08.png/1280px-Tiangong_Space_Station_Rendering_2021.08.png
+  alt: "Illustration of the Tiangong space station with a Shenzhou crew ship and Tianzhou cargo ship, not a photo of the event"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Tiangong_Space_Station_Rendering_2021.08.png
 ---
 
 Chinese astronaut Zhu Yangzhu has now spent 210 consecutive days in space, according to a count by the Spanish news agency EFE based on official data. That is the figure set in May by the Shenzhou-21 crew of Zhang Lu, Wu Fei and Zhang Hongzhang, the longest single stay by Chinese astronauts until now. EFE's report is inconsistent on whether he has merely equalled that mark or passed it; the headline says "beats", the body says "matches". Either way, every further day on Tiangong is a new national record.
