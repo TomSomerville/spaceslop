@@ -11,6 +11,12 @@ sources:
   - name: China Manned Space Agency
     title: "2027年度载人航天飞行任务标识征集活动公告"
     url: https://www.cmse.gov.cn/xwzx/202612/t20261224_58017.html
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chinese_next-generation_crewed_spacecraft_mockup_-_NMC.jpg/1280px-Chinese_next-generation_crewed_spacecraft_mockup_-_NMC.jpg
+  alt: "Mockup of China's next-generation crewed spacecraft on display at the National Museum of China (archive photo)"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Chinese_next-generation_crewed_spacecraft_mockup_-_NMC.jpg
 ---
 
 China's human spaceflight office has published its flight list for 2027: eight missions, four of them test flights for the hardware China wants for a crewed Moon landing. The China Manned Space Agency announced the plan on Thursday, according to Xinhua, and gave no launch dates for any of them.
