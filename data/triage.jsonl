@@ -35843,3 +35843,11 @@
 {"run": "2026-12-25T23:55Z", "id": "68652790b3804d95", "title": "Navient stock", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-25T23:55Z", "id": "d15fc2f35fe2073b", "title": "Rocket Lab stock commentary", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-25T23:55Z", "id": "6581edd403155a5a", "title": "Radio frequency plan satellite smartphones", "decision": "out-of-scope", "reason": "vague, not space industry news with readable source", "post": ""}
+{"run": "2026-12-25T23:57Z", "id": "5d60bb673d8f770c", "title": "Seattle Mayor Announces Response to Wave of Small-Business Break-Ins", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-25T23:57Z", "id": "e20b8db3672b0e1f", "title": "Weekly Sales Report 12.25 (Holiday Weekend Edition!)", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-25T23:57Z", "id": "a70126a2ad9938f3", "title": "Climb Global Solutions (CLMB) Stock Fair Value Rises After Q3 Beat And Analyst Upgrades", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-25T23:57Z", "id": "5b6e0b2738d8c249", "title": "NEC、火星衛星探査計画「MMX」探査機に搭載したNEC製LIDARの初期動作確認作業を完了", "decision": "out-of-scope", "reason": "no readable source; instrument checkout minor, MMX already covered", "post": ""}
+{"run": "2026-12-25T23:57Z", "id": "8d9d86525d54b1bb", "title": "NASA awards $160 million contract to Voyager Technologies to help build a base on the moon", "decision": "covered", "reason": "same Voyager LID-1 award", "post": "2026-12-21-nasa-voyager-lid-1-160-million-moon-base-mating-systems.md"}
+{"run": "2026-12-25T23:57Z", "id": "e8aa101e7a3a632c", "title": "Chinese, Pakistani astronauts recall historic joint spaceflight during first public appearance since returning to Earth", "decision": "out-of-scope", "reason": "astronaut press appearance, no industry news", "post": ""}
+{"run": "2026-12-25T23:57Z", "id": "f944689f84bda554", "title": "Explainer: How ISRO’s NVS", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-25T23:57Z", "id": "a71659eed824e08f", "title": "罷工近三個月後，工人拒絕波音公司的最新報價", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
