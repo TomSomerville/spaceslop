@@ -34446,3 +34446,14 @@
 {"run": "2026-12-25T03:30Z", "id": "2c0cecc74bd9c1c1", "title": "SpaceX Says It Restricted Ukraine Starlink Use Over Drone Attacks on Russia", "decision": "out-of-scope", "reason": "Routine Starlink Ukraine service/restriction story", "post": ""}
 {"run": "2026-12-25T03:30Z", "id": "b6631ad54ab20ec5", "title": "SpaceX Defends Starlink Restrictions After Ukraine Drone Dispute", "decision": "out-of-scope", "reason": "Routine Starlink Ukraine service/restriction story", "post": ""}
 {"run": "2026-12-25T03:30Z", "id": "068c2d2fa448aec4", "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use", "decision": "out-of-scope", "reason": "Routine Starlink Ukraine service/restriction story", "post": ""}
+{"run": "2026-12-25T03:45Z", "id": "f0cfaeb3846347b9", "title": "", "decision": "covered", "reason": "Same spacewalk", "post": "2026-12-24-iss-spacewalk-ends-pump-swap-unfinished-stuck-clamp.md"}
+{"run": "2026-12-25T03:45Z", "id": "7509e0c1f3226a84", "title": "", "decision": "covered", "reason": "Same reschedule", "post": "2026-12-25-nasa-reschedules-iss-pump-spacewalk-103-december-27.md"}
+{"run": "2026-12-25T03:45Z", "id": "a44927efe30c0b4b", "title": "", "decision": "covered", "reason": "Starship double catch recap", "post": "2026-12-22-starship-flight-16-ship-43-caught-first-double-catch.md"}
+{"run": "2026-12-25T03:45Z", "id": "1a28ed2765696aaf", "title": "", "decision": "out-of-scope", "reason": "Stock commentary", "post": ""}
+{"run": "2026-12-25T03:45Z", "id": "39fa7a39f845957d", "title": "", "decision": "covered", "reason": "Same spacewalk", "post": "2026-12-24-iss-spacewalk-begins-cooling-pump-menon-kutryk.md"}
+{"run": "2026-12-25T03:45Z", "id": "c372b3a7e573e49d", "title": "", "decision": "out-of-scope", "reason": "Regional bank startup support, not space", "post": ""}
+{"run": "2026-12-25T03:45Z", "id": "dfcc90d8df46b249", "title": "", "decision": "out-of-scope", "reason": "General Jeju regional investment, not space-specific", "post": ""}
+{"run": "2026-12-25T03:45Z", "id": "57f8350032003d2a", "title": "", "decision": "covered", "reason": "Shiyan-33 test already covered; Reuters analysis adds no new facts; source unreadable", "post": "2026-12-04-china-shiyan-33-space-based-interceptor-test.md"}
+{"run": "2026-12-25T03:45Z", "id": "5963365126aaef03", "title": "", "decision": "covered", "reason": "Same Paladin round", "post": "2026-12-23-paladin-capital-joins-blue-origin-first-outside-round.md"}
+{"run": "2026-12-25T03:45Z", "id": "d446d9caa4548e98", "title": "", "decision": "out-of-scope", "reason": "Fund commentary", "post": ""}
+{"run": "2026-12-25T03:45Z", "id": "4f47aa225e975c30", "title": "", "decision": "covered", "reason": "Same as 57f8...", "post": "2026-12-04-china-shiyan-33-space-based-interceptor-test.md"}
