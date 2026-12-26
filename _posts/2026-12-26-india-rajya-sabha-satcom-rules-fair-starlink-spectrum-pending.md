@@ -8,6 +8,12 @@ sources:
   - name: Devdiscourse
     title: "Govt says satellite internet rules fair to all amid questions over Starlink's entry"
     url: https://www.devdiscourse.com/article/business/4025701-govt-says-satellite-internet-rules-fair-to-all-amid-questions-over-starlinks-entry
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Starlink_01.webp/1280px-Starlink_01.webp
+  alt: "A Starlink satellite (archive image)"
+  credit: "Wikideas1 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starlink_01.webp
 ---
 
 India's government has told Parliament that its framework for satellite communications is "fair and non-discriminatory", responding to a question about whether influential business interests are holding up Starlink's entry into the country.
