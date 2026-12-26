@@ -11,6 +11,12 @@ sources:
   - name: DroneXL
     title: "Musk Calls Panetta a 'Traitor' Over Demand for Starlink Testimony"
     url: https://dronexl.co/2026/12/25/musk-calls-panetta-traitor-starlink-ukraine-investigation/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg
+  alt: "A Falcon 9 carrying Starlink satellites, archive photo from an earlier mission"
+  credit: "Official SpaceX Photos / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg
 ---
 
 Elon Musk has answered a congressional demand for an inquiry into Starlink's Ukraine restrictions by calling the lawmaker behind it a "traitor to the United States." The exchange, on X on December 24, follows SpaceX's own account a day earlier of why it capped the service in Ukraine.
