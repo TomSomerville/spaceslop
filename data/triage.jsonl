@@ -36218,3 +36218,11 @@
 {"run": "2026-12-26T10:30Z", "id": "3c1af7752b7084c4", "title": "Ethereum Client Lighthouse v9.0 Released, Requires Upgrade by January 7, 2027", "decision": "out-of-scope", "reason": "not space industry / filler / explainer", "post": ""}
 {"run": "2026-12-26T10:30Z", "id": "68d093b242f31670", "title": "Unseenlabs revoluciona la vigilancia orbital con su modelo de detección de radiofrecuencia monosatélite", "decision": "out-of-scope", "reason": "company technology explainer, no new event", "post": ""}
 {"run": "2026-12-26T10:30Z", "id": "567ab1c1ca7c019f", "title": "Daily Horoscope Predictions for December 25, 2026: These Zodiac Signs May Need To Be Careful With Festive Expenses and Emotional Expectations", "decision": "out-of-scope", "reason": "not space industry / filler / explainer", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "800a83332d9b65fc", "title": "rocket debris notice Zhejiang", "decision": "retry", "reason": "no source identified for launch", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "45d835e40427574f", "title": "Soyuz-2.1b launch", "decision": "retry", "reason": "could not confirm launch via readable source", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "aca317d6829b3bbf", "title": "SpaceX valuation Globe and Mail", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "8f05e41ffd535c31", "title": "L3Harris Indian Head", "decision": "out-of-scope", "reason": "Tomahawk warheads, not space; Dec 3", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "99810886e514c48f", "title": "Skyroot facility", "decision": "covered", "reason": "same event as groundbreaking post", "post": "2026-12-25-skyroot-breaks-ground-xpanse-campus-tirupati.md"}
+{"run": "2026-12-26T10:50Z", "id": "66f49b90b843a3b4", "title": "Webb galaxies", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "b9fd7d914e1e3ab4", "title": "Whiting interview", "decision": "out-of-scope", "reason": "opinion interview, no news", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "037f5d44de3f03b6", "title": "Macau student camp", "decision": "out-of-scope", "reason": "not industry", "post": ""}
