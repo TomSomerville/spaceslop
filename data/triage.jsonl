@@ -36251,3 +36251,17 @@
 {"run": "2026-12-26T11:10Z", "id": "09df827484c149c1", "title": "El \u00e1rbol de Navidad c\u00f3smico de la NASA: c\u00famulo NGC 2264", "decision": "out-of-scope", "reason": "skywatching/astronomy", "post": ""}
 {"run": "2026-12-26T11:10Z", "id": "5e0a9d1739000724", "title": "Cohete Microlight 1: China ha creado un tanque de combustible \u00fanico.", "decision": "out-of-scope", "reason": "not space-industry news or stale", "post": ""}
 {"run": "2026-12-26T11:10Z", "id": "0eaa92e3dcd6ed08", "title": "A Historic Deal Between Apple and Amazon to Boost Satellite Services on the iPhone - \u0622\u064a-\u0641\u0648\u0646 \u0625\u0633\u0644\u0627\u0645", "decision": "out-of-scope", "reason": "not space-industry news or stale", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "ca4ab76199511ebe", "title": "2027 calendar full of celestial, space exploration highlights", "decision": "out-of-scope", "reason": "skywatching/calendar", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "18ad8df60be099d8", "title": "Moon, Jupiter and Mars lineup", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "0a081c27bad1ac6d", "title": "Amazon Leo Flew Half Its 2026 Launches", "decision": "duplicate", "reason": "aggregator analysis, no new event", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "b1a10d9df36bbf02", "title": "Skyroot breaks ground campus", "decision": "covered", "reason": "same event", "post": "2026-12-25-skyroot-breaks-ground-xpanse-campus-tirupati.md"}
+{"run": "2026-12-26T11:30Z", "id": "800a83332d9b65fc", "title": "East China Sea rocket debris warning", "decision": "retry", "reason": "no source readable/confirmed", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "45d835e40427574f", "title": "Russia launches Soyuz-2.1b", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "07d15ebed02ab2b6", "title": "Macau research meeting", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "c8b564c4c4291096", "title": "McDonald's", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "c6bd929e1fea44d3", "title": "Zhu Yangzhu 216 days", "decision": "covered", "reason": "same event", "post": "2026-12-26-zhu-yangzhu-216-days-new-chinese-endurance-record.md"}
+{"run": "2026-12-26T11:30Z", "id": "e0eb857d4d34e760", "title": "\u5c11\u5e74\u5fd7", "decision": "out-of-scope", "reason": "feature", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "35ed1951af514d66", "title": "SpaceX vs Blue Origin TradingKey", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "86b56c25700a965c", "title": "SpaceX Starlink Ukraine throttling", "decision": "out-of-scope", "reason": "routine Starlink", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "5088f95a3a07aa47", "title": "Luoping zinc germanium", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-26T11:30Z", "id": "95f9a5a522b71f81", "title": "Bitcoin", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
