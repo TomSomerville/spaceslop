@@ -36711,3 +36711,10 @@
 {"run": "2026-12-26T23:40Z", "id": "1ba8bfd9d00b522f", "title": "Does Starbase rival Houston as Texas' space hub?", "decision": "out-of-scope", "reason": "Local explainer/opinion, no new event", "post": ""}
 {"run": "2026-12-26T23:40Z", "id": "90e1468b2a8664c6", "title": "Warren Buffett Said Elon Musk...", "decision": "out-of-scope", "reason": "Stock/celebrity commentary", "post": ""}
 {"run": "2026-12-26T23:40Z", "id": "d4e985646a783e75", "title": "Cathie Wood Bought Archer Aviation...", "decision": "out-of-scope", "reason": "Stock commentary, not space", "post": ""}
+{"run": "2026-12-26T23:44Z", "id": "84e7133dfb6474ce", "title": "NASA Go For US Spacewalk 103 (Google dup)", "decision": "duplicate", "reason": "Same as NASA blog item", "post": "2026-12-26-nasa-go-spacewalk-103-pump-module-december-27.md"}
+{"run": "2026-12-26T23:44Z", "id": "bc258166c3fa05b6", "title": "NASA Go For US Spacewalk 103", "decision": "write", "reason": "New Go poll", "post": "2026-12-26-nasa-go-spacewalk-103-pump-module-december-27.md"}
+{"run": "2026-12-26T23:44Z", "id": "d71c9de57f4f19c8", "title": "Falcon 9 Starlink 15-21", "decision": "out-of-scope", "reason": "Routine Starlink LEO", "post": ""}
+{"run": "2026-12-26T23:44Z", "id": "6070f26c86b5df33", "title": "LOXSAT tests LOX in orbit", "decision": "covered", "reason": "Launch covered; no new event", "post": "2026-12-23-loxsat-electron-launch-success-photon-eta-space.md"}
+{"run": "2026-12-26T23:44Z", "id": "e57930d82c3fdad1", "title": "Mogensen mission name", "decision": "retry", "reason": "Could not locate source", "post": ""}
+{"run": "2026-12-26T23:44Z", "id": "3a82f5926716d518", "title": "Radioactive decay physics", "decision": "out-of-scope", "reason": "Physics", "post": ""}
+{"run": "2026-12-26T23:44Z", "id": "4ad6b15dccf5787f", "title": "Anthropic stock", "decision": "out-of-scope", "reason": "Not space", "post": ""}
