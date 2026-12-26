@@ -4,6 +4,12 @@ date: 2026-12-26 01:20:00 +0000
 summary: "Goheung County in South Korea wants to scrap a tourism complex stalled since 2013 and turn the Woojuland site into a foundation for its launch-vehicle industrial cluster, pending ministry approval."
 category: policy
 story_key: goheung-woojuland-space-industry-site
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/d/d8/Nuri_KSLV-II_TLV.jpg
+  alt: "Archive photo of South Korea's Nuri (KSLV-II) test launch vehicle at the Naro Space Center"
+  credit: "Kiyoen569 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Nuri_KSLV-II_TLV.jpg
 sources:
   - name: Newspim
     title: "고흥군, '우주랜드' 관광개발 대신 산업 육성 추진"
