@@ -4,6 +4,12 @@ date: 2026-12-26 12:45:00 +0000
 summary: "The Financial Times, as relayed by BigGo, puts Amazon Leo at roughly 431 satellites after just over 10 of 20 planned 2026 launches, with launch capacity the main bottleneck."
 category: industry
 story_key: amazon-leo-deployment-pace-ft
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/KA-03_cropped.png/1280px-KA-03_cropped.png
+  alt: "Archive photo: an Atlas V carrying Amazon's Kuiper 3 mission lifts off from Cape Canaveral in September 2025"
+  credit: "U.S. Space Force photo by Gwendolyn Kurzen / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:KA-03_cropped.png
 sources:
   - name: BigGo Finance
     title: "Amazon's Leo Satellite Deployment Stalls: 431 in Orbit, More Than 11,000 Behind Starlink"
