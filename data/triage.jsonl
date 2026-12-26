@@ -36226,3 +36226,10 @@
 {"run": "2026-12-26T10:50Z", "id": "66f49b90b843a3b4", "title": "Webb galaxies", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
 {"run": "2026-12-26T10:50Z", "id": "b9fd7d914e1e3ab4", "title": "Whiting interview", "decision": "out-of-scope", "reason": "opinion interview, no news", "post": ""}
 {"run": "2026-12-26T10:50Z", "id": "037f5d44de3f03b6", "title": "Macau student camp", "decision": "out-of-scope", "reason": "not industry", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "800a83332d9b65fc", "title": "浙江海事局：東海有火箭殘骸掉落", "decision": "retry", "reason": "Notice confirmed but no rocket/launch identified by any source yet; try again once launch is reported", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "ffe5c11b3b115b00", "title": "狙擊手就位 強化軍事部署 哈瓦那如臨大敵", "decision": "out-of-scope", "reason": "Cuba geopolitics, not space", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "45d835e40427574f", "title": "俄羅斯發射「聯盟-2.1b」運載火箭", "decision": "retry", "reason": "Soyuz launch not confirmed by any readable source yet", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "0b1b5ef4e6d5107a", "title": "Musk says SpaceX can now train a 3.6T looped model", "decision": "out-of-scope", "reason": "AI model training commentary, not space industry", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "25c31cd03518956a", "title": "ASTS Stock Slips Overnight Despite NZ Gateway Approval", "decision": "out-of-scope", "reason": "Stock commentary; the 2degrees Marton gateway licence is months old", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "14db4417a500a232", "title": "A Million Satellites, A $1M Insider Buy...", "decision": "out-of-scope", "reason": "Stock commentary", "post": ""}
+{"run": "2026-12-26T10:50Z", "id": "c5601d7f08d1fddb", "title": "Chandrayaan-1 now in lunar orbit", "decision": "out-of-scope", "reason": "Archive ESA item from 2008, not news", "post": ""}
