@@ -4,6 +4,12 @@ date: 2026-12-26 23:50:00 +0000
 summary: "Mission managers cleared U.S. spacewalk 103 for Dec. 27, when Anil Menon and Joshua Kutryk will try again to swap the cooling pump that failed on Dec. 21."
 category: stations
 story_key: iss-cooling-loop-b-pump-spacewalks
+image:
+  path: https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg
+  alt: "Archive photo: NASA's Anil Menon exits the Quest airlock for an August 2026 spacewalk"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss075e0041132
 sources:
   - name: NASA Space Station Blog
     title: "NASA “Go” For US Spacewalk 103 to Replace Pump Module"
