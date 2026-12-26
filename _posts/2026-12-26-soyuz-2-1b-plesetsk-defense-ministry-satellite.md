@@ -8,9 +8,6 @@ sources:
   - name: Sputnik
     title: "Russian Aerospace Forces Successfully Launch Soyuz-2.1b Rocket"
     url: https://sputnikglobe.com/20261226/russian-aerospace-forces-successfully-launch-soyuz-21b-rocket--1125308140.html
-  - name: Next Spaceflight
-    title: "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)"
-    url: https://nextspaceflight.com/
 ---
 
 Russia's Aerospace Forces launched a medium-class Soyuz-2.1b rocket from the Plesetsk Cosmodrome in the Arkhangelsk region on Saturday, 26 December, putting a satellite for the Defense Ministry into orbit. The ministry said the spacecraft reached orbit, is operating normally, and has been handed over to ground control assets of Russia's space forces.
