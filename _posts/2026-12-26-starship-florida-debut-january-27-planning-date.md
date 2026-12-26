@@ -11,6 +11,12 @@ sources:
   - name: Drive Tesla Canada
     title: "SpaceX's First Florida Starship Launch Gets January 27 Planning Date"
     url: https://driveteslacanada.ca/news/spacex-super-heavy-first-starship-launch-florida/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 A planning document circulating among Florida launch-range stakeholders now carries a date for Starship's first launch from Kennedy Space Center: January 27, 2027.
