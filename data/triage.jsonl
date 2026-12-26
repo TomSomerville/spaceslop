@@ -36159,3 +36159,13 @@
 {"run": "2026-12-26T08:45Z", "id": "1b3111eac89131d5", "title": "TradingView key facts Tesla/SpaceX", "decision": "out-of-scope", "reason": "stock-commentary digest aggregator", "post": ""}
 {"run": "2026-12-26T08:45Z", "id": "2259b217d020d24a", "title": "NEC MMX laser altimeter", "decision": "retry", "reason": "original source not resolvable this run", "post": ""}
 {"run": "2026-12-26T08:45Z", "id": "57ecbdd84412cd48", "title": "Darmstadt municipal space strategy", "decision": "retry", "reason": "Google link unresolved; original Echo Online not found", "post": ""}
+{"run": "2026-12-26T08:37Z", "id": "ade8b72937858090", "title": "", "decision": "covered", "reason": "ISS second spacewalk already covered", "post": "2026-12-25-nasa-reschedules-iss-pump-spacewalk-103-december-27.md"}
+{"run": "2026-12-26T08:37Z", "id": "172e58a730fd2e22", "title": "", "decision": "out-of-scope", "reason": "stock valuation commentary", "post": ""}
+{"run": "2026-12-26T08:37Z", "id": "d0da8b09215641da", "title": "", "decision": "covered", "reason": "Zhu Yangzhu record covered", "post": "2026-12-26-zhu-yangzhu-216-days-new-chinese-endurance-record.md"}
+{"run": "2026-12-26T08:37Z", "id": "a88b17bf423d9c6d", "title": "", "decision": "covered", "reason": "Rocket Lab Viasat $591M buses covered", "post": "2026-12-14-rocket-lab-viasat-equatys-160-flatellite-buses.md"}
+{"run": "2026-12-26T08:37Z", "id": "38e1156604ed571a", "title": "", "decision": "out-of-scope", "reason": "Macau university, not space", "post": ""}
+{"run": "2026-12-26T08:37Z", "id": "c8926511f9f7658c", "title": "", "decision": "duplicate", "reason": "Hellenic Fire launch was May 2026, not new", "post": ""}
+{"run": "2026-12-26T08:37Z", "id": "76ecf0b747acb945", "title": "", "decision": "covered", "reason": "H3 handover to MHI covered", "post": "2026-11-30-h3-launch-operations-move-to-mhi-flight-11.md"}
+{"run": "2026-12-26T08:37Z", "id": "2259b217d020d24a", "title": "", "decision": "write", "reason": "NEC MMX LIDAR check", "post": "2026-12-26-nec-mmx-lidar-laser-altimeter-in-space-check.md"}
+{"run": "2026-12-26T08:37Z", "id": "c341b79764527277", "title": "", "decision": "out-of-scope", "reason": "thin video, no substance", "post": ""}
+{"run": "2026-12-26T08:37Z", "id": "f7a2030c6018a8a9", "title": "", "decision": "out-of-scope", "reason": "investor commentary", "post": ""}
