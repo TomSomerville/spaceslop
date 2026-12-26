@@ -8,6 +8,12 @@ sources:
   - name: Sputnik
     title: "Russian Aerospace Forces Successfully Launch Soyuz-2.1b Rocket"
     url: https://sputnikglobe.com/20261226/russian-aerospace-forces-successfully-launch-soyuz-21b-rocket--1125308140.html
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/8/81/Kosmos-2576_launch_on_Soyuz_2.1b_at_Plesetsk.png
+  alt: "Archive photo of an earlier Soyuz-2.1b launch from Plesetsk (Kosmos-2576)"
+  credit: "Russian Aerospace Forces / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Kosmos-2576_launch_on_Soyuz_2.1b_at_Plesetsk.png
 ---
 
 Russia's Aerospace Forces launched a medium-class Soyuz-2.1b rocket from the Plesetsk Cosmodrome in the Arkhangelsk region on Saturday, 26 December, putting a satellite for the Defense Ministry into orbit. The ministry said the spacecraft reached orbit, is operating normally, and has been handed over to ground control assets of Russia's space forces.
