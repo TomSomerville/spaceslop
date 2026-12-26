@@ -11,6 +11,12 @@ sources:
   - name: Space & Defense
     title: "Gilmour Space secures regulatory approvals for Australian hypersonic test flight"
     url: https://spaceanddefense.io/gilmour-space-secures-regulatory-approvals-for-australian-hypersonic-test-flight/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/8/83/Eris_second_stage.png
+  alt: "Official render of the second stage of Gilmour Space's Eris rocket (illustration, not a photo of the launch)"
+  credit: "DatMeleeMan / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Eris_second_stage.png
 ---
 
 Australian launch company Gilmour Space Technologies says it now holds all the regulatory approvals needed for Hyperflight-1, the first flight of a suborbital rocket meant to double as a hypersonic test platform. The flight is targeted for a window of 13 to 22 January 2027 from the Bowen Orbital Spaceport in North Queensland, weather permitting.
