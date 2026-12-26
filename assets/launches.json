@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:15:25+00:00",
+ "updated": "2026-12-26T20:27:47+00:00",
  "upcoming": [
   {
    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -17,7 +17,7 @@
   },
   {
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T21:14:27Z",
+   "net": "2026-12-26T22:13:09Z",
    "status": "Go for Launch",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
