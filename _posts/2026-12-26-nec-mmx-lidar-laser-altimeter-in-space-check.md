@@ -4,6 +4,12 @@ date: 2026-12-26 08:55:00 +0000
 summary: "NEC reports that the LIDAR on JAXA's Mars moons sample-return probe passed an in-space functional check on December 21, two months after launch on H3."
 category: moon
 story_key: mmx-nec-lidar-initial-check
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/e/e7/Mmxspacecraft_0.jpg
+  alt: "Artist's concept of Japan's MMX spacecraft at the Martian moons"
+  credit: "NASA / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Mmxspacecraft_0.jpg
 sources:
   - name: NEC (via PR TIMES)
     title: "NEC、火星衛星探査計画「MMX」探査機に搭載したNEC製LIDARの初期動作確認作業を完了"
