@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:28:13+00:00",
+ "updated": "2026-12-26T12:43:41+00:00",
  "upcoming": [
   {
    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
@@ -9,9 +9,9 @@
    "location": "Plesetsk Cosmodrome, Russian Federation"
   },
   {
-   "name": "Long March 4B | Unknown Payload",
+   "name": "Long March 4B | Yaogan 56-04 to 09",
    "net": "2026-12-26T11:40:00Z",
-   "status": "Go for Launch",
+   "status": "Launch Successful",
    "provider": "China Aerospace Science and Technology Corporation",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China"
   },
