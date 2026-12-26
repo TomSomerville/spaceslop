@@ -4,6 +4,12 @@ date: 2026-12-26 13:40:00 +0000
 summary: "A coalition of four groups and seven residents filed the third appeal against Cochise County's approval of SpaceX's 1,351-acre campus, arguing the zoning commission overstepped its authority."
 category: industry
 story_key: spacex-cochise-county-supercomputer
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/1280px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
+  alt: "Archive photo of a Falcon 9 vertical at Vandenberg Air Force Base"
+  credit: "SpaceX / Wikimedia Commons"
+  license: "CC0"
+  source_url: https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg
 sources:
   - name: Arizona Daily Star
     title: "Approval of $50B Arizona SpaceX data center challenged"
