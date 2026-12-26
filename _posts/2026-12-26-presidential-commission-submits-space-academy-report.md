@@ -4,6 +4,12 @@ date: 2026-12-26 20:45:00 +0000
 summary: "Isaacman says the commission has delivered its report on a NASA-led federal space academy. The recommendations have not been released, and Congress would still have to act."
 category: policy
 story_key: space-academy-commission-report
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202609090005/NHQ202609090005~large.jpg
+  alt: "NASA Administrator Jared Isaacman and Air Force Secretary Troy Meink at a Space Academy commission meeting in September 2026"
+  credit: "NASA/Joel Kowsky"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202609090005
 sources:
   - name: NASA Watch
     title: "Presidential Commission Submits Space Academy Report"
