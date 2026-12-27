@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-27T22:27:22+00:00",
+ "updated": "2026-12-27T22:43:06+00:00",
  "upcoming": [
-  {
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T22:28:02Z",
-   "status": "Launch Successful",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
-  },
   {
    "name": "Smart Dragon 3 | Geely Constellation Group 07",
    "net": "2026-12-27T00:51:00Z",
@@ -105,6 +98,13 @@
    "status": "To Be Determined",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA"
+  },
+  {
+   "name": "SSLV | AayulSAT-1A & others",
+   "net": "2027-01-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "Indian Space Research Organization",
+   "location": "Satish Dhawan Space Centre, India"
   }
  ]
 }
