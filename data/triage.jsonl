@@ -37530,3 +37530,14 @@
 {"run": "2026-12-27T19:40Z", "id": "d5c79af1b7cee4db", "title": "2026 IPO history", "decision": "out-of-scope", "reason": "general finance roundup", "post": ""}
 {"run": "2026-12-27T19:40Z", "id": "c53e0dc149f3f181", "title": "Florida launch photographer", "decision": "out-of-scope", "reason": "feature", "post": ""}
 {"run": "2026-12-27T19:40Z", "id": "360c86bb9fc5804b", "title": "chess", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-27T19:29Z", "id": "b7342722c9bfacd2", "title": "Sunday space walk for astronauts of the ISS", "decision": "covered", "reason": "same event as spacewalk 103", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-27T19:29Z", "id": "730bb1f4b44270af", "title": "ISRO makes significant progress in 2026", "decision": "out-of-scope", "reason": "year-end recap, no new event", "post": ""}
+{"run": "2026-12-27T19:29Z", "id": "8dbe1248da27d7f2", "title": "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T19:29Z", "id": "49875baadf0f5683", "title": "Spacewalkers installed the ISS spare cooling pump", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-27T19:29Z", "id": "c79a5df7100116b0", "title": "2 astronauts make second spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T19:29Z", "id": "4e6f29630b17d558", "title": "2 Indian Firms to Build 1 Trillion Parameter AI Model", "decision": "out-of-scope", "reason": "AI, not space", "post": ""}
+{"run": "2026-12-27T19:29Z", "id": "a0212c62f9a53fb2", "title": "NASA astronauts embark on second spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T19:29Z", "id": "c682a4540054644e", "title": "Moon may be hiding 100 million years of exploding stars", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-27T19:29Z", "id": "ded433dcb986c9cc", "title": "1 AI Stock That Could Be Worth More Than Nvidia", "decision": "out-of-scope", "reason": "stock filler", "post": ""}
+{"run": "2026-12-27T19:29Z", "id": "59ed765bf7008eb6", "title": "European finalists selected in Space Lab student competition", "decision": "out-of-scope", "reason": "ESA page is a 2012 YouTube Space Lab article, stale", "post": ""}
+{"run": "2026-12-27T19:29Z", "id": "bd0b41fb1cc97a89", "title": "Korean feature on Moon settlement", "decision": "out-of-scope", "reason": "general feature, no new event", "post": ""}
