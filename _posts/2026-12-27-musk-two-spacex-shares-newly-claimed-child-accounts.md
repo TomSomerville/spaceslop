@@ -11,6 +11,12 @@ sources:
   - name: Reuters (via Yahoo Finance)
     title: "Musk says SpaceX will transfer two shares to claimed US child accounts"
     url: https://finance.yahoo.com/markets/stocks/articles/musk-says-spacex-transfer-two-022839966.html
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/a/a3/Elon_Musk_2019.jpg
+  alt: "Archive photo of SpaceX CEO Elon Musk at U.S. Northern Command in 2019"
+  credit: "Courtesy Photo / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Elon_Musk_2019.jpg
 ---
 
 Elon Musk said on Saturday, December 26, that SpaceX will transfer two shares "as soon as possible" to every US child whose account was claimed after the initial transfer, according to Reuters. The statement puts a number on the rolling program he described on December 17, when he said he and SpaceX would donate additional shares monthly as more parents activate accounts.
