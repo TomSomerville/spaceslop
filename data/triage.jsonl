@@ -37699,3 +37699,9 @@
 {"run": "2026-12-27T22:46Z", "id": "57fcd88d099f1f70", "title": "Watch as astronauts attempt to fix 'unexpected' issue on International Space Station", "decision": "covered", "reason": "spacewalk 103", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
 {"run": "2026-12-27T22:46Z", "id": "19ad152df6d4aca3", "title": "Elon Musk is giving kids SpaceX stock, but who qualifies?", "decision": "out-of-scope", "reason": "stock commentary or non-space", "post": ""}
 {"run": "2026-12-27T22:46Z", "id": "e73685d9e3ab35ef", "title": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire", "decision": "out-of-scope", "reason": "stock commentary or non-space", "post": ""}
+{"run": "2026-12-27T23:00Z", "id": "8ea731145c9aeb99", "title": "Musk: Grok 3.6T 20 days", "decision": "out-of-scope", "reason": "AI model training claim, not space industry", "post": ""}
+{"run": "2026-12-27T23:00Z", "id": "3b6f0eb9cca95d46", "title": "SpaceX Starlink Falcon 9 launch (es)", "decision": "out-of-scope", "reason": "routine Starlink LEO launch", "post": ""}
+{"run": "2026-12-27T23:00Z", "id": "959ef01bb3e57561", "title": "ISS cooling pump spacewalk framing", "decision": "covered", "reason": "same event as spacewalk 103 posts", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-27T23:00Z", "id": "4e8abffd23711ed3", "title": "SpaceX plans to retire Falcon 9 and Crew Dragon", "decision": "covered", "reason": "already covered, no new info", "post": "2026-12-18-falcon-9-retirement-talk-launch-shortage-quilty-startups.md"}
+{"run": "2026-12-27T23:00Z", "id": "ec69751fddb90c3f", "title": "5 space stocks $10,000", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T23:00Z", "id": "7ea706c143da9475", "title": "An astronaut's training", "decision": "out-of-scope", "reason": "ESA feature, not news", "post": ""}
