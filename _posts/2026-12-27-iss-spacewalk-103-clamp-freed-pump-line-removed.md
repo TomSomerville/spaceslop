@@ -4,6 +4,12 @@ date: 2026-12-27 18:25:00 +0000
 summary: "Menon and Kutryk removed the locked clamp handle and detached the jammed ammonia line from the failed Loop B pump; a third spacewalk is possible Tuesday."
 category: stations
 story_key: iss-cooling-loop-b-shutdown
+image:
+  path: https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg
+  alt: "Anil Menon exits the station's Quest airlock at the start of an August 2026 spacewalk (archive photo)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss075e0041132
 sources:
   - name: ThePrint
     title: "Astronauts Menon, Kutryk on another spacewalk to repair ISS cooling system"
