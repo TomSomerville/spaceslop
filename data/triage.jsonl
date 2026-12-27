@@ -37100,3 +37100,15 @@
 {"run": "2026-12-27T10:40Z", "id": "646ae065e4e925d8", "title": "Musk says SpaceX will transfer two shares to claimed US child accounts", "decision": "covered", "reason": "same event as existing Musk child accounts post", "post": "2026-12-27-musk-two-spacex-shares-newly-claimed-child-accounts.md"}
 {"run": "2026-12-27T10:40Z", "id": "4c3d6fa6f8310d89", "title": "SpaceX Stock Forecast: SPCX Falls From $225 to $206 as Former Nasdaq Chief Warns It’s Not Trading on Fundamentals", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2026-12-27T10:40Z", "id": "63154187237431c5", "title": "Gemini Space Station, Inc. (GEMI) stock price, news, quote and history", "decision": "out-of-scope", "reason": "non-space", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "a47c16d41dc62ad9", "title": "2 Moon Missions Clear Design Gates: Chandrayaan-4, 5 Advance", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "196c3ed91c3bf006", "title": "Spacewalk 2026 Today: ISS livestreaming India", "decision": "covered", "reason": "preview of spacewalk 103", "post": "2026-12-26-nasa-go-spacewalk-103-pump-module-december-27.md"}
+{"run": "2026-12-27T10:55Z", "id": "12e729837b565e6f", "title": "Moon living base (Kyunghyang)", "decision": "out-of-scope", "reason": "feature/opinion, no new event", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "0dc2bde0b572ff08", "title": "Satellite CEO says Starlink's success exposed a problem", "decision": "out-of-scope", "reason": "Starlink commentary/interview", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "80521da836638fbb", "title": "How Far Starship Came in 2026", "decision": "duplicate", "reason": "year recap, no new info", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "e1231eead73e7b87", "title": "Weltraumschrott Doku", "decision": "out-of-scope", "reason": "TV listing", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "001532c4463f885d", "title": "Mars reentry: 100 tiles, 6 minutes, 1 heat shield", "decision": "retry", "reason": "ESA page not readable/resolved", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "39c3fcd952b97352", "title": "Ariane 6 assembly timelapse", "decision": "out-of-scope", "reason": "video", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "ed554dfd4e96a898", "title": "Biomass on Vega-C gantry retraction", "decision": "out-of-scope", "reason": "old video", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "2187356648196fea", "title": "Musk says SpaceX will transfer two shares", "decision": "covered", "reason": "already published", "post": "2026-12-27-musk-two-spacex-shares-newly-claimed-child-accounts.md"}
+{"run": "2026-12-27T10:55Z", "id": "d79d058d5a9104e7", "title": "LATEST MOBILE PHONES", "decision": "out-of-scope", "reason": "spam", "post": ""}
+{"run": "2026-12-27T10:55Z", "id": "5566d0838caa59d9", "title": "Artemis II astronauts re-entry", "decision": "out-of-scope", "reason": "no new event", "post": ""}
