@@ -11,6 +11,12 @@ sources:
   - name: Global Times
     title: "China's Smart Dragon-3 rocket launches satellite group from sea"
     url: https://www.globaltimes.cn/page/202612/1376958.shtml
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/2/2f/The_Launch_of_Long_March_3B_Rocket.jpg
+  alt: "Archive photo of a Long March 3B launch at Xichang, China"
+  credit: "AAxanderr / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:The_Launch_of_Long_March_3B_Rocket.jpg
 ---
 
 China is one launch short of 100 orbital missions in 2026, and it has already set a national record for a single year. A tracking database run by Orbit Codex showed 99 Chinese orbital launches as of 05:41 UTC on December 27, with 95 of them successful. China's full-year total for 2025 was 93, so the country has passed its own previous best with several days of the calendar left.
