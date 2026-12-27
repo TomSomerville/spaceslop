@@ -36776,3 +36776,13 @@
 {"run": "2026-12-27T01:28:03Z", "id": "a38c46544de89cb0", "title": "Lenola construction", "decision": "out-of-scope", "reason": "local news", "post": ""}
 {"run": "2026-12-27T01:28:03Z", "id": "37439cdc8d1770a6", "title": "Condotte 1880", "decision": "out-of-scope", "reason": "local news", "post": ""}
 {"run": "2026-12-27T01:28:03Z", "id": "1b785a9d60553bcb", "title": "Skyroot Tirupati", "decision": "covered", "reason": "same event", "post": "2026-12-25-skyroot-breaks-ground-xpanse-campus-tirupati.md"}
+{"run": "2026-12-27T01:55:00Z", "id": "8e9a1cba331f8dc1", "title": "SpaceX AI compute revenue / Rocket Lab stock piece", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T01:55:00Z", "id": "e08b009aca31ccd4", "title": "ESA reasigna 260 millones", "decision": "covered", "reason": "same event", "post": "2026-12-13-esa-redirects-263-million-crew-transport-lunar-lander.md"}
+{"run": "2026-12-27T01:55:00Z", "id": "8ddb6b8ef03c8fb5", "title": "SpaceX USSF-627", "decision": "duplicate", "reason": "launch was Nov 11, old; USSF-494 already covered", "post": "2026-12-24-spacex-ussf-494-falcon-9-vandenberg-december-27.md"}
+{"run": "2026-12-27T01:55:00Z", "id": "aad99ce5dd846c80", "title": "Verizon cost plan", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-27T01:55:00Z", "id": "9223f0ba7a4ebf7e", "title": "4 best stocks", "decision": "out-of-scope", "reason": "stock picks", "post": ""}
+{"run": "2026-12-27T01:55:00Z", "id": "a0b9a371a9ffe633", "title": "Canada space agency satellite", "decision": "write", "reason": "CSA grant", "post": "2026-12-27-csa-funds-voices-from-above-university-of-victoria-cubesat.md"}
+{"run": "2026-12-27T01:55:00Z", "id": "375e9f974c90b5ce", "title": "Red carpet premiere", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-27T01:55:00Z", "id": "bfb5897d87a28442", "title": "Zhu Yangzhu 215 days", "decision": "covered", "reason": "same event", "post": "2026-12-26-zhu-yangzhu-216-days-new-chinese-endurance-record.md"}
+{"run": "2026-12-27T01:55:00Z", "id": "e84dfcbe316c7724", "title": "ISS cooling spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-26-nasa-go-spacewalk-103-pump-module-december-27.md"}
+{"run": "2026-12-27T01:55:00Z", "id": "launch:smart-dragon-3-geely-07", "title": "Smart Dragon 3 Geely Constellation Group 07", "decision": "write", "reason": "orbital launch", "post": "2026-12-27-smart-dragon-3-geely-constellation-group-07-haiyang.md"}
