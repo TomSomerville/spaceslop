@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-27T03:27:42+00:00",
+ "updated": "2026-12-27T03:43:41+00:00",
  "upcoming": [
-  {
-   "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-   "net": "2026-12-26T03:30:00Z",
-   "status": "Launch Successful",
-   "provider": "Russian Space Forces",
-   "location": "Plesetsk Cosmodrome, Russian Federation"
-  },
   {
    "name": "Long March 4B | Yaogan 56-04 to 09",
    "net": "2026-12-26T11:40:00Z",
@@ -101,6 +94,13 @@
   },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "net": "2027-01-31T00:00:00Z",
+   "status": "To Be Determined",
+   "provider": "SpaceX",
+   "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
    "net": "2027-01-31T00:00:00Z",
    "status": "To Be Determined",
    "provider": "SpaceX",
