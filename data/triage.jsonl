@@ -37457,3 +37457,12 @@
 {"run": "2026-12-27T17:30Z", "id": "dedd632ef5bffc6b", "title": "Driver flees traffic stop in gray Kia SUV, Columbus OH", "decision": "out-of-scope", "reason": "routine Starlink / not space industry", "post": ""}
 {"run": "2026-12-27T17:30Z", "id": "3762fafc5c31e20a", "title": "A scenario of two black holes merging has caused a stir in the scientific community.", "decision": "out-of-scope", "reason": "routine Starlink / not space industry", "post": ""}
 {"run": "2026-12-27T17:30Z", "id": "f8cef7666a8cc022", "title": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here’s What It Means for a 65-Year-Old With $100,000 in ACHR", "decision": "out-of-scope", "reason": "routine Starlink / not space industry", "post": ""}
+{"run": "2026-12-27T17:55Z", "id": "fe2e999b265d59cc", "title": "Das CALL Filmfestival", "decision": "out-of-scope", "reason": "film festival", "post": ""}
+{"run": "2026-12-27T17:55Z", "id": "bf7239abdb3a535a", "title": "Astronauts take part in spacewalk on ISS for repairs", "decision": "covered", "reason": "start covered", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T17:55Z", "id": "adbb57298afaa9b4", "title": "Astronauts perform spacewalk to fix issue on ISS", "decision": "covered", "reason": "start covered", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T17:55Z", "id": "f75e3f53333f88ed", "title": "ISS astronauts carry out second spacewalk", "decision": "covered", "reason": "start covered", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T17:55Z", "id": "34dd331c54e66846", "title": "Iran Nuclear Chief", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-27T17:55Z", "id": "f8f6fdfc7530ae3d", "title": "ISS Astronauts Undertake Second Spacewalk", "decision": "retry", "reason": "outcome not yet reported by NASA", "post": ""}
+{"run": "2026-12-27T17:55Z", "id": "a512bfa71821d470", "title": "Kutryk fourth spacewalk", "decision": "covered", "reason": "start covered", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T17:55Z", "id": "08978e8573a2e3da", "title": "Shatner", "decision": "out-of-scope", "reason": "entertainment", "post": ""}
+{"run": "2026-12-27T17:55Z", "id": "02227b861d5cc4a2", "title": "ArianeGroup Expands Toulouse Facility", "decision": "write", "reason": "new", "post": "2026-12-27-arianegroup-toulouse-perchlorate-expansion-60-percent.md"}

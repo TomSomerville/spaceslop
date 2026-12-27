@@ -7,7 +7,7 @@ story_key: arianegroup-toulouse-perchlorate-expansion
 sources:
   - name: European Spaceflight
     title: "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand"
-    url: https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launc
+    url: https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/
 ---
 
 ArianeGroup is expanding its Toulouse plant to raise production of ammonium perchlorate, the oxidizer that makes up much of the solid propellant in European rocket boosters, by 60 percent. According to European Spaceflight, annual output will climb from 5,000 to 8,000 tonnes.
