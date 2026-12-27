@@ -4,6 +4,12 @@ date: 2026-12-26 20:50:00 +0000
 summary: "An action-taken report says the Department of Space spent Rs 12,059.62 crore of its revised 2025-26 budget. The committee has not accepted the government's answer on Antrix's falling turnover."
 category: policy
 story_key: india-dos-budget-utilisation-action-taken
+image:
+  path: https://images-assets.nasa.gov/image/KSC-08pd3405/KSC-08pd3405~large.jpg
+  alt: "Archive photo: ISRO launches Chandrayaan-1 from Sriharikota in 2008"
+  credit: "KSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-08pd3405
 sources:
   - name: The Tribune
     title: "Space dept utilises 97% budget, steps up work on key missions"
