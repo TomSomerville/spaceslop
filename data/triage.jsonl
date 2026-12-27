@@ -37541,3 +37541,6 @@
 {"run": "2026-12-27T19:29Z", "id": "ded433dcb986c9cc", "title": "1 AI Stock That Could Be Worth More Than Nvidia", "decision": "out-of-scope", "reason": "stock filler", "post": ""}
 {"run": "2026-12-27T19:29Z", "id": "59ed765bf7008eb6", "title": "European finalists selected in Space Lab student competition", "decision": "out-of-scope", "reason": "ESA page is a 2012 YouTube Space Lab article, stale", "post": ""}
 {"run": "2026-12-27T19:29Z", "id": "bd0b41fb1cc97a89", "title": "Korean feature on Moon settlement", "decision": "out-of-scope", "reason": "general feature, no new event", "post": ""}
+{"run": "2026-12-27T19:50Z", "id": "5936af38bf66fcf4", "title": "NASA MoonFall rocket drones field tests at JPL", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-23-nasa-moonfall-lunar-drones-jpl-new-glenn-elytra-dark.md"}
+{"run": "2026-12-27T19:50Z", "id": "56aa5855dc31769d", "title": "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside", "decision": "out-of-scope", "reason": "stock-price commentary on already-covered flight", "post": ""}
+{"run": "2026-12-27T19:50Z", "id": "ebe8b49565c0303a", "title": "Rocket Lab Electron 105th launch (Japanese feed)", "decision": "covered", "reason": "same event", "post": "2026-12-27-electron-fast-and-the-curious-105th-mission-closes-2026.md"}
