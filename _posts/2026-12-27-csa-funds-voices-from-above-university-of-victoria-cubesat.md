@@ -8,6 +8,12 @@ sources:
   - name: Internewscast (reporting the Daily Mail)
     title: "Canadian Space Agency Faces Scrutiny Over 'Woke' Satellite Spending"
     url: https://internewscast.com/news/canadian-space-agency-faces-scrutiny-over-woke-satellite-spending/
+image:
+  path: https://images-assets.nasa.gov/image/PIA22457/PIA22457~large.jpg
+  alt: "Archive photo of a 6U CubeSat with its antenna deployed (RainCube, not the Victoria satellite)"
+  credit: "NASA/JPL-Caltech"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/PIA22457
 ---
 
 The Canadian Space Agency (CSA) has awarded the University of Victoria C$436,500 (about US$304,000) to develop a small satellite called "Voices from Above", and the grant has become a minor political target. The Daily Mail ran a critical piece on it, which Internewscast summarised; the original was not read directly for this article.
