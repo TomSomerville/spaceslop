@@ -37655,3 +37655,16 @@
 {"run": "2026-12-27T22:00Z", "id": "ca8cff5a90eb39d0", "title": "About Metop", "decision": "out-of-scope", "reason": "stock commentary, listicle, explainer or science", "post": ""}
 {"run": "2026-12-27T22:00Z", "id": "f5601f25eefab76b", "title": "Two astronauts make two spacewalks in three days to carry out a technical repair on the ISS", "decision": "covered", "reason": "ISS spacewalk 103 posts exist", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
 {"run": "2026-12-27T22:00Z", "id": "f275a342f05efe4c", "title": "Artemis II devuelve a personas a la Luna y 2026 suma hitos en medicina y matem\u00e1ticas", "decision": "out-of-scope", "reason": "stock commentary, listicle, explainer or science", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "b205cc6ea6564fe8", "title": "China lanza sat\u00e9lites desde el mar", "decision": "covered", "reason": "same event as Smart Dragon 3 Geely sea launch", "post": "2026-12-27-smart-dragon-3-geely-constellation-group-07-haiyang.md"}
+{"run": "2026-12-27T22:20Z", "id": "40ab7055a4fffae4", "title": "Kutryk fourth spacewalk", "decision": "covered", "reason": "spacewalk 103 already covered", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-27T22:20Z", "id": "983991379f67014a", "title": "Rocket Lab maps out 2027", "decision": "covered", "reason": "finance recap of Rocket Lab release already covered", "post": "2026-12-27-electron-fast-and-the-curious-105th-mission-closes-2026.md"}
+{"run": "2026-12-27T22:20Z", "id": "409a2fba4ae2d358", "title": "Space stocks after SpaceX IPO", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "afe5de00e0587bfe", "title": "DLR Pr\u00fcfmaschine", "decision": "out-of-scope", "reason": "no space-industry news content", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "90449dda5a85d14f", "title": "Lockheed Aegis Australia", "decision": "out-of-scope", "reason": "naval, not space", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "4ce02d1705d12b92", "title": "Astronauts spacewalk ISS repairs", "decision": "covered", "reason": "spacewalk 103 already covered", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-27T22:20Z", "id": "bb299d1fd7b1ac27", "title": "French UFO files", "decision": "out-of-scope", "reason": "UFO filler", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "316a30163ab161c5", "title": "Krieg der Sterne T-Online", "decision": "out-of-scope", "reason": "opinion/explainer", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "3f34533d3ce24216", "title": "Starlink G15-21", "decision": "out-of-scope", "reason": "routine Starlink LEO launch", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "2c754ebc409a4069", "title": "Soyuz 2.1b launch", "decision": "covered", "reason": "already posted", "post": "2026-12-26-soyuz-2-1b-plesetsk-defense-ministry-satellite.md"}
+{"run": "2026-12-27T22:20Z", "id": "7f2219ef9f566247", "title": "chess", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-27T22:20Z", "id": "e25c6f3d06543167", "title": "chip CEO cooling in space", "decision": "out-of-scope", "reason": "opinion/interview, space data-center talk without event", "post": ""}
