@@ -8,6 +8,12 @@ sources:
   - name: Rocket Lab (via Yahoo Finance)
     title: "MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch"
     url: https://finance.yahoo.com/technology/articles/mission-success-rocket-lab-closes-151500797.html
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20240515-PH-RKL01_0002/KSC-20240515-PH-RKL01_0002~large.jpg
+  alt: "Archive photo: technicians integrate a payload inside an Electron fairing at Rocket Lab's New Zealand facility, May 2024"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20240515-PH-RKL01_0002
 ---
 
 Rocket Lab ended its 2026 launch schedule with an Electron flight from New Zealand that put a single Earth-observation satellite into a 470-kilometre low Earth orbit. The mission, named "The Fast And The Curious," lifted off from Launch Complex 1 on the Mahia Peninsula at 02:56 NZDT on 28 December, which is 13:56 UTC on 27 December. Rocket Lab's launch board lists the outcome as a success.
