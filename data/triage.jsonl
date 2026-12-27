@@ -37354,3 +37354,12 @@
 {"run": "2026-12-27T15:55:00Z", "id": "449bf71f5c9a5f20", "title": "Q3 2026 BlackSky Technology Inc. Earnings Call Transcript", "decision": "out-of-scope", "reason": "earnings call transcript", "post": ""}
 {"run": "2026-12-27T15:55:00Z", "id": "d739a455473cca7f", "title": "NASA Shares Photo Of Christmas Tree In Space, And Its Ornaments Are Millions Of Years Old", "decision": "out-of-scope", "reason": "astronomy/filler", "post": ""}
 {"run": "2026-12-27T15:55:00Z", "id": "507506a8e68fddcd", "title": "December 27, 2026 MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch&nbsp; Read more", "decision": "covered", "reason": "Electron 105th", "post": "2026-12-27-electron-fast-and-the-curious-105th-mission-closes-2026.md"}
+{"run": "2026-12-27T16:30:00Z", "id": "5e99e34fc552bd7c", "title": "ABC video ISS", "decision": "covered", "reason": "same spacewalk 103", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T16:30:00Z", "id": "89e31985de7c5a70", "title": "second spacewalk", "decision": "covered", "reason": "same spacewalk 103", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T16:30:00Z", "id": "3e68aaf81392616b", "title": "spacewalk Sky", "decision": "covered", "reason": "same spacewalk 103", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T16:30:00Z", "id": "eb8b2b201ab1553f", "title": "Auto & Transport Roundup", "decision": "out-of-scope", "reason": "market talk", "post": ""}
+{"run": "2026-12-27T16:30:00Z", "id": "379de1448d9b6574", "title": "ESA Europa Astronauten", "decision": "write", "reason": "ESA crew transport mandate", "post": "2026-12-27-esa-ministers-mandate-european-crew-transport-100-million.md"}
+{"run": "2026-12-27T16:30:00Z", "id": "cb193d06931bf11b", "title": "Starshield Zelensky EADaily", "decision": "duplicate", "reason": "Starshield/Ukraine already covered, unverifiable aggregator", "post": ""}
+{"run": "2026-12-27T16:30:00Z", "id": "2561dd6e98eefc2e", "title": "Viridian thruster", "decision": "write", "reason": "startup tech", "post": "2026-12-27-viridian-space-air-breathing-thruster-vleo-2027-ground-tests.md"}
+{"run": "2026-12-27T16:30:00Z", "id": "b49962afaaf5116e", "title": "Small satellite EO feature", "decision": "out-of-scope", "reason": "explainer", "post": ""}
+{"run": "2026-12-27T16:30:00Z", "id": "166b4a9147dcf75b", "title": "Greener aviation trials", "decision": "out-of-scope", "reason": "aviation", "post": ""}
