@@ -8,6 +8,12 @@ sources:
   - name: Bastille Post
     title: "Shenzhou-24 crew advances in-orbit experiments"
     url: https://www.bastillepost.com/global/article/6486627-shenzhou-24-crew-advances-in-orbit-experiments
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Launch_of_Shenzhou_13.jpg/1280px-Launch_of_Shenzhou_13.jpg
+  alt: "Archive photo: an earlier Shenzhou crewed mission, Shenzhou 13, lifts off from Jiuquan"
+  credit: "Created by Forrest XYC , photoshopped by Ib / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Launch_of_Shenzhou_13.jpg
 ---
 
 The Shenzhou-24 crew has been aboard China's Tiangong space station for roughly a month, and by the account of Chinese state-linked reporting their experiment schedule is on track.
