@@ -36761,3 +36761,8 @@
 {"run": "2026-12-27 01:05 UTC", "id": "13122a7e46695ca3", "title": "The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash", "decision": "out-of-scope", "reason": "stocks/finance/unrelated", "post": ""}
 {"run": "2026-12-27 01:05 UTC", "id": "ad2482a19a97c036", "title": "\u5354\u548c\u8207\u6fb3\u5927\u5408\u8fa6\u7814\u8a0e\u6703\u6df1\u5316\u91ab\u6559\u7814\u5354\u540c", "decision": "out-of-scope", "reason": "stocks/finance/unrelated", "post": ""}
 {"run": "2026-12-27 01:05 UTC", "id": "65d4d0d7dbe33a17", "title": "\u4e2d\u570b\u999611\u6708FDI\u8dcc\u5e45\u64f4\u81f34.6%", "decision": "out-of-scope", "reason": "stocks/finance/unrelated", "post": ""}
+{"run": "2026-12-27T01:30Z", "id": "2f0b0571161d9dcd", "title": "Tesla SpaceX Merger Talks End", "decision": "duplicate", "reason": "covered by 2026-12-07-tesla-spacex-end-merger-talks.md", "post": "2026-12-07-tesla-spacex-end-merger-talks.md"}
+{"run": "2026-12-27T01:30Z", "id": "a0b9a371a9ffe633", "title": "Canada space agency satellite (Daily Mail)", "decision": "retry", "reason": "could not find readable source", "post": ""}
+{"run": "2026-12-27T01:30Z", "id": "5888ace48ba02008", "title": "4 Best Stocks 2027", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T01:30Z", "id": "353c7fa24653bf57", "title": "BlackSky stock valuation", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T01:30Z", "id": "9273d29894aecbf5", "title": "Korean moon base race feature", "decision": "retry", "reason": "original not found", "post": ""}
