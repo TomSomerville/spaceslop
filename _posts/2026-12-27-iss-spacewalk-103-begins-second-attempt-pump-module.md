@@ -4,6 +4,12 @@ date: 2026-12-27 12:40:00 +0000
 summary: "U.S. spacewalk 103 began at 7:14 a.m. EST with two astronauts picking up the failed Loop B pump replacement where a stuck clamp stopped them on Christmas Eve."
 category: stations
 story_key: iss-cooling-loop-b-shutdown
+image:
+  path: https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg
+  alt: "Anil Menon exits the station's Quest airlock at the start of an August 2026 spacewalk (archive photo)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss075e0041132
 sources:
   - name: NASA Space Station Blog
     title: "Second Spacewalk Begins to Replace Failed Pump Module"
