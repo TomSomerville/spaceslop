@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:43:00+00:00",
+ "updated": "2026-12-27T01:57:54+00:00",
  "upcoming": [
   {
    "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
@@ -25,7 +25,7 @@
   {
    "name": "Smart Dragon 3 | Geely Constellation Group 07",
    "net": "2026-12-27T00:51:00Z",
-   "status": "Launch in Flight",
+   "status": "Launch Successful",
    "provider": "China Rocket Co. Ltd.",
    "location": "Haiyang Oriental Spaceport"
   },
