@@ -37420,3 +37420,17 @@
 {"run": "2026-12-27T16:50Z", "id": "03493d1559add5d4", "title": "\u4fc4\u6210\u529f\u767c\u5c04\u201c\u806f\u76df-2.1b\u201d\u904b\u8f09\u706b\u7bad \u642d\u8f09\u822a\u5929\u5668", "decision": "covered", "reason": "same event already published", "post": "2026-12-26-soyuz-2-1b-plesetsk-defense-ministry-satellite.md"}
 {"run": "2026-12-27T16:50Z", "id": "f23f06aac20e795a", "title": "China concludes special maritime operation east of Taiwan Island", "decision": "out-of-scope", "reason": "not space industry / stock commentary / astronomy", "post": ""}
 {"run": "2026-12-27T16:50Z", "id": "8a77dae2c4c1d250", "title": "Airborne-Innovation 12.15.26: USMC Heaviside, Dubai Air Taxi, MARS Odyssey - Aero-News Net", "decision": "out-of-scope", "reason": "not space industry / stock commentary / astronomy", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "a24d3ce7f9adde47", "title": "PLD two-minute Miura 5 engine firing", "decision": "covered", "reason": "same hot fire as earlier post", "post": "2026-12-18-pld-space-teprel-c-120-second-hot-fire-miura-5.md"}
+{"run": "2026-12-27T17:05Z", "id": "943b7db0fc760c6e", "title": "Rocket Lab 26th Electron launch", "decision": "covered", "reason": "already published", "post": "2026-12-27-electron-fast-and-the-curious-105th-mission-closes-2026.md"}
+{"run": "2026-12-27T17:05Z", "id": "50d009fbce6d77a7", "title": "10 space missions 2027 listicle", "decision": "out-of-scope", "reason": "listicle", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "0ac0594497bbe42b", "title": "ASTS stock commentary", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "12155ff00f882dd6", "title": "SpaceX patent mobile traffic Starlink laser links", "decision": "out-of-scope", "reason": "routine LEO Starlink patent", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "560ebd8cdfce5d35", "title": "Defense stocks", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "4a4e1d6b31b797bd", "title": "ISS second spacewalk", "decision": "covered", "reason": "already published", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T17:05Z", "id": "52650a678ac14422", "title": "Kutryk fourth spacewalk", "decision": "covered", "reason": "already published", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T17:05Z", "id": "d4c5d39f1bf5a90e", "title": "ISS spacewalk pump", "decision": "covered", "reason": "already published", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
+{"run": "2026-12-27T17:05Z", "id": "bd363fed17e9ebfa", "title": "Planet Labs holding", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "9e53cff39eabb699", "title": "Earnings calendar", "decision": "out-of-scope", "reason": "stock", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "f9d050823a7b3984", "title": "Ukraine NYT", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "9eb905ab71932ec0", "title": "ESA Landing sideways", "decision": "out-of-scope", "reason": "science/feature", "post": ""}
+{"run": "2026-12-27T17:05Z", "id": "efd463e1b88b7c49", "title": "ISS spacewalk", "decision": "covered", "reason": "already published", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
