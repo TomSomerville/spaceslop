@@ -8,6 +8,12 @@ sources:
   - name: Redwire
     title: "Redwire Selected to Provide Onboard Computer for ESA's First Commercial In-Orbit Servicing Mission"
     url: https://rdw.com/newsroom/redwire-selected-to-provide-onboard-computer-for-esas-first-commercial-in-orbit-servicing-mission/
+image:
+  path: https://images-assets.nasa.gov/image/jsc2025e036384/jsc2025e036384~large.jpg
+  alt: "A lineup of Redwire hardware flown to the ISS, including its pharmaceutical manufacturing system (archive photo, not the ADPMS computer)"
+  credit: "Redwire / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/jsc2025e036384
 ---
 
 Redwire has been picked to supply the onboard computer for RISE, the European Space Agency's first commercial in-orbit servicing mission. The company announced the selection on December 28 from its Redwire Space Europe unit in Kruibeke, Belgium.
