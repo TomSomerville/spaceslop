@@ -4,6 +4,12 @@ date: 2026-12-28 22:05:00 +0000
 summary: "Kuaizhou Aerospace says it completed a successful system test firing of the Kuaizhou-12's solid first stage, a 10-tonne-class hybrid rocket planned to fly in 2027."
 category: vehicles
 story_key: kuaizhou-12-first-stage-test
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kuaizhou_11_Yao-2_Carrier_Rocket_Launch.png/1280px-Kuaizhou_11_Yao-2_Carrier_Rocket_Launch.png
+  alt: "A Kuaizhou 11 rocket launching (archive photo of a related vehicle, not the Kuaizhou 12 test)"
+  credit: "中国新闻社 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Kuaizhou_11_Yao-2_Carrier_Rocket_Launch.png
 sources:
   - name: Science and Technology Daily
     title: "快舟十二号火箭一级发动机试车成功"
