@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T16:43:06+00:00",
+ "updated": "2026-12-28T16:57:52+00:00",
  "upcoming": [
   {
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
-   "status": "Payload Deployed",
+   "status": "Launch Successful",
    "provider": "Avio S.p.A",
    "location": "Guiana Space Centre, French Guiana"
   },
