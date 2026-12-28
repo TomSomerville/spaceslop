@@ -4,6 +4,12 @@ date: 2026-12-28 11:10:00 +0000
 summary: "Vega-C flight VV31 left Kourou on December 28 carrying six Nimbus SAR satellites for Italy's IRIDE constellation, which Euronews reports now brings the total in orbit to 45."
 category: launch
 story_key: vega-c-vv31-iride
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vega-C-_launching_Smile_into_space_ESA518186.png/1280px-Vega-C-_launching_Smile_into_space_ESA518186.png
+  alt: "Illustration of a Vega-C rocket launching from French Guiana (ESA archive artwork, not the IRIDE launch)"
+  credit: "European Space Agency / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Vega-C-_launching_Smile_into_space_ESA518186.png
 sources:
   - name: Euronews
     title: "Italy's Iride constellation adds six radar satellites launched from Kourou"
