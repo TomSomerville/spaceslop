@@ -8,6 +8,12 @@ sources:
   - name: IBTimes UK
     title: "SpaceX Lawsuit Alleges 80-Hour Working Weeks Prevented Technician From Attending Medical Appointments"
     url: https://www.ibtimes.co.uk/spacex-lawsuit-alleges-80-hour-working-weeks-prevented-technician-attending-medical-appointments-1840805
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Boca_Chica_Starbase_%2852775909489%29.jpg/1280px-Boca_Chica_Starbase_%2852775909489%29.jpg
+  alt: "Archive photo of SpaceX's Starbase site at Boca Chica, Texas"
+  credit: "Mobilus In Mobili / Wikimedia Commons"
+  license: "CC BY-SA 2.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Boca_Chica_Starbase_(52775909489).jpg
 ---
 
 The mother of a late SpaceX technician has sued the company in federal court, alleging it kept her son on schedules of roughly 80 hours a week even though his medical documentation called for far less. None of the claims has been tested in court.
