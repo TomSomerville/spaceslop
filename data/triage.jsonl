@@ -39180,3 +39180,10 @@
 {"run": "2026-12-28T23:22Z", "id": "62c3035c93e4b56f", "title": "Is SpaceX (SPCX) Following Meta's 2013 Breakout Script?", "decision": "out-of-scope", "reason": "stock/filler/off-topic", "post": ""}
 {"run": "2026-12-28T23:22Z", "id": "81104264badf982b", "title": "Sens. Cruz, Cantwell Applaud NASA Reauthorization Bill", "decision": "covered", "reason": "NASA auth bill already covered", "post": "2026-12-22-nasa-authorization-drops-sls-reaffirmation.md"}
 {"run": "2026-12-28T23:22Z", "id": "245de13bbe310227", "title": "Throw An Egg Into Space Codes (December 2026)", "decision": "out-of-scope", "reason": "stock/filler/off-topic", "post": ""}
+{"run": "2026-12-28T23:50Z", "id": "4a64a5db0f513d36", "title": "Artemis rollout SZ.de", "decision": "covered", "reason": "same event as Artemis III SLS rollout", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-28T23:50Z", "id": "c4bf77ae1f329572", "title": "Axiom Solutions S&P 500", "decision": "out-of-scope", "reason": "unrelated company/stock index", "post": ""}
+{"run": "2026-12-28T23:50Z", "id": "29693305c30b5bf4", "title": "Form 13D/A Gemini Space Station", "decision": "out-of-scope", "reason": "SEC filing, not space industry", "post": ""}
+{"run": "2026-12-28T23:50Z", "id": "c1bfcecbfadcfbd8", "title": "Cuban dissident CNN", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-28T23:50Z", "id": "2f18d1d97bc7e485", "title": "Form 4 Intuitive Machines", "decision": "out-of-scope", "reason": "insider filing, stock commentary", "post": ""}
+{"run": "2026-12-28T23:50Z", "id": "997b85c1836224d0", "title": "Redwire Kanematsu", "decision": "duplicate", "reason": "partnership announced Aug 12, 2026; not new", "post": ""}
+{"run": "2026-12-28T23:50Z", "id": "5585296bc0a29599", "title": "Artemis III AOL", "decision": "covered", "reason": "generic Artemis III explainer; no new info", "post": "2026-12-28-2027-moon-race-outlook-artemis-3-chang-e-7-gaganyaan.md"}
