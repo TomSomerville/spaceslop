@@ -14,12 +14,6 @@ sources:
   - name: NASA
     title: "Artemis III SLS Short Stack Rolls to Pad for Tanking Test"
     url: https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/
-image:
-  path: https://images-assets.nasa.gov/image/KSC-20220411-PH-JBS01_0004/KSC-20220411-PH-JBS01_0004~large.jpg
-  alt: "Archive photo: the Artemis I SLS and Orion at Launch Pad 39B in 2022"
-  credit: "NASA/Ben Smegelsky"
-  license: "Public domain (NASA)"
-  source_url: https://images.nasa.gov/details/KSC-20220411-PH-JBS01_0004
 ---
 
 NASA rolled the Artemis III Space Launch System out of the Vehicle Assembly Building at Kennedy Space Center on Monday, starting the trip to Launch Pad 39B shortly after 6 a.m. EST. The agency says the crawl, about four miles aboard crawler-transporter 2, can take up to 12 hours.
