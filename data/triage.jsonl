@@ -38276,3 +38276,17 @@
 {"run": "2026-12-28 10:16", "id": "2d9c65078f1633c9", "title": "\uc6b0\uc8fc \ud0d0\uc0ac \ub370\uc774\ud130 \ubb3c\uac10 \uc0bc\uc544 \u2026 AI\uac00 \ub2e4\uc2dc \uadf8\ub9b0 \uc6b0\uc8fc", "decision": "out-of-scope", "reason": "not space industry or no news value", "post": ""}
 {"run": "2026-12-28 10:16", "id": "37b280b1626751c4", "title": "K-\uc6b0\uc8fc\ud56d\uacf5 \uc218\ucd9c 5\uc870 \uc721\ubc15\u2026\uc18c\uc7ac\u00b7\ubd80\ud488 \uacbd\uc7c1\ub825 \uac15\ud654 \uc0c8 \uacfc\uc81c", "decision": "out-of-scope", "reason": "not space industry or no news value", "post": ""}
 {"run": "2026-12-28 10:16", "id": "a7a12af2052e2baa", "title": "\ud83d\udcbb King of Prussia IT Roles with Multiple High-Paying Openings", "decision": "out-of-scope", "reason": "not space industry or no news value", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "e1adf8b3ee43fd1d", "title": "Trio of Rocket-Powered NASA Drones Targeting the Moon", "decision": "covered", "reason": "same MoonFall event", "post": "2026-12-23-nasa-moonfall-lunar-drones-jpl-new-glenn-elytra-dark.md"}
+{"run": "2026-12-28T10:28:51Z", "id": "6860bdf4b4bbfdba", "title": "Italy's Iride constellation adds six radar satellites", "decision": "retry", "reason": "no readable source for VV31 outcome; Google link unresolved", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "8cd7d0a9a1f4fd7f", "title": "La constellation italienne Iride lance six satellites", "decision": "retry", "reason": "same event; no readable source", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "8c853ceae8906b35", "title": "Rocket Lab stocks could double", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "ef59e76cb84f1552", "title": "Florida rocket launches to watch for in 2027", "decision": "out-of-scope", "reason": "listicle/preview", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "1e019bb7a1f0a356", "title": "L&T Vyoma.AI LTN Compute", "decision": "out-of-scope", "reason": "AI compute, not space", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "cc988bf2273618b5", "title": "Florida Space Coast launches 2027", "decision": "out-of-scope", "reason": "listicle/preview", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "f5decec73587faa5", "title": "Moon soil 1m depth supernova traces", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "6dd7b48e14d8d12e", "title": "China military robots", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "c6240a366618827d", "title": "What's next in space for 2027", "decision": "out-of-scope", "reason": "outlook/listicle; 2027 outlook already covered", "post": "2026-12-28-2027-moon-race-outlook-artemis-3-chang-e-7-gaganyaan.md"}
+{"run": "2026-12-28T10:28:51Z", "id": "004b81a93174cd33", "title": "PhilSA rocket expertise Korea training", "decision": "retry", "reason": "Google link unresolved, not tried further", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "2d3d0717a037e623", "title": "PhilSA warns vs. rocket fallout", "decision": "retry", "reason": "Google link unresolved", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "50f2506c5ee3dd79", "title": "Axiom Solutions analyst ratings", "decision": "out-of-scope", "reason": "unrelated company stock", "post": ""}
+{"run": "2026-12-28T10:28:51Z", "id": "34789dbbe38b152a", "title": "First Eurostar Neo satellite launched", "decision": "out-of-scope", "reason": "2022 story", "post": ""}

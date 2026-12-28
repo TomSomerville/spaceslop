@@ -1,8 +1,8 @@
 {
  "2d3d0717a037e623": {
   "first_kept": "2026-12-28T10:00:19+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-28T10:16:24+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-28T10:28:51+00:00",
   "item": {
    "title": "PhilSA warns vs. rocket fallout",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZdjRITTNGM1pmUXZVcWtMWnRNMWpzTnJQTzFaOVluV0ZuWE5oWlRzYnFGN3lSZy1Wb1o5UkotbF9vYWVBanl0YnNpSFhkX2Npc1V3Ri1lUF9pU3cwV1ZVUEh2blBVdWtsemVabml1NA?oc=5",
@@ -11,6 +11,48 @@
    "source": "Manila Standard (via Google News)",
    "needs_original_url": true,
    "id": "2d3d0717a037e623"
+  }
+ },
+ "6860bdf4b4bbfdba": {
+  "first_kept": "2026-12-28T10:28:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T10:28:51+00:00",
+  "item": {
+   "title": "Italy's Iride constellation adds six radar satellites launched from Kourou",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2RiWGlkZXdwN1kyRDJCY3RYbHU3SjQ4ZjI4dy1tTDNSbkYtemh0RERCRXh2bXdzZmJNQkFWVTUwTzgxdkJHRG1DbXVxN2VQQmluWXVVN3d2OURnM2JUZW00Vmd6SnlucFEtMVRJbGU3Mk1WT3IyVm9KU0V1MTlMRVIwa1Fhem13SGxiN21lU2k0a215TU45Qi1Xd001UGttWVVsX0YtVkFKYnFNQkE?oc=5",
+   "summary": "",
+   "published": "2026-12-28T10:16+00:00",
+   "source": "Euronews.com (via Google News)",
+   "needs_original_url": true,
+   "id": "6860bdf4b4bbfdba"
+  }
+ },
+ "8cd7d0a9a1f4fd7f": {
+  "first_kept": "2026-12-28T10:28:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T10:28:51+00:00",
+  "item": {
+   "title": "La constellation italienne Iride lance six satellites d’observation de la Terre",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0dPM2szblVmeVdpaDlLZUplV3p1QW5ON05oNENkUmY5V205X1VGWG5MZE5uRFBEc1Q2OTQ0dk96bXVLR05aSkhZazhNZF9xVVJfOEstY01kcW5PdVlSN3M3WFRkZGVQXzNjTDZCUUNVSW5tQ1hYbzFrVzZZZzJqVHUxN2ZzYWFjeW10eXNOeHB0c2dQd0ZVYzZwbnZSREZiTzBnMVlwTW1odUM3VXI2LU5kUQ?oc=5",
+   "summary": "",
+   "published": "2026-12-28T10:16+00:00",
+   "source": "Euronews.com (via Google News)",
+   "needs_original_url": true,
+   "id": "8cd7d0a9a1f4fd7f"
+  }
+ },
+ "004b81a93174cd33": {
+  "first_kept": "2026-12-28T10:28:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T10:28:51+00:00",
+  "item": {
+   "title": "PhilSA advances rocket expertise through South Korea training",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWTBrOHJ6ZURNVkhwR2hWNVhncEl5Y2VfYzNkXzJyeVpQcHprQjM4Mjl2NnV4S3JtRlFTYTROMjV3cDR6YWQ0UzJVZnRKNGVNeG1RNzdlWWJqWmtWMXd4V01QbWpyWHh6LTgtMzJ3S2dyMHVySVlOUEJDNjdWdms4bDFtTnRtczZiQnVwTjZPMkhxZ2pLVUllYg?oc=5",
+   "summary": "",
+   "published": "2026-12-28T09:08+00:00",
+   "source": "Manila Standard (via Google News)",
+   "needs_original_url": true,
+   "id": "004b81a93174cd33"
   }
  }
 }
