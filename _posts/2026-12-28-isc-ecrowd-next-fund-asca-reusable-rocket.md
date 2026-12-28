@@ -4,6 +4,12 @@ date: 2026-12-28 02:30:00 +0000
 summary: "Ecrowd's NEXT platform will open a single-company fund backed by Innovative Space Carrier, the Japanese developer of the reusable ASCA rocket, with a ¥10 million minimum ticket."
 category: industry
 story_key: isc-ecrowd-next-fund
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Reusable_Rocket_Demonstrators_%E2%80%93_Europe_and_Japan_in_the_2020s.png/1280px-Reusable_Rocket_Demonstrators_%E2%80%93_Europe_and_Japan_in_the_2020s.png
+  alt: "Size comparison graphic of reusable rocket demonstrators from Europe and Japan"
+  credit: "Animalculum / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Reusable_Rocket_Demonstrators_%E2%80%93_Europe_and_Japan_in_the_2020s.png
 sources:
   - name: PR TIMES (Ecrowd press release)
     title: "イークラウドNEXT、再使用型ロケットを開発する「将来宇宙輸送システム」を対象とするファンドを2027年1月4日から募集開始"
