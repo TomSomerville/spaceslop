@@ -1,22 +1,8 @@
 {
- "a201d27b36df17af": {
-  "first_kept": "2026-12-28T06:59:29+00:00",
-  "attempts": 7,
-  "last_tried": "2026-12-28T08:29:19+00:00",
-  "item": {
-   "title": "NASA's Artemis III Rocket Rolls to Launch Pad in Florida - C-SPAN",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0xKR0tnSm1HTmFRY0RLdzg1dnVHbUR3Vm9KRFRvN0RVU0oydEpHSmd6cWVjZDJjV3NFOEhvcUZsQVJoM3VqWnh1V2lUa2lfX3BfeDVzd3RhSFZUME5xdndKRjIxNllUQmhXckVPV0s5dllHcUh6TWRMV3p4cFM4LVJsLS1MTGFObFFqR0duNzdFTm5oQTdTYkEwUndRNndna0lIOE4xMkhRRzFXNm1NNFlB?oc=5",
-   "summary": "",
-   "published": "2026-12-28T05:06+00:00",
-   "source": "C-SPAN (via Google News)",
-   "needs_original_url": true,
-   "id": "a201d27b36df17af"
-  }
- },
  "41fa534338c7d5fa": {
   "first_kept": "2026-12-28T07:17:56+00:00",
-  "attempts": 6,
-  "last_tried": "2026-12-28T08:29:19+00:00",
+  "attempts": 7,
+  "last_tried": "2026-12-28T08:46:06+00:00",
   "item": {
    "title": "Exolaunch Founder Dmitriy Sternharz Exits Management Following EQT Acquisition",
    "url": "https://spacewatch.global/2026/12/exolaunch-founder-dmitriy-sternharz-exits-management-following-eqt-acquisition/",
@@ -28,8 +14,8 @@
  },
  "b6ebaf38baf00a24": {
   "first_kept": "2026-12-28T07:29:33+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-28T08:29:19+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-28T08:46:06+00:00",
   "item": {
    "title": "Exolaunch Founder Dmitriy Sternharz Exits Management Following EQT Acquisition",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM004OWhpYS1MV0l0SThua0VfM3JEN3lWQTJnaVY5a2pUSldNanlvZVdUQ0JFc0wwWDlvS011ZWFnNXA2Z2RsalQ5QWZwT05wdVdKRFVBb0tWWE9mVmpKSWkzQnhHcl9LUEVycEFyUFBEV05ySDRxNXNjc1FST3FpVUU2RjdQOHJTdE9nM09UYklURFgxeGN3ZGtkZkd2MjhVUWRrVGdjLXZ4UlAydjhFbThRRQ?oc=5",
@@ -42,8 +28,8 @@
  },
  "53750cedc9862b93": {
   "first_kept": "2026-12-28T08:18:02+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-28T08:29:19+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-28T08:46:06+00:00",
   "item": {
    "title": "Artemis III update: NASA to move SLS rocket short stack to launch pad today; here's how to watch it",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaEFMOHBwMHlGdldfT094MWRvc1NRX2Jva1pBLU5wcEhYSF81TGVlM3hoR3IxcXJ6Qmt5Tm9ad1Q4LThVdm40YjRnRDQ2WTJGa2EzOHlhYWI2NXVObTFxWThCS1NmRnRGamxqcGE0NjZEaGdTangwX0NIeEs5VmgweExNeEtEb2JaMllsQmFuN3lQTFo4cm9RWnZURUtTVUVhUFFtal9SRGpIbUVlRXpDcw?oc=5",
@@ -52,6 +38,20 @@
    "source": "Starlust.org (via Google News)",
    "needs_original_url": true,
    "id": "53750cedc9862b93"
+  }
+ },
+ "60fc6ea537116e91": {
+  "first_kept": "2026-12-28T08:46:06+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T08:46:06+00:00",
+  "item": {
+   "title": "China University of Mining and Technology sets up space mining research institute",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYXhCNFhyTGxqWnJ3TVJMM3ZvWGlTUzRwWnlaNWtpc0p0ckEzdWgxamRESGg3azBPQjNjZkpIOTFfSUVLbVNUMUtpQmExU09Nb3lhSnd1R2dIVmZheERieHBZVUQzckJZdzU4OC1MQm4xcVZXanowS1NGekxxbExaazRWaTNXckhKMjNSd0RHZ2RwY05zVjdWVXdsUUpMUVFhejlQbUhEYjNxdm1GWFhoWVRQRkltVUt6aURGa0EyRWlDOU9GMHdSeGU2Tm9zZmcybnc?oc=5",
+   "summary": "",
+   "published": "2026-12-28T06:10+00:00",
+   "source": "联合早报 (via Google News)",
+   "needs_original_url": true,
+   "id": "60fc6ea537116e91"
   }
  }
 }
