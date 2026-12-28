@@ -37765,3 +37765,9 @@
 {"run": "2026-12-28T00:50Z", "id": "01faac05958c261b", "title": "KAIST startups CES 2027", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-28T00:50Z", "id": "ef019f4224fbe59d", "title": "NASA segunda caminata espacial", "decision": "covered", "reason": "spacewalk 103 covered", "post": "2026-12-27-iss-spacewalk-103-begins-second-attempt-pump-module.md"}
 {"run": "2026-12-28T00:50Z", "id": "f5b6c5458a9ecbf7", "title": "First Ariane 5 launch of 2010", "decision": "out-of-scope", "reason": "archive item", "post": ""}
+{"run": "2026-12-28T00:50Z", "id": "ef35e8a76b042a58", "title": "SpaceX stock commentary", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-28T00:50Z", "id": "b7f95eb0e9e7b178", "title": "ISS spacewalk partial repair", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28T00:50Z", "id": "a772e5103bc87fc8", "title": "SpaceX stock news", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2026-12-28T00:50Z", "id": "64b92c7bcb4ab149", "title": "NASA awards contracts for Moon Base development", "decision": "covered", "reason": "local TV rollup of already-covered Moon Base awards (Voyager, Astrolab, Blue Origin)", "post": "2026-12-21-nasa-voyager-lid-1-160-million-moon-base-mating-systems.md"}
+{"run": "2026-12-28T00:50Z", "id": "f4ca402d51f90d08", "title": "HK balloon exhibition", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-28T00:50Z", "id": "085b9f844d2fe0a2", "title": "SpaceX SPCX press release listing", "decision": "out-of-scope", "reason": "aggregator page, no news", "post": ""}
