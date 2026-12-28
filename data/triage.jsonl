@@ -38248,3 +38248,14 @@
 {"run": "2026-12-28T09:45:43Z", "id": "7bbeec0c19db8739", "title": "\uc9c4\uc8fc \uacf5\uacf5\uae30\uad00 \uc720\uce58\uc704\u00b7\uc2dc\uc758\ud68c, 2\ucc28 \uc774\uc804 \uc7ac\uac80\ud1a0 \ucd09\uad6c", "decision": "out-of-scope", "reason": "not space industry / stock commentary", "post": ""}
 {"run": "2026-12-28T09:45:43Z", "id": "3c6740906a6926c6", "title": "47\u5904\u652f\u63f4\u4e2d\u5171\u5317\u6597\u536b\u661f\u5b9a\u4f4d\u5929\u7ebf\u5168\u62c6 \u53f0\u56fd\u5b89\u5c40\u52a0\u5f3a\u901a\u62a5\u673a\u5236(\u56fe)", "decision": "out-of-scope", "reason": "not space industry / stock commentary", "post": ""}
 {"run": "2026-12-28T09:45:43Z", "id": "616f1f81e0d912fb", "title": "SpaceX IPO \u5206\u6790\uff1a\u70ba\u4f55 Terafab \u8207 Grok \u624d\u662f\u6295\u8cc7 SpaceX \u7684\u771f\u5be6\u539f\u56e0", "decision": "out-of-scope", "reason": "not space industry / stock commentary", "post": ""}
+{"run": "2026-12-28T10:05Z", "id": "2d509b426e1a5ff1", "title": "SpaceX child share transfers second batch", "decision": "covered", "reason": "same as Dec 27 post", "post": "2026-12-27-musk-two-spacex-shares-newly-claimed-child-accounts.md"}
+{"run": "2026-12-28T10:05Z", "id": "bc57bcd70cc41d97", "title": "Menon installs spare pump", "decision": "covered", "reason": "", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28T10:05Z", "id": "c694bfeea1545e62", "title": "China space 2026 review", "decision": "out-of-scope", "reason": "year-end recap", "post": ""}
+{"run": "2026-12-28T10:05Z", "id": "bb40ca5662504731", "title": "SPCX analyst stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-28T10:05Z", "id": "13e7a2fd76349e9d", "title": "Korean regional politics review", "decision": "out-of-scope", "reason": "listicle/recap", "post": ""}
+{"run": "2026-12-28T10:05Z", "id": "fdd754d1384ae8ae", "title": "Spare pump installed, Loop B still down", "decision": "covered", "reason": "", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28T10:05Z", "id": "234ff7621deca663", "title": "SpaceX $4T valuation", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-28T10:05Z", "id": "2d3d0717a037e623", "title": "PhilSA warns vs rocket fallout", "decision": "retry", "reason": "source 403; other outlets cover older launches", "post": ""}
+{"run": "2026-12-28T10:05Z", "id": "9aa794edb1ddc340", "title": "Amazon struggles Starlink", "decision": "covered", "reason": "", "post": "2026-12-26-amazon-leo-431-satellites-launch-bottleneck-ft.md"}
+{"run": "2026-12-28T10:05Z", "id": "8b1b021b8e9bd341", "title": "Soyuz 2.1b launch", "decision": "covered", "reason": "", "post": "2026-12-26-soyuz-2-1b-plesetsk-defense-ministry-satellite.md"}
+{"run": "2026-12-28T10:05Z", "id": "1e3352038ed816bd", "title": "Axiom Solutions analyst ratings", "decision": "out-of-scope", "reason": "unrelated company", "post": ""}
