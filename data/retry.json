@@ -1,1 +1,30 @@
-{}
+{
+ "3173bb19517d8981": {
+  "first_kept": "2026-12-28T21:16:40+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T21:16:40+00:00",
+  "item": {
+   "title": "Korean Space Companies Expand Exports to Satellites and Ground Stations",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGhzcVdRUUpDVnBCWk5jckhyazNtNkxBYnQyVHJUQUp2NndRSGFtQkhRZmhZY2swaHpIRHZGSTNUcGNoSm1NdzEzSHVkSTNXcjFQSm5YWUI2bXRDUlpNUFJhWGFYNVJQd29XVDZlUS0yOTg2dmxlSWRPdEU3WTU3Ny1Ld1dUQTI3?oc=5",
+   "summary": "",
+   "published": "2026-12-28T21:08+00:00",
+   "source": "조선일보 (via Google News)",
+   "needs_original_url": true,
+   "id": "3173bb19517d8981"
+  }
+ },
+ "d1d4cc3696226c86": {
+  "first_kept": "2026-12-28T21:16:40+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T21:16:40+00:00",
+  "item": {
+   "title": "태국엔 인공위성, 남아공엔 지상국… 수출 영토 넓히는 K우주 기업들",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXJtOGtzSzZqeXM0LVA0VmQwclo5OU1zUmxKMmRSekRyaEZLa2FEYmFTUjNaLXhpczZqVUlRMGhrYTJaSFJfajU3VmQ0ZW9ITDMxUVFZZFJ0NV9UVkJIcGVXMU5TbEtrQzFnZGNYYkE1dmxYYTNyMmhMTVVyWFNzOTVLQQ?oc=5",
+   "summary": "",
+   "published": "2026-12-28T21:02+00:00",
+   "source": "조선일보 (via Google News)",
+   "needs_original_url": true,
+   "id": "d1d4cc3696226c86"
+  }
+ }
+}
