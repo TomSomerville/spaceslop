@@ -1,8 +1,8 @@
 {
  "9deb3d98720efc94": {
   "first_kept": "2026-12-28T13:29:46+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-28T13:44:00+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-28T14:02:49+00:00",
   "item": {
    "title": "Navy warns vs. falling Chinese rocket parts in PH drop zones",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGZkZU51WlNlWUctRGhyNzk2eExFNHJpVWhzanMzR19KcUVJbC1PVlBYbjJNODFObXVualBVbjBEcEFUZFMwTE9KY0hRUnlNRWs4RWNJOHRoaEU2ZjNpRlIyWFhpZTBfMWNpdllFaHZpeDl0SVhCNXkxbHpoR0F3WlZhWWZuRzQ3STVQNl9naHkzZTktOVE?oc=5",
@@ -15,8 +15,8 @@
  },
  "f35facd2ff05a546": {
   "first_kept": "2026-12-28T13:44:00+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-28T13:44:00+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-28T14:02:49+00:00",
   "item": {
    "title": "ISRO is starting 2027 with SSLV launch. A small rocket, a crucial test",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNWpXeWFyVTFPbFRJYlI3RV84cXR3djM1N2J4TXUwWk93c0p2OWc1dF9raU82cW5LZDR5TTZQNlZibGszYVpVaW9YQzJrTTJCcTFqVTh5aXFpUkNjYnFsdVNtNzU5Njl3VGfSAW9BVV95cUxOQk11UEhvenk4Z0w1VUZUanplWE5rMHpUOGYzbk1FaWx1WWpNUmdTVDRqeUE5REtmZlBCUjMyOGczVHRENllXUHVBemVqR0Z3WGJsc3ZZbldOeW9hR0ZKdUpEdlJZM3lGbWltbGxmZzQ?oc=5",
@@ -25,6 +25,48 @@
    "source": "ThePrint (via Google News)",
    "needs_original_url": true,
    "id": "f35facd2ff05a546"
+  }
+ },
+ "258a940670cb0823": {
+  "first_kept": "2026-12-28T14:02:49+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T14:02:49+00:00",
+  "item": {
+   "title": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3lUUklaMS1CYVBXYm55X3F4YXZOaVNfOV95N0JUeUFZZmlWVXhreERFcjY2X1dNYkVYQnBrTkJ4N0xWMEp6YlRrTEtjcnhLRzQ3ZEptbDJRLXRMdzJSc3dfWlFFdlZVdjdKWVpYS1VJS19CczdqTGZUaXpuOE1WUFRhOWlLemtnSzVYNkRUczRBalE4RS12aDY1dw?oc=5",
+   "summary": "",
+   "published": "2026-12-28T12:43+00:00",
+   "source": "Yahoo Finance (via Google News)",
+   "needs_original_url": true,
+   "id": "258a940670cb0823"
+  }
+ },
+ "7a8d1b735d421da9": {
+  "first_kept": "2026-12-28T14:02:49+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T14:02:49+00:00",
+  "item": {
+   "title": "Arizona Residents Demand €140-Million Insurance From SpaceX Over Data Centre",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYV9mR1lsNDRQd2RPalg1ZkRXQTQ5LTFfcmsyTTg1WmRGUEVlVEtBMkxPaTIyV0pNTlJheWJlQnRlZmVXTW9RVGJ0bHV1aXVQSkVCMUpmVmxRX1FSbUNuRXczXy15WGI3M2hUbUJoYW0zQTFsMGR4Yy1BNXJDanhlUkpNUmtNT2lEenROVThOQTloWUJjSzVOalZ6bENsdXJIdEtOb1ExcHZETHhFemRsUUhn?oc=5",
+   "summary": "",
+   "published": "2026-12-28T10:51+00:00",
+   "source": "upday News (via Google News)",
+   "needs_original_url": true,
+   "id": "7a8d1b735d421da9"
+  }
+ },
+ "b19e34e26f7c2597": {
+  "first_kept": "2026-12-28T14:02:49+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T14:02:49+00:00",
+  "item": {
+   "title": "Officials warn against falling rocket debris",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVVYU1VGSGhLMEpUTTJkMjZrV0R0MzNvVmtTaF8tNG5GT3phS2xSSDRkVXd1QUQ3Yl8tTnBiQXRwRzNLUGJEcGxDeEwzM0xlb2dDQXZNTUQybDlOaEZCbzhfS0xkQ1oyZHgwcVUxX081T013RmNqSExaNVJYdi0tdVF3?oc=5",
+   "summary": "",
+   "published": "2026-12-28T08:30+00:00",
+   "source": "Manila Standard (via Google News)",
+   "needs_original_url": true,
+   "id": "b19e34e26f7c2597"
   }
  }
 }
