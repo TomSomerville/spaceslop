@@ -4,6 +4,12 @@ date: 2026-12-28 18:55:00 +0000
 summary: "Polish payload maker Scanway says four missions carrying its optical instruments fly in early 2027, including a lunar-orbit mineral mapper on Intuitive Machines' IM-3, as it targets about 20 flight units next year."
 category: industry
 story_key: scanway-four-missions-2027
+image:
+  path: https://images-assets.nasa.gov/image/IM_00309/IM_00309~large.jpg
+  alt: "Archive image of Intuitive Machines' Nova-C lunar lander from the IM-1 mission"
+  credit: "Intuitive Machines / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/IM_00309
 sources:
   - name: Benchmark.pl
     title: "Scanway szykuje cztery misje na 2027 r. Jeden z teleskopów trafi na orbitę Księżyca"
