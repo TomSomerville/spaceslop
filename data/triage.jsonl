@@ -38167,3 +38167,20 @@
 {"run": "2026-12-28T08:37Z", "id": "b1d234fd6e70980e", "title": "Carbon monoxide alarm at Moon residence, Coraopolis PA", "decision": "out-of-scope", "reason": "off-topic or commentary/already covered", "post": ""}
 {"run": "2026-12-28T08:37Z", "id": "937feff8a3407010", "title": "Critical mission underway at International Space Station", "decision": "covered", "reason": "off-topic or commentary/already covered", "post": ""}
 {"run": "2026-12-28T08:37Z", "id": "105866bd914147a5", "title": "Unknown medical aid dispatched near Pole Line Road, Twentynine Palms CA", "decision": "out-of-scope", "reason": "off-topic or commentary/already covered", "post": ""}
+{"run": "2026-12-28 08:59", "id": "9ef609436f38d028", "title": "Skyroot Xpanse campus", "decision": "covered", "reason": "same event", "post": "2026-12-25-skyroot-breaks-ground-xpanse-campus-tirupati.md"}
+{"run": "2026-12-28 08:59", "id": "8abe9d97d2392c23", "title": "Menon installs spare pump", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28 08:59", "id": "1c96c058422f9eb6", "title": "ISS replacement pump", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28 08:59", "id": "667f88a06b50cd3f", "title": "Can Europe catch up in space? DW", "decision": "out-of-scope", "reason": "video/opinion", "post": ""}
+{"run": "2026-12-28 08:59", "id": "58b64ca9c5cd70fd", "title": "SpaceX Jefferies rating", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-28 08:59", "id": "53750cedc9862b93", "title": "Artemis III short stack to pad", "decision": "covered", "reason": "same planned rollout", "post": "2026-12-22-artemis-iii-short-stack-rollout-dec-28-tanking-jan-6.md"}
+{"run": "2026-12-28 08:59", "id": "6ffe102ffcdae8aa", "title": "L&T Nvidia AI factory", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-28 08:59", "id": "34a4a6967033661b", "title": "Korean local admin feature", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-28 08:59", "id": "2d5a691a415c8a25", "title": "Spacewalk hours", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28 08:59", "id": "a83c4a090ef7e890", "title": "Africa satellite ambitions Forbes", "decision": "out-of-scope", "reason": "feature piece, no new event", "post": ""}
+{"run": "2026-12-28 08:59", "id": "b6ebaf38baf00a24", "title": "Exolaunch founder exits", "decision": "retry", "reason": "source 403, unconfirmed by second source", "post": ""}
+{"run": "2026-12-28 08:59", "id": "41fa534338c7d5fa", "title": "Exolaunch founder exits", "decision": "retry", "reason": "source 403 on fetch", "post": ""}
+{"run": "2026-12-28 08:59", "id": "50858f05d5838184", "title": "PIB Photo Album", "decision": "out-of-scope", "reason": "no story", "post": ""}
+{"run": "2026-12-28 08:59", "id": "60fc6ea537116e91", "title": "CUMT space mining institute", "decision": "retry", "reason": "could not find readable source", "post": ""}
+{"run": "2026-12-28 08:59", "id": "1073819a4c53d4f6", "title": "Spacewalk cooling repair", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28 08:59", "id": "7352efe0e9a307f1", "title": "Iran oil", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-28 08:59", "id": "69584465ecf928d2", "title": "Spacewalk emergency repairs", "decision": "covered", "reason": "same event", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
