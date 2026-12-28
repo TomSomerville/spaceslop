@@ -38096,3 +38096,10 @@
 {"run": "2026-12-28T07:50Z", "id": "a201d27b36df17af", "title": "", "decision": "retry", "reason": "rollout unconfirmed", "post": ""}
 {"run": "2026-12-28T07:50Z", "id": "787e46ef1f1858ee", "title": "", "decision": "covered", "reason": "spacewalk 103", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
 {"run": "2026-12-28T07:50Z", "id": "4f82e3b018759f8f", "title": "", "decision": "covered", "reason": "Electron 105th mission", "post": "2026-12-27-electron-fast-and-the-curious-105th-mission-closes-2026.md"}
+{"run": "2026-12-28T08:02Z", "id": "8fa9654d62901ab6", "title": "", "decision": "covered", "reason": "ISS cooling loop", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
+{"run": "2026-12-28T08:02Z", "id": "f19051902b3989ed", "title": "", "decision": "covered", "reason": "Korea launch vehicle export", "post": "2026-12-28-korea-aerospace-sales-13-trillion-won-launch-vehicles-169-percent.md"}
+{"run": "2026-12-28T08:02Z", "id": "83dc5c2f1b8d93d2", "title": "", "decision": "covered", "reason": "same", "post": "2026-12-28-korea-aerospace-sales-13-trillion-won-launch-vehicles-169-percent.md"}
+{"run": "2026-12-28T08:02Z", "id": "b939d20b241ac21a", "title": "", "decision": "covered", "reason": "same", "post": "2026-12-28-korea-aerospace-sales-13-trillion-won-launch-vehicles-169-percent.md"}
+{"run": "2026-12-28T08:02Z", "id": "16158b27d8aa9d40", "title": "", "decision": "covered", "reason": "Electron 2026 close", "post": "2026-12-27-electron-fast-and-the-curious-105th-mission-closes-2026.md"}
+{"run": "2026-12-28T08:02Z", "id": "d646968a66b2650e", "title": "", "decision": "out-of-scope", "reason": "university research institute, no source readable", "post": ""}
+{"run": "2026-12-28T08:02Z", "id": "a201d27b36df17af", "title": "", "decision": "retry", "reason": "rollout unconfirmed; preview posted", "post": ""}
