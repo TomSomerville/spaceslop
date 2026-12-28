@@ -4,6 +4,12 @@ date: 2026-12-28 06:15:00 +0000
 summary: "A dpa year-ahead piece lays out the 2027 programme: Artemis 3 as an Earth-orbit docking test, China's Chang'e-7, India's first crewed Gaganyaan and Russia's Rassvet network."
 category: moon
 story_key: 2027-space-outlook-dpa
+image:
+  path: "https://images-assets.nasa.gov/image/Artemis I FD 17 Orion and a Crescent Moon/Artemis I FD 17 Orion and a Crescent Moon~large.jpg"
+  alt: "Archive photo from Artemis I: the Moon seen past Orion during the 2022 uncrewed mission"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/Artemis%20I%20FD%2017%20Orion%20and%20a%20Crescent%20Moon
 sources:
   - name: dpa-AFX via boerse-online
     title: "Ausblick 2027: Raumfahrt heizt sich das Rennen zum Mond weiter auf"
