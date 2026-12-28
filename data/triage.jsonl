@@ -38480,3 +38480,12 @@
 {"run": "2026-12-28T13:18:53Z", "id": "1d245bda25d85d51", "title": "Florence Louise Shriver Armstrong", "decision": "out-of-scope", "reason": "not space-industry news (astronomy, skywatching, stock/analyst commentary, unrelated or filler)", "post": ""}
 {"run": "2026-12-28T13:18:53Z", "id": "e7f97a267b863a01", "title": "Standex International", "decision": "out-of-scope", "reason": "not space-industry news (astronomy, skywatching, stock/analyst commentary, unrelated or filler)", "post": ""}
 {"run": "2026-12-28T13:18:53Z", "id": "85b2e02f961205e7", "title": "Avio successfully launches six nimbus sar satellites of the italian iride program with vega c", "decision": "covered", "reason": "same event already on site", "post": "2026-12-28-vega-c-vv31-lifts-off-six-iride-nimbus-sar.md"}
+{"run": "2026-12-28T13:29:46Z", "id": "09fb55cd1e3aabf8", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-28T13:29:46Z", "id": "fb8a56062acad505", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-28T13:29:46Z", "id": "2be5e7953451ac53", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-28-redwire-adpms-onboard-computer-esa-rise-servicing.md"}
+{"run": "2026-12-28T13:29:46Z", "id": "f0ee61cfc93f9c86", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-27-musk-two-spacex-shares-newly-claimed-child-accounts.md"}
+{"run": "2026-12-28T13:29:46Z", "id": "d7a1b372e9e60b00", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-27-musk-two-spacex-shares-newly-claimed-child-accounts.md"}
+{"run": "2026-12-28T13:29:46Z", "id": "39cc30d4bad754b9", "title": "", "decision": "covered", "reason": "same launch", "post": "2026-12-28-vega-c-vv31-lifts-off-six-iride-nimbus-sar.md"}
+{"run": "2026-12-28T13:29:46Z", "id": "4af83fd3d5dff1e6", "title": "", "decision": "out-of-scope", "reason": "stock-commentary year recap; Electron 105th mission already covered", "post": ""}
+{"run": "2026-12-28T13:29:46Z", "id": "839a522e7c1bd6dc", "title": "", "decision": "out-of-scope", "reason": "executive pay filing, stock commentary", "post": ""}
+{"run": "2026-12-28T13:29:46Z", "id": "9deb3d98720efc94", "title": "", "decision": "retry", "reason": "source could not be resolved/read", "post": ""}
