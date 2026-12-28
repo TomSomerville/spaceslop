@@ -1,8 +1,8 @@
 {
  "a201d27b36df17af": {
   "first_kept": "2026-12-28T06:59:29+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-28T06:59:29+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-28T07:17:56+00:00",
   "item": {
    "title": "NASA's Artemis III Rocket Rolls to Launch Pad in Florida - C-SPAN",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0xKR0tnSm1HTmFRY0RLdzg1dnVHbUR3Vm9KRFRvN0RVU0oydEpHSmd6cWVjZDJjV3NFOEhvcUZsQVJoM3VqWnh1V2lUa2lfX3BfeDVzd3RhSFZUME5xdndKRjIxNllUQmhXckVPV0s5dllHcUh6TWRMV3p4cFM4LVJsLS1MTGFObFFqR0duNzdFTm5oQTdTYkEwUndRNndna0lIOE4xMkhRRzFXNm1NNFlB?oc=5",
@@ -11,6 +11,19 @@
    "source": "C-SPAN (via Google News)",
    "needs_original_url": true,
    "id": "a201d27b36df17af"
+  }
+ },
+ "41fa534338c7d5fa": {
+  "first_kept": "2026-12-28T07:17:56+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-28T07:17:56+00:00",
+  "item": {
+   "title": "Exolaunch Founder Dmitriy Sternharz Exits Management Following EQT Acquisition",
+   "url": "https://spacewatch.global/2026/12/exolaunch-founder-dmitriy-sternharz-exits-management-following-eqt-acquisition/",
+   "summary": "Dmitriy Sternharz, founder of German satellite launch services company Exolaunch, has exited the company's management following its acquisition by Swedish investment firm EQT, marking a new chapter for the business he established in 2010. Sternharz is now focusing on German Orbital Systems (GOS), where he serves as Founder and President.",
+   "published": "2026-12-28T07:00+00:00",
+   "source": "SpaceWatch.Global",
+   "id": "41fa534338c7d5fa"
   }
  }
 }
