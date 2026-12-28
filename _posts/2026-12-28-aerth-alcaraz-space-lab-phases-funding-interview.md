@@ -28,4 +28,4 @@ AERTH has up to 18 months from notification of the Declaration of Regional Inter
 
 The project has drawn questions about whether launch activity from the site is viable. Gomar Micó says launch investments could be adjusted if an independent technical assessment finds launches unviable, and that "The project would go ahead" regardless. His stated priority is clearing the administrative, technical and environmental procedures. "There is no flight without ground," he said of the project's philosophy.
 
-For now the lab remains a plan: the letters of interest are non-binding, some funding is contingent, and permits are still ahead. A ground-test-first approach is a more modest and more plausible pitch than a spaceport, though, and propulsion test capacity is something European engine developers have said they need.
+For now the lab remains a plan: the letters of interest are non-binding, some funding is contingent, and permits are still ahead. The emphasis on ground testing first is a narrower pitch than a launch site.
