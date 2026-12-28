@@ -4,6 +4,12 @@ date: 2026-12-28 20:32:00 +0000
 summary: "Replying to a chart of launch mass on X, Musk put a three-to-four-year horizon on Starship out-lifting the rest of the world's annual orbital payload in a single day."
 category: vehicles
 story_key: musk-starship-payload-day-vs-year
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: Tesla North
     title: "Starship Payload to Orbit: Musk's 3 to 4 Year Goal Explained"
