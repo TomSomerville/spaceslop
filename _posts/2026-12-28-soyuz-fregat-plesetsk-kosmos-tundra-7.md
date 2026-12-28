@@ -8,6 +8,12 @@ sources:
   - name: SpaceNexus (Launch Library 2 data)
     title: "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)"
     url: https://spacenexus.us/launch/cmxyx6cpc6d4c12txjrzb5b95.md
+image:
+  path: https://images-assets.nasa.gov/image/201303260021HQ/201303260021HQ~large.jpg
+  alt: "Archive photo of a Soyuz rocket on its launch pad at Baikonur in 2013"
+  credit: "NASA/Carla Cioffi"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/201303260021HQ
 ---
 
 Russia closed out the Christmas weekend with a military launch from the north. A Soyuz-2.1b rocket with a Fregat upper stage lifted off from the Plesetsk Cosmodrome on Dec. 26, at about 03:30 UTC according to the launch database data compiled by SpaceNexus, and the mission is recorded as a success.
