@@ -8,6 +8,12 @@ sources:
   - name: Space Florida
     title: "Space Florida Marks 20 Years of Aerospace Leadership with Transformational Growth in 2026"
     url: https://www.spaceflorida.gov/news/space-florida-marks-20-years-of-aerospace-leadership-with-transformational-growth-in-2026
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Space_Florida_%28South_Campus_Office%29_001.jpg/1280px-Space_Florida_%28South_Campus_Office%29_001.jpg
+  alt: "Space Florida's South Campus office building at Cape Canaveral (file photo)"
+  credit: "Leonard J. DeFrancisci / Wikimedia Commons"
+  license: "CC BY-SA 3.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Space_Florida_(South_Campus_Office)_001.jpg
 ---
 
 Space Florida, the state's aerospace finance and development agency, ended 2026 with a pipeline of 229 aerospace projects worth $7.4 billion, according to its year-end release published on its 20th anniversary. The figures are the agency's own and have not been independently checked.
