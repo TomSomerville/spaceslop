@@ -38701,3 +38701,4 @@
 {"run": "2026-12-28T16:00Z", "id": "b0bab6e824914122", "title": "FSB Border Guard violated Norwegian airspace for four minutes east of important radar complex", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-28T16:00Z", "id": "b19e34e26f7c2597", "title": "Officials warn against falling rocket debris", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2026-12-28T16:00Z", "id": "707d9100b30ee231", "title": "Spaceport partnership to test reusable rocket", "decision": "covered", "reason": "same event already posted", "post": "2026-12-22-spaceport-cornwall-gaia-aerospace-valkyrie-mou.md"}
+{"run": "2026-12-28T16:20Z", "id": "9fe2368163b646d6", "title": "Citi Says Anthropic Pays SpaceX Nearly 3 Times", "decision": "write", "reason": "SpaceX compute deal pricing", "post": "2026-12-28-citi-anthropic-spacex-compute-price-three-times-cloud.md"}
