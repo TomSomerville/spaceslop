@@ -8,6 +8,12 @@ sources:
   - name: University of Victoria
     title: "Voices from Above"
     url: https://www.uvic.ca/ecs/news/cfar-voices-from-above.php
+image:
+  path: https://images-assets.nasa.gov/image/iss072e352255/iss072e352255~large.jpg
+  alt: "A CubeSat ejected into Earth orbit from the International Space Station's Kibo module (archive photo, December 2024)"
+  credit: "JSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e352255
 ---
 
 A small Canadian university satellite project has become an online talking point this week. The University of Victoria's Centre for Aerospace Research (CfAR) is developing "Voices from Above", a CubeSat that will carry Indigenous languages, greetings, land acknowledgements and artwork into orbit and broadcast them to Earth.
