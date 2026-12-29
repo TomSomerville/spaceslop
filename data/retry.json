@@ -1,8 +1,8 @@
 {
  "e340506f60bf449f": {
   "first_kept": "2026-12-29T07:01:57+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-29T07:43:57+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-29T07:59:52+00:00",
   "item": {
    "title": "지구 보던 천리안위성, 우주물체 감시까지…우주영역인식 기술 실증",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13TnUtNmxiQlJybDJzODB3bUxMcmMyMG1XSE9HbEt1ZDNCQ0JqNlJVUENUMGlacjFvS3kwYm1nNmlrczJSX0VrTFZ4MFp5dw?oc=5",
@@ -15,8 +15,8 @@
  },
  "bd5413d43e3cf1c2": {
   "first_kept": "2026-12-29T07:16:50+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-29T07:43:57+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-29T07:59:52+00:00",
   "item": {
    "title": "Hanwha Group Teams Up With Startups to Expand K-Space Ecosystem",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50OThqT216YXNXbmEyWTVtTmwtR05DZzlaVXhkb3lCaFY2dm15SFRDU2lOZllWSmRKbEVVWlpIYXIyOHhkbnAtaUxsVQ?oc=5",
@@ -29,8 +29,8 @@
  },
  "aee877b06d9de738": {
   "first_kept": "2026-12-29T07:16:50+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-29T07:43:57+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-29T07:59:52+00:00",
   "item": {
    "title": "한화, 스타트업 손잡고 K-우주 생태계 넓힌다",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vN2JKaG5KdkVvZ0JyRHF3c2FsTnhibG52X25xQTVBTUp3czN5blk5Q3RkN3hDeW5LTjYxaG5hNFJxVjlZZEZGOVpKS2xJZw?oc=5",
@@ -39,20 +39,6 @@
    "source": "매일경제 (via Google News)",
    "needs_original_url": true,
    "id": "aee877b06d9de738"
-  }
- },
- "814e97c1162518e3": {
-  "first_kept": "2026-12-29T07:43:57+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-29T07:43:57+00:00",
-  "item": {
-   "title": "Astranis tours its San Francisco factory as it scales small geostationary satellites",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTNEd21ySEtCLThSczJKU2JfQ2NPOHhZd0EtRG41VVpNNEhOd21sVEJ3LVpHc3FJd1N2bzRsbTZVZW9WR3M4cmRISzBVeGNQNVJLZmxiVjNNa3UySHB4a0RjYURfZG5TMTFLeEdZbjlSSUhOV2dOUmljWjhZazVQYW5xSHg5WG13Zzk3QW5nR09aZWd0TE5PMC0yTExOT1ZLdVZvZklqYm5JLWZ2TEFlOWVwZlYzSTBHaXc?oc=5",
-   "summary": "",
-   "published": "2026-12-29T07:27+00:00",
-   "source": "Dealroom (via Google News)",
-   "needs_original_url": true,
-   "id": "814e97c1162518e3"
   }
  }
 }
