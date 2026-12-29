@@ -39520,3 +39520,15 @@
 {"run": "2026-12-29T05:50Z", "id": "7430e0b956fe0290", "title": "Das Internet in den Weltraum bringen – Erkenntnisse der ESA-Studie STARS", "decision": "out-of-scope", "reason": "study explainer, no news event", "post": ""}
 {"run": "2026-12-29T05:50Z", "id": "6552999ddd2622fc", "title": "What is Argonaut?", "decision": "out-of-scope", "reason": "ESA explainer, no new event", "post": ""}
 {"run": "2026-12-29T05:50Z", "id": "0247c661631b1a9c", "title": "먼지·연기 뚫고 길 찾는 로봇…KAIST 창업기업, CES 2027 최고혁신상", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-29T06:10Z", "id": "d550638f91e60c85", "title": "", "decision": "covered", "reason": "Artemis III rollout", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-29T06:10Z", "id": "46a6ff222172b302", "title": "", "decision": "duplicate", "reason": "Nara/K-waterSAT deal already covered; Hanwha claim unverifiable", "post": "2026-11-25-nara-space-k-watersat-preferred-bidder.md"}
+{"run": "2026-12-29T06:10Z", "id": "dcd1346aa653eee7", "title": "", "decision": "covered", "reason": "Gaganyaan module tests", "post": "2026-12-28-isro-gaganyaan-g1-orbital-module-environment-tests-complete.md"}
+{"run": "2026-12-29T06:10Z", "id": "70b7fb96b775d385", "title": "", "decision": "covered", "reason": "Vega-C IRIDE", "post": "2026-12-28-vega-c-vv31-lifts-off-six-iride-nimbus-sar.md"}
+{"run": "2026-12-29T06:10Z", "id": "02bd4c218fc66962", "title": "", "decision": "covered", "reason": "Dec 20 Starship leak, stale", "post": "2026-12-20-starship-flight-16-spacex-confirms-ground-leak-retry-monday.md"}
+{"run": "2026-12-29T06:10Z", "id": "ccd6f854698b2087", "title": "", "decision": "covered", "reason": "Memphis", "post": "2026-12-28-spacex-memphis-data-centers-ozone-smog-rising.md"}
+{"run": "2026-12-29T06:10Z", "id": "8f3cd1f2973549df", "title": "", "decision": "covered", "reason": "Artemis III", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-29T06:10Z", "id": "d7ec9bdb13189f23", "title": "", "decision": "covered", "reason": "Artemis III", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-29T06:10Z", "id": "b4e38f146ee7ab48", "title": "", "decision": "covered", "reason": "Artemis III", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-29T06:10Z", "id": "d4826481c1f9f55e", "title": "", "decision": "write", "reason": "growth fund adds space", "post": "2026-12-29-korea-national-growth-fund-adds-space-aerospace-january-2027.md"}
+{"run": "2026-12-29T06:10Z", "id": "f4a153cdeb819082", "title": "", "decision": "out-of-scope", "reason": "city sculpture", "post": ""}
+{"run": "2026-12-29T06:10Z", "id": "a9429543753feec3", "title": "", "decision": "out-of-scope", "reason": "APOD", "post": ""}
