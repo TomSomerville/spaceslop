@@ -39292,3 +39292,23 @@
 {"run": "2026-12-29T01:45:40Z", "id": "eb0ca1976189d7bf", "title": "Form 4 Gemini Space Station Ltd: Winklevoss Capital Fund, LLC (Director, 10% Owner) For: 23 December", "decision": "out-of-scope", "reason": "crypto exchange Form 4, not space", "post": ""}
 {"run": "2026-12-29T01:45:40Z", "id": "d9ff33a262aed878", "title": "Cancer Treatment Delivery", "decision": "out-of-scope", "reason": "ESA cancer treatment page, not industry", "post": ""}
 {"run": "2026-12-29T01:45:40Z", "id": "89bbb001b55191a1", "title": "Redwire Selected to Provide Onboard Computer for ESA\u2019s First Commercial In-Orbit Servicing Mission", "decision": "covered", "reason": "Redwire ADPMS ESA servicing", "post": "2026-12-28-redwire-adpms-onboard-computer-esa-rise-servicing.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "2a29496a53bc7b35", "title": "Starlink vs Europe carriers", "decision": "out-of-scope", "reason": "routine Starlink/telecom commentary", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "6c9c362b4c8152c4", "title": "Korean aerospace stocks", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "affc93ce59f16cc9", "title": "Starship Flight 16 tower catch", "decision": "covered", "reason": "same event", "post": "2026-12-21-starship-flight-16-booster-23-caught-first-v3-catch.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "356319681635d042", "title": "SpaceX shares Trump accounts", "decision": "covered", "reason": "same story", "post": "spacex-shares-trump-accounts"}
+{"run": "2026-12-29T02:10:00Z", "id": "5ab818b09c45e2f1", "title": "Sacheon 2027 plan", "decision": "out-of-scope", "reason": "local government plan, no concrete news", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "66705fb0c71f3812", "title": "Starshade", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "08d35e940f612729", "title": "Grok 4.8", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "d93a5b21fc81bd16", "title": "2027 space events", "decision": "covered", "reason": "2027 outlook posts", "post": "2026-12-28-2027-moon-race-outlook-artemis-3-chang-e-7-gaganyaan.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "91f59115d4545ea8", "title": "Sacheon", "decision": "out-of-scope", "reason": "local government plan", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "c576c29168a10b72", "title": "ISS repair efforts", "decision": "covered", "reason": "iss-cooling-loop posts", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "34107822ecf69643", "title": "Sacheon", "decision": "out-of-scope", "reason": "local government plan", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "16279f661556f9aa", "title": "Perigee Hanwha", "decision": "covered", "reason": "same MOU", "post": "2026-12-29-hanwha-aerospace-perigee-blue-1s-hlv-upper-stage-mou.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "ed8fb6d8feaabe39", "title": "Musk Starlink not offensive", "decision": "covered", "reason": "Ukraine Starlink posts", "post": "2026-12-26-musk-calls-panetta-traitor-starlink-ukraine-probe.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "cb22e136feba2c18", "title": "Solab interview", "decision": "write", "reason": "new startup/product news", "post": "2026-12-29-solab-korea-space-solar-lunar-250w-flight-model-april.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "0a5947f26c28f8b5", "title": "cartoon", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "c0b663e36f4e6de1", "title": "Musk superintelligence", "decision": "out-of-scope", "reason": "AI commentary", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "41407f4180192454", "title": "Musk Starlink not offensive", "decision": "covered", "reason": "duplicate", "post": "2026-12-26-musk-calls-panetta-traitor-starlink-ukraine-probe.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "aa02b3f8c0d54cf1", "title": "Artemis III rollout", "decision": "covered", "reason": "same event", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-29T02:10:00Z", "id": "7bd1f5df580f4ddb", "title": "HK mining univ space mining institute", "decision": "out-of-scope", "reason": "academic institute, thin", "post": ""}
+{"run": "2026-12-29T02:10:00Z", "id": "88a1339ad1d16733", "title": "China 2027 missions", "decision": "covered", "reason": "same", "post": "2026-12-28-2027-moon-race-outlook-artemis-3-chang-e-7-gaganyaan.md"}
