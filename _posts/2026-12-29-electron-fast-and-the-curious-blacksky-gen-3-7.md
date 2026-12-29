@@ -26,5 +26,3 @@ The flight slipped more than once. It was first listed for the fourth quarter, t
 ## The year in numbers
 
 According to Satnews, the launch was Rocket Lab's 26th of 2026, a company record. That total is 22 orbital Electron launches plus four suborbital HASTE missions. Electron reached its 100th overall mission on November 14. Rocket Lab says it expects a higher launch cadence in 2027, with a growing backlog and plans to scale both Electron and HASTE flights.
-
-For a small-launch provider, a 26-flight year puts Electron well ahead of every other small rocket in the West. The company is still waiting on its larger Neutron vehicle to broaden the business, but for now a steady stream of repeat customers such as BlackSky is what fills the manifest.
