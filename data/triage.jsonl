@@ -39421,3 +39421,6 @@
 {"run": "2026-12-29T03:57Z", "id": "ad20e01ee51dd5bf", "title": "Form 4 Gemini Space Station Ltd: Winklevoss Capital Fund, LLC (Director, 10% Owner) For: 23 December", "decision": "out-of-scope", "reason": "crypto exchange Gemini Form 4, not space", "post": ""}
 {"run": "2026-12-29T03:57Z", "id": "11800e7c22132990", "title": "Europe delivers for Artemis III", "decision": "duplicate", "reason": "ESA article from Aug 2024 resurfaced; not new", "post": ""}
 {"run": "2026-12-29T03:57Z", "id": "f551532540e7e59d", "title": "Seven missions launched to test optimised data transfer from space", "decision": "duplicate", "reason": "ESA article from 31 Mar 2026 (Transporter-16); not new", "post": ""}
+{"run": "2026-12-29T04:40Z", "id": "electron-launch", "title": "Electron BlackSky Gen-3 7 (launch board)", "decision": "write", "reason": "unreported launch", "post": "2026-12-29-electron-fast-and-the-curious-blacksky-gen-3-7.md"}
+{"run": "2026-12-29T04:40Z", "id": "c4c532a74fc744", "title": "Chengdu Shuangliu rocket base", "decision": "duplicate", "reason": "no new info; same Interstellar Glory base reported since Jul", "post": ""}
+{"run": "2026-12-29T04:40Z", "id": "a0d615261736a80d", "title": "Kutryk 4th spacewalk", "decision": "covered", "reason": "spacewalk 103 posts", "post": "2026-12-27-iss-spacewalk-103-spare-pump-module-installed.md"}
