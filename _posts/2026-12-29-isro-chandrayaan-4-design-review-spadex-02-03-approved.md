@@ -4,6 +4,12 @@ date: 2026-12-29 05:50:00 +0000
 summary: "ISRO's year-end program report says the Chandrayaan-4 sample-return design review is done and that SpaDeX-02 and SpaDeX-03 docking missions are approved as stepping stones to the Moon and a station."
 category: moon
 story_key: isro-chandrayaan-4-cdr-spadex-02-03
+image:
+  path: https://images-assets.nasa.gov/image/KSC-08pd3405/KSC-08pd3405~large.jpg
+  alt: "Archive photo: ISRO's Chandrayaan-1 lifts off from Sriharikota in 2008"
+  credit: "KSC / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-08pd3405
 sources:
   - name: New Space Economy
     title: "India Completes Chandrayaan-4 Design Review and Approves Two Docking Projects"
