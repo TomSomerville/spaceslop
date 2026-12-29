@@ -4,6 +4,12 @@ date: 2026-12-29 19:46:00 +0000
 summary: "Boeing crews started several days of propellant loading on the Starliner-1 capsule at Kennedy, with an Atlas V launch targeted for no earlier than 2:35 p.m. EST on January 19."
 category: vehicles
 story_key: starliner-1-launch-prep
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20191218-PH-FMX01_0084/KSC-20191218-PH-FMX01_0084~large.jpg
+  alt: "Archive photo: a Starliner on an Atlas V at Space Launch Complex 41 before the 2019 Orbital Flight Test"
+  credit: "NASA/Frank Michaux"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20191218-PH-FMX01_0084
 sources:
   - name: NASA Commercial Crew Blog
     title: "NASA's Boeing Starliner-1: Spacecraft Fueling Begins"
