@@ -18,6 +18,4 @@ The clarification, reported by the Kazakh state news agency Qazinform, follows q
 
 Soyuz-5, called Sunkar in the joint Kazakh-Russian project, flew for the first time on April 30, 2026, carrying a mock payload rather than a satellite. The 2027 flight is the next test. Fregat is the conventional upper stage for flights that need to place payloads into precise or higher orbits, so ruling it out means the 2027 test will not demonstrate that kind of mission profile.
 
-For Kazakhstan, which has a long history of friction with Russia over toxic Proton rocket fuel, the assurance is as much about local politics as engineering.
-
 A note on sourcing: the page we could read was a short teaser carried in a partner feed, and the full Qazinform article was blocked to us. The word "heptyl" and the detail about the April flight come from search summaries of that coverage rather than the page itself, so treat those specifics as lightly sourced.
