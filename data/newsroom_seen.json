@@ -2646,9 +2646,9 @@
   "nasa.gov/mission/nasas-boeing-starliner-1",
   "nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
   "nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+  "science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
   "science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four",
   "science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
-  "science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
   "nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
   "science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
   "science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
@@ -2672,6 +2672,7 @@
   "nasa.gov/nasa-news-release-archive",
   "nasa.gov/news/nasa-media-contacts",
   "nasa.gov/nasa-web-privacy-policy-and-important-notices",
+  "science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
   "nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season",
   "science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
   "science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form",
@@ -6895,7 +6896,6 @@
   "avio.com/press-release/avio-spa-shareholders-meeting-approves-financial-statements-2021",
   "avio.com/press-release/avio-successful-flight-ariane-5-va229",
   "avio.com/press-release/avio-successfully-launches-sentinel-3-c-and-flex-satellites-with-vega-c-",
-  "avio.com/press-release/avio-successfully-launches-six-nimbus-sar-satellites-of-the-italian-iride-program-with-vega-c-",
   "avio.com/press-release/avio-successfully-launches-the-smile-satellite-with-vega-c-",
   "avio.com/press-release/avio-suspension-activities-launch-base-agreement-trade-unions-covid-19",
   "avio.com/press-release/avio-to-launch-copernicus-sentinel-3-c-and-flex-satellites-on-september-14th-2026-on-vega-c",
@@ -7060,7 +7060,8 @@
   "avio.com/press-release/press-realease/ariane-5-va231-successful-flight",
   "avio.com/press-release/press-realease/p120c-solid-rocket-motor-successfull-qualification-test",
   "avio.com/press-release/press-realease/successful-flight-ariane-5-va235",
-  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects"
+  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects",
+  "avio.com/press-release/avio-successfully-launches-six-nimbus-sar-satellites-of-the-italian-iride-program-with-vega-c-"
  ],
  "Thales Alenia Space": [
   "thalesaleniaspace.com/en/press-releases/first-6-iride-radar-satellites-built-thales-alenia-space-successfully-launched",
