@@ -4403,12 +4403,6 @@
   "isispace.nl/isispace-group-supplier-code-of-conduct"
  ],
  "Mynaric": [
-  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
-  "mynaric.com/blog/the-economics-of-constellations",
-  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
-  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
-  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
-  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond",
   "mynaric.com/news/mynarics-condor-optical-communications-terminal-achieves-bidirectional-space-to-ground-data-transfer-validating-the-companys-vision-for-scalable-optical-connectivity",
   "mynaric.com/news/mynaric-selected-for-esa-hydron-user-segment-demonstration-activities-under-element-3",
   "mynaric.com/news/mynaric-achieves-free-space-quantum-key-distribution-using-commercially-available-condor-mk3-terminals",
@@ -4537,7 +4531,13 @@
   "mynaric.com/news/mynaric-ag-announces-price-range-for-planned-ipo-and-publishes-securities-prospectus",
   "mynaric.com/news/mynaric-ag-specialist-in-laser-based-air-and-space-communication-networks-plans-ipo",
   "mynaric.com/news/mynaric-signs-design-and-manufacturing-services-agreement-with-airborne-wireless-network-inc",
-  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity"
+  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity",
+  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
+  "mynaric.com/blog/the-economics-of-constellations",
+  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
+  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
+  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
+  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond"
  ],
  "Andøya Space": [
   "andoyaspace.no/who-we-are/history/60-years-in-space",
@@ -6896,6 +6896,7 @@
   "avio.com/press-release/avio-spa-shareholders-meeting-approves-financial-statements-2021",
   "avio.com/press-release/avio-successful-flight-ariane-5-va229",
   "avio.com/press-release/avio-successfully-launches-sentinel-3-c-and-flex-satellites-with-vega-c-",
+  "avio.com/press-release/avio-successfully-launches-six-nimbus-sar-satellites-of-the-italian-iride-program-with-vega-c-",
   "avio.com/press-release/avio-successfully-launches-the-smile-satellite-with-vega-c-",
   "avio.com/press-release/avio-suspension-activities-launch-base-agreement-trade-unions-covid-19",
   "avio.com/press-release/avio-to-launch-copernicus-sentinel-3-c-and-flex-satellites-on-september-14th-2026-on-vega-c",
@@ -7060,8 +7061,7 @@
   "avio.com/press-release/press-realease/ariane-5-va231-successful-flight",
   "avio.com/press-release/press-realease/p120c-solid-rocket-motor-successfull-qualification-test",
   "avio.com/press-release/press-realease/successful-flight-ariane-5-va235",
-  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects",
-  "avio.com/press-release/avio-successfully-launches-six-nimbus-sar-satellites-of-the-italian-iride-program-with-vega-c-"
+  "avio.com/press-release/press-realease/worner-avio-key-player-future-european-projects"
  ],
  "Thales Alenia Space": [
   "thalesaleniaspace.com/en/press-releases/first-6-iride-radar-satellites-built-thales-alenia-space-successfully-launched",
