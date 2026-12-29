@@ -1,1 +1,30 @@
-{}
+{
+ "88a2e434e2a46b04": {
+  "first_kept": "2026-12-29T23:29:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-29T23:29:26+00:00",
+  "item": {
+   "title": "LG Heads to Space, Targets Satellite Mass-Production Era With Smartphone and Automotive Technology",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55Ti1tVExWeFBrdU9vcUtjTXdaVDkyNkt6WFBjLU1CYUt4VFBFeVZXWmJXcFF0M0VFLVpHaTBZY2xoVXVQTmhMdTRuNnhkdmpQZWJpdHJR?oc=5",
+   "summary": "",
+   "published": "2026-12-29T22:06+00:00",
+   "source": "뉴스1 (via Google News)",
+   "needs_original_url": true,
+   "id": "88a2e434e2a46b04"
+  }
+ },
+ "88cc5d94c605ed2a": {
+  "first_kept": "2026-12-29T23:29:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-29T23:29:26+00:00",
+  "item": {
+   "title": "우주로 가는 LG, 스마트폰·車 기술 활용 인공위성 양산시대 정조준",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrUFUya0EtbWI2M0lrSGEtQnhhQWhtcHk4M3lLSklHdmVxTHFNVEZMQy1WQ1ZnbFEzZ0pWUWFVcTl5d01DZzBwMGNyaTYzNmpNNjZUNDRmb3g5dw?oc=5",
+   "summary": "",
+   "published": "2026-12-29T22:01+00:00",
+   "source": "파이낸셜뉴스 (via Google News)",
+   "needs_original_url": true,
+   "id": "88cc5d94c605ed2a"
+  }
+ }
+}
