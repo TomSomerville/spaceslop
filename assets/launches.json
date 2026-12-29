@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:27:54+00:00",
+ "updated": "2026-12-29T19:43:53+00:00",
  "upcoming": [
   {
    "name": "Falcon 9 Block 5 | USSF-494",
@@ -32,7 +32,7 @@
   {
    "name": "Atlas V N22 | Starliner-1",
    "net": "2027-01-19T19:35:00Z",
-   "status": "To Be Confirmed",
+   "status": "Go for Launch",
    "provider": "United Launch Alliance",
    "location": "Cape Canaveral SFS, FL, USA"
   },
