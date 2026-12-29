@@ -11,6 +11,12 @@ sources:
   - name: Space Launch Schedule
     title: "The Fast And The Curious (BlackSky Gen-3 7)"
     url: https://www.spacelaunchschedule.com/launch/electron-the-fast-and-the-curious-blacksky-gen-3-7/
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20240521-PH-RKL01_0001/KSC-20240521-PH-RKL01_0001~large.jpg
+  alt: "Archive photo: NASA PREFIRE CubeSats encapsulated in an Electron payload fairing in New Zealand, May 2024"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20240521-PH-RKL01_0001
 ---
 
 Rocket Lab flew its last mission of 2026 on Sunday, December 27, launching an Electron named "The Fast And The Curious" from Launch Complex 1 on the Mahia Peninsula in New Zealand. The rocket delivered one Earth-imaging satellite to low Earth orbit. Liftoff came in the early morning hours US Eastern time, listed by Satnews as 8:56 a.m. EST (13:56 UTC). Space Launch Schedule logs 14:02 UTC, so trackers differ by a few minutes.
