@@ -4,6 +4,12 @@ date: 2026-12-29 01:20:00 +0000
 summary: "The classified USSF-494 Space Force mission has moved from December 27 to a Tuesday, December 29 evening window at Vandenberg, with a December 30 backup."
 category: launch
 story_key: ussf-494-falcon-9
+image:
+  path: https://images-assets.nasa.gov/image/AFRC2025-0170-07/AFRC2025-0170-07~large.jpg
+  alt: "A Falcon 9 stands vertical at Space Launch Complex 4 East, Vandenberg, ahead of the Sentinel-6B launch in November 2025 (archive photo, not USSF-494)"
+  credit: "NASA/Carla Thomas"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/AFRC2025-0170-07
 sources:
   - name: KEYT
     title: "USSF-494 Mission Set to Launch from Vandenberg Space Force Base Tuesday Night"
