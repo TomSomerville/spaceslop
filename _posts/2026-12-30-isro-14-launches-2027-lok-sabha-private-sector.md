@@ -29,4 +29,4 @@ Singh put India's space economy at about $9 billion today and expects $45 billio
 
 ## What to watch
 
-Fourteen government launches would be a steep climb from this year's four, by the minister's own count. The 2027 list already includes the uncrewed Gaganyaan G1 flight, targeted for the first quarter, and PSLV-C63 with TDS-01. The five non-government launches presumably depend on Indian private rocket makers reaching orbit, which none has yet done, though the reports do not name which vehicles are meant. Parliament answers are plans, not schedules, and ISRO's recent record against them is the point the opposition pressed.
+Fourteen government launches would be a steep climb from this year's four, by the minister's own count. The 2027 list already includes the uncrewed Gaganyaan G1 flight, targeted for the first quarter, and PSLV-C63 with TDS-01. The five non-government launches presumably depend on Indian private rocket makers reaching orbit, though the reports do not name which vehicles are meant. Parliament answers are plans, not schedules, and ISRO's recent record against them is the point the opposition pressed.
