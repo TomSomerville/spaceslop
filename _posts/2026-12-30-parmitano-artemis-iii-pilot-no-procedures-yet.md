@@ -4,6 +4,12 @@ date: 2026-12-30 08:10:00 +0000
 summary: "ESA's Luca Parmitano told the BBC that flying Artemis III means writing procedures, interfaces and software from scratch for a mission that docks Orion with two different landers."
 category: moon
 story_key: artemis-iii-parmitano-bbc
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Artemis_III_Orion_Crew_Module_%28jsc2025e016285%29.jpg/1280px-Artemis_III_Orion_Crew_Module_%28jsc2025e016285%29.jpg
+  alt: "Technicians work on the Artemis III Orion crew module at Kennedy Space Center (March 2025 archive photo)"
+  credit: "NASA Johnson Space Center / NASA/Rad Sinyak / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Artemis_III_Orion_Crew_Module_(jsc2025e016285).jpg
 sources:
   - name: BBC News (via finwire.io repost)
     title: "Luca Parmitano says Artemis III mission next step in moon landing"
