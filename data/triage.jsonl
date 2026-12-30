@@ -41684,3 +41684,4 @@
 {"run": "2026-12-30T10:30Z", "id": "caa4cfcc9b6e3c58", "title": "Germany early warning sats", "decision": "covered", "reason": "same event", "post": "2026-12-22-airbus-bundeswehr-two-geo-missile-warning-satellites.md"}
 {"run": "2026-12-30T10:30Z", "id": "b4e213469281c6eb", "title": "ISS third spacewalk", "decision": "covered", "reason": "same event", "post": "2026-12-29-iss-spacewalk-104-complete-loop-b-cooling-restored.md"}
 {"run": "2026-12-30T10:30Z", "id": "22e7aa82c0025c87", "title": "ESA Boost call", "decision": "retry", "reason": "original unreadable", "post": ""}
+{"run":"2026-12-30T10:50Z","id":"batch","title":"run triage summary","decision":"write","reason":"QKD, Tuoyu Lanyue, BBBS written; PLD covered (2026-12-22 WDR post); SpaceNews China startups paywalled retry; Pakistan deal old; Starlink India routine; rest out-of-scope","post":""}
