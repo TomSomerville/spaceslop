@@ -1,8 +1,8 @@
 {
  "30d5a57fbd76eeba": {
   "first_kept": "2026-12-30T20:16:48+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-30T20:59:02+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-30T21:17:50+00:00",
   "item": {
    "title": "秋田：再使用ロケット実験計画 ＪＡＸＡなど 秋田県能代市で地上燃焼試験へ ：地域ニュース",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XWUxQek82a3A2NzhwNEgtZmdqT2swb1d6ZUlocXQ2aGtKSm00Vk5RZFpOTF9GandxNWZwWkRjTWRUeUZhTy1PbWxSbHVFUHZqeVp4eUREUUFDNlh3anBtMktDMzdsc0ZobGpKWmNKTVU?oc=5",
@@ -15,8 +15,8 @@
  },
  "7e95ad7a66123b08": {
   "first_kept": "2026-12-30T20:33:00+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-30T20:59:02+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-30T21:17:50+00:00",
   "item": {
    "title": "岩手：宮古に宇宙産業拠点を ロケット開発ＣＥＯ 来年２～３月 打ち上げ実験へ ：地域ニュース",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ba0tQTjM0WHRaSktjVG1Yc2QtZEFsMGd1ZDQ0RnFBSlktQmlJUTFBeGtZTzlYblRHV0pZa2p4T25HRHQ4Q2lsd1F0OVdFaUpXcmV0U25jMmxkS3c1X1BmQVRwYVhmV0VBWG9fbTFRZTM?oc=5",
@@ -25,34 +25,6 @@
    "source": "読売新聞 (via Google News)",
    "needs_original_url": true,
    "id": "7e95ad7a66123b08"
-  }
- },
- "383fbd288970ad7e": {
-  "first_kept": "2026-12-30T20:59:02+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-30T20:59:02+00:00",
-  "item": {
-   "title": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWVsTzRRWVNiakwxNGlUWjJxWVlRTnZaY0JXcmhhUWk3amplYmZrU1g0aHd2UW1tYU03ek1obDdmUW1JVU1JZEs3SGxveG5jOVlzdk5oUmwycHhPTFh4UGR3cVlTMTh5ekwzOXRlYzBTY1BxSnZnVXVTeF9HaUQ1a1RMYWJkdUJ4ZHdFdFVEZ2U0UTQ5TWc?oc=5",
-   "summary": "",
-   "published": "2026-12-30T20:38+00:00",
-   "source": "Yahoo Finance (via Google News)",
-   "needs_original_url": true,
-   "id": "383fbd288970ad7e"
-  }
- },
- "3a9215c46f351808": {
-  "first_kept": "2026-12-30T20:59:02+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-30T20:59:02+00:00",
-  "item": {
-   "title": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1F6T2tadkV5c0VqNDcwZzFYNENYM2FJVGxENWg2emlzVmVGSmRrQndoWjduU1gzZGxIN01JeU5SRUJmQjVYMGMwR2NrRmo4R0VnSi1xUkdlWUpjdGJCV1dVeDdiTkdhR1g4dGZVajg1eGZ4Z3NpQW9rVUtGWkZib3lGM25OUlVMQldJbE1UQ2hjLXVEMDE5NFhYLW1QR0ZNSDQ0TjhaTlg3cTRBcEZId3I4b0xpSWVHanpwNTdwWGZnU0NxakxTNU1meUtJY0p1VlQ5b1gyb2xyN1pm?oc=5",
-   "summary": "",
-   "published": "2026-12-30T20:38+00:00",
-   "source": "Stocktwits (via Google News)",
-   "needs_original_url": true,
-   "id": "3a9215c46f351808"
   }
  }
 }
