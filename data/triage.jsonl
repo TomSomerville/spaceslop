@@ -41373,3 +41373,12 @@
 {"run": "2026-12-30T06:20Z", "id": "c2710a33188252fa", "title": "ESA and JAXA team up on planetary defence, Ramses mission to asteroid Apophis", "decision": "duplicate", "reason": "old May 2026 news", "post": ""}
 {"run": "2026-12-30T06:20Z", "id": "816cd6ee384fc0a3", "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat By Investing.com", "decision": "out-of-scope", "reason": "see decision", "post": ""}
 {"run": "2026-12-30T06:20Z", "id": "3872cf724c495c67", "title": "\ud83c\udfd7\ufe0f Miami Architecture & Engineering Roles With Multiple Openings", "decision": "out-of-scope", "reason": "see decision", "post": ""}
+{"run": "2026-12-30T06:50Z", "id": "2cce683a0f580133", "title": "China records 101 rocket launches in 2026", "decision": "covered", "reason": "China annual launch tally already covered", "post": "2026-12-29-china-cnsa-66-commercial-launches-100-plus-2027.md"}
+{"run": "2026-12-30T06:50Z", "id": "aabb8a6082cf609a", "title": "SpaceX plans 605 satellites for the moon", "decision": "covered", "reason": "same FCC filing", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2026-12-30T06:50Z", "id": "b1ad394dd20b7edb", "title": "Isro finalises test vehicle design, launch and landing site for reusable rocket", "decision": "write", "reason": "new LAT-01 news", "post": "2026-12-30-isro-lat-01-reusable-rocket-test-vehicle-design-sriharikota.md"}
+{"run": "2026-12-30T06:50Z", "id": "90209b73f5f22d49", "title": "Bonn construction", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-30T06:50Z", "id": "6fe70a8c60bfec62", "title": "Romblon sea turtle deaths", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-30T06:50Z", "id": "71655c2e8f912bf5", "title": "ISS third spacewalk cooling pump", "decision": "covered", "reason": "same event", "post": "2026-12-29-iss-spacewalk-104-complete-loop-b-cooling-restored.md"}
+{"run": "2026-12-30T06:50Z", "id": "bb1edaa48ebb9398", "title": "Kutryk fifth spacewalk", "decision": "covered", "reason": "same spacewalk series", "post": "2026-12-29-iss-spacewalk-104-final-cooling-pump-connections.md"}
+{"run": "2026-12-30T06:50Z", "id": "b4e7a7984aaec110", "title": "Third spacewalk repair ISS cooling", "decision": "covered", "reason": "same event", "post": "2026-12-29-iss-spacewalk-104-complete-loop-b-cooling-restored.md"}
+{"run": "2026-12-30T06:50Z", "id": "c7e3baf7fb072f3d", "title": "Busan top 10 news", "decision": "out-of-scope", "reason": "not space", "post": ""}
