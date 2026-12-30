@@ -1,1 +1,16 @@
-{}
+{
+ "ec016913631592ed": {
+  "first_kept": "2026-12-30T05:19:47+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T05:19:47+00:00",
+  "item": {
+   "title": "Portugal’s space sector attracts €340m in funding",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUUVQeDBSS3JLeG5ybi1FdWNLRnBxWXc4aUJZY1dxdkozd2F6Mmh4dEl6eHZtR2YxUWQ0ZjlSbVlsd0t0XzNVb2xzejdpY3FmcDM3NnljaWllSDFQdnNPaFpsY1BRVk9XLUFDcVAyUDNDVHFRc3MxYkx4eGVTdnk0NzBubXNheXZ6Y3VoZ3lKRUhzbTZraV9nblA0MHNkMTMyOWtJ?oc=5",
+   "summary": "",
+   "published": "2026-12-30T03:00+00:00",
+   "source": "AICEP (via Google News)",
+   "needs_original_url": true,
+   "id": "ec016913631592ed"
+  }
+ }
+}
