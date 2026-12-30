@@ -8,6 +8,12 @@ sources:
   - name: European Spaceflight
     title: "UK Government Offers No Assurances That Its Access to Starshield Won't Be Restricted"
     url: https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/10th_Mountain_Division_utilizes_the_Starshield_during_Combined_Resolve_%288831222%29.jpg/1280px-10th_Mountain_Division_utilizes_the_Starshield_during_Combined_Resolve_%288831222%29.jpg
+  alt: "A Starshield terminal in use by U.S. Army soldiers during a 2025 exercise in Germany (archive photo)"
+  credit: "U.S. Army photo by Capt. Thomas McCarty / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:10th_Mountain_Division_utilizes_the_Starshield_during_Combined_Resolve_(8831222).jpg
 ---
 
 The UK government has not said what, if anything, would stop SpaceX from restricting British military access to Starshield. In a written parliamentary answer dated 21 December, Defence Minister Louise Sandher-Jones confirmed the service is contracted under SpaceX's "standard terms and conditions" and named no specific contractual protections, European Spaceflight reported on 30 December.
