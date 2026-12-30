@@ -42632,3 +42632,15 @@
 {"run": "2026-12-30T21:30Z", "id": "a401be6649cd7bbe", "title": "Wyoming Skies: Looking up at the first skies of 2027", "decision": "out-of-scope", "reason": "not space industry / stock commentary / filler", "post": ""}
 {"run": "2026-12-30T21:30Z", "id": "4fb62d785cfc6850", "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab", "decision": "covered", "reason": "ISS spacewalk repair", "post": "2026-12-29-iss-spacewalk-104-complete-loop-b-cooling-restored.md"}
 {"run": "2026-12-30T21:30Z", "id": "58bcdc3e393aa516", "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says", "decision": "out-of-scope", "reason": "not space industry / stock commentary / filler", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "148782fd2d0adeee", "title": "Form 424B3 Quantum Space, Inc.", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "e42b98ffdd8a4acc", "title": "'All on us': Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS | CBC News", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "a244f1826451aaaf", "title": "Elon Musk pushes back on report SpaceX covertly used Anthropic's AI to train its chatbot", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "242420bc3d764c79", "title": "Did SpaceX steal Anthropic’s code to train Grok? Elon Musk pushes back on claims", "decision": "covered", "reason": "already on site", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "16414e56f2d0fa1d", "title": "Satellogic Director Kennedy Sells 40,000 Shares", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "e062048da455b764", "title": "Pentagon Seeks New Weapons to Counter Jet-Powered Drones Used by Russia and Iran", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "30d5a57fbd76eeba", "title": "秋田：再使用ロケット実験計画 ＪＡＸＡなど 秋田県能代市で地上燃焼試験へ ：地域ニュース", "decision": "retry", "reason": "no readable original after repeated attempts", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "7e95ad7a66123b08", "title": "岩手：宮古に宇宙産業拠点を ロケット開発ＣＥＯ 来年２～３月 打ち上げ実験へ ：地域ニュース", "decision": "retry", "reason": "no readable original after repeated attempts", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "777de91183f13f7d", "title": "Watch live: First Celeste launch", "decision": "duplicate", "reason": "old/already covered items", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "a82a493dcd0b2382", "title": "달까지 뻗치는 미국의 군사력…트럼프, 우주 공격 작전 공식화", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "d7645d0614ff1c44", "title": "International Charter ‘Space and Major Disasters’ welcomes Japanese space agency as latest member", "decision": "duplicate", "reason": "old/already covered items", "post": ""}
+{"run": "2026-12-30T21:45Z", "id": "4911c8d3aa9c1fbd", "title": "[기획] 일본 방위비 13조3900억 엔 사상 최대…무인기·장거리 미사일·잠수함 증강", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
