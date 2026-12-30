@@ -1,8 +1,8 @@
 {
  "ec016913631592ed": {
   "first_kept": "2026-12-30T05:19:47+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-30T05:19:47+00:00",
+  "attempts": 2,
+  "last_tried": "2026-12-30T05:29:51+00:00",
   "item": {
    "title": "Portugal’s space sector attracts €340m in funding",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUUVQeDBSS3JLeG5ybi1FdWNLRnBxWXc4aUJZY1dxdkozd2F6Mmh4dEl6eHZtR2YxUWQ0ZjlSbVlsd0t0XzNVb2xzejdpY3FmcDM3NnljaWllSDFQdnNPaFpsY1BRVk9XLUFDcVAyUDNDVHFRc3MxYkx4eGVTdnk0NzBubXNheXZ6Y3VoZ3lKRUhzbTZraV9nblA0MHNkMTMyOWtJ?oc=5",
@@ -11,6 +11,20 @@
    "source": "AICEP (via Google News)",
    "needs_original_url": true,
    "id": "ec016913631592ed"
+  }
+ },
+ "6b204ed7b676a064": {
+  "first_kept": "2026-12-30T05:29:51+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T05:29:51+00:00",
+  "item": {
+   "title": "Chairman of ISRO to retire in January-who will make it?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONlYyektxR1Z0RGlXOU9wV054QXl4MUxZMDFfbnZ1LTVZU3pxUHltN2VNTWRBSVBHX2w1d2c2bjY0RncwUW9WeEF2WnNyRk1xTjIzenFTZENXbE1ObkZnTlRZbTdmQTI3U2trdXJ1cFplenZtUGFpenRZRmdtdW9jaUxrdXNST2FMejZHcHV6cE9ZS2taTGJMVA?oc=5",
+   "summary": "",
+   "published": "2026-12-30T04:57+00:00",
+   "source": "Whispers in the Corridors (via Google News)",
+   "needs_original_url": true,
+   "id": "6b204ed7b676a064"
   }
  }
 }
