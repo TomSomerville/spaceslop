@@ -41461,3 +41461,21 @@
 {"run": "2026-12-30T07:45Z", "id": "663e355baa06217f", "title": "\uc0ac\ucc9c\uc6b0\uc8fc\ud56d\uacf5\uc120, \uc81c5\ucc28 \uad6d\uac00\ucca0\ub3c4\ub9dd \uad6c\ucd95\uacc4\ud68d \ucd5c\uc885 \ubc18\uc601!", "decision": "out-of-scope", "reason": "routine Starlink/stock/astronomy/unrelated", "post": ""}
 {"run": "2026-12-30T07:45Z", "id": "7100179c0c938d99", "title": "\uc2a4\ud398\uc774\uc2a4X, \ub2ec-\uc9c0\uad6c \uc704\uc131\ud1b5\uc2e0 \u2018\ub8e8\ub098\ub9c1\ud06c\u2019 \ucd94\uc9c4\u2026FCC\uc5d0 \uc2e0\uccad\uc11c", "decision": "covered", "reason": "same event", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
 {"run": "2026-12-30T07:45Z", "id": "45105ddcec8cc95f", "title": "Artemis III rocket rolls out onto Launch Pad 39B", "decision": "covered", "reason": "same event", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-30T08:00Z", "id": "386249904b7c2808", "title": "", "decision": "covered", "reason": "Starliner fueling", "post": "2026-12-29-starliner-1-fueling-begins-january-19-launch.md"}
+{"run": "2026-12-30T08:00Z", "id": "957b681dbfbf3749", "title": "", "decision": "retry", "reason": "Astranis podcast preview only; no readable primary source", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "4929a17b27a0a603", "title": "", "decision": "covered", "reason": "maglev lunar vehicle", "post": "2026-12-30-china-maglev-lunar-vehicle-southwest-jiaotong-lab-test.md"}
+{"run": "2026-12-30T08:00Z", "id": "0c4908ef7c157e30", "title": "", "decision": "out-of-scope", "reason": "stock picks", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "ffc24edffdf5c133", "title": "", "decision": "covered", "reason": "China launch record", "post": "2026-12-29-china-cnsa-66-commercial-launches-100-plus-2027.md"}
+{"run": "2026-12-30T08:00Z", "id": "cc8c8ae373850e0e", "title": "", "decision": "out-of-scope", "reason": "geopolitics", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "8e098071f780150b", "title": "", "decision": "out-of-scope", "reason": "NASA giveaway, not industry", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "7b84ee9ee20e9313", "title": "", "decision": "covered", "reason": "Lunarlink", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2026-12-30T08:00Z", "id": "0aac28841092fbf0", "title": "", "decision": "out-of-scope", "reason": "AI video", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "d7e570ad9badf49e", "title": "", "decision": "out-of-scope", "reason": "CGTN page has no substance; Shenzhou-24 covered", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "c2f8fa10547189f7", "title": "", "decision": "write", "reason": "Parmitano Artemis III", "post": "2026-12-30-parmitano-artemis-iii-pilot-no-procedures-yet.md"}
+{"run": "2026-12-30T08:00Z", "id": "e0d7ca54155307c0", "title": "", "decision": "out-of-scope", "reason": "university hobby rocket", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "fb962c41d2fa5aa8", "title": "", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "0dae5f4ae52e8a18", "title": "", "decision": "covered", "reason": "Lunarlink", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2026-12-30T08:00Z", "id": "3d84fec41f128363", "title": "", "decision": "out-of-scope", "reason": "Form 4 filing", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "3c95598787453618", "title": "", "decision": "out-of-scope", "reason": "stock movers", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "30e514b45b2bd3d4", "title": "", "decision": "out-of-scope", "reason": "lunar sample science", "post": ""}
+{"run": "2026-12-30T08:00Z", "id": "e55af65bb67b6b20", "title": "", "decision": "out-of-scope", "reason": "photographer feature", "post": ""}
