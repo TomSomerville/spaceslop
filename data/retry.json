@@ -1,8 +1,8 @@
 {
  "957b681dbfbf3749": {
   "first_kept": "2026-12-30T07:59:28+00:00",
-  "attempts": 5,
-  "last_tried": "2026-12-30T08:59:11+00:00",
+  "attempts": 6,
+  "last_tried": "2026-12-30T09:16:26+00:00",
   "item": {
    "title": "Astranis cuts satellite structural lead times from over a year to a single day",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHYzNURoV3dwSS0xMTh5MkRBM2p1VUdCeFdPUVNxaWt4OVBWMWt3V0pMbmFTOVVYTzZwTlRENDlxcTFOdWoxZEl1cms3LV82SUY3R2E3THpMN2lDeXFoU2pmamc1d05heXUxbDA3eG44cUpOUkQ1NkpzcUwtLTJySGZFcFBfZXRrZUs5b0lQcmRVSFhIZGpXc28zMGpqWXZqWThpZURucGxWb2t4b092aUJ3?oc=5",
@@ -11,6 +11,20 @@
    "source": "Dealroom (via Google News)",
    "needs_original_url": true,
    "id": "957b681dbfbf3749"
+  }
+ },
+ "01f0b58c6d88593c": {
+  "first_kept": "2026-12-30T09:16:26+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T09:16:26+00:00",
+  "item": {
+   "title": "拓宇攬月獲百度旗下基金等入股 聚焦航天科技 作者 智通財經 - Investing.com 香港",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQ05ZaE1hVWtiRG9zcUl2YW1OLVo4NURHSjc5UENNTW54eElSSmg5dFFhSy1wY2VaaC1aRXkyUDRBa2NhS0haLTRVemhCYzAyWHZETjhxWVZMeEJQYi1DQ0ZpaGU5a19BZjg1bm5YY1I?oc=5",
+   "summary": "",
+   "published": "2026-12-30T09:06+00:00",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞 (via Google News)",
+   "needs_original_url": true,
+   "id": "01f0b58c6d88593c"
   }
  }
 }
