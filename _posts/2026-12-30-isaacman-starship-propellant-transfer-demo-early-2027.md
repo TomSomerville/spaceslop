@@ -4,6 +4,12 @@ date: 2026-12-30 10:47:00 +0000
 summary: "NASA's administrator says he has no doubt Starship can move propellant between vehicles in orbit; the open question is efficiency, and he wants SpaceX to attempt it early next year."
 category: moon
 story_key: starship-propellant-transfer-demo-2027
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of a Starship launch from Starbase seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: Starlust
     title: "NASA Administrator Isaacman hopes to see SpaceX's Starship fuel transfer test 'as early in 2027 as possible'"
