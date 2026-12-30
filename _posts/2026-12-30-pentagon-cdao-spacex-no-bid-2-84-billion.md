@@ -33,6 +33,4 @@ Yahoo also reports a second, much smaller SpaceX award from the same office: a $
 
 The Wall Street Journal reported in July that SpaceX was in talks with the Defense Department to supply data-center capacity for running AI models, a deal that could be worth several billion dollars. Both outlets stress that nothing in the filings ties those talks to this agreement, so any connection is speculation.
 
-The Pentagon's inspector general opened an audit in November of how the department makes awards of this type, according to a summary of the coverage; the audit does not name SpaceX or the AI office.
-
 The deal lands as SpaceX's government business keeps widening beyond launch. For now, the filings leave open what the Pentagon is actually buying.
