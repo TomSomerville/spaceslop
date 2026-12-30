@@ -1,8 +1,8 @@
 {
  "957b681dbfbf3749": {
   "first_kept": "2026-12-30T07:59:28+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-30T08:16:10+00:00",
+  "attempts": 3,
+  "last_tried": "2026-12-30T08:29:31+00:00",
   "item": {
    "title": "Astranis cuts satellite structural lead times from over a year to a single day",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHYzNURoV3dwSS0xMTh5MkRBM2p1VUdCeFdPUVNxaWt4OVBWMWt3V0pMbmFTOVVYTzZwTlRENDlxcTFOdWoxZEl1cms3LV82SUY3R2E3THpMN2lDeXFoU2pmamc1d05heXUxbDA3eG44cUpOUkQ1NkpzcUwtLTJySGZFcFBfZXRrZUs5b0lQcmRVSFhIZGpXc28zMGpqWXZqWThpZURucGxWb2t4b092aUJ3?oc=5",
@@ -11,6 +11,34 @@
    "source": "Dealroom (via Google News)",
    "needs_original_url": true,
    "id": "957b681dbfbf3749"
+  }
+ },
+ "c068cae62fa464f8": {
+  "first_kept": "2026-12-30T08:29:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T08:29:31+00:00",
+  "item": {
+   "title": "ISRO's launch plans unaffected by private players, 14 missions lined up for 2027: Jitendra Singh in LS",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUHlIaDFURmUtd1FzYkxGLVBrUUFTaHdCQWVLMHB1NmFmcmxFN0xuN3VSbnZXVUV2ejFQY09lQnllQi03dmp1LU9SN0tFQU1wZnRlY1Ftd3BXSkQwVmZxWXF3eW1CVjhLNkE1Z1VFZGJjM0lyeEZvWXJRS0xnbnNrdjd1WkR4eGREQ1NUNnNkdk50QVFVSk5JVVgzWUR2RHFLWXhLOXdyS0hGcHo0eGJ5eVhndjdubklzay1iVDh3ZjNYSkhOS0RoZXU1Qy0tLUtVaXlUOWIwbzJvdzMzbjZfUjREbG7SAfIBQVVfeXFMT00zLTNKVnF3WTNKV19QUEN0a0kzdWFoQUlOTTZwMVA5bm1qSXFGdmU1ZW1NRXNLODFtOUhtV0pIRnUzMlF1ek5tdndyVFVMcXNYYW9VbGV1TlN0NHE5c2kxX3Bld2JKd2F6aEZtWXRodC1QNkFJaTBHWjluVDQwMTdyZkFZNDlKbFVSZWlOMUpaNzRuRExFQTdOQUZFUXFzb1hoRVlLQW5CWDhNVy04WDQ2eGZ5U1lqLVBzSUlyUXZMaUcwN1J1VHVSSGc0TXVKQnlGN0ozRWE5MmhKNklwVjE3Q09naGZsN3VfbnZkZl9iRGc?oc=5",
+   "summary": "",
+   "published": "2026-12-30T08:17+00:00",
+   "source": "The New Indian Express (via Google News)",
+   "needs_original_url": true,
+   "id": "c068cae62fa464f8"
+  }
+ },
+ "bef40181166161d0": {
+  "first_kept": "2026-12-30T08:29:31+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T08:29:31+00:00",
+  "item": {
+   "title": "Shashi Tharoor questions ISRO's gap between announced and actual launches in Lok Sabha",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3pDVlVLQVFKNUwyMlRfMFEwa1N2cEtncEs5Q0dNQmZVS2hPdHdfMFI0WE5IVThobEZfWVFyTzJMcmRIMEpxZVZ5Nnc0TkpIN2loX2tiRC04U0tJdHhYVGpZdFFsd21tRTdMay1sNC11LWF2OVR5SGgyNy16WUxpSGQ5RjdpLU53ZVlUMkRBOHcxUGVYUG93VTFDdHQtMEs3NGJNWXpwcHdOZUFsNW83alo2REdySDBld19BT1pQZ0xxZWFBVDJoelZR?oc=5",
+   "summary": "",
+   "published": "2026-12-30T07:39+00:00",
+   "source": "Big News Network.com (via Google News)",
+   "needs_original_url": true,
+   "id": "bef40181166161d0"
   }
  }
 }
