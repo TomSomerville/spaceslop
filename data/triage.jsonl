@@ -42581,3 +42581,13 @@
 {"run": "2026-12-30T20:40Z", "id": "9e2303477de3d4be", "title": "Starlink among 3 satcom licences", "decision": "out-of-scope", "reason": "routine Starlink country availability", "post": ""}
 {"run": "2026-12-30T20:40Z", "id": "e1c5e6d70d39901f", "title": "SoCal New Year storm", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2026-12-30T20:40Z", "id": "053ecc1994462842", "title": "Moon rocket 12 hours 4 miles", "decision": "out-of-scope", "reason": "old rollout explainer", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "b45ab235182147e0", "title": "NASA sets Jan. 6 fueling test for Artemis III rocket", "decision": "covered", "reason": "same event covered by Dec 22 and Dec 28 posts", "post": "2026-12-22-artemis-iii-short-stack-rollout-dec-28-tanking-jan-6.md"}
+{"run": "2026-12-30T21:10Z", "id": "7ecdf0d7331999a3", "title": "Bird photobombs Artemis III", "decision": "out-of-scope", "reason": "trivia", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "383fbd288970ad7e", "title": "Musk cut off Anthropic usage over tainted data", "decision": "retry", "reason": "no readable primary source found", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "3a9215c46f351808", "title": "Musk cut off Anthropic usage over tainted data (Stocktwits)", "decision": "retry", "reason": "duplicate of above, no source found", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "d9449ee943c4e969", "title": "Nvidia vs SpaceX investment prediction", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "30d5a57fbd76eeba", "title": "Akita reusable rocket ground firing test JAXA", "decision": "retry", "reason": "could not find original Yomiuri article", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "7e95ad7a66123b08", "title": "Iwate Miyako space industry hub rocket CEO", "decision": "retry", "reason": "could not find original Yomiuri article", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "dfa355e69e990069", "title": "Relativity rocket through Long Beach", "decision": "covered", "reason": "terran-r convoy post", "post": "2026-12-30-terran-r-first-stage-convoy-long-beach-stennis.md"}
+{"run": "2026-12-30T21:10Z", "id": "2190029ce92436b0", "title": "Vandenberg 48th launch of 2026", "decision": "out-of-scope", "reason": "routine, image caption", "post": ""}
+{"run": "2026-12-30T21:10Z", "id": "ecb0340d74dd51bc", "title": "Smile arrives at Europe's Spaceport", "decision": "out-of-scope", "reason": "stale ESA item from March 2026", "post": ""}
