@@ -41001,3 +41001,18 @@
 {"run": "2026-12-30 00:10", "id": "06bb6790cda0c6c0", "title": "\u6e2f\u5e9c\u516c\u4f48\u7c21\u5316\u7533\u8acb\u71df\u8fa6\u4f4e\u8ecc\u885b\u661f\u724c\u7167\u5be9\u6279\u5b89\u6392\u8ca1\u7d93\u65b0\u805eFinancial News", "decision": "covered/out-of-scope", "reason": "already on site, stale, non-space, or no new readable detail", "post": ""}
 {"run": "2026-12-30 00:10", "id": "3ff5fbf6cbbef2a9", "title": "We Asked 47 People Which AI Subscriptions They Kept and Cancelled in 2026", "decision": "covered/out-of-scope", "reason": "already on site, stale, non-space, or no new readable detail", "post": ""}
 {"run": "2026-12-30 00:10", "id": "0aea72705cc6a396", "title": "Best Plant Identification App: 5 Rivals Tested", "decision": "covered/out-of-scope", "reason": "already on site, stale, non-space, or no new readable detail", "post": ""}
+{"run": "2026-12-30T00:20Z", "id": "e65cbdcc3e189d4a", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2026-12-30T00:20Z", "id": "89d3e147ba6cf7ff", "title": "", "decision": "covered", "reason": "same event", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2026-12-30T00:20Z", "id": "14216eff73320462", "title": "", "decision": "covered", "reason": "spacewalk 104", "post": "2026-12-29-iss-spacewalk-104-complete-loop-b-cooling-restored.md"}
+{"run": "2026-12-30T00:20Z", "id": "132d797e6b6fcd3d", "title": "", "decision": "covered", "reason": "spacewalk 104", "post": "2026-12-29-iss-spacewalk-104-complete-loop-b-cooling-restored.md"}
+{"run": "2026-12-30T00:20Z", "id": "539c8e6c3a8e6726", "title": "", "decision": "covered", "reason": "spacewalk 104", "post": "2026-12-29-iss-spacewalk-104-complete-loop-b-cooling-restored.md"}
+{"run": "2026-12-30T00:20Z", "id": "af8c036124b6f97c", "title": "", "decision": "out-of-scope", "reason": "IPO market commentary", "post": ""}
+{"run": "2026-12-30T00:20Z", "id": "61d9b12bc3c717a1", "title": "", "decision": "out-of-scope", "reason": "federal procurement, not space", "post": ""}
+{"run": "2026-12-30T00:20Z", "id": "49216aa69c07619a", "title": "", "decision": "covered", "reason": "China 99 launches", "post": "2026-12-27-china-99-orbital-launches-2026-annual-record.md"}
+{"run": "2026-12-30T00:20Z", "id": "a1cd2febd04c2743", "title": "", "decision": "out-of-scope", "reason": "stale ESA page republished; VA271 flew in November", "post": ""}
+{"run": "2026-12-30T00:20Z", "id": "8b1907e3b8652956", "title": "", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-30T00:20Z", "id": "99fb875ed9d431de", "title": "", "decision": "out-of-scope", "reason": "MTG-I2 launched in August; stale ESA release", "post": ""}
+{"run": "2026-12-30T00:20Z", "id": "1a77a54bb5492ef7", "title": "", "decision": "covered", "reason": "Nvidia discount", "post": "2026-12-29-musk-denies-nvidia-discount-spacex-same-price.md"}
+{"run": "2026-12-30T00:20Z", "id": "cc88ea81a9390b98", "title": "", "decision": "covered", "reason": "Artemis III rollout", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
+{"run": "2026-12-30T00:20Z", "id": "5eab96738d789745", "title": "", "decision": "retry", "reason": "could not find readable source", "post": ""}
+{"run": "2026-12-30T00:20Z", "id": "b3f472142acd6124", "title": "", "decision": "retry", "reason": "could not find readable source", "post": ""}
