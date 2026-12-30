@@ -1,1 +1,44 @@
-{}
+{
+ "325fbf7c41e53ef8": {
+  "first_kept": "2026-12-30T22:28:41+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T22:28:41+00:00",
+  "item": {
+   "title": "Musk disputes report on SpaceX's covert use of Claude to train Grok",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYnY2djJTa2txTXhJSmpwMEhMaGRRcFZPZGoyTTlmaGhocTFyWkI0YjI5WjlDS0R3ZFozSEpkUC1QZXlldUhjTkJ3LV9udEFGSjRTV242ckYxa0lITWN4QVRndTFaV0pqWHZEMVlmTG9QcDd6YXAtdU5HRTZFNEpIUHlQbFFMRDlCeldoQmZJVDhXQ1ctMjVodTZsbFFEUDBoMjlr?oc=5",
+   "summary": "",
+   "published": "2026-12-30T22:21+00:00",
+   "source": "Anadolu Ajansı (via Google News)",
+   "needs_original_url": true,
+   "id": "325fbf7c41e53ef8"
+  }
+ },
+ "c12a7e1497dc632f": {
+  "first_kept": "2026-12-30T22:28:41+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T22:28:41+00:00",
+  "item": {
+   "title": "NASA’s moon rocket gets a dress rehearsal — without leaving the ground",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmhXVmZ1UUlSMFdkSEpUaGczbmMtZVFOU3JoeWpWbDVhVDZrSHJQUjVTdUU3VGNCZDNqQllWbEFSc2x4bmhwYm5DdHUzOEl4c1JVMTREV3ZvRHZacy1Qd00wMUVMOENrSFFTV2lNMktKTXF4WTBVR0JxX0F6Q0ZvZkR5aDY2dUE?oc=5",
+   "summary": "",
+   "published": "2026-12-30T20:55+00:00",
+   "source": "WESH (via Google News)",
+   "needs_original_url": true,
+   "id": "c12a7e1497dc632f"
+  }
+ },
+ "055d488466672902": {
+  "first_kept": "2026-12-30T22:28:41+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T22:28:41+00:00",
+  "item": {
+   "title": "DeltaOrbit: in-space methane-oxygen propulsion",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLTVDcnZnbHhHTjhHME1WcDNVLWl4MDlsbXF2elJCcGpqYTI1ekFqUXJqeERReURNejgyV3V2c2J6ZHVBbFB0cHhkbDRiU3JvQ2REYjhmZmw2UHFwaTFLdjVrUk12aEVFYTdFc016dkFSazVGakstNnBOek5MTTNISE9JejhNWGRqNnpNeGdNdVE5aXZ4d1RTem9fWHNYMllmeEl0ejhGM0g4RzFnVWxoZUxQQkJVVVhJYVJvNVRIMk82TXBYUU1uV3daZ2RPLXBJMTRJemxkZHZKVmptWWc?oc=5",
+   "summary": "",
+   "published": "2026-12-30T10:43+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "055d488466672902"
+  }
+ }
+}
