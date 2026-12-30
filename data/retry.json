@@ -1,1 +1,16 @@
-{}
+{
+ "b538a6c6fe59cefb": {
+  "first_kept": "2026-12-30T02:16:52+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-30T02:16:52+00:00",
+  "item": {
+   "title": "Space Forge’s Pridwen heat shield is deploying in orbit",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONmplMF9WaTFpZHRVdlRWczJhelNNUmYzVXNxaVVDN3pfQUVIZ1pVUWwxOUY1eC1IRm1XaUtscjVmTEdzZ1E1SUk0bkI3dmI1NjY0MDV3Tl9iZGx4dUFJWnZLX1hPM3hISHZYT195V2hJM1JMT2pwaUdNWmlOSF93SGFZMWIyVV80TWc?oc=5",
+   "summary": "",
+   "published": "2026-12-30T02:00+00:00",
+   "source": "space & defense (via Google News)",
+   "needs_original_url": true,
+   "id": "b538a6c6fe59cefb"
+  }
+ }
+}
