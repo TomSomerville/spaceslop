@@ -4,6 +4,12 @@ date: 2026-12-30 23:55:00 +0000
 summary: "Super Heavy Booster 25, the likely first stage for Starship Flight 18, has moved to Massey's Test Site at Starbase for liquid-nitrogen proof testing."
 category: vehicles
 story_key: starship-booster-25-cryo
+image:
+  path: https://images-assets.nasa.gov/image/NHQ20261217_admin_0003/NHQ20261217_admin_0003~large.jpg
+  alt: "Archive photo: a different booster, Super Heavy Booster 24, in transport at Kennedy Space Center"
+  credit: "NASA/John Kraus"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ20261217_admin_0003
 sources:
   - name: Starlust
     title: "Watch: Starship Flight 16's Ship 43 meets Flight 18's Booster 25 after historic double catch"
