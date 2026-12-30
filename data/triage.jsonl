@@ -41130,3 +41130,9 @@
 {"run": "2026-12-30T02:20Z", "id": "8b8716a9b025ab68", "title": "ESA’s Cluster satellites in closest-ever ‘dance in space’", "decision": "out-of-scope", "reason": "stock/filler/science/local/unrelated", "post": ""}
 {"run": "2026-12-30T02:20Z", "id": "7b53ebfeab696125", "title": "Morgan Stanley maintains Underweight on Virgin Galactic, cuts target to $1.75", "decision": "out-of-scope", "reason": "stock/filler/science/local/unrelated", "post": ""}
 {"run": "2026-12-30T02:20Z", "id": "17165f7fe6ef846e", "title": "Sick person reported near Crescent Moon Drive, Houston TX", "decision": "out-of-scope", "reason": "stock/filler/science/local/unrelated", "post": ""}
+{"run": "2026-12-30T02:40Z", "id": "b538a6c6fe59cefb", "title": "Space Forge’s Pridwen heat shield is deploying in orbit", "decision": "retry", "reason": "no readable source; search and company site show only 2025 parabolic-flight test", "post": ""}
+{"run": "2026-12-30T02:40Z", "id": "38247c225e6b22dd", "title": "사천우주항공선 국가철도망", "decision": "out-of-scope", "reason": "regional railway plan", "post": ""}
+{"run": "2026-12-30T02:40Z", "id": "98cb5d14929ea8a5", "title": "L3Harris backlog buy the dip", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-30T02:40Z", "id": "ee49396cbf6cd7b0", "title": "MMX lifts off to Mars’s moon Phobos", "decision": "covered", "reason": "MMX launch/cruise already covered", "post": "2026-12-17-mmx-first-camera-images-mars-cruise.md"}
+{"run": "2026-12-30T02:40Z", "id": "4a64d23eb2c22387", "title": "ESA's biggest scientific symposium", "decision": "out-of-scope", "reason": "science symposium", "post": ""}
+{"run": "2026-12-30T02:40Z", "id": "84f443bbdcb1802b", "title": "Raketenstart vor Shandongs Küste belebt Wintertourismus", "decision": "out-of-scope", "reason": "tourism filler, no launch news", "post": ""}
