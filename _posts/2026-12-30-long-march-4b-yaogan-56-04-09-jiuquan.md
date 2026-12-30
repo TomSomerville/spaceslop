@@ -4,6 +4,12 @@ date: 2026-12-30 12:20:00 +0000
 summary: "China launched six Yaogan-56 remote sensing satellites on a Long March 4B on December 26, the 690th flight of the Long March family."
 category: launch
 story_key: long-march-4b-yaogan-56-04-09
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/b/bd/CZ-4B_rendering.jpg
+  alt: "Illustrative rendering of a Long March 4B rocket, not a photo of this launch"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:CZ-4B_rendering.jpg
 sources:
   - name: CGTN
     title: "China launches new remote sensing satellites into orbit"
