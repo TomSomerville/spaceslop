@@ -42572,3 +42572,12 @@
 {"run": "2026-12-30T20:55Z", "id": "a0ca91ebc6ca522b", "title": "FLEX instrument meets its satellite", "decision": "out-of-scope", "reason": "science instrument", "post": ""}
 {"run": "2026-12-30T20:55Z", "id": "f1e72683804298dc", "title": "The ART of robotics training", "decision": "out-of-scope", "reason": "training", "post": ""}
 {"run": "2026-12-30T20:55Z", "id": "7eeb75d0e14dfbac", "title": "Life sciences", "decision": "out-of-scope", "reason": "life sciences", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "c230b9a266d4b0a6", "title": "SpaceX Used Claude to Train Grok", "decision": "covered", "reason": "same event", "post": "2026-12-30-nyt-spacex-used-claude-to-train-grok-access-cut.md"}
+{"run": "2026-12-30T20:40Z", "id": "4e74e84257318953", "title": "Nvidia vs. SpaceX stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "fe87802a528a0a9d", "title": "Nunn to serve in Space Force", "decision": "out-of-scope", "reason": "congressman reserve service, not industry", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "02a5211f3e3d6d52", "title": "Who Owns Virgin Galactic", "decision": "out-of-scope", "reason": "stock/ownership filler", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "30d5a57fbd76eeba", "title": "Akita reusable rocket ground firing test (Yomiuri)", "decision": "retry", "reason": "could not find readable original", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "7e95ad7a66123b08", "title": "Iwate Miyako space hub rocket CEO (Yomiuri)", "decision": "retry", "reason": "could not find readable original", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "9e2303477de3d4be", "title": "Starlink among 3 satcom licences", "decision": "out-of-scope", "reason": "routine Starlink country availability", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "e1c5e6d70d39901f", "title": "SoCal New Year storm", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2026-12-30T20:40Z", "id": "053ecc1994462842", "title": "Moon rocket 12 hours 4 miles", "decision": "out-of-scope", "reason": "old rollout explainer", "post": ""}

@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-30T20:28:10+00:00",
+ "updated": "2026-12-30T20:43:05+00:00",
  "upcoming": [
-  {
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2027-01-04T00:11:00Z",
-   "status": "Go for Launch",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA"
-  },
   {
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
    "net": "2027-01-07T23:49:00Z",
    "status": "To Be Confirmed",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2027-01-08T23:02:00Z",
+   "status": "Go for Launch",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA"
   },
   {
    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
