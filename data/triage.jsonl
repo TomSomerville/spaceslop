@@ -43125,3 +43125,19 @@
 {"run": "2026-12-31 06:00", "id": "3e75fc121ce18e66", "title": "Iran War Imposed Additional Burden of Over $3.8 Billion on Pakistan: Arab News", "decision": "out-of-scope", "reason": "not space industry or filler", "post": ""}
 {"run": "2026-12-31 06:00", "id": "fb27890d353e1a60", "title": "Traffic crash with pinned person at Menaul and Moon, Sandia Park NM", "decision": "out-of-scope", "reason": "not space industry or filler", "post": ""}
 {"run": "2026-12-31 06:00", "id": "3843e0bf73faa409", "title": "Two cars reported street racing on Gum Branch Road, Half Moon NC", "decision": "out-of-scope", "reason": "not space industry or filler", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "95a3499297a78353", "title": "", "decision": "out-of-scope", "reason": "local Korean politics", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "826c39d7674e4ba4", "title": "", "decision": "covered", "reason": "Lunarlink already covered; heise follow-up written", "post": "2026-12-31-lunarlink-far-side-radio-quiet-zone-shielded-zone.md"}
+{"run": "2026-12-31T05:50Z", "id": "af80dddcce8b2ec1", "title": "", "decision": "out-of-scope", "reason": "missile roundup", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "dc67b7a765b367dc", "title": "", "decision": "out-of-scope", "reason": "parabolic flight hardware, no source read; minor", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "ed5c9ce4ff0ee343", "title": "", "decision": "covered", "reason": "same event as Musk NYT Claude/Grok", "post": "2026-12-31-musk-disputes-nyt-claude-grok-microscopic-number.md"}
+{"run": "2026-12-31T05:50Z", "id": "2875817257f24e96", "title": "", "decision": "out-of-scope", "reason": "local Korean government", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "2339cc439217a35c", "title": "", "decision": "duplicate", "reason": "ESA Boost! call renewal is dated 12 May 2026, not new", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "0e222bd8b434ecc6", "title": "", "decision": "retry", "reason": "Starmind power claim; only a blog excerpt readable, no primary source", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "c2a6f10c4ebfa6c2", "title": "", "decision": "out-of-scope", "reason": "editorial digest", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "9660963d199a4245", "title": "", "decision": "out-of-scope", "reason": "livestream", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "2ffbe059f2252bb8", "title": "", "decision": "duplicate", "reason": "ATV farewell is a 2015 ESA item", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "ff319835c14f3957", "title": "", "decision": "write", "reason": "Lunarlink radio quiet zone", "post": "2026-12-31-lunarlink-far-side-radio-quiet-zone-shielded-zone.md"}
+{"run": "2026-12-31T05:50Z", "id": "6b9c0003171189bc", "title": "", "decision": "out-of-scope", "reason": "exam explainer", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "13fece7f3070cb51", "title": "", "decision": "out-of-scope", "reason": "exam explainer", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "92e8cdd2c3989687", "title": "", "decision": "out-of-scope", "reason": "airline engines", "post": ""}
+{"run": "2026-12-31T05:50Z", "id": "d70461cc6d01d677", "title": "", "decision": "covered", "reason": "Lunarlink", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
