@@ -1,8 +1,8 @@
 {
  "245c058d543b5e73": {
   "first_kept": "2026-12-31T15:59:43+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-31T16:44:36+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-31T16:59:12+00:00",
   "item": {
    "title": "Trump Signs NASA Law Directing Work on a Moon Base",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNzh2bHZjUkF1V2hNdjR4OXFzRXRra2xWOHVCdkt6UnJ6YUY5VkZHaUVRMGNKeFlWRzRjQzdoUl95WFVzYnkwNjUwZEhyY0FpNDNnUXVpMnVuUW9rYXB1YXlDNWxsZUVHcXlEdnZaNkFCemFpZXk0N0FBNFlHcmdPNEJuUmFFdFpOdGRhY2NSTnZoaVpuN2J3?oc=5",
@@ -11,6 +11,20 @@
    "source": "The Defiant (via Google News)",
    "needs_original_url": true,
    "id": "245c058d543b5e73"
+  }
+ },
+ "fc74711f72c08d66": {
+  "first_kept": "2026-12-31T16:59:12+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-31T16:59:12+00:00",
+  "item": {
+   "title": "A try-out mission for space debris clean-up?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkZPdEVXVW9Jd1FadUE3MmF1dDg3MzZkNEJJbUxMaXBWZnEtd3RtS3RlR0NlajAyX2stcEhCZzZZWFpSSUNjQlRNRTBDbGpaUWxWZGNEVE93WVlQcTU3ZzZHOUZDTmEwZmc3amFxeFhjdkhCUDhDUmZwTDJPQUlmcA?oc=5",
+   "summary": "",
+   "published": "2026-12-31T13:42+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "fc74711f72c08d66"
   }
  }
 }
