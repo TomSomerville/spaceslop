@@ -11,6 +11,12 @@ sources:
   - name: Senate Commerce Committee
     title: "Congress Approves NASA Reauthorization Act, Sending Legislation to President Trump"
     url: https://www.commerce.senate.gov/press/rep/release/congress-approves-nasa-reauthorization-act-sending-legislation-to-president-trump/
+image:
+  path: https://images-assets.nasa.gov/image/SLS_MAF_20260401_ArtemisIILaunch_08/SLS_MAF_20260401_ArtemisIILaunch_08~large.jpg
+  alt: "Archive photo: SLS and Orion lift off on the Artemis II test flight from Launch Complex 39B"
+  credit: "NASA/Michael DeMocker"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/SLS_MAF_20260401_ArtemisIILaunch_08
 ---
 
 President Trump signed the NASA Authorization Act of 2026 (H.R. 7273) on December 30, according to Cosmic Herald, which cites a White House notice listing the bill among those signed. We found only that one outlet reporting the signing itself, so treat the date as reported rather than confirmed by an official record. The bill's earlier passage, House 413-10 and then the Senate by unanimous consent, is already covered on this site.
