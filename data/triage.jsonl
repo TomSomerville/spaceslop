@@ -43437,3 +43437,19 @@
 {"run": "2026-12-31T10:20Z", "id": "fd909e8334e51875", "title": "Is Dollarama\u2019s stock too pricey?", "decision": "out-of-scope", "reason": "not space industry, astronomy/science, or no new in-scope event", "post": ""}
 {"run": "2026-12-31T10:20Z", "id": "a14d4a826487f459", "title": "Four astronauts to launch from Kennedy Space Center for two-week Artemis III orbital docking test", "decision": "covered", "reason": "same event already published", "post": "2026-12-30-parmitano-artemis-iii-pilot-no-procedures-yet.md"}
 {"run": "2026-12-31T10:20Z", "id": "36a6e5a87d2f769a", "title": "ABS-CBN News. . The intricate wiring for the UK's biggest New Year's Eve fireworks display was carefully checked on Wedn", "decision": "out-of-scope", "reason": "not space industry, astronomy/science, or no new in-scope event", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "94276f810c57a87c", "title": "Börsentrends", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "90cf22c81c311150", "title": "Pentagon China refueled satellite", "decision": "covered", "reason": "same event", "post": "2026-12-30-pentagon-confirms-china-first-geo-satellite-refueling.md"}
+{"run": "2026-12-31T10:30Z", "id": "52794ecf1abfd5f7", "title": "2026 global orbital launches 310", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "6bf870fc7f7322a3", "title": "Florida TODAY roundup", "decision": "out-of-scope", "reason": "local roundup", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "dd49897521c5e6db", "title": "Launches at Cape fall 109 to 64", "decision": "retry", "reason": "Florida Today unreadable", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "8d8da76d43056a67", "title": "Sacheon aerospace city", "decision": "out-of-scope", "reason": "local municipal PR", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "ec985273ccb3a494", "title": "Canadian astronaut reflects", "decision": "out-of-scope", "reason": "feature", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "18b5a5c42ac882a7", "title": "SpaceX $100B Louisiana", "decision": "covered", "reason": "announced Aug; Louisiana posts exist", "post": "2026-12-30-vermilion-parish-spacex-spaceport-open-meetings-lawsuit.md"}
+{"run": "2026-12-31T10:30Z", "id": "e21ddade976f1b0a", "title": "SpaceX Lunarlink", "decision": "covered", "reason": "same filing", "post": "2026-12-31-lunarlink-far-side-radio-quiet-zone-shielded-zone.md"}
+{"run": "2026-12-31T10:30Z", "id": "ce1f3065d280b0eb", "title": "Beihang evening", "decision": "out-of-scope", "reason": "not industry", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "3311d3348afc6864", "title": "MIZRAK missile", "decision": "out-of-scope", "reason": "missile", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "2c6060522f6eb25b", "title": "Goyang reorg", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "87051842f597eee9", "title": "India Nepal electricity", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "bef6ed4924cb320a", "title": "Kia", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "529954d4dafee1b8", "title": "SPCX stocks", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-31T10:30Z", "id": "deea77fd71c9b005", "title": "MAGPIE ESA rover", "decision": "covered", "reason": "announced Sept, no new info", "post": ""}
