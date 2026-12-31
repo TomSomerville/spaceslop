@@ -25,7 +25,9 @@ SpaceX says the satellites would talk to each other by laser. Radio is still nee
 
 ## Waivers and mitigation
 
-Coverage in SpaceQ and other outlets adds that SpaceX is seeking regulatory waivers and says it would operate the links without claiming protection from services that conform to the radio rules. SpaceX has reportedly pledged to coordinate with NASA and the US National Science Foundation to avoid interfering with radio astronomy observations. Those details come from secondary reports of the filing, and we have not seen the document itself.
+SpaceQ reports that SpaceX wants the FCC to waive its table of frequency allocations wherever Lunarlink's uses fall outside it, saying it would not cause interference to conforming services or seek protection from them. SpaceX also asks to skip the commission's processing round for spectrum sharing, which the FCC waived for the Starmind constellation when it approved that system on November 25.
+
+On radio astronomy, SpaceX says it will "coordinate with NASA and the U.S. National Science Foundation to protect observations." SpaceQ notes that LuSEE-Night, a NASA and Department of Energy radio telescope, is scheduled to land on the far side in 2027. Jack Burns, a professor emeritus at the University of Colorado Boulder, told IEEE Spectrum that satellite power supplies and computers leak low-frequency emissions that "can contaminate those observations," according to SpaceQ.
 
 ## Why it matters
 
