@@ -22,8 +22,6 @@ Rocket Lab reports a backlog of 117 missions spread across Electron, the larger 
 
 ## What comes next
 
-CEO Peter Beck told investors that 2027 will be a "big year" for Electron, with a higher launch rate and a new launch site at Kodiak, Alaska, which would add to the pads at Mahia, New Zealand. Beck said demand remains strong: "We have a huge manifest lined up for Electron and we don't see that subsiding especially in this market."
+CEO Peter Beck told investors that 2027 will be a "big year" for Electron, with a higher launch rate and a new launch site at Kodiak, Alaska, a site in addition to the New Zealand pads that flew the final launch of 2026. Beck said demand remains strong: "We have a huge manifest lined up for Electron and we don't see that subsiding especially in this market."
 
 The less welcome news is Neutron. Via Satellite reports that its first launch has slipped into 2027 while Rocket Lab fixes a first-stage tank issue found earlier this year. Electron is carrying the company's launch revenue and cadence for now, and a year with 26 flights is a reasonable cushion while the medium-lift rocket catches up.
-
-For context, a launch rate in the mid-20s puts Electron well ahead of every other small launcher in the West, and the Kodiak site would give Rocket Lab a second launch location in the Northern Hemisphere for customers who want US-based access. The Via Satellite report does not give a timeline for when Kodiak would open for launches.
