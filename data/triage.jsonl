@@ -42993,3 +42993,12 @@
 {"run": "2026-12-31T03:16Z", "id": "1e939be78a401478", "title": "Using roaches to minimise waste in space", "decision": "out-of-scope", "reason": "not space industry / filler", "post": ""}
 {"run": "2026-12-31T03:16Z", "id": "d13055f31ab5ad7e", "title": "Tiny crown at heart of miniature space thruster", "decision": "out-of-scope", "reason": "not space industry / filler", "post": ""}
 {"run": "2026-12-31T03:16Z", "id": "a6ec536531fd1cde", "title": "Hera's New Technology", "decision": "out-of-scope", "reason": "not space industry / filler", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "99c6f67e85f7c391", "title": "Canada Takes One Big Step to Status as Spacefaring Nation", "decision": "retry", "reason": "source unreadable (Google redirect, original not found)", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "f6a7c3cf2334cf1d", "title": "\uc6a9\ud61c\uc778 \uac15\uc5f0", "decision": "out-of-scope", "reason": "local lecture", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "809bd773ee4e8720", "title": "Tesla stock year", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "8d54491a8bba9991", "title": "Nara Space dividends", "decision": "out-of-scope", "reason": "stock listing", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "7649a2389291fb7a", "title": "SpaceX threat to AI boom", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "53d67b63f44c4e73", "title": "P120C motor test fired", "decision": "out-of-scope", "reason": "ESA archive page from Oct 2020, re-dated", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "725130958d9e59dd", "title": "Arianespace Flight 157 inquiry", "decision": "out-of-scope", "reason": "ESA archive page from 2003, re-dated", "post": ""}
+{"run": "2026-12-31T03:40Z", "id": "fc6e47b774f2d148", "title": "SpaceX Moon 600 satellites", "decision": "covered", "reason": "same event", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2026-12-31T03:40Z", "id": "052c59f18b2dfae8", "title": "Moon rocket 12 hours 4 miles", "decision": "covered", "reason": "Artemis III rollout", "post": "2026-12-28-artemis-iii-sls-short-stack-rolls-to-pad-39b.md"}
