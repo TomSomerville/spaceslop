@@ -8,6 +8,12 @@ sources:
   - name: Via Satellite
     title: "Rocket Lab Ends 2026 With New Record of 26 Electron Launches"
     url: https://www.satellitetoday.com/launch/2026/12/30/rocket-lab-ends-2026-with-new-record-of-26-electron-launches/
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20240521-PH-RKL01_0001/KSC-20240521-PH-RKL01_0001~large.jpg
+  alt: "Archive photo: NASA PREFIRE CubeSats encapsulated in an Electron fairing in New Zealand, May 2024"
+  credit: "Rocket Lab / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20240521-PH-RKL01_0001
 ---
 
 Rocket Lab finished 2026 with its busiest year yet for Electron. The final flight, "The Fast And The Curious," lifted off from New Zealand on December 27 and was the company's 26th Electron launch of the year, according to Via Satellite. The 2025 total was 21, so the cadence record has now been broken for a fifth straight year.
