@@ -4,6 +4,12 @@ date: 2026-12-31 16:10:00 +0000
 summary: "SpaceQ counts 27 of 27 Canadian payloads launched on Falcon 9 this year, just as SpaceX is reported to be retiring the rocket from commercial service in 2028."
 category: industry
 story_key: spaceq-canada-spacex-2026-review
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409270001/NHQ202409270001~large.jpg
+  alt: "Archive photo: a Falcon 9 and Dragon raised vertical at Space Launch Complex 40 in 2024"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409270001
 sources:
   - name: SpaceQ
     title: "SpaceX's year, and what it meant for Canada"
