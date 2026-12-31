@@ -8,6 +8,12 @@ sources:
   - name: RT
     title: "Musk vows to 'build a civilization' on Moon"
     url: https://rt-english.com/news/650866-musk-vows-civilization-moon/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of a Starship launch from Starbase seen from the International Space Station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 Elon Musk used the last day of 2026 to restate SpaceX's Moon ambitions in one line. On X, in a reply to the user @ArthurMacwaters, he wrote: "SpaceX will build a civilization on the Moon." RT, which reported the post, says it responded to a post mocking a September 2025 New York Times investigation into whether SpaceX could return American astronauts to the Moon before China does. The article does not quote the mocking post or the Times headline.
