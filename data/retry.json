@@ -1,8 +1,8 @@
 {
  "b71b6388bcb9b8b9": {
   "first_kept": "2026-12-31T18:29:22+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-31T18:58:23+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-31T19:16:13+00:00",
   "item": {
    "title": "Chinese firm’s 27,558-lbf reusable rocket engine turns waste heat into power",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JV0VsY2pCa1ZpUFcybkp0eEpIQnE5YzhsV1dtZ0J6SUdWSGg5NU9jV2hjTEUwMXgwTGFicEN6UDlocmx3UlJGcllQQTNxbXBVYUczdlZLc2hFM3NqQzR5dmdhNzRYOFEzMm5MeHI4eVRpWm9ONlM5TU5aRG9XVUE?oc=5",
@@ -11,20 +11,6 @@
    "source": "Interesting Engineering (via Google News)",
    "needs_original_url": true,
    "id": "b71b6388bcb9b8b9"
-  }
- },
- "4c44d6ab54af8426": {
-  "first_kept": "2026-12-31T18:43:53+00:00",
-  "attempts": 2,
-  "last_tried": "2026-12-31T18:58:23+00:00",
-  "item": {
-   "title": "Amazon Leo To Launch 24 Satellites On Falcon 9 With SpaceX On Jan 7",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWVOZ0cxUEFWSU5HM0o0Zm1ScXc0UGNGYzZ6RjN4cGZpMlRJNDRqNkFITFR0MmY2LVJ2Y0ZPMHozR0x2dF9fM1gteWVrT1FreEs4T3k3NTRNV25EcnFWUmVfTjVidGpEbFRiU2FRRXNwYW42LV9qVEFFUzRpd1psaEdwaWpHTFprN2tTZnBEY0lqaGVRb2t0bFNiR1RiSGdkU040WWpZWC1kNFFsRXRnMUpiYktudEp2d20tTkdGVFBlZmRkNFM1SHRFc3NCMHJnQmVN?oc=5",
-   "summary": "",
-   "published": "2026-12-31T17:40+00:00",
-   "source": "TradingView (via Google News)",
-   "needs_original_url": true,
-   "id": "4c44d6ab54af8426"
   }
  }
 }
