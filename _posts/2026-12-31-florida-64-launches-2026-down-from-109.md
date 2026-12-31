@@ -4,6 +4,12 @@ date: 2026-12-31 13:10:00 +0000
 summary: "Florida's Space Coast logged 64 launches in 2026, 45 fewer than 2025's record, with SpaceX flying 56 of them; 2027 is expected to bring Starship's first Florida launch."
 category: launch
 story_key: florida-launch-total-2026
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409240009/NHQ202409240009~large.jpg
+  alt: "Archive photo: a Falcon 9 with Dragon on the pad at Space Launch Complex 40, Cape Canaveral, in 2024"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409240009
 sources:
   - name: Spectrum News 13 (Bay News 9)
     title: "Florida saw 64 rocket launches in 2026"
