@@ -4,6 +4,12 @@ date: 2026-12-31 06:30:00 +0000
 summary: "Brno's BRNOsat, built by Spacemanic, has lost its planned SpaceX Transporter-22 slot and will instead fly on a Vega C rideshare in late 2027 or early 2028."
 category: launch
 story_key: brnosat-vega-c-rideshare
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vega-C-_launching_Smile_into_space_ESA518186.png/1280px-Vega-C-_launching_Smile_into_space_ESA518186.png
+  alt: "ESA illustration of a Vega-C rocket launching from French Guiana"
+  credit: "European Space Agency / Wikimedia Commons"
+  license: "CC BY-SA 3.0 igo"
+  source_url: https://commons.wikimedia.org/wiki/File:Vega-C-_launching_Smile_into_space_ESA518186.png
 sources:
   - name: European Spaceflight
     title: "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through"
