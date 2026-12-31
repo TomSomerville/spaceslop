@@ -11,6 +11,12 @@ sources:
   - name: Manila Times
     title: "Musk downplays use of Anthropic's AI to train Grok"
     url: https://www.manilatimes.net/2026/12/31/business/science-technology/musk-downplays-use-of-anthropics-ai-to-train-grok/2499375
+image:
+  path: https://images-assets.nasa.gov/image/NHQ201910100031/NHQ201910100031~large.jpg
+  alt: "Elon Musk at SpaceX headquarters in Hawthorne in 2019 (archive photo)"
+  credit: "NASA/Aubrey Gemignani"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ201910100031
 ---
 
 Elon Musk has responded on X to the New York Times report that SpaceX engineers used Anthropic's Claude to help train Grok. He did not deny it. He argued instead that the amount was trivial and that the cutoff of Claude access was his decision, not Anthropic's. This follows our [earlier report on the Times story](/2026/12/30/nyt-spacex-used-claude-to-train-grok-access-cut/).
