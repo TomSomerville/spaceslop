@@ -4,6 +4,12 @@ date: 2026-12-31 11:15:00 +0000
 summary: "In Bhubaneswar, ISRO chairman V Narayanan put India's first crewed flight at the end of 2028, after three uncrewed missions, and ruled out privatising the agency."
 category: vehicles
 story_key: gaganyaan-schedule-narayanan-bhubaneswar
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Gaganyaan_module_infographic_%28cropped%29.jpg/1280px-Gaganyaan_module_infographic_%28cropped%29.jpg
+  alt: "Infographic of ISRO's Gaganyaan crew and service module, displayed at the 2018 Bangalore Space Expo"
+  credit: "Dean Sumith / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Gaganyaan_module_infographic_(cropped).jpg
 sources:
   - name: Odisha Bytes
     title: "ISRO Chief Outlines India's Space Roadmap In Bhubaneswar, Gaganyaan Crewed Mission Likely In 2028"
