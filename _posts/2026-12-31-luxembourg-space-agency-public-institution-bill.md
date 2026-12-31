@@ -8,6 +8,12 @@ sources:
   - name: Luxtoday
     title: "Luxembourg Space Agency could become a standalone public institution"
     url: https://luxtoday.lu/en/business-economic-en/luxembourg-space-agency-could-become-a-standalone-public-institution-en
+image:
+  path: https://images-assets.nasa.gov/image/NHQ201910220012/NHQ201910220012~large.jpg
+  alt: "Archive photo: NASA's Jim Bridenstine and Luxembourg Space Agency CEO Marc Serres sign an agreement in 2019"
+  credit: "NASA/Aubrey Gemignani"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ201910220012
 ---
 
 Luxembourg wants to give its space agency a more formal legal footing. Economy Minister Lex Delles submitted a bill to the Chamber of Deputies on December 18 that would turn the Luxembourg Space Agency (LSA) into a public institution: a legal entity with financial and administrative autonomy, still supervised by the economy minister. The bill has not been adopted, and the Luxembourg press picked it up this week.
