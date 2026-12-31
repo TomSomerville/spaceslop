@@ -1,8 +1,8 @@
 {
  "68113f3c03355701": {
   "first_kept": "2026-12-31T08:28:47+00:00",
-  "attempts": 4,
-  "last_tried": "2026-12-31T09:18:13+00:00",
+  "attempts": 5,
+  "last_tried": "2026-12-31T09:28:52+00:00",
   "item": {
    "title": "大樹から高頻度打ち上げへ、国がインフラ支援 ＬＣ１「年１０回」想定【先読み新年号】",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WMG5HbG03NnF6QmFic0V1aTBscTZzeFFjS3RTUWd4OFFxTkhjdkI5SWRiekJ5TDN0Q2xNcl9MMkNfM1ZtV05GbklncjJNVXpvc1NXWTQ1UkNlX2hvMTQxdWJ5WWE?oc=5",
@@ -15,8 +15,8 @@
  },
  "7bd37d35086a7943": {
   "first_kept": "2026-12-31T08:45:12+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-31T09:18:13+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-31T09:28:52+00:00",
   "item": {
    "title": "Vantor ISS Spacewalk Imagery Highlights the Growth of Non-Earth Imaging",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVnlfdXlSbk5FMU1qUGtLcmJWUU9RN1JzWjB5M2pZNGhTTmZVRjdZbVZXOGRzbThrRDF1T1ZNSmNxNS1Tc1ZRSkYzZEhWSTJuRXplS0dSTzNtN2FjRDNIYXk3R3g1T0RnanRualhqQ0pzakNlQjFPVVNmU1c0X2VxN0thdnB1UW9jWjNzdldJaGJZdE85LUpzdE53MUVObGtPRkg2SVJpdmc1UQ?oc=5",
@@ -29,8 +29,8 @@
  },
  "6780eb8e8be85a7c": {
   "first_kept": "2026-12-31T08:45:12+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-31T09:18:13+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-31T09:28:52+00:00",
   "item": {
    "title": "Vantor ISS Spacewalk Imagery Highlights the Growth of Non-Earth Imaging",
    "url": "https://spacewatch.global/2026/12/vantor-iss-spacewalk-imagery-highlights-the-growth-of-non-earth-imaging/",
@@ -38,6 +38,34 @@
    "published": "2026-12-31T07:00+00:00",
    "source": "SpaceWatch.Global",
    "id": "6780eb8e8be85a7c"
+  }
+ },
+ "d64ce55119801798": {
+  "first_kept": "2026-12-31T09:28:52+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-31T09:28:52+00:00",
+  "item": {
+   "title": "Neue Weltraum-Plattform: Niederösterreich bündelt Kräfte für den Zukunftsmarkt Raumfahrt",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRHdNTWhFZU8wVTUyb2N5NV9JdHhUQ2hBbDl0Q2lSUVFtT1A4YXpwbFFpd3E5ZVB5R09mNDhCZlVZTFdDR2NGcmFMX21HNS0tTFpjX3BOMFg3NmFIWnBWOXBYQ3ktZmVkNjhTRkR2aHQxSGU1LWNHLXZVRloyOVRPbmItQm1qcjAxNFdPQ0Z6T2lOcjRqZ0dGcGFTWGFoeXFXSUUybUprWjhBSVBIXzBwUGp0dWZ1cGJFOGJVNkgyOGI1UnpCM1BNdG41Z2ZNZw?oc=5",
+   "summary": "",
+   "published": "2026-12-31T09:12+00:00",
+   "source": "MeinBezirk.at (via Google News)",
+   "needs_original_url": true,
+   "id": "d64ce55119801798"
+  }
+ },
+ "4935ab164628fb8c": {
+  "first_kept": "2026-12-31T09:28:52+00:00",
+  "attempts": 1,
+  "last_tried": "2026-12-31T09:28:52+00:00",
+  "item": {
+   "title": "Russia has proposed that the U.S. agree on a complete ban on weapons in space",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkU3bkJ4STNLVGJrYzN2LUNFNzl1WVJON2FNMTBNQmwtMlpfZVMyY0RIRGJBWm50a1I1cE5abUx6b1A5N2llWlJvazY0MTQ3cFdHa19NNnRGTWlTQTN6VFc2Y2k0WDY3LVh0VEhnY3F4Qm5fWjZrNElnaFVublpXUUZYM3Q3Z1RzMlJMUEZ1RGxRYVAza1l5akMtUHU0dXVKdlhqMENiODR4Umt0THhaRFlfOEVFTnEwelhj?oc=5",
+   "summary": "",
+   "published": "2026-12-31T06:46+00:00",
+   "source": "1News.az (via Google News)",
+   "needs_original_url": true,
+   "id": "4935ab164628fb8c"
   }
  }
 }
