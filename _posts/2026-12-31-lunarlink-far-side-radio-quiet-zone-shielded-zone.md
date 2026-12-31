@@ -4,6 +4,12 @@ date: 2026-12-31 05:55:00 +0000
 summary: "SpaceX's 605-satellite Lunarlink application asks the FCC for waivers, and heise reports it could erode the ITU-protected radio quiet of the lunar far side."
 category: moon
 story_key: spacex-lunarlink-fcc
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "The plume of a Starship launch seen from the International Space Station (archive photo of Starship Flight 6, not of Lunarlink)"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 sources:
   - name: heise online
     title: "SpaceX's lunar internet threatens the solar system's quietest radio zone"
