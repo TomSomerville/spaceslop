@@ -1,8 +1,8 @@
 {
  "910de8737c452187": {
   "first_kept": "2026-12-31T22:45:10+00:00",
-  "attempts": 3,
-  "last_tried": "2026-12-31T23:19:22+00:00",
+  "attempts": 4,
+  "last_tried": "2026-12-31T23:30:28+00:00",
   "item": {
    "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
    "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
@@ -10,20 +10,6 @@
    "published": "2026-12-31T22:26+00:00",
    "source": "NASASpaceflight",
    "id": "910de8737c452187"
-  }
- },
- "084a8c696b215a67": {
-  "first_kept": "2026-12-31T23:19:22+00:00",
-  "attempts": 1,
-  "last_tried": "2026-12-31T23:19:22+00:00",
-  "item": {
-   "title": "Chinese Rocket Engine Runs Its Pumps on Its Own Waste Heat",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDNIVkdqTnk4UXNnMzZCWWJUZWRsTlJKbXpYb1FQam9USmpsSUdVaFdWQXBPNEtkckhfcExubDlBYmUtUkljRFF2RFRCOWNNZXhyc2FIaXppWF9rdTVpM01YU2VnWHZjQjcwaDhSOFh6Vml3RENvdXI3Wlc4dG5WWFloSDVWMDJmRThRZFJMNA?oc=5",
-   "summary": "",
-   "published": "2026-12-31T22:35+00:00",
-   "source": "NextGen Defense (via Google News)",
-   "needs_original_url": true,
-   "id": "084a8c696b215a67"
   }
  }
 }
