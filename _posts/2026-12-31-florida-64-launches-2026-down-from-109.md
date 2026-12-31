@@ -18,4 +18,4 @@ The year also had setbacks, per the same report. In April, New Glenn did not del
 
 Headline missions included Crew-12 in February, Crew-13 in September, and Artemis II, which sent four astronauts around the Moon after a 1 April launch.
 
-For 2027, the report expects more activity, citing the first Starship launch from Florida and Artemis III. Spaceflight Now's launch board lists Starliner-1 on an Atlas V for 19 January and Amazon Leo and national-security Falcon 9 missions early in the new year.
+For 2027, the report expects more activity, citing the first Starship launch from Florida and Artemis III. The Launch Library schedule lists Starliner-1 on an Atlas V for 19 January and Amazon Leo and national-security Falcon 9 missions early in the new year.
