@@ -4,6 +4,12 @@ date: 2026-12-31 14:40:00 +0000
 summary: "On its seventh birthday the Space Force faces a Democratic House, a Senate that trimmed its budget request and scrutiny of its reliance on SpaceX, Breaking Defense reports."
 category: policy
 story_key: space-force-2027-preview
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Space_Force_Guardian_assigned_to_Space_Delta_5_monitors_a_computer_workstation_%289470302%29.jpg/1280px-Space_Force_Guardian_assigned_to_Space_Delta_5_monitors_a_computer_workstation_%289470302%29.jpg
+  alt: "A Space Force Guardian from Space Delta 5 monitors a workstation at Vandenberg Space Force Base (archive photo)"
+  credit: "U.S. Space Force S4S by David Dozoretz / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Space_Force_Guardian_assigned_to_Space_Delta_5_monitors_a_computer_workstation_(9470302).jpg
 sources:
   - name: Breaking Defense
     title: "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview"
