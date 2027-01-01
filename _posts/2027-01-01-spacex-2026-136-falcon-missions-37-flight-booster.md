@@ -11,6 +11,12 @@ sources:
   - name: Drive Tesla Canada
     title: "SpaceX Wraps Up 2026 With 136 Falcon Missions and Five Starship Flights"
     url: https://driveteslacanada.ca/news/spacex-2026-launches/
+image:
+  path: https://images-assets.nasa.gov/image/KSC-20240928-PH-KLS03_0150/KSC-20240928-PH-KLS03_0150~large.jpg
+  alt: "Archive photo: a Falcon 9 first stage lands at Cape Canaveral after the Crew-9 launch, September 2024"
+  credit: "NASA/Kim Shiflett"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/KSC-20240928-PH-KLS03_0150
 ---
 
 SpaceX finished 2026 with 136 Falcon missions: 133 Falcon 9 launches and three Falcon Heavy flights, according to year-end summaries published on December 31 and January 1. The company also flew Starship five times and saw one Falcon 9 first stage launch and land for the 37th time, a new reuse record for SpaceX.
