@@ -46368,3 +46368,4 @@
 {"run": "2027-01-01 10:32", "id": "3662623be7d483d7", "title": "新年賀詞丨習近平:祖國是港澳長期繁榮穩定堅實依託", "decision": "out-of-scope", "reason": "not space", "post": ""}
 {"run": "2027-01-01 10:32", "id": "7fb99b365e056cb4", "title": "‘We hardly have 19,000 employees…’: Why ISRO chief believes private participation is must", "decision": "retry", "reason": "could not read original Indian Express article", "post": ""}
 {"run": "2027-01-01 10:32", "id": "91ad63ee0199cac9", "title": "2026年全球軌道發射達310次 在軌衛星突破2萬顆", "decision": "retry", "reason": "2026 launch-count report, Chinese-language; not read this run", "post": ""}
+{"run": "2027-01-01 10:55", "id": "b8e08a970af93baa", "title": "美軍衛星防禦過度依賴發射場 太空投資人警告戰時恐癱瘓", "decision": "write", "reason": "Roettgen launch-site warning, read Military.com original", "post": "2027-01-01-roettgen-launch-sites-weak-point-satellite-defense.md"}
