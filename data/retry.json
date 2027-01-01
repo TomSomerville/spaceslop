@@ -1,8 +1,8 @@
 {
  "b9c08decab0fe1f6": {
   "first_kept": "2027-01-01T11:59:36+00:00",
-  "attempts": 3,
-  "last_tried": "2027-01-01T12:28:32+00:00",
+  "attempts": 4,
+  "last_tried": "2027-01-01T12:45:58+00:00",
   "item": {
    "title": "Three Chinese Commercial Space Firms Resume IPO Review on Same Day, Seeking Combined CNY 16.6 Billion (approximately $2.5 Billion), All Targeting 2029 Profitability",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41am9vQURGb25vbXBQNExxaVZLSnFDS3IyNDNrdWxDanpfNHdxU2tGdDl4UHU3UmNWejNOeTM4a1J0elhqcUgwdG1LX1hyWUdiYUViRWNSNnZsT01WaW1uZnRoQ3E1Q2FDMjJzQk9ta3JCdDZzWHc?oc=5",
@@ -15,8 +15,8 @@
  },
  "f31b33a67b5111aa": {
   "first_kept": "2027-01-01T12:17:16+00:00",
-  "attempts": 2,
-  "last_tried": "2027-01-01T12:28:32+00:00",
+  "attempts": 3,
+  "last_tried": "2027-01-01T12:45:58+00:00",
   "item": {
    "title": "Space Coast could see 9 different rockets launch in 2027",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXNpdDJDOTc5VFBtdWhQN2dpaUNIcGZZZGdTRTlUWXAweDE3LUI1SFlMRV9IOHhkNklnRXN2aHBMNVk5c1FiUjQ1dmdveDhKVGRYaG9oUDBrVHN4b3RNWjRXd044ZmlleUNpNGFtcThPWDdIaUs1SDhkNTBiVUxlWTNwMDlZT3dMbThxb2J0U2dVWi16cmZpZzdUWnpZQkRJeUE?oc=5",
@@ -25,34 +25,6 @@
    "source": "Orlando Sentinel (via Google News)",
    "needs_original_url": true,
    "id": "f31b33a67b5111aa"
-  }
- },
- "c98a82bb577173d2": {
-  "first_kept": "2027-01-01T12:28:32+00:00",
-  "attempts": 1,
-  "last_tried": "2027-01-01T12:28:32+00:00",
-  "item": {
-   "title": "2027: Forscher aus Vorpommern starten Projekt im Weltall",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmQ0Rl9WRUlJajBLZXFUemJQNkk5SGpRdXF1U0FCd1NGeVhRTE1tNC1RQUpQZXFpaFFCcGZMbFBFczlZUWwyaTZWc09TZnZIdS1Zc0dVYzlGbUhzX3B6bGs2a2M0R3JzYlFFX05HQUhYbEcyRnUzU1Y4VTAzdDlkbmQ0OV96akdPQmluWTFOWFRNVG84SU8wNVRaMVhkZ0N4OThlT2dMTDhLWElzLVpLYnpyOFVNQ21IZmI0TXdIcXRtU3dmeFFB?oc=5",
-   "summary": "",
-   "published": "2027-01-01T11:47+00:00",
-   "source": "NDR.de (via Google News)",
-   "needs_original_url": true,
-   "id": "c98a82bb577173d2"
-  }
- },
- "55c6ac18af59624a": {
-  "first_kept": "2027-01-01T12:28:32+00:00",
-  "attempts": 1,
-  "last_tried": "2027-01-01T12:28:32+00:00",
-  "item": {
-   "title": "There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yWjJ5a2xZQnd5NTNDdGtxMDROTFV6RjFYSms1SC1zZXhZU0lVd0o2YkYxUDJlbm1IZWVIQ1F1blNBZUZXY2p5SjhrTVpkLWE3QmQwQzlhT1c0N2NzemwzTUFDcmM1c2x6YzFZdUJ5dVpyWldkR1Y5OUpQU1Vjdw?oc=5",
-   "summary": "",
-   "published": "2026-12-31T00:59+00:00",
-   "source": "www.pib.gov.in (via Google News)",
-   "needs_original_url": true,
-   "id": "55c6ac18af59624a"
   }
  }
 }
