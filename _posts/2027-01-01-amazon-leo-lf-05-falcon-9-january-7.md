@@ -4,6 +4,12 @@ date: 2027-01-01 02:00:00 +0000
 summary: "Amazon's next Leo batch, 24 satellites on a SpaceX Falcon 9, is scheduled for Thursday, January 7, with the window opening at 6:59 p.m. EST."
 category: launch
 story_key: amazon-leo-lf-05
+image:
+  path: https://images-assets.nasa.gov/image/NHQ202409240009/NHQ202409240009~large.jpg
+  alt: "A Falcon 9 on the pad at Space Launch Complex 40, Cape Canaveral, in 2024 (archive photo, not the Leo mission)"
+  credit: "NASA/Keegan Barber"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/NHQ202409240009
 sources:
   - name: Amazon
     title: "Amazon Leo satellite launch progress updates"
