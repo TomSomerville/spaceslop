@@ -1,8 +1,8 @@
 {
  "b9c08decab0fe1f6": {
   "first_kept": "2027-01-01T11:59:36+00:00",
-  "attempts": 5,
-  "last_tried": "2027-01-01T12:58:52+00:00",
+  "attempts": 6,
+  "last_tried": "2027-01-01T13:17:25+00:00",
   "item": {
    "title": "Three Chinese Commercial Space Firms Resume IPO Review on Same Day, Seeking Combined CNY 16.6 Billion (approximately $2.5 Billion), All Targeting 2029 Profitability",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41am9vQURGb25vbXBQNExxaVZLSnFDS3IyNDNrdWxDanpfNHdxU2tGdDl4UHU3UmNWejNOeTM4a1J0elhqcUgwdG1LX1hyWUdiYUViRWNSNnZsT01WaW1uZnRoQ3E1Q2FDMjJzQk9ta3JCdDZzWHc?oc=5",
@@ -11,6 +11,62 @@
    "source": "BigGo Finance (via Google News)",
    "needs_original_url": true,
    "id": "b9c08decab0fe1f6"
+  }
+ },
+ "962381db2944b223": {
+  "first_kept": "2027-01-01T13:17:25+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-01T13:17:25+00:00",
+  "item": {
+   "title": "SpaceX Launches in 2026: Final Count and What's Next",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXI1RzdQYlNkLUN0MHBic3pZcWowWHJjQnNOYkpJQVhBV09xakM1MDZFeEFuUmNMR2dDZWZuZllyVG9LSG9RVDVYOUhBb3k5dlhnQXV4b3RIYmN6dklrNDFmWmU0Y0dWSEJpTFZiblBYOHNzVzJNeVlvRGdZSWJNeUIyQ0x1Zw?oc=5",
+   "summary": "",
+   "published": "2027-01-01T13:00+00:00",
+   "source": "Tesla North (via Google News)",
+   "needs_original_url": true,
+   "id": "962381db2944b223"
+  }
+ },
+ "9cab9b73e70ef173": {
+  "first_kept": "2027-01-01T13:17:25+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-01T13:17:25+00:00",
+  "item": {
+   "title": "The US issued a second permit for an AI data center in space",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd19DUm1HTldBeW5ST0lVVVhsbWV4QW9WcExwV0h1dmplcDdqVWhVdl9NZXJacTlkN25BQVFudGc5V0twZk9EQlFrZUZWZ2xXeWZyaExULXNRTm1lZDRJRTRNTGNCY2NtRGNQNWRVU01rdjVIQTE3WUZYN1YtelE5QUVEUklnZGRfZjJ30gGKAUFVX3lxTFB4SGJNZkUwZnRKUnVxWTdsRGJOYllYV3dpUDB6b2VsMTZndTJJRnN6azNuczFpMjRPd3BTZmM1OUpncmNDTkpnSmlLRW5ad2VwbFg3SHF6UEFJa2ZyYnRCcFVqbjBiMGVpaDNZSzVQcHFaVFU0dzlUYjJ0N0VUc0NaUWpDWS1KRnY1UQ?oc=5",
+   "summary": "",
+   "published": "2027-01-01T12:54+00:00",
+   "source": "Українські Національні Новини (УНН) (via Google News)",
+   "needs_original_url": true,
+   "id": "9cab9b73e70ef173"
+  }
+ },
+ "ff6a0176f88eaeb9": {
+  "first_kept": "2027-01-01T13:17:25+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-01T13:17:25+00:00",
+  "item": {
+   "title": "中国の商業宇宙企業3社が同日にIPO審査を再開、調達額合計166億元超、利益予想はいずれも2029年",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByMXk2bElLa1d3dzJEbXhzTjlnWDEyekxXdHZWZUNQSDl4QkVUSFBZX3g1bV94UldTMkxHa1l3OFlfZXpPMlZpVDBqMFVyTV9RY0stb2hCVWZJVnVBRURRNDJtNnZ2ZTkyTGFtRDdiZWZ5dy1D?oc=5",
+   "summary": "",
+   "published": "2027-01-01T11:35+00:00",
+   "source": "BigGo ファイナンス (via Google News)",
+   "needs_original_url": true,
+   "id": "ff6a0176f88eaeb9"
+  }
+ },
+ "808c06d8724d67c6": {
+  "first_kept": "2027-01-01T13:17:25+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-01T13:17:25+00:00",
+  "item": {
+   "title": "SpaceX 全年發射由 170 次跌至 141 次 Starship 首度收回兩節",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JMGd1d1k1OHBacXJhX1hkQk9aUzZ5S3cyREZCem9FYkxYYURnZndpUnZycVFYWjhFVUNLNFFFdlU2S3plZlZZOFJiVFZtTzc2OTRBM0lRTG9zcTREY2dOZnBHcGp1Q2o0WDh6aGk3RzU?oc=5",
+   "summary": "",
+   "published": "2027-01-01T07:35+00:00",
+   "source": "unwire (via Google News)",
+   "needs_original_url": true,
+   "id": "808c06d8724d67c6"
   }
  }
 }
