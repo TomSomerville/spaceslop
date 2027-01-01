@@ -11,6 +11,12 @@ sources:
   - name: Tech2IPO
     title: "三家商业航天企业恢复科创板 IPO 审核，合计拟募资 166.8 亿元"
     url: https://www.tech2ipo.com/kjyw/202701/710.html
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/8/88/Zhuque-3_rendering_no_background.png
+  alt: "Rendering of LandSpace's Zhuque-3 rocket"
+  credit: "Shujianyang / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Zhuque-3_rendering_no_background.png
 ---
 
 Three Chinese commercial space companies had their listing reviews restarted on the Shanghai Stock Exchange's STAR Market on Dec. 31. Rocket makers LandSpace and CAS Space, and satellite builder MinoSpace (微纳星空), changed from "suspended" to "inquiry issued" on the exchange's website. Together they are seeking 16.68 billion yuan.
