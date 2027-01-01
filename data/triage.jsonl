@@ -46197,3 +46197,9 @@
 {"run": "2027-01-01T06:58Z", "id": "9922b67b9ca62078", "title": "Training astronauts to be scientists on the Moon", "decision": "out-of-scope", "reason": "ESA archive/feature page re-dated by feed, no new event", "post": ""}
 {"run": "2027-01-01T06:58Z", "id": "e98e08121cab98d9", "title": "Thomas back on Earth", "decision": "out-of-scope", "reason": "ESA archive/feature page re-dated by feed, no new event", "post": ""}
 {"run": "2027-01-01T06:58Z", "id": "0860ec1324b3af83", "title": "A helping hand for Mars", "decision": "out-of-scope", "reason": "ESA archive/feature page re-dated by feed, no new event", "post": ""}
+{"run": "2027-01-01T07:30Z", "id": "92504a44f8e5e8d3", "title": "Is SpaceX Worth $2.1 Trillion?", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2027-01-01T07:30Z", "id": "5f8f75a8c6", "title": "Gyeongnam governor new-year address", "decision": "out-of-scope", "reason": "generic new-year speech, no space industry event", "post": ""}
+{"run": "2027-01-01T07:30Z", "id": "a767f0ef8eeaefd9", "title": "Contract signed for ESA's Sentinel-3", "decision": "covered", "reason": "same event as OHB S3 NGT contract", "post": "2026-12-24-ohb-s3-ngt-554-million-esa-sentinel-3-topography.md"}
+{"run": "2027-01-01T07:30Z", "id": "5b89e94559", "title": "Quantum simulations", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2027-01-01T07:30Z", "id": "34eadeca41", "title": "Auroras Polo Norte", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2027-01-01T07:30Z", "id": "cc5566ee15439d52", "title": "ESA's first lunar rover rolls forward", "decision": "out-of-scope", "reason": "ESA MAGPIE page re-dated by feed (Sept 2026 story), no new event", "post": ""}
