@@ -47788,3 +47788,12 @@
 {"run": "2027-01-01T21:20Z", "id": "36dc508200961542", "title": "A six-minute solar eclipse is coming in 2027", "decision": "out-of-scope", "reason": "entertainment, astronomy, stock commentary, off-topic or non-industry", "post": ""}
 {"run": "2027-01-01T21:20Z", "id": "014504391f60fa07", "title": "RDW Stock Rises On $21.5M Air Force Drone Contract", "decision": "out-of-scope", "reason": "entertainment, astronomy, stock commentary, off-topic or non-industry", "post": ""}
 {"run": "2027-01-01T21:20Z", "id": "d10963bf27f434d1", "title": "Satellogic Inc. (SATLW) Seasonal returns chart", "decision": "out-of-scope", "reason": "entertainment, astronomy, stock commentary, off-topic or non-industry", "post": ""}
+{"run": "2027-01-01 21:28", "id": "2f31a00d6b36922a", "title": "China baut schwebendes Mondauto", "decision": "covered", "reason": "same event", "post": "2026-12-30-china-maglev-lunar-vehicle-southwest-jiaotong-lab-test.md"}
+{"run": "2027-01-01 21:28", "id": "62d6d9df3d6a1e75", "title": "China 99 lanzamientos", "decision": "covered", "reason": "same event", "post": "2027-01-01-china-2026-space-year-99-launches-reusable-boosters.md"}
+{"run": "2027-01-01 21:28", "id": "1d6c6663269c0b64", "title": "Rocket Lab Geost stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-01 21:28", "id": "b5f2a3640eb2ce37", "title": "IRIDE six radar satellites", "decision": "covered", "reason": "same launch", "post": "2026-12-28-vega-c-vv31-lifts-off-six-iride-nimbus-sar.md"}
+{"run": "2027-01-01 21:28", "id": "1bb83d8b385235b5", "title": "UBS Starship target", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-01 21:28", "id": "991a2df75762488b", "title": "CTTC Gaganyaan parts", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2027-01-01 21:28", "id": "35620829c0e456b5", "title": "NASA new year photo", "decision": "out-of-scope", "reason": "earth photo", "post": ""}
+{"run": "2027-01-01 21:28", "id": "efdff2663e4b09b7", "title": "Falcon 9 California 2027", "decision": "out-of-scope", "reason": "likely routine Starlink; source unreadable", "post": ""}
+{"run": "2027-01-01 21:28", "id": "b4becbe237b56246", "title": "ESA Mexico", "decision": "out-of-scope", "reason": "earth observation image", "post": ""}
