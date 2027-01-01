@@ -8,6 +8,12 @@ sources:
   - name: 10jqka (同花顺)
     title: "蓝箭航天亏17亿、毛利率-547%：科创板问询函追问折旧年限与补助占比"
     url: http://news.10jqka.com.cn/20261231/c683487658.shtml
+image:
+  path: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%E9%9D%99%E6%80%81%E7%82%B9%E7%81%AB%E8%AF%95%E9%AA%8C%E4%B8%AD%E7%9A%84%E6%9C%B1%E9%9B%80%E4%B8%89%E5%8F%B7%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%EF%BC%88%E9%81%A5%E4%B8%80%EF%BC%89.jpg/1280px-%E9%9D%99%E6%80%81%E7%82%B9%E7%81%AB%E8%AF%95%E9%AA%8C%E4%B8%AD%E7%9A%84%E6%9C%B1%E9%9B%80%E4%B8%89%E5%8F%B7%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%EF%BC%88%E9%81%A5%E4%B8%80%EF%BC%89.jpg
+  alt: "LandSpace Zhuque-3 on the test stand during a static fire at Jiuquan in October 2025"
+  credit: "中国新闻社 / Wikimedia Commons"
+  license: "CC BY 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:%E9%9D%99%E6%80%81%E7%82%B9%E7%81%AB%E8%AF%95%E9%AA%8C%E4%B8%AD%E7%9A%84%E6%9C%B1%E9%9B%80%E4%B8%89%E5%8F%B7%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%EF%BC%88%E9%81%A5%E4%B8%80%EF%BC%89.jpg
 ---
 
 The numbers in LandSpace's STAR Market prospectus make plain how far Chinese commercial launch is from earning money. A December 31 report from Chinese financial outlet 10jqka, drawing on the filing and the exchange's inquiry letter, puts the company's 2025 net loss at 1.711 billion yuan and its main-business gross margin at -547.05%. LandSpace says it does not expect to be profitable before 2029.
