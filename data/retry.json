@@ -1,8 +1,8 @@
 {
  "6d0fd47a4a497349": {
   "first_kept": "2027-01-01T13:44:36+00:00",
-  "attempts": 1,
-  "last_tried": "2027-01-01T13:44:36+00:00",
+  "attempts": 2,
+  "last_tried": "2027-01-01T13:59:51+00:00",
   "item": {
    "title": "‘누리호 주역’ 고정환 발사체본부장 돌연 사퇴",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3eGpZc2RYWnBBSFlkRmh2cHMwdUwybzNfazVFcHdFS21NQjhtQU01MmZpUUZXVWNlMXdfcFZjWjBDVmctSWNYcFU3RGY3cVE1TXV3ei1FYnVuX2VxVWxwX05mcEd0RXctNjlVcTFmcUNXZw?oc=5",
@@ -11,6 +11,20 @@
    "source": "일요시사 (via Google News)",
    "needs_original_url": true,
    "id": "6d0fd47a4a497349"
+  }
+ },
+ "75192fd3147939b8": {
+  "first_kept": "2027-01-01T13:59:51+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-01T13:59:51+00:00",
+  "item": {
+   "title": "中國大陸三家商業航太企業同日恢復IPO審核，合計募資逾166億人民幣，盈利預期齊指2029年",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1QjdvMHp3TFN4bnljamdCLVRVZnluS0FEUmxPWWo4Nm5OWFp6Z3dYMXZqM1FnRGhyeGNnUzV0N29oajJiNi1iN2V4TVduLWtjY1h1WVZzT1A4cVhxR04waTF1V1pUNHpBdHVoc0IyQzVhbDdRQV95dFRB?oc=5",
+   "summary": "",
+   "published": "2027-01-01T11:35+00:00",
+   "source": "BigGo 財經 (via Google News)",
+   "needs_original_url": true,
+   "id": "75192fd3147939b8"
   }
  }
 }
