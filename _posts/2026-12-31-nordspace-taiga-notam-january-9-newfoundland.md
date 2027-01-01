@@ -8,6 +8,12 @@ sources:
   - name: SpaceQ
     title: "NordSpace Taiga has a launch window, no earlier than Jan. 9"
     url: https://spaceq.ca/nordspace-taiga-launch-january-2027/
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/2/2d/Taiga_Sub-Orbital_Rocket_at_ASX_SLC-02_Sept_2025-2.jpg
+  alt: "NordSpace's Taiga sub-orbital rocket at its Atlantic Spaceport Complex pad in September 2025"
+  credit: "NordSpace / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Taiga_Sub-Orbital_Rocket_at_ASX_SLC-02_Sept_2025-2.jpg
 ---
 
 NordSpace could launch its suborbital Taiga rocket from Newfoundland as early as Jan. 9, according to a notice to air missions (NOTAM) published Thursday and reported by SpaceQ. The notice, numbered N4032/26, closes an 11-kilometre-radius zone around the company's Atlantic Spaceport Complex near St. Lawrence, N.L., from the surface to about 2,700 metres, unless controllers in Gander authorize entry. It runs Jan. 9 to 16, during daylight hours only. Airspace notices of this kind can be moved or cancelled, so the date is a window, not a commitment.
