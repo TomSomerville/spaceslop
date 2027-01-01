@@ -1,8 +1,8 @@
 {
  "91ad63ee0199cac9": {
   "first_kept": "2027-01-01T10:32:34+00:00",
-  "attempts": 6,
-  "last_tried": "2027-01-01T11:45:09+00:00",
+  "attempts": 7,
+  "last_tried": "2027-01-01T11:59:36+00:00",
   "item": {
    "title": "2026年全球軌道發射達310次 在軌衛星突破2萬顆",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTX1Y0VnZHTFBuMjBRUG4wSnJXWVZWZWgtMENUUlUxaFo3NllqUEpuN29QMkFEQ1E0dWN4dGpmeVVBeUxfdVFBbm4tTkFZc0lLTkFGOVNReE9KaTlBS3dPcnFhZThDYVUzMlFQWEoyOHotb0M0bVE?oc=5",
@@ -11,6 +11,20 @@
    "source": "警政時報 (via Google News)",
    "needs_original_url": true,
    "id": "91ad63ee0199cac9"
+  }
+ },
+ "b9c08decab0fe1f6": {
+  "first_kept": "2027-01-01T11:59:36+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-01T11:59:36+00:00",
+  "item": {
+   "title": "Three Chinese Commercial Space Firms Resume IPO Review on Same Day, Seeking Combined CNY 16.6 Billion (approximately $2.5 Billion), All Targeting 2029 Profitability",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41am9vQURGb25vbXBQNExxaVZLSnFDS3IyNDNrdWxDanpfNHdxU2tGdDl4UHU3UmNWejNOeTM4a1J0elhqcUgwdG1LX1hyWUdiYUViRWNSNnZsT01WaW1uZnRoQ3E1Q2FDMjJzQk9ta3JCdDZzWHc?oc=5",
+   "summary": "",
+   "published": "2027-01-01T11:35+00:00",
+   "source": "BigGo Finance (via Google News)",
+   "needs_original_url": true,
+   "id": "b9c08decab0fe1f6"
   }
  }
 }
