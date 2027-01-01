@@ -47266,3 +47266,13 @@
 {"run": "2027-01-01T17:28Z", "id": "5700772b225c2ec5", "title": "United launch alliance expands global connectivity with successful amazon launch", "decision": "out-of-scope", "reason": "historical newsroom backfill, not new", "post": ""}
 {"run": "2027-01-01T17:28Z", "id": "c2ba9ea9ce0aa1e3", "title": "United launch alliance successfully launches the penultimate delta iv heavy rocket", "decision": "out-of-scope", "reason": "historical newsroom backfill, not new", "post": ""}
 {"run": "2027-01-01T17:28Z", "id": "b1fb0fff13f8b7e3", "title": "United launch alliance successfully launches first next generation vulcan rocket", "decision": "out-of-scope", "reason": "historical newsroom backfill, not new", "post": ""}
+{"run": "2027-01-01T17:37Z", "id": "96b1218609e5b67a", "title": "Verizon CEO on SpaceX", "decision": "out-of-scope", "reason": "Starlink service/commentary", "post": ""}
+{"run": "2027-01-01T17:37Z", "id": "6b15f3697cef4439", "title": "India 1000 satellites", "decision": "retry", "reason": "source unreadable/unverifiable", "post": ""}
+{"run": "2027-01-01T17:37Z", "id": "8f7e46045f9ad2cd", "title": "Saudi Space Agency 2026 milestones", "decision": "retry", "reason": "no readable source", "post": ""}
+{"run": "2027-01-01T17:37Z", "id": "53ac0a55cccaaebe", "title": "Future Ventures fund", "decision": "covered", "reason": "same event", "post": "2026-12-30-future-ventures-275m-fifth-fund-spacex-returns.md"}
+{"run": "2027-01-01T17:37Z", "id": "87164ad01e554685", "title": "Chinese test satellite releases smaller craft", "decision": "retry", "reason": "original not found", "post": ""}
+{"run": "2027-01-01T17:37Z", "id": "a56417f3d27eb3ee", "title": "Moscow space arms ban", "decision": "covered", "reason": "same event", "post": "2026-12-31-russia-zakharova-us-space-security-strategy-ban-space-weapons.md"}
+{"run": "2027-01-01T17:37Z", "id": "a850a4831d2b33d7", "title": "ICEYE three satellites launched", "decision": "covered", "reason": "Dec 4 launch", "post": "2026-12-04-falcon-9-launches-mda-chorus-radar-satellites.md"}
+{"run": "2027-01-01T17:37Z", "id": "336b8bc19217a135", "title": "ICEYE nav link", "decision": "out-of-scope", "reason": "navigation", "post": ""}
+{"run": "2027-01-01T17:37Z", "id": "a66d13a289a50b90", "title": "ICEYE media link", "decision": "out-of-scope", "reason": "navigation", "post": ""}
+{"run": "2027-01-01T17:37Z", "id": "6e6c15e0bb7a9ac4", "title": "ICEYE slavery statement", "decision": "out-of-scope", "reason": "not news", "post": ""}

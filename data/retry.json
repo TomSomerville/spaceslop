@@ -1,8 +1,8 @@
 {
  "8f7e46045f9ad2cd": {
   "first_kept": "2027-01-01T17:16:23+00:00",
-  "attempts": 2,
-  "last_tried": "2027-01-01T17:28:12+00:00",
+  "attempts": 3,
+  "last_tried": "2027-01-01T17:47:46+00:00",
   "item": {
    "title": "Saudi Space Agency Achieves National Milestones with Global Impact in 2026",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSekFybUxINXktb0JHSUxUZWgydmVLMkRuZWpZak44bVFuSi1RV1RIZXZ3SmM4Y3MzS2tMdlBYY3gzQXp6R3E5LTF3?oc=5",
@@ -13,18 +13,32 @@
    "id": "8f7e46045f9ad2cd"
   }
  },
- "53ac0a55cccaaebe": {
-  "first_kept": "2027-01-01T17:28:12+00:00",
+ "6b15f3697cef4439": {
+  "first_kept": "2027-01-01T17:47:46+00:00",
   "attempts": 1,
-  "last_tried": "2027-01-01T17:28:12+00:00",
+  "last_tried": "2027-01-01T17:47:46+00:00",
   "item": {
-   "title": "Future Ventures Closes Oversubscribed $275 Million Fifth Fund as SpaceX Gains Lift Early Returns",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmotVWNicXZyV0VxWG51RlNDSjliV2p2Q1NHczlIRDhLcERYbzhSVWd3NW12dFNWV3FjSkVYNjBvWXF1ekxtQnYyVWV6bUxuNk90YmpGZVRFbEQ4ZGxwTVhya1Q3ZG1oS2FXcEY0Z2s3dlVOWnNLWUthcDg5QjlPTjZHWjV2MnVDeGF4ejNiQlhueVdvZ1pCa0Z3SzdSc2VnOHdlaDd5VkpyeXIwZFNZdUxudm5LdkxuOTlFZA?oc=5",
+   "title": "印度十年需發射千枚衛星 太空研究組織宣布擴大民間合作",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00Y2FFbzEyMUprYVVQSEVnZFF2bUFTaEQ1bHdGLWFOeHdzNFZUNDlXblEyWXJ5ZWYzREZZcEdNSkQ5bEk4WFpHWVV6S1hsVlUwOWc?oc=5",
    "summary": "",
-   "published": "2027-01-01T11:54+00:00",
-   "source": "HedgeCo.Net (via Google News)",
+   "published": "2027-01-01T15:51+00:00",
+   "source": "蕃新聞 (via Google News)",
    "needs_original_url": true,
-   "id": "53ac0a55cccaaebe"
+   "id": "6b15f3697cef4439"
+  }
+ },
+ "87164ad01e554685": {
+  "first_kept": "2027-01-01T17:47:46+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-01T17:47:46+00:00",
+  "item": {
+   "title": "Chinese Test Satellite Likely Set Loose a Smaller Spacecraft, Analysts Say",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TLUpFbVRtMkU4QTMxbkdueU9ZemZLS29kMll3Z0N3N2t4bUpucTV3STkyc1U4MFRWcFR3V2cwazJXNVZnVmVxeUdSQ0p3RXVSanMtalktVW1FYnNkVUNj?oc=5",
+   "summary": "",
+   "published": "2026-12-31T10:07+00:00",
+   "source": "NextGen Defense (via Google News)",
+   "needs_original_url": true,
+   "id": "87164ad01e554685"
   }
  }
 }
