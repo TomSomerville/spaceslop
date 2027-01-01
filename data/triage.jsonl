@@ -46203,3 +46203,11 @@
 {"run": "2027-01-01T07:30Z", "id": "5b89e94559", "title": "Quantum simulations", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2027-01-01T07:30Z", "id": "34eadeca41", "title": "Auroras Polo Norte", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
 {"run": "2027-01-01T07:30Z", "id": "cc5566ee15439d52", "title": "ESA's first lunar rover rolls forward", "decision": "out-of-scope", "reason": "ESA MAGPIE page re-dated by feed (Sept 2026 story), no new event", "post": ""}
+{"run": "2027-01-01T07:45Z", "id": "e1334bb28bd2568a", "title": "Amazon Leo rollout falls behind", "decision": "covered", "reason": "stock commentary; existing post on Leo launch bottleneck", "post": "2026-12-26-amazon-leo-431-satellites-launch-bottleneck-ft.md"}
+{"run": "2027-01-01T07:45Z", "id": "a819327f4daa60d7", "title": "IAS Seema Jain retires", "decision": "out-of-scope", "reason": "Indian civil service posting", "post": ""}
+{"run": "2027-01-01T07:45Z", "id": "0ca0e511ef32403b", "title": "Bird photobombs Artemis III rollout", "decision": "out-of-scope", "reason": "fluff", "post": ""}
+{"run": "2027-01-01T07:45Z", "id": "1f1f9c1d9d795f8a", "title": "SpaceX Nvidia biggest customer", "decision": "covered", "reason": "stock commentary; covered", "post": "2026-12-23-spacex-nvidia-250-billion-chips-2027-nyt-report.md"}
+{"run": "2027-01-01T07:45Z", "id": "6125b17447afdd08", "title": "Plan to end ISS mission (Vietnam.vn)", "decision": "duplicate", "reason": "old story, aggregator", "post": ""}
+{"run": "2027-01-01T07:45Z", "id": "f87e57048fb945c1", "title": "Spectrum Onwards and upwards liftoff", "decision": "duplicate", "reason": "Sept 2026 ESA image re-dated", "post": ""}
+{"run": "2027-01-01T07:45Z", "id": "497fe97cbc9f7707", "title": "Parmitano Artemis III pilot", "decision": "covered", "reason": "same event", "post": "2026-12-30-parmitano-artemis-iii-pilot-no-procedures-yet.md"}
+{"run": "2027-01-01T07:45Z", "id": "1b006a2f1b3e0994", "title": "Victor Glover daughter viral", "decision": "out-of-scope", "reason": "human interest, not industry", "post": ""}
