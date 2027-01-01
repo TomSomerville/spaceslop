@@ -47730,3 +47730,10 @@
 {"run": "2027-01-01 19:28", "id": "a734d4e657cd65e5", "title": "3 UK Grid Stocks Tied to Rising Ev Power Demand", "decision": "out-of-scope", "reason": "UK grid stocks, not space", "post": ""}
 {"run": "2027-01-01 19:28", "id": "044e860054fb8ed9", "title": "Amazon Could Buy Viasat As AST SpaceMobile Tries Rival Bid, Satellite Consultant Says: Musk-Bezos \u2018Cage Fight\u2019 Looms", "decision": "out-of-scope", "reason": "consultant speculation/stock commentary", "post": ""}
 {"run": "2027-01-01 19:28", "id": "e73ec41eea012fb9", "title": "Premarket Movers: MU, ASTS, ADBE Slide As China Chip Threat And Analyst Downgrades Rattle Stocks", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2027-01-01T19:43:31Z", "id": "9a05d4e7ad4675da", "title": "\u5143\u65e6\u5047\u7cb5\u6e2f\u6fb3\u904a", "decision": "out-of-scope", "reason": "travel news, not space", "post": ""}
+{"run": "2027-01-01T19:43:31Z", "id": "991a2df75762488b", "title": "CTTC Gaganyaan parts", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2027-01-01T19:43:31Z", "id": "ba9ca31df7e9976b", "title": "gravitational waves", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2027-01-01T19:43:31Z", "id": "54e5a8cad3f8682f", "title": "Luca on exploration", "decision": "out-of-scope", "reason": "ESA opinion/feature, no news event", "post": ""}
+{"run": "2027-01-01T19:43:31Z", "id": "5ed2ba3c25c0e9c8", "title": "Kutryk ISS", "decision": "covered", "reason": "2027-01-01-kutryk-canadian-spacewalk-record-iss-cooling-repairs.md", "post": ""}
+{"run": "2027-01-01T19:43:31Z", "id": "7b9e9e38662bcc20", "title": "ESA new astronauts", "decision": "out-of-scope", "reason": "not new event", "post": ""}
+{"run": "2027-01-01T19:43:31Z", "id": "222db7d3612cded6", "title": "SSC Space articles", "decision": "out-of-scope", "reason": "index page, no specific news", "post": ""}
