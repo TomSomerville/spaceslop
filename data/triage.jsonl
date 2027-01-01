@@ -47295,3 +47295,9 @@
 {"run": "2027-01-01T18:05Z", "id": "c178f7c124ecfef2", "title": "Space Stocks Remain 300% Higher Despite Recent Correction, Chamath Palihapitiya\u2019s Research Shows", "decision": "out-of-scope", "reason": "stock commentary, rumor, year-ahead roundup, astronomy or routine Starlink", "post": ""}
 {"run": "2027-01-01T18:05Z", "id": "3ee3b65752602de8", "title": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich", "decision": "out-of-scope", "reason": "stock commentary, rumor, year-ahead roundup, astronomy or routine Starlink", "post": ""}
 {"run": "2027-01-01T18:05Z", "id": "87164ad01e554685", "title": "Chinese Test Satellite Likely Set Loose a Smaller Spacecraft, Analysts Say", "decision": "retry", "reason": "in scope, no readable original found", "post": ""}
+{"run": "2027-01-01T18:28:17Z", "id": "9fe5e2e144d53b63", "title": "Flughafen M\u00fcnster/Osnabr\u00fcck Silvesterquartier Hunde", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2027-01-01T18:28:17Z", "id": "49e128c1b517d832", "title": "Parsons news", "decision": "out-of-scope", "reason": "no space story", "post": ""}
+{"run": "2027-01-01T18:28:17Z", "id": "dc0a57d012827a0f", "title": "A six-minute solar eclipse is coming in 2027", "decision": "out-of-scope", "reason": "skywatching", "post": ""}
+{"run": "2027-01-01T18:28:17Z", "id": "87f3ca02dd8fb205", "title": "SPCX Stock Under Pressure", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-01T18:28:17Z", "id": "a72e4c5f98b5705f", "title": "Sentinel-6B sets sail", "decision": "out-of-scope", "reason": "old Earth-observation shipping item, no event news", "post": ""}
+{"run": "2027-01-01T18:28:17Z", "id": "87164ad01e554685", "title": "Chinese Test Satellite Likely Set Loose a Smaller Spacecraft", "decision": "write", "reason": "in scope military space", "post": "2027-01-01-shiyan-32-02-likely-released-subsatellite.md"}
