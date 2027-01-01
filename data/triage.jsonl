@@ -46457,3 +46457,10 @@
 {"run": "2027-01-01 12:30", "id": "759046e54a9c5833", "title": "Why Did ASTS, CIFR, JOBY Stocks Plunge To 52-Week Lows Today?", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
 {"run": "2027-01-01 12:30", "id": "633d9827688e567d", "title": "Boost!", "decision": "out-of-scope", "reason": "old ESA item", "post": ""}
 {"run": "2027-01-01 12:30", "id": "91ad63ee0199cac9", "title": "2026年全球軌道發射達310次 在軌衛星突破2萬顆", "decision": "retry", "reason": "original unresolved; figures unverified", "post": ""}
+{"run": "2027-01-01T12:40Z", "id": "ac6c4f9878637f59", "title": "KASA chief 2027 new year address", "decision": "covered", "reason": "same event as existing post", "post": "2026-12-31-kasa-chief-new-year-2027-nuri-6-lunar-lander-space-manufacturing.md"}
+{"run": "2027-01-01T12:40Z", "id": "6a06f4fe886f23c3", "title": "UEL rover on Blue Origin lander", "decision": "covered", "reason": "same event", "post": "2026-12-30-uel-scarab-korean-lunar-rover-blue-origin-lander-2027.md"}
+{"run": "2027-01-01T12:40Z", "id": "f31b33a67b5111aa", "title": "Space Coast 9 rockets 2027", "decision": "retry", "reason": "source unreadable (Orlando Sentinel blocked, redirect unresolved)", "post": ""}
+{"run": "2027-01-01T12:40Z", "id": "c98a82bb577173d2", "title": "Vorpommern researchers space project 2027", "decision": "retry", "reason": "original not resolved", "post": ""}
+{"run": "2027-01-01T12:40Z", "id": "b9c08decab0fe1f6", "title": "Three Chinese firms resume IPO review", "decision": "retry", "reason": "original not found by search", "post": ""}
+{"run": "2027-01-01T12:40Z", "id": "0f8737616d5cffc8", "title": "SpaceX Nvidia biggest customer stock", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-01T12:40Z", "id": "55c6ac18af59624a", "title": "Jitendra Singh space sector quantum leap", "decision": "retry", "reason": "PIB original not read", "post": ""}
