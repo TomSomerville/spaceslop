@@ -8,6 +8,12 @@ sources:
   - name: Digital Today
     title: "Oh Taeseok vows to focus efforts on advancing South Korea into an 'irreplaceable' space power"
     url: https://www.digitaltoday.co.kr/en/view/145322/oh-taeseok-vows-to-focus-efforts-on-advancing-south-korea-into-an-irreplaceable-space-power
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/d/d8/Nuri_KSLV-II_TLV.jpg
+  alt: "South Korea's Nuri (KSLV-II) rocket test launch vehicle on its pad"
+  credit: "Kiyoen569 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Nuri_KSLV-II_TLV.jpg
 ---
 
 Oh Taeseok, head of the Korea AeroSpace Administration (KASA), used his 2027 New Year address to lay out where South Korea's space programme is going. The sixth flight of the Nuri rocket tops the list, followed by new satellites, a lunar lander and a lunar-orbit communications satellite.
