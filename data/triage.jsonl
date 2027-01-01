@@ -47873,3 +47873,16 @@
 {"run": "2027-01-01T23:30Z", "id": "c53f10b2e6d1bfc0", "title": "손훈모 순천시장, 미래경제도시 도약···미래산업 100개 기업 유치", "decision": "out-of-scope", "reason": "not space industry or stock/astronomy/art", "post": ""}
 {"run": "2027-01-01T23:30Z", "id": "50ddf62d3a670b7e", "title": "Starcloud, 최대 88,000기의 데이터센터 위성 발사에 FCC 승인 획득", "decision": "out-of-scope", "reason": "not space industry or stock/astronomy/art", "post": ""}
 {"run": "2027-01-01T23:30Z", "id": "5c8b3283ab087023", "title": "[패트롤] 고양시-김포시-남양주시-양주시-파주시", "decision": "out-of-scope", "reason": "not space industry or stock/astronomy/art", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "acb6fa94978160c3", "title": "Blue Origin $10B round Q4 venture", "decision": "covered", "reason": "same event already published", "post": "2026-12-07-blue-origin-closes-10-billion-first-outside-round.md"}
+{"run": "2027-01-01T23:28:47Z", "id": "526f5c2fed418783", "title": "Korea lunar lander delay", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "fe3ecbd0a65c3711", "title": "Korea lunar lander prelim study", "decision": "retry", "reason": "source unreadable", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "480c65876f7ebfd9", "title": "SpaceX no-bid Pentagon", "decision": "covered", "reason": "same event already published", "post": "2026-12-30-pentagon-cdao-spacex-no-bid-2-84-billion.md"}
+{"run": "2027-01-01T23:28:47Z", "id": "e05f9605735368e6", "title": "NASA Moon base law", "decision": "covered", "reason": "same event already published", "post": "2026-12-31-trump-signs-nasa-authorization-act-moon-base-iss-2032.md"}
+{"run": "2027-01-01T23:28:47Z", "id": "93f1272e075068ce", "title": "StarCloud FCC", "decision": "covered", "reason": "same event already published", "post": "2026-12-31-fcc-approves-starcloud-88000-orbital-data-center-satellites.md"}
+{"run": "2027-01-01T23:28:47Z", "id": "f004b548652060f2", "title": "SpaceX Gulf debris", "decision": "covered", "reason": "same event already published", "post": "mexico-spacex-debris-cleanup"}
+{"run": "2027-01-01T23:28:47Z", "id": "5e911f11617207ce", "title": "ISS NYE fireworks video", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "f43eb982e55bf725", "title": "Astronaut Mars 2038 interview", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "b7819ebd1c783f56", "title": "Lost in Space", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "424c36a2641f9628", "title": "portada", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "75c394a9ff132807", "title": "NFL", "decision": "out-of-scope", "reason": "", "post": ""}
+{"run": "2027-01-01T23:28:47Z", "id": "4ad9a02cc3fa3fe4", "title": "Earnings", "decision": "out-of-scope", "reason": "", "post": ""}
