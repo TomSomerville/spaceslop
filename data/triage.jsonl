@@ -46407,3 +46407,11 @@
 {"run": "2027-01-01T11:40Z", "id": "8e6cccfc652f746b", "title": "Off-market insider buying at Blue Moon Metals (MOON)", "decision": "out-of-scope", "reason": "unrelated mining company", "post": ""}
 {"run": "2027-01-01T11:40Z", "id": "1135b675809b52f8", "title": "Wide view of Ariane 6 flight VA271 on the launch pad", "decision": "duplicate", "reason": "Ariane 6 VA271 photo of Nov 24 launch, old", "post": ""}
 {"run": "2027-01-01T11:40Z", "id": "91ad63ee0199cac9", "title": "2026\u5e74\u5168\u7403\u8ecc\u9053\u767c\u5c04\u9054310\u6b21 \u5728\u8ecc\u885b\u661f\u7a81\u78342\u842c\u9846", "decision": "retry", "reason": "original not found; web search could not confirm figures", "post": ""}
+{"run": "2027-01-01T11:45:09Z", "id": "2f45e75a227f8294", "title": "What happens when space debris hits the ISS", "decision": "out-of-scope", "reason": "explainer filler", "post": ""}
+{"run": "2027-01-01T11:45:09Z", "id": "fd4d3055ad5f39e1", "title": "Firefly stock overvalued", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-01T11:45:09Z", "id": "0a21ae721cffe878", "title": "ICICI Bank", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2027-01-01T11:45:09Z", "id": "9ca09a41553d3f78", "title": "SpaceX full recovery recap (Japanese)", "decision": "duplicate", "reason": "recap of already covered Starship flight 16 catches", "post": ""}
+{"run": "2027-01-01T11:45:09Z", "id": "539b1246f99ed677", "title": "Thai dress", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2027-01-01T11:45:09Z", "id": "2178d35eb9e3321b", "title": "Juice Ariane 5 image", "decision": "out-of-scope", "reason": "archive image", "post": ""}
+{"run": "2027-01-01T11:45:09Z", "id": "894ea2f0e2cc8099", "title": "Sciencepost SpaceX million satellites", "decision": "covered", "reason": "2026-11-25-fcc-authorizes-spacex-starmind-million-satellites.md", "post": "2026-11-25-fcc-authorizes-spacex-starmind-million-satellites.md"}
+{"run": "2027-01-01T11:45:09Z", "id": "91ad63ee0199cac9", "title": "2026 global orbital launches 310", "decision": "retry", "reason": "no readable source found", "post": ""}
