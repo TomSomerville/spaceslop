@@ -47768,3 +47768,13 @@
 {"run": "2027-01-01T20:50Z", "id": "991a2df75762488b", "title": "CTTC Bhubaneswar supplies over 25,000 parts for Gaganyaan-I", "decision": "retry", "reason": "no readable source; figure unconfirmed", "post": ""}
 {"run": "2027-01-01T20:50Z", "id": "aa858d1b12330869", "title": "Music in 2027: The tours and albums we\u2019re most looking forward to", "decision": "out-of-scope", "reason": "music", "post": ""}
 {"run": "2027-01-01T20:50Z", "id": "eddadadb364192a1", "title": "ISRO Invites Proposals For Third Cycle Of XPoSat Observations -", "decision": "out-of-scope", "reason": "astronomy observation cycle", "post": ""}
+{"run": "2027-01-01T21:10Z", "id": "bf092ded4f60fb7c", "title": "Tiangong crew New Year blessing", "decision": "out-of-scope", "reason": "greeting, no industry news", "post": ""}
+{"run": "2027-01-01T21:10Z", "id": "4729edafd325f88c", "title": "4 Takeaways: Future Cyber Operations AI at the Edge", "decision": "out-of-scope", "reason": "conference takeaways", "post": ""}
+{"run": "2027-01-01T21:10Z", "id": "fddb0da3a51785af", "title": "Investors eye space as extension of AI infrastructure bets", "decision": "out-of-scope", "reason": "market commentary", "post": ""}
+{"run": "2027-01-01T21:10Z", "id": "6ee3b150e7b5e4c3", "title": "SPACs return, robotics", "decision": "out-of-scope", "reason": "robotics, not space", "post": ""}
+{"run": "2027-01-01T21:10Z", "id": "b4280b1e675a8e9c", "title": "Six robotics startups SPACs", "decision": "out-of-scope", "reason": "robotics, not space", "post": ""}
+{"run": "2027-01-01T21:10Z", "id": "991a2df75762488b", "title": "CTTC Bhubaneswar parts for Gaganyaan-I", "decision": "retry", "reason": "source unreadable after searches", "post": ""}
+{"run": "2027-01-01T21:10Z", "id": "c283f4af77a044a9", "title": "Starcloud FCC approval", "decision": "covered", "reason": "same event", "post": "2026-12-31-fcc-approves-starcloud-88000-orbital-data-center-satellites.md"}
+{"run": "2027-01-01T21:10Z", "id": "e37fe9fd5c37ef77", "title": "Starcloud FCC approval (TOI)", "decision": "covered", "reason": "same event", "post": "2026-12-31-fcc-approves-starcloud-88000-orbital-data-center-satellites.md"}
+{"run": "2027-01-01T21:10Z", "id": "bdfc3d9d8d280901", "title": "Lunarlink ping", "decision": "covered", "reason": "same event", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2027-01-01T21:10Z", "id": "d628cfc12bcb8984", "title": "ESA space-based solar power call", "decision": "out-of-scope", "reason": "old ESA call page, research ideas", "post": ""}
