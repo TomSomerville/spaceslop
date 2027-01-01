@@ -3,6 +3,12 @@ title: "ISRO tallies 20-plus agreements with 15-plus partners in two-year review
 date: 2027-01-01 22:10:00 +0000
 summary: "ISRO's review of 2025 and 2026 lists more than 20 cooperation instruments, new deals with Canada, Norway and Saudi Arabia, and extended pacts with Roscosmos and ESA."
 category: policy
+image:
+  path: https://images-assets.nasa.gov/image/PIA26611/PIA26611~large.jpg
+  alt: "The NISAR satellite, a NASA-ISRO joint mission, encapsulated in its payload fairing at ISRO's launch site in July 2025"
+  credit: "ISRO / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/PIA26611
 story_key: isro-international-cooperation-review-2025-2026
 sources:
   - name: ISRO
