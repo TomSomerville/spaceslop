@@ -46360,3 +46360,11 @@
 {"run": "2027-01-01T10:30Z", "id": "9159400e82570eb1", "title": "ETCMY - Eutelsat Communications | News", "decision": "out-of-scope", "reason": "out of scope or opinion/preview", "post": ""}
 {"run": "2027-01-01T10:30Z", "id": "eb29d6354420e3b5", "title": "\u65b0\u5e74\u8cc0\u8a5e\u4e28\u7fd2\u8fd1\u5e73:\u7956\u570b\u662f\u6e2f\u6fb3\u9577\u671f\u7e41\u69ae\u7a69\u5b9a\u5805\u5be6\u4f9d\u8a17", "decision": "out-of-scope", "reason": "out of scope or opinion/preview", "post": ""}
 {"run": "2027-01-01T10:30Z", "id": "e9a607ef6ed66837", "title": "Earnings Calendar for:", "decision": "out-of-scope", "reason": "out of scope or opinion/preview", "post": ""}
+{"run": "2027-01-01 10:32", "id": "bcb2343d4bf13dc2", "title": "Trump signs NASA authorisation bill for 2026", "decision": "covered", "reason": "trump-signs-nasa-authorization-act-moon-base-iss-2032", "post": "2026-12-31-trump-signs-nasa-authorization-act-moon-base-iss-2032.md"}
+{"run": "2027-01-01 10:32", "id": "261487da27bff154", "title": "天安門廣場舉行2027年元旦升旗儀式", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2027-01-01 10:32", "id": "27e4b4dff2029b63", "title": "Ｈ３ロケット打ち上げ民間移管 来年の１１号機から、三菱重工に", "decision": "covered", "reason": "H3 flight 11 MHI transfer", "post": "2026-11-30-h3-launch-operations-move-to-mhi-flight-11.md"}
+{"run": "2027-01-01 10:32", "id": "0861c9d2588573ed", "title": "Shenzhou-19 crew sends New Year wishes from Tiangong space station", "decision": "out-of-scope", "reason": "new year greetings", "post": ""}
+{"run": "2027-01-01 10:32", "id": "29f24b74d5124dd8", "title": "Genesis of blue lightning into the stratosphere detected from the International Space Station", "decision": "out-of-scope", "reason": "atmospheric science", "post": ""}
+{"run": "2027-01-01 10:32", "id": "3662623be7d483d7", "title": "新年賀詞丨習近平:祖國是港澳長期繁榮穩定堅實依託", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2027-01-01 10:32", "id": "7fb99b365e056cb4", "title": "‘We hardly have 19,000 employees…’: Why ISRO chief believes private participation is must", "decision": "retry", "reason": "could not read original Indian Express article", "post": ""}
+{"run": "2027-01-01 10:32", "id": "91ad63ee0199cac9", "title": "2026年全球軌道發射達310次 在軌衛星突破2萬顆", "decision": "retry", "reason": "2026 launch-count report, Chinese-language; not read this run", "post": ""}
