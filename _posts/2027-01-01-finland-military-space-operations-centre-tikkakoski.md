@@ -8,9 +8,6 @@ sources:
   - name: Nordic Defence Sector
     title: "Finland to set up military space operations centre at Tikkakoski"
     url: https://nordicdefencesector.com/en/article/finland-to-set-up-military-space-operations-centre-at-tikkakoski
-  - name: Janes
-    title: "Special Report: Finland opens first Space Operations Centre"
-    url: https://www.janes.com/
 ---
 
 Finland's new military Space Operations Centre is scheduled to begin work today, 1 January 2027. Janes headlined a special report on the opening on the same day.
