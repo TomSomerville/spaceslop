@@ -1,8 +1,8 @@
 {
  "7bd9f7376fa9d869": {
   "first_kept": "2027-01-02T07:16:00+00:00",
-  "attempts": 2,
-  "last_tried": "2027-01-02T07:27:56+00:00",
+  "attempts": 3,
+  "last_tried": "2027-01-02T07:45:31+00:00",
   "item": {
    "title": "Connectivité spatiale sécurisée : SES, Eutelsat et Hispasat vont se partager un contrat astronomique de 22,7 milliards d'euros sur 12 ans",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNNEtLaUdkNTlVWGFSNm1RUWpaN2xEOUt2a2xWejQ3U0FKYXBjbTVvVHBRWl9kWTZGNGdRNDRaQ2tBSVFTRnBhRmJfbS16M2N2U19xb21hZjY1d0VYTDltVE0yRXZXY29qVjVMUVpzV1cyX1FxNzNIMjFTVGRONTZHMjdQZHA3bWFIc2hGdnd5LTFvVHlrSlowVWVoWjhsLWF4ZjlLZkhnTGJmSnQ4eGJoNWZmYlNVbEV6b2tsZF91c0U0WGlyMG9wR3Qwa0U5Z3VNdFZ1MzZqbGtKUG1rcEtpTkRSa1JUVXlvdThSV0tFMzYybGFOWGZXY0FWWHJPUG9Cc3lmX2tRb2tiaVM1bHo4czdnS0ZVQzhNR2JTRklFQzBUYnY4dDdqa0FtZmVnWnRUU3piVw?oc=5",
@@ -11,6 +11,34 @@
    "source": "La Tribune (via Google News)",
    "needs_original_url": true,
    "id": "7bd9f7376fa9d869"
+  }
+ },
+ "f9abd2b68abdcc10": {
+  "first_kept": "2027-01-02T07:45:31+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-02T07:45:31+00:00",
+  "item": {
+   "title": "ESA planning missions to take out space trash",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2hlUmYxeXBMRi1YWTdFSnNSQUc0V0dyVm1JMlduWHVGZkVVNWU4a0tHSk5ha3g4dGVZZFY5R2dmNTdUaWFnOHNZa1FxVVRvanNtd1ZEU191Ni1aR1VQRFkzaVFPVXphMVNWa3Z1NWZFTXNEX1FVSjNZRndHbHRmVnZLaw?oc=5",
+   "summary": "",
+   "published": "2027-01-02T03:45+00:00",
+   "source": "ESA (via Google News)",
+   "needs_original_url": true,
+   "id": "f9abd2b68abdcc10"
+  }
+ },
+ "ddf3d0650b297eff": {
+  "first_kept": "2027-01-02T07:45:31+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-02T07:45:31+00:00",
+  "item": {
+   "title": "印度十年需發射千枚衛星 太空研究組織宣布擴大民間合作",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0gxMVdTdTFiblM3T283RTNBUldVRDNZZlIzQVJCQTFYcGFTRHplWWN1R2lDRWo2eF9iYmFMU01kS1FXRGtuZXNxbWRYOXYtVEZ4YnVEakhUSkJyTERqcTdabFJmeVM3b3pHa0VFMW94OGlMVTVBN05tUng2R2pGSlYyWGxFUkdKVUxYRg?oc=5",
+   "summary": "",
+   "published": "2027-01-01T15:51+00:00",
+   "source": "PChome Online 新聞 (via Google News)",
+   "needs_original_url": true,
+   "id": "ddf3d0650b297eff"
   }
  }
 }
