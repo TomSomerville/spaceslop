@@ -48476,3 +48476,11 @@
 {"run": "2027-01-02T12:05Z", "id": "9693ccd9aead99eb", "title": "歐洲新世代氣象衛星完成整備 亞利安5號火箭移往發射台", "decision": "out-of-scope", "reason": "not space industry news", "post": ""}
 {"run": "2027-01-02T12:05Z", "id": "6c5e0d3cd6a3f665", "title": "Nasdaq, S&P 500, Dow Futures Slip As Chip Stocks Pull Back: LULU, NFLX, KEEL, MRLN Stocks In Focus", "decision": "out-of-scope", "reason": "not space industry news", "post": ""}
 {"run": "2027-01-02T12:05Z", "id": "1861921267db230d", "title": "What would it feel like to stand on Mars? - Ask Your Science Teacher", "decision": "out-of-scope", "reason": "not space industry news", "post": ""}
+{"run": "2027-01-02T12:45Z", "id": "1f5a6b28b109a4e5", "title": "Blue Origin levanta US$10.000M", "decision": "covered", "reason": "Blue Origin $10B round reported Dec 2026 and covered in pitchbook post", "post": "2027-01-02-pitchbook-blue-origin-round-half-q4-venture-growth-space-funding-24-9-billion.md"}
+{"run": "2027-01-02T12:45Z", "id": "83a622dddb782800", "title": "Japan Doubles Down on a New International Space Station", "decision": "retry", "reason": "in scope; Globe and Mail original not readable this run", "post": ""}
+{"run": "2027-01-02T12:45Z", "id": "9f881bb0cc", "title": "Saudi Space Academy registration", "decision": "out-of-scope", "reason": "education programme", "post": ""}
+{"run": "2027-01-02T12:45Z", "id": "f3328640f6", "title": "Face the virus", "decision": "out-of-scope", "reason": "ESA science/biology", "post": ""}
+{"run": "2027-01-02T12:45Z", "id": "5843ddf19f", "title": "Leonardo Thales Pakistan offices", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2027-01-02T12:45Z", "id": "e24d04a464561977", "title": "Michibiki 7 H3 launch", "decision": "duplicate", "reason": "launch happened Aug 2026; stale feed item", "post": ""}
+{"run": "2027-01-02T12:45Z", "id": "dfd7a0446c", "title": "DLR Vorderrad image", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2027-01-02T12:45Z", "id": "0f1c1f1cb6", "title": "Insects on the space menu", "decision": "out-of-scope", "reason": "food science feature", "post": ""}
