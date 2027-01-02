@@ -23,6 +23,4 @@ Agnikul has not published the demonstrator's size, mass or thrust, nor how high 
 
 ## Context
 
-Agnikul's only flight so far is the Agnibaan SOrTeD mission of May 2024, a suborbital launch using a single-piece 3D-printed semi-cryogenic engine. Mission-02 is the planned orbital follow-up. Adding a landing-capable stage puts the startup on the same path that SpaceX and a growing list of other launch companies have followed, and makes it one of the first Indian companies to publicly plan booster recovery. Until flight data appears, the details remain company-announced plans rather than demonstrated capability.
-
-The company's own earlier reusability push, including the new test facilities in Chennai, is covered in other outlets; the hop campaign is the first visible hardware step from that work.
+Agnikul's only flight so far is the Agnibaan SOrTeD mission of May 2024, a suborbital launch using a single-piece 3D-printed semi-cryogenic engine. Mission-02 is the planned orbital follow-up. Until flight data appears, the details remain company-announced plans rather than demonstrated capability.
