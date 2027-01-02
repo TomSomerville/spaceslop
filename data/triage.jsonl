@@ -48196,3 +48196,16 @@
 {"run": "2027-01-02T06:00Z", "id": "efe43e09982f48fa", "title": "AI may soon outperform doctors in detecting diseases: From running businesses with its earnings to moon mis...", "decision": "out-of-scope", "reason": "not space industry / astronomy", "post": ""}
 {"run": "2027-01-02T06:00Z", "id": "6c69fb07fa8ebb55", "title": "Report on the 2026 IISL/ECSL Symposium", "decision": "out-of-scope", "reason": "not space industry / astronomy", "post": ""}
 {"run": "2027-01-02T06:00Z", "id": "d1389aea0cabf9f1", "title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It\u2019s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026", "decision": "out-of-scope", "reason": "stock price commentary", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "c617f8f745df78ff", "title": "", "decision": "out-of-scope", "reason": "robotics/planetary navigation research", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "9107ac66ea584f55", "title": "", "decision": "retry", "reason": "Space Force recoverable satellites: source not readable", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "8a9381b57d4e7be4", "title": "", "decision": "write", "reason": "SpaceForest", "post": "2027-01-02-spaceforest-ustka-suborbital-launch-facility-proposal.md"}
+{"run": "2027-01-02T06:16:57Z", "id": "8a1d49c9b9f6d42f", "title": "", "decision": "duplicate", "reason": "same as SpaceForest feed item", "post": "2027-01-02-spaceforest-ustka-suborbital-launch-facility-proposal.md"}
+{"run": "2027-01-02T06:16:57Z", "id": "9ead194e1cb999d8", "title": "", "decision": "out-of-scope", "reason": "year-ahead roundup incl. eclipse", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "a1c4134c988a0a39", "title": "", "decision": "out-of-scope", "reason": "year-ahead roundup", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "2ce99257a504ad2f", "title": "", "decision": "out-of-scope", "reason": "WWE", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "2775182bbd0aa9a8", "title": "", "decision": "out-of-scope", "reason": "ISS fireworks photo", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "8c875392d48641fe", "title": "", "decision": "out-of-scope", "reason": "ESA image caption, no news", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "e4c07089fc1e8716", "title": "", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "6c20d44af119cbc2", "title": "", "decision": "out-of-scope", "reason": "TV programme", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "feddacb9e39c1c4f", "title": "", "decision": "out-of-scope", "reason": "DRDO missile test, not space", "post": ""}
+{"run": "2027-01-02T06:16:57Z", "id": "7ed2e8f0d8becbca", "title": "", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
