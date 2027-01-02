@@ -48041,3 +48041,8 @@
 {"run": "2027-01-02T02:16Z", "id": "80fff7ae06858927", "title": "Is there a launch today Cape Canaveral", "decision": "out-of-scope", "reason": "schedule filler", "post": ""}
 {"run": "2027-01-02T02:16Z", "id": "12e4e1995a9de3c7", "title": "Ariane rocket moved to pad for new-gen weather satellite (PChome)", "decision": "retry", "reason": "could not resolve source", "post": ""}
 {"run": "2027-01-02T02:16Z", "id": "a92fc3f8981a9157", "title": "Epsilon S Feb 1 (Minami Nihon)", "decision": "write", "reason": "published", "post": "2027-01-02-epsilon-s-first-flight-february-1-m-35a-second-stage.md"}
+{"run": "2027-01-02T02:40Z", "id": "4543a753a841fe76", "title": "[2027 과학전망]지구 준위성 암석이 알려줄 비밀은", "decision": "out-of-scope", "reason": "planetary science", "post": ""}
+{"run": "2027-01-02T02:40Z", "id": "565a23cfc8a9600a", "title": "全國首個商業衛星遙感數據負面清單使用備案在津落地- 神州", "decision": "retry", "reason": "in-scope policy; no readable source found via search", "post": ""}
+{"run": "2027-01-02T02:40Z", "id": "fc11923ef6550a90", "title": "This Space Stock Crashed Over 15% Today \u2013 Retail Says Intuitive Machines Is Going Through \u2018An Impressive Run Of Bad Luck\u2019", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2027-01-02T02:40Z", "id": "12e4e1995a9de3c7", "title": "歐洲新世代氣象衛星完成整備 亞利安5號火箭移往發射台", "decision": "out-of-scope", "reason": "stale; MTG-I2 launched Aug 2026", "post": ""}
+{"run": "2027-01-02T02:40Z", "id": "07dbfc39b7c50cc5", "title": "Follow the GOCE results press briefing live", "decision": "out-of-scope", "reason": "old science item", "post": ""}
