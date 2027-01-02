@@ -1,8 +1,8 @@
 {
  "565a23cfc8a9600a": {
   "first_kept": "2027-01-02T01:47:30+00:00",
-  "attempts": 2,
-  "last_tried": "2027-01-02T01:58:57+00:00",
+  "attempts": 3,
+  "last_tried": "2027-01-02T02:16:22+00:00",
   "item": {
    "title": "全國首個商業衛星遙感數據負面清單使用備案在津落地- 神州",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5menNNdnMxcEpINmxReUNPQ2N2U05hX0dDTlJCbUNQV2JiN2pab09ENVZzMHd4dnFXYzRzQ1Y1RDB6dzF1d20wU2dTNUtxMHY5Z3RiWDNPbnpueHp4Q0xYQzhYSXFnbzExU0xGd3NkTVlFbHVkc3dj?oc=5",
@@ -11,6 +11,20 @@
    "source": "香港文匯報 (via Google News)",
    "needs_original_url": true,
    "id": "565a23cfc8a9600a"
+  }
+ },
+ "12e4e1995a9de3c7": {
+  "first_kept": "2027-01-02T02:16:22+00:00",
+  "attempts": 1,
+  "last_tried": "2027-01-02T02:16:22+00:00",
+  "item": {
+   "title": "歐洲新世代氣象衛星完成整備 亞利安5號火箭移往發射台",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNEhLdmsyY2lQcU1xR1UzX0U4ZnZvY0VJWmZFb1dJUkFWRzUzUzZFaGdWOEF5M0YtV3JwQ2p2Q0c0UWVRNzcwcnpvRGJ1a0ZqQ29wMk1xUU94NFRfOU80Sy1BTUlrekhnaUx4MkItTW9reU9peTNPR1BQUXV5Qm1BQThPZklMMkIwQkE5Xw?oc=5",
+   "summary": "",
+   "published": "2027-01-01T11:48+00:00",
+   "source": "PChome Online 新聞 (via Google News)",
+   "needs_original_url": true,
+   "id": "12e4e1995a9de3c7"
   }
  }
 }

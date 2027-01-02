@@ -48033,3 +48033,11 @@
 {"run": "2027-01-02T02:15Z", "id": "418b664575801238", "title": "Artemis II y una gran explosión marcan el año espacial en Florida", "decision": "out-of-scope", "reason": "year recap", "post": ""}
 {"run": "2027-01-02T02:15Z", "id": "ddeff7c21deb6f95", "title": "Ground station in Chile ready to connect to space via laser", "decision": "out-of-scope", "reason": "ESA article dated March 2026, not new", "post": ""}
 {"run": "2027-01-02T02:15Z", "id": "e1e750832dd3ea34", "title": "SpaceX Tokenized bStocks chart", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
+{"run": "2027-01-02T02:16Z", "id": "78e3fe09025590d1", "title": "Artemis III rocket arrives at pad (PeoPo)", "decision": "covered", "reason": "Artemis III short stack at pad covered Dec 28-ish", "post": "2026-12-28-artemis-iii-short-stack-rolls-to-pad"}
+{"run": "2027-01-02T02:16Z", "id": "f61a77f0843dc20e", "title": "SpaceX booster and ship simultaneous recovery (Worktoday feature)", "decision": "out-of-scope", "reason": "explainer feature, no new event", "post": ""}
+{"run": "2027-01-02T02:16Z", "id": "9202442ccf386913", "title": "Hong Kong Wen Wei Po school aerospace education", "decision": "out-of-scope", "reason": "education filler", "post": ""}
+{"run": "2027-01-02T02:16Z", "id": "565a23cfc8a9600a", "title": "Tianjin commercial satellite remote sensing negative list filing", "decision": "retry", "reason": "could not resolve source", "post": ""}
+{"run": "2027-01-02T02:16Z", "id": "20e77b9a2e80d473", "title": "Pakistan astronaut honoured in Beijing", "decision": "out-of-scope", "reason": "ceremonial", "post": ""}
+{"run": "2027-01-02T02:16Z", "id": "80fff7ae06858927", "title": "Is there a launch today Cape Canaveral", "decision": "out-of-scope", "reason": "schedule filler", "post": ""}
+{"run": "2027-01-02T02:16Z", "id": "12e4e1995a9de3c7", "title": "Ariane rocket moved to pad for new-gen weather satellite (PChome)", "decision": "retry", "reason": "could not resolve source", "post": ""}
+{"run": "2027-01-02T02:16Z", "id": "a92fc3f8981a9157", "title": "Epsilon S Feb 1 (Minami Nihon)", "decision": "write", "reason": "published", "post": "2027-01-02-epsilon-s-first-flight-february-1-m-35a-second-stage.md"}
