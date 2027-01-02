@@ -48154,3 +48154,17 @@
 {"run":"2027-01-02 05:10","id":"359c61843aa77e11","title":"Smile meets Vega-C","decision":"out-of-scope","reason":"stale May 2026 launch item; already launched","post":""}
 {"run":"2027-01-02 05:10","id":"fa5200c99857fd91","title":"3 spacewalks cooling","decision":"covered","reason":"ISS cooling repair covered","post":"2027-01-01-kutryk-canadian-spacewalk-record-iss-cooling-repairs.md"}
 {"run":"2027-01-02 05:10","id":"a022741c62a9cc06","title":"Goheung launch vehicle national industrial complex","decision":"write","reason":"new","post":"2027-01-02-goheung-space-launch-vehicle-industrial-complex-approved.md"}
+{"run": "2027-01-02 05:25", "id": "7a6afc644a1ef2f4", "title": "Estados Unidos estudia extraer combustible para cohetes de asteroides", "decision": "covered", "reason": "DARPA asteroid propellant RFI covered", "post": "2026-12-31-darpa-rfi-asteroid-propellant-under-10000-per-kg.md"}
+{"run": "2027-01-02 05:25", "id": "403718cb8c920ebd", "title": "Pakistan astronaut honoured in Beijing", "decision": "covered", "reason": "Pakistani astronaut coverage exists; honour ceremony minor, source unreadable", "post": "2026-11-28-pakistan-leaders-call-zeeshan-ali-tiangong.md"}
+{"run": "2027-01-02 05:25", "id": "37af33488ff80e83", "title": "SpaceX Accused of Training Grok on Claude", "decision": "out-of-scope", "reason": "AI dispute, not space industry", "post": ""}
+{"run": "2027-01-02 05:25", "id": "be3008b6d861ce60", "title": "Grok 5 fine print", "decision": "out-of-scope", "reason": "AI product terms", "post": ""}
+{"run": "2027-01-02 05:25", "id": "f6812948c86cba60", "title": "Agnikul hop test", "decision": "retry", "reason": "original article not found via search", "post": ""}
+{"run": "2027-01-02 05:25", "id": "39c1244e36775e63", "title": "Gaganyaan orbital module vibration test", "decision": "covered", "reason": "orbital module tests already covered", "post": "2026-12-28-isro-gaganyaan-g1-orbital-module-environment-tests-complete.md"}
+{"run": "2027-01-02 05:25", "id": "b7901bcba4df8557", "title": "SpaceX likely to buy Vercel", "decision": "out-of-scope", "reason": "rumor, software acquisition, low-quality source", "post": ""}
+{"run": "2027-01-02 05:25", "id": "0db1798b11f0ab72", "title": "ITU 11 bands lunar WRC-27", "decision": "retry", "reason": "original not found; only unofficial sources", "post": ""}
+{"run": "2027-01-02 05:25", "id": "a5bd688703ddda95", "title": "Canadian stocks", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-02 05:25", "id": "31dac3ae9c7ac83b", "title": "SpaceX Lunarlink FCC", "decision": "covered", "reason": "already covered", "post": "2026-12-29-spacex-lunarlink-605-satellite-moon-network-fcc.md"}
+{"run": "2027-01-02 05:25", "id": "eeae4f2964698971", "title": "Thessaloniki in big", "decision": "out-of-scope", "reason": "unclear ESA item, nothing readable", "post": ""}
+{"run": "2027-01-02 05:25", "id": "25e17d875959f0ae", "title": "Houston, you've got visitors", "decision": "out-of-scope", "reason": "unclear ESA item, nothing readable", "post": ""}
+{"run": "2027-01-02 05:25", "id": "7bf64cd7f75f3ed4", "title": "ESA IRIS2 Low-LEO", "decision": "duplicate", "reason": "ESA item dated Sept 2026, stale", "post": ""}
+{"run": "2027-01-02 05:25", "id": "7483783ce58a873c", "title": "IDEAYA stock", "decision": "out-of-scope", "reason": "not space", "post": ""}
