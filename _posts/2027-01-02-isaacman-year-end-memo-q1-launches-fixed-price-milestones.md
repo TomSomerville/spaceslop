@@ -4,6 +4,12 @@ date: 2027-01-02 02:10:00 +0000
 summary: "NASA's administrator told staff that Q1 2027 brings an SLS tanking test, Starliner-1, Moon Base 1, Starship Flight 17 and a New Glenn return to flight, and that lander firms will be held to fixed-price milestones."
 category: moon
 story_key: isaacman-year-end-memo-2026
+image:
+  path: https://images-assets.nasa.gov/image/SSC-20260115-s00033H/SSC-20260115-s00033H~large.jpg
+  alt: "Isaacman speaks with employees during a January 2026 visit to NASA's Stennis Space Center (archive photo)"
+  credit: "Danny Nowlin / NASA"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/SSC-20260115-s00033H
 sources:
   - name: NASA Watch
     title: "Jared Isaacman: Now It Is Our Turn"
