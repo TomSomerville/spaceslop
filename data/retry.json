@@ -1,8 +1,8 @@
 {
  "7bd9f7376fa9d869": {
   "first_kept": "2027-01-02T07:16:00+00:00",
-  "attempts": 1,
-  "last_tried": "2027-01-02T07:16:00+00:00",
+  "attempts": 2,
+  "last_tried": "2027-01-02T07:27:56+00:00",
   "item": {
    "title": "Connectivité spatiale sécurisée : SES, Eutelsat et Hispasat vont se partager un contrat astronomique de 22,7 milliards d'euros sur 12 ans",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNNEtLaUdkNTlVWGFSNm1RUWpaN2xEOUt2a2xWejQ3U0FKYXBjbTVvVHBRWl9kWTZGNGdRNDRaQ2tBSVFTRnBhRmJfbS16M2N2U19xb21hZjY1d0VYTDltVE0yRXZXY29qVjVMUVpzV1cyX1FxNzNIMjFTVGRONTZHMjdQZHA3bWFIc2hGdnd5LTFvVHlrSlowVWVoWjhsLWF4ZjlLZkhnTGJmSnQ4eGJoNWZmYlNVbEV6b2tsZF91c0U0WGlyMG9wR3Qwa0U5Z3VNdFZ1MzZqbGtKUG1rcEtpTkRSa1JUVXlvdThSV0tFMzYybGFOWGZXY0FWWHJPUG9Cc3lmX2tRb2tiaVM1bHo4czdnS0ZVQzhNR2JTRklFQzBUYnY4dDdqa0FtZmVnWnRUU3piVw?oc=5",
@@ -11,20 +11,6 @@
    "source": "La Tribune (via Google News)",
    "needs_original_url": true,
    "id": "7bd9f7376fa9d869"
-  }
- },
- "b0934403eb693f2a": {
-  "first_kept": "2027-01-02T07:16:00+00:00",
-  "attempts": 1,
-  "last_tried": "2027-01-02T07:16:00+00:00",
-  "item": {
-   "title": "소형 달 착륙선 개발사업 예타 늦어지나…개발 일정 촉박",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XNnk2aWhUaEJ6ZC1aUHJiWXRKTTJhaVo4NmxSWG41VzVzWGVERnFrWlVMX2RkdmJ5ZTY0Tmk3VlRaMk83Vm1WVTlKLXpzMmpHcXlLN0xJYllaWm0xa3dEWkkyV1BWWUhmbk1rTjZJaDNFbXlf?oc=5",
-   "summary": "",
-   "published": "2027-01-02T06:51+00:00",
-   "source": "부산일보 (via Google News)",
-   "needs_original_url": true,
-   "id": "b0934403eb693f2a"
   }
  }
 }

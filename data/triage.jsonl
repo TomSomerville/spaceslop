@@ -48241,3 +48241,15 @@
 {"run": "2027-01-02T07:30Z", "id": "719b21988b9c05a8", "title": "Juice flies Ariane 5", "decision": "out-of-scope", "reason": "retrospective of 2023 launch", "post": ""}
 {"run": "2027-01-02T07:30Z", "id": "bb77124e7b3a46bb", "title": "Pinaka rocket test", "decision": "out-of-scope", "reason": "military guided rocket, not space", "post": ""}
 {"run": "2027-01-02T07:30Z", "id": "ce490e75541b1d65", "title": "Daegu county governor interview", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "d2ff30538dd0b277", "title": "Webb baby stars", "decision": "out-of-scope", "reason": "astronomy", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "1fe4f949c350a005", "title": "Agnikul reusable rockets 2027", "decision": "covered", "reason": "same event", "post": "2027-01-02-agnikul-agnibaan-hop-demonstrator-2027-short-hops.md"}
+{"run": "2027-01-02T07:40Z", "id": "7bd9f7376fa9d869", "title": "SES Eutelsat Hispasat 22.7bn contract", "decision": "retry", "reason": "could not read source or verify figure", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "b0934403eb693f2a", "title": "Korea small lunar lander feasibility", "decision": "covered", "reason": "same event", "post": "2027-01-01-korea-first-lunar-lander-feasibility-study-extended.md"}
+{"run": "2027-01-02T07:40Z", "id": "d046d6d86d0eba60", "title": "ISRO chief names", "decision": "out-of-scope", "reason": "speculative gossip", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "daf6fb271a97d6e2", "title": "India 2027 ISRO roadmap", "decision": "covered", "reason": "ISRO 2027 plan covered", "post": "2026-12-31-isro-chief-gaganyaan-crewed-flight-end-2028-three-uncrewed-first.md"}
+{"run": "2027-01-02T07:40Z", "id": "f4e8cbb39273906e", "title": "ESA Air pollution", "decision": "out-of-scope", "reason": "earth science", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "61ba5381f524e703", "title": "Armstrong Moon photo", "decision": "out-of-scope", "reason": "history", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "3568812807f5dce1", "title": "Ericsson CEO Starlink Europe", "decision": "out-of-scope", "reason": "routine Starlink commentary", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "073abe1fd13e265d", "title": "Stocktwits space stocks", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "3e72670b45d6d568", "title": "IVAI IPO", "decision": "out-of-scope", "reason": "not space", "post": ""}
+{"run": "2027-01-02T07:40Z", "id": "7ad0e89be254312c", "title": "Hwaseong budget", "decision": "out-of-scope", "reason": "municipal budget", "post": ""}
