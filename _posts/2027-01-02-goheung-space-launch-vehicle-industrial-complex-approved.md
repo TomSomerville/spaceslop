@@ -8,6 +8,12 @@ sources:
   - name: MTN (Money Today Broadcasting)
     title: "Goheung county 2026 top-10 achievements"
     url: https://news.mtn.co.kr/article/2026122820593898836
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/d/d8/Nuri_KSLV-II_TLV.jpg
+  alt: "South Korea's Nuri (KSLV-II) rocket test launch vehicle"
+  credit: "Kiyoen569 / Wikimedia Commons"
+  license: "CC BY-SA 4.0"
+  source_url: https://commons.wikimedia.org/wiki/File:Nuri_KSLV-II_TLV.jpg
 ---
 
 Goheung, the county on South Korea's southern coast that hosts the Naro Space Center, has cleared the key approval for a national industrial complex built around launch vehicles. According to a December 2026 report from Korean broadcaster MTN, the Ministry of Land, Infrastructure and Transport approved the complex's industrial plan last month, making it the first of 14 regional candidate sites to get that approval.
