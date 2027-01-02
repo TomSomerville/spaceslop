@@ -8,6 +8,12 @@ sources:
   - name: NovΔ mAInd (summarising GeekWire and PitchBook)
     title: "Blue Origin's $10B Round Was Q4's Largest Venture Deal, PitchBook Says"
     url: https://nova-maind.com/articles/1532
+image:
+  path: https://upload.wikimedia.org/wikipedia/commons/6/63/Blue_Origin_New_Glenn_flight_2.jpg
+  alt: "A New Glenn rocket lifts off from Cape Canaveral (archive photo of an earlier flight)"
+  credit: "U.S. Space Force photo by Senior Airman Samuel Becker / Wikimedia Commons"
+  license: "Public domain"
+  source_url: https://commons.wikimedia.org/wiki/File:Blue_Origin_New_Glenn_flight_2.jpg
 ---
 
 Blue Origin's first outside funding round did a lot of the work in keeping US venture numbers up at the end of 2026. Preliminary PitchBook data, reported by GeekWire on January 1, says the round of more than $10 billion was the largest venture deal worldwide in the fourth quarter and accounted for more than half of the year-on-year growth in US startup investment.
