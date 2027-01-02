@@ -2952,6 +2952,12 @@
   "astra.com/news/welcome-to-astra"
  ],
  "ThinkOrbital": [
+  "thinkorbital.com/news/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints",
+  "thinkorbital.com/news/spacewerx-selects-11-companies-to-power-the-next-generation-of-space-capabilities-2",
+  "thinkorbital.com/news/spacewerx-selects-11-companies-to-power-the-next-generation-of-space-capabilities",
+  "thinkorbital.com/news/spacewerx-announces-2026-stratfi-awardees",
+  "thinkorbital.com/news/spacewerx-selects-11-firms-to-scale-technologies-for-military-space",
+  "thinkorbital.com/news/thinkorbital-preps-for-first-on-orbit-x-ray-scans-2",
   "thinkorbital.com/news/team-thinkorbital-at-the-iac-2022",
   "thinkorbital.com/news/seven-us-companies-collaborate-with-nasa",
   "thinkorbital.com/news/thinkorbital-awarded-spacewerx-orbital-prime-contract",
@@ -2967,13 +2973,7 @@
   "thinkorbital.com/news/spacenews-thinkorbital-raises-seed-funding-to-advance-x-ray-space-inspection",
   "thinkorbital.com/news/this-weeks-edition-of-per-aspera-spotlights-thinkorbital",
   "thinkorbital.com/news/thinkorbital-raises-seed-funding-to-advance-orbital-defense-and-construction-systems",
-  "thinkorbital.com/news/thinkorbital-preps-for-first-on-orbit-x-ray-scans",
-  "thinkorbital.com/news/thinkorbital-preps-for-first-on-orbit-x-ray-scans-2",
-  "thinkorbital.com/news/spacewerx-selects-11-firms-to-scale-technologies-for-military-space",
-  "thinkorbital.com/news/spacewerx-announces-2026-stratfi-awardees",
-  "thinkorbital.com/news/spacewerx-selects-11-companies-to-power-the-next-generation-of-space-capabilities",
-  "thinkorbital.com/news/spacewerx-selects-11-companies-to-power-the-next-generation-of-space-capabilities-2",
-  "thinkorbital.com/news/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints"
+  "thinkorbital.com/news/thinkorbital-preps-for-first-on-orbit-x-ray-scans"
  ],
  "Outpost": [
   "outpost.space/gov-expeditionary-logistics-and-crisis-response",
@@ -4807,12 +4807,6 @@
   "isispace.nl/isispace-group-supplier-code-of-conduct"
  ],
  "Mynaric": [
-  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
-  "mynaric.com/blog/the-economics-of-constellations",
-  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
-  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
-  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
-  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond",
   "mynaric.com/news/mynarics-condor-optical-communications-terminal-achieves-bidirectional-space-to-ground-data-transfer-validating-the-companys-vision-for-scalable-optical-connectivity",
   "mynaric.com/news/mynaric-selected-for-esa-hydron-user-segment-demonstration-activities-under-element-3",
   "mynaric.com/news/mynaric-achieves-free-space-quantum-key-distribution-using-commercially-available-condor-mk3-terminals",
@@ -4941,7 +4935,13 @@
   "mynaric.com/news/mynaric-ag-announces-price-range-for-planned-ipo-and-publishes-securities-prospectus",
   "mynaric.com/news/mynaric-ag-specialist-in-laser-based-air-and-space-communication-networks-plans-ipo",
   "mynaric.com/news/mynaric-signs-design-and-manufacturing-services-agreement-with-airborne-wireless-network-inc",
-  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity"
+  "mynaric.com/news/mynaric-signs-mou-with-airborne-wireless-network-inc-to-transform-in-flight-connectivity",
+  "mynaric.com/blog/marking-black-history-month-2021-with-ralph-emerson",
+  "mynaric.com/blog/the-economics-of-constellations",
+  "mynaric.com/blog/the-aerospace-connectivity-market-the-two-sides-of-the-coin",
+  "mynaric.com/blog/why-laser-communication-is-the-only-choice-for-constellation-builders",
+  "mynaric.com/blog/why-we-need-new-connectivity-from-low-earth-orbit-and-the-stratosphere",
+  "mynaric.com/blog/a-closer-look-at-the-companies-building-the-future-of-connectivity-in-the-skies-and-beyond"
  ],
  "Andøya Space": [
   "andoyaspace.no/who-we-are/history/60-years-in-space",

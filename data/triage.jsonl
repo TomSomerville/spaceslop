@@ -48026,3 +48026,10 @@
 {"run": "2027-01-02T01:45Z", "id": "5273e1f0376c6d13", "title": "Check out 7 projects to watch in 2027 across the Greater Houston area", "decision": "out-of-scope", "reason": "unrelated to space industry", "post": ""}
 {"run": "2027-01-02T01:45Z", "id": "2634c5db58765011", "title": "FAA Secures Warrant for Stake in 3 Billion Dollar AI Firm", "decision": "out-of-scope", "reason": "FAA AI firm stake, not space industry/unverifiable", "post": ""}
 {"run": "2027-01-02T01:45Z", "id": "1edd940e491b03cf", "title": "Tone Glow 255: Liz Harris (Grouper, Nivhek, Helen)", "decision": "out-of-scope", "reason": "unrelated to space industry", "post": ""}
+{"run": "2027-01-02T02:15Z", "id": "565a23cfc8a9600a", "title": "全國首個商業衛星遙感數據負面清單使用備案在津落地", "decision": "retry", "reason": "no readable source found", "post": ""}
+{"run": "2027-01-02T02:15Z", "id": "5dc7ac5b0bece2cc", "title": "ISRO Final Result 2026 merit list", "decision": "out-of-scope", "reason": "recruitment result, not industry", "post": ""}
+{"run": "2027-01-02T02:15Z", "id": "2db8b222b7ab6684", "title": "South Korea first lunar lander feasibility study", "decision": "covered", "reason": "same event", "post": "2027-01-01-korea-first-lunar-lander-feasibility-study-extended.md"}
+{"run": "2027-01-02T02:15Z", "id": "d040f6f60dfc9be9", "title": "Jared Isaacman: Now It Is Our Turn", "decision": "write", "reason": "agency head memo", "post": "2027-01-02-isaacman-year-end-memo-q1-launches-fixed-price-milestones.md"}
+{"run": "2027-01-02T02:15Z", "id": "418b664575801238", "title": "Artemis II y una gran explosión marcan el año espacial en Florida", "decision": "out-of-scope", "reason": "year recap", "post": ""}
+{"run": "2027-01-02T02:15Z", "id": "ddeff7c21deb6f95", "title": "Ground station in Chile ready to connect to space via laser", "decision": "out-of-scope", "reason": "ESA article dated March 2026, not new", "post": ""}
+{"run": "2027-01-02T02:15Z", "id": "e1e750832dd3ea34", "title": "SpaceX Tokenized bStocks chart", "decision": "out-of-scope", "reason": "stock-price commentary", "post": ""}
