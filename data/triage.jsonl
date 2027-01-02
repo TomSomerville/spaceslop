@@ -48384,3 +48384,6 @@
 {"run": "2027-01-02T10:20Z", "id": "9a93db6f0664574f", "title": "＜画像6 / 17＞「サンダーバード」の世界を先端科学技術で体感できる企画展が開催！", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2027-01-02T10:20Z", "id": "0037149017b6ffbc", "title": "Middle East Airlines Seen Losing $2.9B In 2026 Before 2027 Recovery", "decision": "out-of-scope", "reason": "not space industry", "post": ""}
 {"run": "2027-01-02T10:20Z", "id": "3f23405206de75bd", "title": "M10 engine test success marks key step toward Vega-E", "decision": "duplicate", "reason": "ESA M10 page dated 2022, not new", "post": ""}
+{"run": "2027-01-02 10:28", "id": "42bd6a10ac3f148d", "title": "Epsilon S Feb 1 launch (Minami-Nippon)", "decision": "covered", "reason": "Same event already posted", "post": "2027-01-02-epsilon-s-first-flight-february-1-m-35a-second-stage.md"}
+{"run": "2027-01-02 10:28", "id": "d8ac51c2ba0842c1", "title": "ESA ISS change of command / Media prize", "decision": "out-of-scope", "reason": "Archive 2021 page, not new", "post": ""}
+{"run": "2027-01-02 10:28", "id": "37e2a98428cc56ee", "title": "Successful Ariane 5 solid rocket booster test firing", "decision": "out-of-scope", "reason": "Archive 2008 page, not new", "post": ""}
