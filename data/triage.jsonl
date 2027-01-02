@@ -48209,3 +48209,9 @@
 {"run": "2027-01-02T06:16:57Z", "id": "6c20d44af119cbc2", "title": "", "decision": "out-of-scope", "reason": "TV programme", "post": ""}
 {"run": "2027-01-02T06:16:57Z", "id": "feddacb9e39c1c4f", "title": "", "decision": "out-of-scope", "reason": "DRDO missile test, not space", "post": ""}
 {"run": "2027-01-02T06:16:57Z", "id": "7ed2e8f0d8becbca", "title": "", "decision": "out-of-scope", "reason": "unrelated", "post": ""}
+{"run": "2027-01-02T06:50Z", "id": "093cf88e591933b1", "title": "Raumfahrt 2027 preview", "decision": "out-of-scope", "reason": "year-ahead preview aggregator", "post": ""}
+{"run": "2027-01-02T06:50Z", "id": "9107ac66ea584f55", "title": "Cyberattacks will push Space Force to demand recoverable satellites", "decision": "out-of-scope", "reason": "opinion/prediction piece", "post": ""}
+{"run": "2027-01-02T06:50Z", "id": "726494578d4eab5d", "title": "KASA 2027 strategy Nuri 6th launch", "decision": "covered", "reason": "same as KASA chief new year post", "post": "2026-12-31-kasa-chief-new-year-2027-nuri-6-lunar-lander-space-manufacturing.md"}
+{"run": "2027-01-02T06:50Z", "id": "b8e902056ae80b01", "title": "ASTS stock selloff", "decision": "out-of-scope", "reason": "stock commentary", "post": ""}
+{"run": "2027-01-02T06:50Z", "id": "2e35ca1a4184be83", "title": "Rocket rolls through Long Beach", "decision": "covered", "reason": "Terran R convoy", "post": "2026-12-30-terran-r-first-stage-convoy-long-beach-stennis.md"}
+{"run": "2027-01-02T06:50Z", "id": "805cdd6d554bf427", "title": "RKLB stock SpaceX passes on 3 military missions", "decision": "out-of-scope", "reason": "stock commentary; underlying Politico report dates from Oct 2026", "post": ""}
