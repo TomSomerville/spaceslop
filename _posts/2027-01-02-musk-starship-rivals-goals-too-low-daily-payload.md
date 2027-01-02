@@ -8,6 +8,12 @@ sources:
   - name: American Bazaar
     title: "Musk says SpaceX Starship could unlock radical breakthroughs"
     url: https://americanbazaaronline.com/2026/12/29/musk-says-spacex-starship-could-unlock-radical-breakthroughs-495588/
+image:
+  path: https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg
+  alt: "Archive photo: the plume of Starship's sixth flight test seen from the space station in November 2024"
+  credit: "NASA/Don Pettit"
+  license: "Public domain (NASA)"
+  source_url: https://images.nasa.gov/details/iss072e220043
 ---
 
 Elon Musk used a run of posts on X this week to make the case for Starship on three fronts: science, competition and raw tonnage. The claims are his own and unverified, but they set the public bar SpaceX will be measured against in 2027.
