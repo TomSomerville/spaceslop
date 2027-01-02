@@ -48149,3 +48149,8 @@
 {"run": "2027-01-02 04:50", "id": "2af2d6fdfedfe308", "title": "ESA CNES Galileo first orbits", "decision": "out-of-scope", "reason": "old archive page", "post": ""}
 {"run": "2027-01-02 04:50", "id": "83788a87612d864b", "title": "Chinese astronauts New Year", "decision": "out-of-scope", "reason": "greeting, no news", "post": ""}
 {"run": "2027-01-02 04:50", "id": "fca736444a82bf83", "title": "Chinese astronauts New Year video", "decision": "out-of-scope", "reason": "greeting, no news", "post": ""}
+{"run":"2027-01-02 05:10","id":"92161fe041d4a018","title":"Musk Starship radical breakthroughs","decision":"write","reason":"major figure statement","post":"2027-01-02-musk-starship-rivals-goals-too-low-daily-payload.md"}
+{"run":"2027-01-02 05:10","id":"aa9a3a61ed7c4a85","title":"Hwaseong budget","decision":"out-of-scope","reason":"city budget","post":""}
+{"run":"2027-01-02 05:10","id":"359c61843aa77e11","title":"Smile meets Vega-C","decision":"out-of-scope","reason":"stale May 2026 launch item; already launched","post":""}
+{"run":"2027-01-02 05:10","id":"fa5200c99857fd91","title":"3 spacewalks cooling","decision":"covered","reason":"ISS cooling repair covered","post":"2027-01-01-kutryk-canadian-spacewalk-record-iss-cooling-repairs.md"}
+{"run":"2027-01-02 05:10","id":"a022741c62a9cc06","title":"Goheung launch vehicle national industrial complex","decision":"write","reason":"new","post":"2027-01-02-goheung-space-launch-vehicle-industrial-complex-approved.md"}
